@@ -14,6 +14,9 @@ import { catholicVerses as verses, chapterUrl } from "@/data/catholicVerses";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
 import { toast } from "sonner";
 
+const DATED_PAGES_PUBLISHED = "2026-09-29";
+const DATED_PAGES_MODIFIED = "2026-11-20";
+
 const bookSettings: Record<string, string> = {
   Psalm: "The Psalms are the Church's prayer book. A single line is meant to be prayed, and the rest of the psalm shows whether the speaker is in danger, in thanks, or in the temple.",
   Matthew: "Matthew presents Jesus as the teacher of the kingdom. A verse from this Gospel usually sits inside a sermon, a parable, or a moment when Jesus says what following him costs.",
@@ -158,6 +161,10 @@ export default function DailyVersesPage() {
   const shortDate = active.date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   const isoDate = active.iso;
   const isDated = Boolean(entry);
+  // Dated pages all went live on 2026-09-29 and last changed on 2026-11-20. Using the verse's own
+  // date would put most of them in the future, which search engines treat as a bad signal.
+  const publishedIso = isDated ? DATED_PAGES_PUBLISHED : isoDate;
+  const modifiedIso = isDated ? DATED_PAGES_MODIFIED : isoDate;
   const pageUrl = isDated
     ? `https://guidecatholic.com/daily-verses/${isoDate}/`
     : "https://guidecatholic.com/daily-verses/";
@@ -212,8 +219,8 @@ export default function DailyVersesPage() {
         <meta property="og:description" content={`"${todayVerse.text}" — ${todayVerse.ref}`} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={pageUrl} />
-        <meta property="article:published_time" content={isoDate} />
-        <meta property="article:modified_time" content={isoDate} />
+        <meta property="article:published_time" content={publishedIso} />
+        <meta property="article:modified_time" content={modifiedIso} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
@@ -229,8 +236,8 @@ export default function DailyVersesPage() {
               "@type": "Article",
               "headline": pageTitle.replace(" | Guide Catholic", ""),
               "description": description,
-              "datePublished": isoDate,
-              "dateModified": isoDate,
+              "datePublished": publishedIso,
+              "dateModified": modifiedIso,
               "inLanguage": "en",
               "url": pageUrl,
               "author": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },

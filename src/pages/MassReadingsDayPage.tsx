@@ -27,6 +27,8 @@ import {
 
 const GUIDE_PATH = "/blog/daily-mass-readings-catholic/";
 const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg`;
+/** When these pages went live. The liturgical date is in the headline; using it here would date most pages in the future. */
+const PUBLISHED = "2026-11-30";
 const linkClass = "text-accent font-semibold underline underline-offset-2 hover:text-accent/80";
 
 type DayViewProps = { slug: string };
@@ -219,7 +221,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
         <meta property="og:description" content={description} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={url} />
-        <meta property="article:published_time" content={day.date} />
+        <meta property="article:published_time" content={PUBLISHED} />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -241,8 +243,8 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
                 "@type": "Article",
                 headline: `Daily Mass Readings for ${date}`,
                 description,
-                datePublished: day.date,
-                dateModified: day.date,
+                datePublished: PUBLISHED,
+                dateModified: PUBLISHED,
                 inLanguage: "en",
                 url,
                 mainEntityOfPage: url,
@@ -390,7 +392,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
               </section>
             )}
 
-            <p className="mt-8 text-[11px] leading-snug text-text-muted/60">
+            <p className="mt-8 mb-10 text-[11px] leading-snug text-text-muted/60">
               U.S. Lectionary citations; Douay-Rheims text (public domain), so wording differs from Mass. Official text:{" "}
               <a
                 href="https://bible.usccb.org/daily-bible-reading"
