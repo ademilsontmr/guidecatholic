@@ -1340,6 +1340,18 @@ export function AppRoutes() {
             <Route path="/blog/advent/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/what-does-catholic-mean/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-church-hierarchy/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/twelve-apostles/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-andrew-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-james-the-greater/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-john-the-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-philip-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-bartholomew-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-thomas-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-matthew-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-james-the-less/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-simon-the-zealot/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/saint-matthias-apostle/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/how-did-the-apostles-die/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/joyful-mysteries-of-the-rosary/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/sorrowful-mysteries-of-the-rosary/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/glorious-mysteries-of-the-rosary/" element={<LiturgicalFeastGuidePage />} />

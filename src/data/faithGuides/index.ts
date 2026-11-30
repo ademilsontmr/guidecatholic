@@ -1,9 +1,36 @@
 import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 import whatDoesCatholicMean from "./what-does-catholic-mean";
 import catholicChurchHierarchy from "./catholic-church-hierarchy";
+import twelveApostles from "./twelve-apostles";
+import saintAndrewApostle from "./saint-andrew-apostle";
+import saintJamesTheGreater from "./saint-james-the-greater";
+import saintJohnTheApostle from "./saint-john-the-apostle";
+import saintPhilipApostle from "./saint-philip-apostle";
+import saintBartholomewApostle from "./saint-bartholomew-apostle";
+import saintThomasApostle from "./saint-thomas-apostle";
+import saintMatthewApostle from "./saint-matthew-apostle";
+import saintJamesTheLess from "./saint-james-the-less";
+import saintSimonTheZealot from "./saint-simon-the-zealot";
+import saintMatthiasApostle from "./saint-matthias-apostle";
+import howDidTheApostlesDie from "./how-did-the-apostles-die";
 
 /** General Catholic-faith explainers rendered by LiturgicalFeastGuidePage, one file per article. */
-export const FAITH_GUIDES: LiturgicalFeastGuide[] = [whatDoesCatholicMean, catholicChurchHierarchy];
+export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
+  whatDoesCatholicMean,
+  catholicChurchHierarchy,
+  twelveApostles,
+  saintAndrewApostle,
+  saintJamesTheGreater,
+  saintJohnTheApostle,
+  saintPhilipApostle,
+  saintBartholomewApostle,
+  saintThomasApostle,
+  saintMatthewApostle,
+  saintJamesTheLess,
+  saintSimonTheZealot,
+  saintMatthiasApostle,
+  howDidTheApostlesDie,
+];
 
 export function faithGuideBySlug(slug: string): LiturgicalFeastGuide | undefined {
   return FAITH_GUIDES.find((g) => g.slug === slug);

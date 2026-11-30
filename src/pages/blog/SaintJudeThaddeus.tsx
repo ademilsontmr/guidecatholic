@@ -1,10 +1,12 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { Calendar, Clock, ArrowLeft, Users } from "lucide-react";
+import { Calendar, Clock, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
+import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { SaintPortrait } from "@/components/blog/SaintPortrait";
 import { ArticleBottomCTA } from "@/components/blog/ArticleBottomCTA";
 import { QuizCTA } from "@/components/blog/QuizCTA";
 import { BlogFAQ } from "@/components/blog/BlogFAQ";
@@ -27,6 +29,7 @@ export default function SaintJudeThaddeus() {
         title="St. Jude Thaddeus: Patron of Impossible Causes — Life, Novena & Prayer"
         description="Everything about St. Jude Thaddeus: who he was as an Apostle, why he became patron of impossible causes, the full Novena to St."
         url="https://guidecatholic.com/blog/saint-jude-thaddeus/"
+        image="https://guidecatholic.com/images/apostles/saint-jude-thaddeus.webp"
       />
       <BreadcrumbSchema
         items={[
@@ -83,9 +86,11 @@ export default function SaintJudeThaddeus() {
               </p>
             </header>
 
-            <div className="aspect-video bg-amber-100 rounded-2xl flex items-center justify-center mb-10">
-              <Users className="w-24 h-24 text-amber-400" strokeWidth={1.5} />
-            </div>
+            <SaintPortrait
+              src="/images/apostles/saint-jude-thaddeus.webp"
+              alt="Saint Jude Thaddeus, painting by Anthony van Dyck"
+              credit="Saint Jude Thaddeus, by Anthony van Dyck, c. 1619-1621. Kunsthistorisches Museum, Vienna."
+            />
 
             <div className="prose prose-lg max-w-none">
 
@@ -320,6 +325,7 @@ export default function SaintJudeThaddeus() {
               }
             ]} />
 
+<TopicSeriesNav currentSlug="saint-jude-thaddeus" />
 <RelatedArticles currentSlug="saint-jude-thaddeus" />
 
             <ArticleBottomCTA title="Discover Where You Are on Your Faith Journey" description="Take our free quiz and receive a personalized assessment of your Catholic spiritual life — and practical steps forward." />

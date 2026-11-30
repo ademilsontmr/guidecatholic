@@ -10,6 +10,8 @@ export interface LiturgicalFeastSection {
   list?: string[];
   table?: { caption: string; headers: string[]; rows: string[][] };
   callout?: { label: string; text: string };
+  /** Optional grid of linked cards (e.g. one per apostle on a hub page). */
+  cards?: { href: string; title: string; subtitle: string; text: string; image?: string }[];
 }
 
 export interface LiturgicalFeastGuide {
@@ -34,6 +36,8 @@ export interface LiturgicalFeastGuide {
   timelineHeading?: string;
   /** Optional figure shown after the answer box (served from /public). */
   image?: { src: string; alt: string; caption: string; width: number; height: number };
+  /** Optional saint portrait shown in place of the icon banner. */
+  portrait?: { src: string; alt: string; credit: string };
   related: { href: string; label: string }[];
   faqs: { question: string; answer: string }[];
 }

@@ -1,10 +1,12 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { UserCheck, Calendar, Clock, ArrowLeft } from "lucide-react";
+import { Calendar, Clock, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
+import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { SaintPortrait } from "@/components/blog/SaintPortrait";
 import { ArticleBottomCTA } from "@/components/blog/ArticleBottomCTA";
 import { QuizCTA } from "@/components/blog/QuizCTA";
 import { BlogFAQ } from "@/components/blog/BlogFAQ";
@@ -27,6 +29,7 @@ export default function SaintPeterApostle() {
         title="Saint Peter the Apostle: The First Pope, His Life & Legacy"
         description="Discover Saint Peter the Apostle — the fisherman from Galilee who became the first Pope, received the keys of the Kingdom, and was martyred in Rome."
         url="https://guidecatholic.com/blog/saint-peter-apostle/"
+        image="https://guidecatholic.com/images/apostles/saint-peter-apostle.webp"
       />
       <BreadcrumbSchema
         items={[
@@ -67,9 +70,11 @@ export default function SaintPeterApostle() {
                 He was a rough fisherman from the shores of Galilee — impulsive, passionate, and deeply flawed. Yet Jesus looked at him and said: "You are Peter, and on this rock I will build my Church." From that moment, Simon bar Jonah became the foundation of the Church that has endured for two thousand years.
               </p>
             </header>
-            <div className="aspect-video bg-blue-50 rounded-2xl flex items-center justify-center mb-10">
-              <UserCheck className="w-24 h-24 text-blue-600" strokeWidth={1.5} />
-            </div>
+            <SaintPortrait
+              src="/images/apostles/saint-peter-apostle.webp"
+              alt="Saint Peter holding the keys of the kingdom, painting by Peter Paul Rubens"
+              credit="Saint Peter, by Peter Paul Rubens, c. 1610-1612. Museo del Prado, Madrid."
+            />
             <div className="prose prose-lg max-w-none">
 
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
@@ -200,6 +205,7 @@ export default function SaintPeterApostle() {
               { question: "When is the feast day of Saint Peter?", answer: "The feast of Saints Peter and Paul is celebrated on June 29 — one of the oldest and most important feasts in the Catholic liturgical calendar. It is a Solemnity and a holy day of obligation in many countries. The two apostles are celebrated together because both were martyred in Rome and are considered the co-founders of the Roman Church." },
             ]} />
 
+            <TopicSeriesNav currentSlug="saint-peter-apostle" />
             <RelatedArticles currentSlug="saint-peter-apostle" />
 
             <ArticleBottomCTA title="How Deep Is Your Catholic Faith?" description="Take our assessment and receive a personalized guide to growing in your knowledge of Catholic theology and tradition." />

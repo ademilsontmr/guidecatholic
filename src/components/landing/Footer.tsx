@@ -64,6 +64,7 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
       { to: "/blog/saint-of-the-day/", label: "Saint of the Day" },
       { to: "/blog/catholic-saints-list/", label: "Catholic Saints List" },
       { to: "/blog/list-of-saints-and-what-they-protect/", label: "Patron Saints" },
+      { to: "/blog/twelve-apostles/", label: "The 12 Apostles" },
       { to: "/blog/us-saints-and-blesseds/", label: "US Saints & Blesseds" },
       { to: "/blog/list-of-all-popes-catholic-complete-guide/", label: "List of Popes" },
     ],

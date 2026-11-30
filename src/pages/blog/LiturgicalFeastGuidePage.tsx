@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine } from "lucide-react";
+import { ArrowLeft, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -19,6 +19,7 @@ import { rosaryGuideBySlug } from "@/data/rosaryGuides";
 import { faithGuideBySlug } from "@/data/faithGuides";
 import { RosaryHubCTA } from "@/components/blog/RosaryHubCTA";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { SaintPortrait } from "@/components/blog/SaintPortrait";
 
 const ICONS: Record<string, LucideIcon> = {
   "all-saints-day": Star,
@@ -40,6 +41,8 @@ const ICONS: Record<string, LucideIcon> = {
   "christmas-gifts": Gift,
   "christmas-ideas": Compass,
   "christmas-day": Star,
+  "twelve-apostles": Users,
+  "how-did-the-apostles-die": Cross,
 };
 
 function Rich({ text }: { text: string }) {
@@ -97,7 +100,7 @@ export default function LiturgicalFeastGuidePage() {
         url={pageUrl}
         datePublished={published}
         dateModified={published}
-        {...(guide.image ? { image: `https://guidecatholic.com${guide.image.src}` } : {})}
+        {...(guide.portrait || guide.image ? { image: `https://guidecatholic.com${(guide.portrait ?? guide.image)!.src}` } : {})}
       />
       <BreadcrumbSchema
         items={[
@@ -134,9 +137,13 @@ export default function LiturgicalFeastGuidePage() {
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">{guide.h1}</h1>
               <p className="text-xl text-text-muted leading-relaxed">{guide.lede}</p>
             </header>
-            <div className="aspect-video bg-amber-50 rounded-2xl flex items-center justify-center mb-10">
-              <Icon className="w-24 h-24 text-amber-700" strokeWidth={1.5} aria-hidden="true" />
-            </div>
+            {guide.portrait ? (
+              <SaintPortrait {...guide.portrait} />
+            ) : (
+              <div className="aspect-video bg-amber-50 rounded-2xl flex items-center justify-center mb-10">
+                <Icon className="w-24 h-24 text-amber-700" strokeWidth={1.5} aria-hidden="true" />
+              </div>
+            )}
             <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
               <p className="text-lg text-text leading-relaxed font-medium"><Rich text={guide.answer} /></p>
             </div>
@@ -228,6 +235,35 @@ export default function LiturgicalFeastGuidePage() {
                       </tbody>
                     </table>
                   </div>
+                )}
+                {section.cards && (
+                  <ul className="mb-6 grid gap-4 sm:grid-cols-2">
+                    {section.cards.map((card) => (
+                      <li key={card.href}>
+                        <Link
+                          to={card.href}
+                          className="group flex h-full gap-4 rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent/60 hover:bg-accent/5"
+                        >
+                          {card.image && (
+                            <img
+                              src={card.image}
+                              alt=""
+                              width={80}
+                              height={80}
+                              loading="lazy"
+                              decoding="async"
+                              className="h-20 w-20 flex-none rounded-full object-cover bg-amber-50"
+                            />
+                          )}
+                          <span className="block">
+                            <span className="block font-display text-lg font-bold text-text group-hover:text-accent">{card.title}</span>
+                            <span className="block text-xs font-semibold uppercase tracking-wide text-accent mt-1">{card.subtitle}</span>
+                            <span className="block text-sm text-text-muted leading-relaxed mt-2">{card.text}</span>
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 )}
                 {section.callout && (
                   <aside className="mb-6 rounded-xl border-l-4 border-accent bg-accent/5 p-5">

@@ -155,6 +155,26 @@ export const TOPIC_SERIES: TopicSeries[] = [
       { slug: "st-michael-lent-guide", label: "The origins: St. Francis at La Verna", note: "Where St. Michael’s Lent comes from, and the nine choirs of angels." },
     ],
   },
+  {
+    id: "twelve-apostles",
+    title: "The Twelve Apostles: the series",
+    items: [
+      { slug: "twelve-apostles", label: "The Twelve Apostles: all twelve at a glance", note: "Names, feast days, and how each one died.", hub: true },
+      { slug: "how-did-the-apostles-die", label: "How did the 12 apostles die?", note: "Each apostle's death, and how strong the evidence is." },
+      { slug: "saint-peter-apostle", label: "Saint Peter", note: "The Rock and the first Pope." },
+      { slug: "saint-andrew-apostle", label: "Saint Andrew", note: "The first called, patron of Scotland." },
+      { slug: "saint-james-the-greater", label: "Saint James the Greater", note: "First apostle martyred; Santiago de Compostela." },
+      { slug: "saint-john-the-apostle", label: "Saint John", note: "The beloved disciple and evangelist." },
+      { slug: "saint-philip-apostle", label: "Saint Philip", note: "\"Lord, show us the Father.\"" },
+      { slug: "saint-bartholomew-apostle", label: "Saint Bartholomew (Nathanael)", note: "An Israelite without guile." },
+      { slug: "saint-thomas-apostle", label: "Saint Thomas", note: "\"My Lord and my God,\" apostle of India." },
+      { slug: "saint-matthew-apostle", label: "Saint Matthew", note: "The tax collector who wrote a Gospel." },
+      { slug: "saint-james-the-less", label: "Saint James the Less", note: "Son of Alphaeus, linked with the Church of Jerusalem." },
+      { slug: "saint-jude-thaddeus", label: "Saint Jude Thaddeus", note: "Patron of impossible causes." },
+      { slug: "saint-simon-the-zealot", label: "Saint Simon the Zealot", note: "Jude's companion in Persia." },
+      { slug: "saint-matthias-apostle", label: "Saint Matthias", note: "Chosen to replace Judas." },
+    ],
+  },
 ];
 
 const BY_SLUG = new Map<string, TopicSeries>();
