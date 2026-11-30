@@ -19,6 +19,9 @@ export default defineConfig(({ mode }) => ({
     noExternal: true,
   },
   build: {
+    // Not "assets": browsers that cached HTML in place of /assets/* files during a deploy keep that copy,
+    // so built files moved to a new folder (see public/_headers).
+    assetsDir: "static",
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, "index.html"),
