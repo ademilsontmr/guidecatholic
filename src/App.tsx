@@ -9,6 +9,8 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 const Index = lazy(() => import("./pages/Index"));
 const QuizIntro = lazy(() => import("./pages/QuizIntro"));
 const DailyVersesPage = lazy(() => import("./pages/DailyVersesPage"));
+const MassReadingsIndexPage = lazy(() => import("./pages/MassReadingsIndexPage"));
+const MassReadingsDayPage = lazy(() => import("./pages/MassReadingsDayPage"));
 const RandomBibleVersePage = lazy(() => import("./pages/RandomBibleVersePage"));
 const QuizPage = lazy(() => import("./pages/QuizPage"));
 const CheckoutPage = lazy(() => import("./pages/CheckoutPage"));
@@ -799,6 +801,8 @@ export function AppRoutes() {
             <Route caseSensitive path="/Random-Bible-Verse" element={<Navigate to="/random-bible-verse/" replace />} />
             <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
             <Route path="/daily-verses/:date" element={<DailyVersesPage />} />
+            <Route path="/daily-mass-readings" element={<MassReadingsIndexPage />} />
+            <Route path="/daily-mass-readings/:slug" element={<MassReadingsDayPage />} />
             <Route path="/quiz" element={<QuizPage />} />
             <Route path="/checkout" element={<CheckoutPage />} />
             <Route path="/get-result" element={<GetResultPage />} />

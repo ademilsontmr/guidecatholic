@@ -1,7 +1,12 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Cross, BookOpen, ChevronRight } from "lucide-react";
+import { Cross, BookOpen, ChevronRight, CalendarDays } from "lucide-react";
+import { MASS_READINGS_PATH, todayMassReadingsPath } from "@/lib/massReadingsPaths";
 export function HeroSection() {
+  // Prerendered HTML links to the readings hub; after load it opens today's readings.
+  const [readingsPath, setReadingsPath] = useState(MASS_READINGS_PATH);
+  useEffect(() => setReadingsPath(todayMassReadingsPath()), []);
   return <section className="relative flex items-center justify-center pt-28 pb-16 overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 pointer-events-none">
@@ -51,6 +56,12 @@ export function HeroSection() {
               <Button size="lg" className="w-full sm:w-auto h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group">
                 Read the guides
                 <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </Link>
+            <Link to={readingsPath} className="w-full sm:w-auto">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 border-2 border-accent bg-surface/80 text-primary hover:bg-accent/10 font-semibold text-lg">
+                <CalendarDays className="w-5 h-5 mr-2 text-accent" />
+                Today's Mass Readings
               </Button>
             </Link>
             <Link

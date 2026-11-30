@@ -1,16 +1,24 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Cross } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { MASS_READINGS_PATH, todayMassReadingsPath } from "@/lib/massReadingsPaths";
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 
 const NAV_LINKS = [
+  { to: MASS_READINGS_PATH, label: "Daily Mass Readings", short: "Mass Readings", readings: true },
   { to: "/rosary/", label: "Rosary" },
   { to: "/blog/", label: "Blog" },
   { to: "/daily-verses/", label: "Daily Verse" },
-  { to: "/random-bible-verse/", label: "Random Bible Verse" },
+  { to: "/random-bible-verse/", label: "Random Bible Verse", wideOnly: true },
 ];
 
 export function Navbar() {
+  // The prerendered HTML links to the readings hub; after load the link opens today's readings.
+  const [readingsPath, setReadingsPath] = useState(MASS_READINGS_PATH);
+  useEffect(() => setReadingsPath(todayMassReadingsPath()), []);
+  const links = NAV_LINKS.map((l) => (l.readings ? { ...l, to: readingsPath } : l));
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
       <div className="container mx-auto px-4">
@@ -27,14 +35,21 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-5 lg:gap-8">
-            {NAV_LINKS.map((link) => (
+          <div className="hidden md:flex items-center gap-4 lg:gap-6 xl:gap-8">
+            {links.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
-                className="text-text-muted hover:text-text transition-colors whitespace-nowrap"
+                className={`text-text-muted hover:text-text transition-colors whitespace-nowrap ${link.wideOnly ? "hidden xl:inline" : ""}`}
               >
-                {link.label}
+                {link.short ? (
+                  <>
+                    <span className="xl:hidden">{link.short}</span>
+                    <span className="hidden xl:inline">{link.label}</span>
+                  </>
+                ) : (
+                  link.label
+                )}
               </Link>
             ))}
             <Link
@@ -76,7 +91,7 @@ export function Navbar() {
               <SheetContent side="right" className="w-72">
                 <SheetTitle className="font-display text-accent">Guide Catholic</SheetTitle>
                 <div className="mt-6 flex flex-col">
-                  {NAV_LINKS.map((link) => (
+                  {links.map((link) => (
                     <SheetClose asChild key={link.to}>
                       <Link to={link.to} className="py-3 border-b border-border/60 text-text hover:text-accent transition-colors">
                         {link.label}

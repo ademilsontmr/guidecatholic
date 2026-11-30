@@ -75,7 +75,7 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
     links: [
       { to: "/daily-verses/", label: "Verse of the Day" },
       { to: "/random-bible-verse/", label: "Random Bible Verse" },
-      { to: "https://catholicbibleonline.com/daily-mass-readings/", label: "Daily Mass Readings" },
+      { to: "/daily-mass-readings/", label: "Daily Mass Readings" },
       { to: "/blog/lectio-divina-how-to-practice/", label: "Lectio Divina" },
       { to: "/lockscreen/", label: "Lockscreen Wallpapers" },
       { to: "/quiz-intro/", label: "Catholic Life Assessment" },
@@ -135,7 +135,7 @@ export function Footer() {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-10 py-10">
           {COLUMNS.map((col) => (
             <nav key={col.title} aria-label={col.title}>
-              <h4 className="font-semibold mb-4">{col.title}</h4>
+              <h2 className="font-semibold mb-4">{col.title}</h2>
               <ul className="space-y-2 text-sm text-button-text/70">
                 {col.links.map((link) => (
                   <li key={link.to}>

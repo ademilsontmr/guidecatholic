@@ -1,7 +1,7 @@
 import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 
 const CBO = "https://catholicbibleonline.com/bible/";
-const READINGS = "https://catholicbibleonline.com/daily-mass-readings/";
+const READINGS = "/daily-mass-readings/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "daily-mass-readings-catholic",
@@ -15,7 +15,7 @@ const guide: LiturgicalFeastGuide = {
   crumb: "Daily Mass Readings",
   category: "Bible & Faith",
   lede: "Every day of the year the Church opens the Bible at the same page in every Catholic parish on earth. The daily Mass readings are the Church's own reading plan, and you can follow them whether or not you make it to Mass.",
-  answer: `The daily Mass readings are the Scripture passages the Catholic Church assigns to each day in the Lectionary. On Sundays there are three readings and a psalm: usually an Old Testament reading, a responsorial psalm, a New Testament letter, and the Gospel. Weekdays have one reading, the psalm and the Gospel. Since the First Sunday of Advent, November 29, 2026, Sundays follow Year B (Mark) and weekdays Year I. You can read {{${READINGS}|today's Mass readings at Catholic Bible Online}}.`,
+  answer: `The daily Mass readings are the Scripture passages the Catholic Church assigns to each day in the Lectionary. On Sundays there are three readings and a psalm: usually an Old Testament reading, a responsorial psalm, a New Testament letter, and the Gospel. Weekdays have one reading, the psalm and the Gospel. Since the First Sunday of Advent, November 29, 2026, Sundays follow Year B (Mark) and weekdays Year I. You can read [[${READINGS}|today's Mass readings with a reflection]].`,
   facts: [
     { label: "Sunday cycle now", value: "Year B, the Gospel of Mark, from November 29, 2026" },
     { label: "Weekday cycle now", value: "Year I, from November 29, 2026" },
@@ -26,13 +26,13 @@ const guide: LiturgicalFeastGuide = {
   ],
   timelineHeading: "Readings for the coming weeks",
   timeline: [
-    { when: "Sunday, November 29, 2026", what: `{{${READINGS}november-29-2026/|First Sunday of Advent}}: the new liturgical year begins, Year B on Sundays and Year I on weekdays.` },
-    { when: "Sunday, December 6, 2026", what: `{{${READINGS}december-6-2026/|Second Sunday of Advent}}: John the Baptist in the wilderness, from the opening of Mark's Gospel.` },
-    { when: "Tuesday, December 8, 2026", what: `{{${READINGS}december-8-2026/|The Immaculate Conception}}, a Holy Day of Obligation in the United States. See our [[/blog/immaculate-conception/|guide to the feast]].` },
-    { when: "Saturday, December 12, 2026", what: `{{${READINGS}december-12-2026/|Our Lady of Guadalupe}}, a feast in the United States, with its own proper readings.` },
-    { when: "Friday, December 25, 2026", what: `{{${READINGS}december-25-2026/|Christmas}}: four Mass formularies (Vigil, Night, Dawn, Day), each with its own readings.` },
-    { when: "Wednesday, February 10, 2027", what: `{{${READINGS}february-10-2027/|Ash Wednesday}}: Lent begins and the Alleluia is set aside until Easter.` },
-    { when: "Sunday, March 28, 2027", what: `{{${READINGS}march-28-2027/|Easter Sunday}}: through the fifty days of Easter the first reading comes from the Acts of the Apostles.` },
+    { when: "Sunday, November 29, 2026", what: `[[${READINGS}november-29-2026/|First Sunday of Advent]]: the new liturgical year begins, Year B on Sundays and Year I on weekdays.` },
+    { when: "Sunday, December 6, 2026", what: `[[${READINGS}december-6-2026/|Second Sunday of Advent]]: John the Baptist in the wilderness, from the opening of Mark's Gospel.` },
+    { when: "Tuesday, December 8, 2026", what: `[[${READINGS}december-8-2026/|The Immaculate Conception]], a Holy Day of Obligation in the United States. See our [[/blog/immaculate-conception/|guide to the feast]].` },
+    { when: "Saturday, December 12, 2026", what: `[[${READINGS}december-12-2026/|Our Lady of Guadalupe]], a feast in the United States, with its own proper readings.` },
+    { when: "Friday, December 25, 2026", what: `[[${READINGS}december-25-2026/|Christmas]]: four Mass formularies (Vigil, Night, Dawn, Day), each with its own readings.` },
+    { when: "Wednesday, February 10, 2027", what: `[[${READINGS}february-10-2027/|Ash Wednesday]]: Lent begins and the Alleluia is set aside until Easter.` },
+    { when: "Sunday, March 28, 2027", what: `[[${READINGS}march-28-2027/|Easter Sunday]]: through the fifty days of Easter the first reading comes from the Acts of the Apostles.` },
   ],
   sections: [
     {
@@ -81,7 +81,7 @@ const guide: LiturgicalFeastGuide = {
       id: "where-to-read",
       heading: "Where to read today's Mass readings",
       paragraphs: [
-        `The simplest way is {{${READINGS}|the daily Mass readings calendar at Catholic Bible Online}}. It has a page for every day from Advent 2026 to Advent 2027, each listing the first reading, psalm, second reading when there is one, and Gospel, with the Sunday cycle marked and links into the Bible text. It also highlights the upcoming Sundays and holy days, so you can read ahead before Mass.`,
+        `The simplest way is [[${READINGS}|our daily Mass readings calendar]]. It has a page for every day from Advent 2026 to Advent 2027, each listing the first reading, psalm, second reading when there is one, and Gospel, in the Douay-Rheims text with a short reflection and prayer, the liturgical color, and links to each full chapter of the Bible. It also highlights the upcoming Sundays and holy days, so you can read ahead before Mass.`,
         "Other good options exist too. In the United States the bishops' conference publishes the official Lectionary text each day, and monthly missals such as Magnificat and Give Us This Day print the readings with morning and evening prayer and a short reflection. Many parishes leave a missalette in the pews. For a reflection on the Gospel alone, see our guide to [[/blog/gospel-reading-today-catholic/|today's Gospel reading]].",
         "Two practical notes. Readings sometimes change for a feast or a solemnity, and local calendars differ: a diocese may celebrate its patron, and some countries move Ascension or Epiphany to Sunday. If what you read at home does not match what you hear at Mass, that is usually why. And at weddings, funerals and other ritual Masses the celebrant may choose from a set of options.",
       ],
@@ -122,7 +122,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer before reading the daily readings",
   prayer: "Lord Jesus Christ,\nyou opened the Scriptures to your disciples on the road to Emmaus\nand their hearts burned within them.\nOpen my mind and heart to your Word today.\nLet me hear in these readings not only words about you,\nbut your own voice speaking to me.\nGive me the humility to listen,\nthe faith to believe what you promise,\nand the courage to do what you ask.\nMay your Word, received at home and at Mass,\nbear fruit in my life for the glory of the Father.\nAmen.",
   related: [
-    { href: READINGS, label: "Today's daily Mass readings at Catholic Bible Online" },
+    { href: READINGS, label: "Today's daily Mass readings with a reflection" },
     { href: "/blog/gospel-reading-today-catholic/", label: "Today's Gospel reading and how to pray with it" },
     { href: "/blog/lectio-divina-how-to-practice/", label: "Lectio divina: how to pray with Scripture" },
     { href: "/blog/complete-guide-to-the-catholic-mass/", label: "The complete guide to the Catholic Mass" },
