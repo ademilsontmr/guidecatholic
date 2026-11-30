@@ -461,7 +461,6 @@ const PatronSaintsGuide = lazy(() => import("./pages/blog/PatronSaintsGuide"));
 
 // Bible & Readings Series
 const CatholicBibleGuide = lazy(() => import("./pages/blog/CatholicBibleGuide"));
-const DailyMassReadings = lazy(() => import("./pages/blog/DailyMassReadings"));
 const CatholicBibleVerses = lazy(() => import("./pages/blog/CatholicBibleVerses"));
 const BibleVersesAboutAnxiety = lazy(() => import("./pages/blog/BibleVersesAboutAnxiety"));
 const BibleVersesAboutStrength = lazy(() => import("./pages/blog/BibleVersesAboutStrength"));
@@ -1009,7 +1008,7 @@ export function AppRoutes() {
 
             {/* Bible & Readings Series */}
             <Route path="/blog/catholic-bible-guide/" element={<CatholicBibleGuide />} />
-            <Route path="/blog/daily-mass-readings-catholic/" element={<DailyMassReadings />} />
+            <Route path="/blog/daily-mass-readings-catholic/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-bible-verses/" element={<CatholicBibleVerses />} />
 <Route path="/blog/bible-verses-about-anxiety/" element={<BibleVersesAboutAnxiety />} />
             <Route path="/blog/bible-verses-about-strength/" element={<BibleVersesAboutStrength />} />

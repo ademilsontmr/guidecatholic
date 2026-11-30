@@ -195,6 +195,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "praying the Rosary": "/blog/complete-rosary-guide/",
   "Holy Rosary": "/rosary/",
   "Rosary mysteries": "/blog/rosary-mysteries-meditation/",
+  "daily Mass readings": "/blog/daily-mass-readings-catholic/",
+  "Lectionary cycle": "/blog/daily-mass-readings-catholic/",
   "how the apostles died": "/blog/how-did-the-apostles-die/",
   "deaths of the apostles": "/blog/how-did-the-apostles-die/",
   "Twelve Apostles": "/blog/twelve-apostles/",

@@ -5193,10 +5193,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1102,
     slug: "daily-mass-readings-catholic",
-    title: "Daily Mass Readings Catholic: How to Follow, Apps & the Lectionary",
-    excerpt: "How to follow the Catholic daily Mass readings — what they are, the three-year cycle, the best apps and websites, and how to use them for daily prayer and Scripture study.",
+    title: "Daily Mass Readings Explained: Lectionary & Cycles",
+    excerpt: "What is read at Sunday and weekday Mass, the Year A, B, C and I, II cycles (Year B and Year I from Advent 2026), where to read today's readings, and how to pray.",
     date: "2026-04-24",
-    readTime: "14 min",
+    readTime: "12 min",
     category: "Bible & Faith",
     icon: Sun,
     bgColor: "bg-yellow-100",

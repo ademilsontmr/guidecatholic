@@ -4,7 +4,8 @@ import { Cross, CircleDot, Heart } from "lucide-react";
 type FooterLink = { to: string; label: string };
 
 /**
- * Every target is a real, indexable page listed in public/sitemap.xml.
+ * Internal targets are real, indexable pages listed in public/sitemap.xml; full https URLs
+ * (our sister site Catholic Bible Online) open in a new tab.
  * Columns follow what readers search for most (Bing/Search Console) and the coming liturgical dates;
  * refresh the "Church Year" column as the seasons change.
  */
@@ -74,6 +75,7 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
     links: [
       { to: "/daily-verses/", label: "Verse of the Day" },
       { to: "/random-bible-verse/", label: "Random Bible Verse" },
+      { to: "https://catholicbibleonline.com/daily-mass-readings/", label: "Daily Mass Readings" },
       { to: "/blog/lectio-divina-how-to-practice/", label: "Lectio Divina" },
       { to: "/lockscreen/", label: "Lockscreen Wallpapers" },
       { to: "/quiz-intro/", label: "Catholic Life Assessment" },
@@ -122,7 +124,7 @@ export function Footer() {
             </Link>
             <Link
               to="/donate/"
-              className="inline-flex items-center gap-2 rounded-xl border border-red-300/60 px-5 py-3 text-sm font-semibold text-red-200 hover:bg-red-300/10 transition-colors"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#3C7E44] px-5 py-3 text-sm font-semibold text-white hover:bg-[#336C3A] transition-colors"
             >
               <Heart className="w-4 h-4" /> Donate
             </Link>
@@ -137,9 +139,15 @@ export function Footer() {
               <ul className="space-y-2 text-sm text-button-text/70">
                 {col.links.map((link) => (
                   <li key={link.to}>
-                    <Link to={link.to} className="hover:text-button-text transition-colors">
-                      {link.label}
-                    </Link>
+                    {link.to.startsWith("https://") ? (
+                      <a href={link.to} target="_blank" rel="noopener noreferrer" className="hover:text-button-text transition-colors">
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link to={link.to} className="hover:text-button-text transition-colors">
+                        {link.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>

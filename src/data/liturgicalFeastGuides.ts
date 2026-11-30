@@ -23,6 +23,8 @@ export interface LiturgicalFeastGuide {
   readTime: string;
   /** ISO date; defaults to the launch date of the feast guides. */
   datePublished?: string;
+  /** ISO date of the last substantial revision; shown as "Updated" and used as dateModified. */
+  dateModified?: string;
   crumb: string;
   category: string;
   lede: string;

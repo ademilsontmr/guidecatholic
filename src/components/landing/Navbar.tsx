@@ -39,7 +39,7 @@ export function Navbar() {
             ))}
             <Link
               to="/donate/"
-              className="text-red-700 hover:text-red-800 font-semibold transition-colors"
+              className="inline-flex items-center h-10 px-5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white font-semibold transition-colors"
             >
               Donate
             </Link>
@@ -54,7 +54,7 @@ export function Navbar() {
           <div className="flex md:hidden items-center gap-1 min-[400px]:gap-1.5 shrink-0">
             <Link
               to="/donate/"
-              className="inline-flex items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-button hover:bg-button-hover text-button-text text-[13px] min-[400px]:text-sm font-semibold transition-colors"
+              className="inline-flex items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white text-[13px] min-[400px]:text-sm font-semibold transition-colors"
             >
               Donate
             </Link>
@@ -84,7 +84,7 @@ export function Navbar() {
                     </SheetClose>
                   ))}
                   <SheetClose asChild>
-                    <Link to="/donate/" className="py-3 border-b border-border/60 text-red-700 font-semibold">
+                    <Link to="/donate/" className="py-3 border-b border-border/60 text-[#3C7E44] font-semibold">
                       Donate
                     </Link>
                   </SheetClose>

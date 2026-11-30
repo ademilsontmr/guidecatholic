@@ -43,6 +43,7 @@ const ICONS: Record<string, LucideIcon> = {
   "christmas-day": Star,
   "twelve-apostles": Users,
   "how-did-the-apostles-die": Cross,
+  "daily-mass-readings-catholic": Sun,
 };
 
 function Rich({ text }: { text: string }) {
@@ -83,7 +84,9 @@ export default function LiturgicalFeastGuidePage() {
   const Icon = ICONS[guide.slug] ?? (rosaryGuide ? CircleDot : Church);
   const timelineHeading = guide.timelineHeading ?? "Key dates";
   const published = guide.datePublished ?? "2026-10-31";
-  const publishedLabel = new Date(`${published}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+  const modified = guide.dateModified ?? published;
+  const formatDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+  const dateLabel = guide.dateModified ? `Updated ${formatDate(guide.dateModified)}` : formatDate(published);
 
   return (
     <>
@@ -99,7 +102,7 @@ export default function LiturgicalFeastGuidePage() {
         description={guide.description}
         url={pageUrl}
         datePublished={published}
-        dateModified={published}
+        dateModified={modified}
         {...(guide.portrait || guide.image ? { image: `https://guidecatholic.com${(guide.portrait ?? guide.image)!.src}` } : {})}
       />
       <BreadcrumbSchema
@@ -131,7 +134,7 @@ export default function LiturgicalFeastGuidePage() {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">{guide.category}</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" />{publishedLabel}</span>
+                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" />{dateLabel}</span>
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" aria-hidden="true" />{guide.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">{guide.h1}</h1>
