@@ -1,4 +1,4 @@
-import { lazy, Suspense, type ComponentType } from "react";
+import { Fragment, lazy, Suspense, type ComponentType } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useParams } from "react-router-dom";
 import { BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
@@ -360,7 +360,11 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
                 The readings for {medium}
               </h2>
               {day.readings.map((r) => (
-                <ReadingBlock key={r.key} reading={r} />
+                <Fragment key={r.key}>
+                  <ReadingBlock reading={r} />
+                  {/* "guide leitura" unit, right after the First Reading box. */}
+                  {r.key === "first" && <BlogArticleAd slot="6929843492" onlyOnBlog={false} />}
+                </Fragment>
               ))}
               {day.alternatives && (
                 <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
