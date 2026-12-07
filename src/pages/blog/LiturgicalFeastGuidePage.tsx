@@ -45,6 +45,7 @@ const ICONS: Record<string, LucideIcon> = {
   "how-did-the-apostles-die": Cross,
   "daily-mass-readings-catholic": Sun,
   "hour-of-grace": Clock,
+  "prayer-to-our-lady-of-guadalupe": Heart,
 };
 
 function Rich({ text }: { text: string }) {

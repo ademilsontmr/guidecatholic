@@ -72,6 +72,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Our Lady of Guadalupe 2026 (December 12)": "/blog/our-lady-of-guadalupe/",
   "Hour of Grace": "/blog/hour-of-grace/",
   "Rosa Mystica": "/blog/hour-of-grace/",
+  "prayer to Our Lady of Guadalupe": "/blog/prayer-to-our-lady-of-guadalupe/",
+  "Our Lady of Guadalupe prayer": "/blog/prayer-to-our-lady-of-guadalupe/",
   "Our Lady of Guadalupe": "/blog/our-lady-of-guadalupe/",
   "Catholic Christmas": "/blog/catholic-christmas/",
   "Ash Wednesday": "/blog/ash-wednesday/",

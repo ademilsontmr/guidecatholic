@@ -31,6 +31,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1690,
+    slug: "prayer-to-our-lady-of-guadalupe",
+    title: "Prayer to Our Lady of Guadalupe: 7 Prayers for Every Need",
+    excerpt: "Prayers to Our Lady of Guadalupe for family, the sick, the unborn, migrants and hard times, with her words to Juan Diego and how to pray on December 12.",
+    date: "2026-12-07",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1689,
     slug: "hour-of-grace",
     title: "Hour of Grace 2026 (Dec 8, Noon to 1 PM): How to Pray It",

@@ -15,6 +15,7 @@ import saintMatthiasApostle from "./saint-matthias-apostle";
 import howDidTheApostlesDie from "./how-did-the-apostles-die";
 import dailyMassReadingsCatholic from "./daily-mass-readings-catholic";
 import hourOfGrace from "./hour-of-grace";
+import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 
 /** General Catholic-faith explainers rendered by LiturgicalFeastGuidePage, one file per article. */
 export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
@@ -34,6 +35,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   howDidTheApostlesDie,
   dailyMassReadingsCatholic,
   hourOfGrace,
+  prayerToOurLadyOfGuadalupe,
 ];
 
 export function faithGuideBySlug(slug: string): LiturgicalFeastGuide | undefined {
