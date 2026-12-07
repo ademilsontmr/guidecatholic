@@ -153,7 +153,7 @@ export default function PatronSaintOfEyes() {
                 Raphael is also the patron of those looking for a spouse; see our{" "}
                 <Link to="/blog/st-raphael-prayer-for-a-spouse/" className={linkClass}>St. Raphael prayer for a spouse</Link>
                 {" and our guide to the "}
-                <Link to="/blog/feast-of-the-archangels-september-29-2026/" className={linkClass}>Feast of the Archangels</Link>.
+                <Link to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" className={linkClass}>Feast of the Archangels</Link>.
               </p>
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">St. Hervé of Brittany (6th century)</h3>

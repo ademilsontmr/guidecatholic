@@ -174,7 +174,7 @@ export default function HowToPrayRosaryComplete() {
                 <li><strong>Follow the liturgy.</strong> In Advent, Lent and Easter, let the season's Sunday mysteries shape your week.</li>
               </ul>
               <p className="text-text leading-relaxed mb-6">
-                New to the beads themselves? Our <Link to="/blog/how-to-pray-the-rosary-step-by-step/" className="text-accent hover:underline">bead-by-bead beginner&apos;s walk</Link> shows exactly what to pray on each bead, and the <Link to="/blog/rosary-mysteries-meditation/" className="text-accent hover:underline">Rosary mysteries meditation guide</Link> offers further reflections.
+                New to the beads themselves? Our <Link to="/blog/how-to-pray-the-rosary-step-by-step/" className="text-accent hover:underline">bead-by-bead beginner&apos;s walk</Link> shows exactly what to pray on each bead, and the <Link to="/rosary/" className="text-accent hover:underline">guided Rosary</Link> lets you pray along.
               </p>
 
               <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 mt-6 mb-8">

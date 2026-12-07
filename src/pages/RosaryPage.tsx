@@ -47,7 +47,7 @@ const LIBRARY: { title: string; links: { to: string; label: string; note: string
       { to: "/blog/complete-rosary-guide/", label: "The Complete Rosary Guide", note: "Every prayer, all 20 mysteries and the history of the Rosary" },
       { to: "/blog/how-to-pray-the-rosary-step-by-step/", label: "How to Pray the Rosary Step by Step", note: "A beginner's walk around the beads" },
       { to: "/blog/how-to-pray-the-rosary-complete-guide/", label: "Rosary Mysteries by Day of the Week", note: "Which mysteries to pray each day, with meditations" },
-      { to: "/blog/rosary-mysteries-meditation/", label: "Meditating on the 20 Mysteries", note: "How to pray each mystery instead of reciting it" },
+      { to: "/blog/how-to-pray-the-rosary-complete-guide/", label: "Meditating on the 20 Mysteries", note: "How to pray each mystery instead of reciting it" },
       { to: "/blog/rosary-complete-guide/", label: "The 15 Rosary Promises", note: "The promises and the Rosary in Church history" },
       { to: "/blog/how-many-beads-on-a-rosary/", label: "How Many Beads on a Rosary?", note: "Every part of the beads, explained" },
       { to: "/blog/family-rosary-with-children/", label: "The Rosary With Kids", note: "Age-by-age tips and a weekly family plan" },
@@ -80,7 +80,7 @@ const LIBRARY: { title: string; links: { to: string; label: string; note: string
     title: "Rosary devotions and Marian feasts",
     links: [
       { to: "/blog/october-month-of-the-holy-rosary-2026/", label: "October, Month of the Rosary", note: "Why the Church gives October to the Rosary" },
-      { to: "/blog/our-lady-of-the-rosary-october-7-how-to-pray/", label: "Our Lady of the Rosary, October 7", note: "The feast and Lepanto" },
+      { to: "/blog/our-lady-of-the-rosary-october-7-2026-feast-day/", label: "Our Lady of the Rosary, October 7", note: "The feast and Lepanto" },
       { to: "/blog/rosary-for-the-dead/", label: "Rosary for the Dead", note: "Offering the Rosary for the souls in purgatory" },
       { to: "/blog/seven-sorrows-rosary-guide/", label: "Seven Sorrows Rosary", note: "The Servite chaplet of Our Lady of Sorrows" },
       { to: "/blog/divine-mercy-chaplet/", label: "Divine Mercy Chaplet", note: "Prayed on ordinary rosary beads" },
@@ -449,7 +449,7 @@ export default function RosaryPage() {
                   {step === STEPS.length - 1 && (
                     <p className="mt-4 text-sm text-text-muted">
                       You have prayed the {set.name}. Thank you for praying with us. To go deeper, read the{" "}
-                      <Link to="/blog/rosary-mysteries-meditation/" className={linkClass}>meditations on the 20 mysteries</Link>.
+                      <Link to="/blog/how-to-pray-the-rosary-complete-guide/" className={linkClass}>meditations on the 20 mysteries</Link>.
                     </p>
                   )}
                 </div>

@@ -156,7 +156,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/luminous-mysteries-of-the-rosary/", label: "The Luminous Mysteries of the Rosary" },
     { href: "/blog/is-the-rosary-biblical/", label: "Is the Rosary biblical?" },
     { href: "/blog/family-rosary-with-children/", label: "Praying the Rosary with children" },
-    { href: "/blog/rosary-mysteries-meditation/", label: "Meditations on the Rosary mysteries" },
+    { href: "/blog/how-to-pray-the-rosary-complete-guide/", label: "Meditations on the Rosary mysteries" },
     { href: "/blog/lectio-divina-how-to-practice/", label: "How to practice lectio divina" },
   ],
   faqs: [

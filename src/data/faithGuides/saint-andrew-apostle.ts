@@ -84,7 +84,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Patron of Scotland, Greece, Russia and fishermen",
       paragraphs: [
         "Scotland's devotion goes back at least to the early Middle Ages. A legend says that a monk, Saint Rule (Regulus), carried some of Andrew's bones to the east coast of Scotland, where the town of St Andrews grew up around them. Another story tells of a Pictish king who saw a white saltire against a blue sky before a battle and took Andrew as his protector. Whatever the history behind these accounts, the saltire became the Scottish flag, and Andrew was named the nation's patron.",
-        "Greece honors him as the apostle who died at Patras. In the East, the Russian Primary Chronicle tells that Andrew traveled up the Dnieper and blessed the hills where Kyiv would rise, so Russia and Ukraine both claim him; Romania keeps him as the apostle of the region around the Black Sea. Fishermen and fishmongers invoke him because he left his nets to follow Christ. You will find more such patronages in our [[/blog/patron-saints-guide/|guide to patron saints]].",
+        "Greece honors him as the apostle who died at Patras. In the East, the Russian Primary Chronicle tells that Andrew traveled up the Dnieper and blessed the hills where Kyiv would rise, so Russia and Ukraine both claim him; Romania keeps him as the apostle of the region around the Black Sea. Fishermen and fishmongers invoke him because he left his nets to follow Christ. You will find more such patronages in our [[/blog/list-of-saints-and-what-they-protect/|guide to patron saints]].",
       ],
       table: {
         caption: "How to recognize Saint Andrew in art",
@@ -119,7 +119,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/st-andrew-prayer-catholic-guide/", label: "Prayers to Saint Andrew" },
     { href: "/blog/st-andrew-christmas-novena-2026/", label: "Saint Andrew Christmas Novena 2026" },
     { href: "/blog/saint-philip-apostle/", label: "Saint Philip the Apostle" },
-    { href: "/blog/patron-saints-guide/", label: "Guide to patron saints" },
+    { href: "/blog/list-of-saints-and-what-they-protect/", label: "Guide to patron saints" },
   ],
   faqs: [
     {

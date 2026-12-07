@@ -173,7 +173,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/how-to-pray-the-rosary-complete-guide/", label: "Rosary mysteries by day of the week" },
     { href: "/blog/scriptural-rosary/", label: "The Scriptural Rosary" },
     { href: "/blog/history-of-the-rosary/", label: "The history of the Rosary" },
-    { href: "/blog/our-lady-of-the-rosary-october-7-how-to-pray/", label: "Our Lady of the Rosary, October 7" },
+    { href: "/blog/our-lady-of-the-rosary-october-7-2026-feast-day/", label: "Our Lady of the Rosary, October 7" },
     { href: "/blog/family-rosary-with-children/", label: "Praying the family Rosary with children" },
   ],
   faqs: [

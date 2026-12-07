@@ -171,7 +171,7 @@ export default function PatronSaintOfTeeth() {
                 For patrons of other causes and professions, browse our{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>list of saints and what they protect</Link>
                 {" or the "}
-                <Link to="/blog/patron-saints-guide/" className={linkClass}>guide to patron saints</Link>
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>guide to patron saints</Link>
                 {". Healthcare workers may also like our page on the "}
                 <Link to="/blog/patron-saint-of-nurses/" className={linkClass}>patron saint of nurses</Link>.
               </p>

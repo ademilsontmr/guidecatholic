@@ -79,7 +79,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "Pope Saint Pius V, himself a Dominican, gave the Rosary its official shape. In the bull Consueverunt Romani Pontifices of 1569 he described it as the prayer of 150 Angelic Salutations, with the Lord's Prayer before each ten, meditating on the mysteries of Christ's life, and he praised Saint Dominic as its promoter. From then on the Rosary was a recognized prayer of the whole Latin Church, not only of confraternities. See [[/blog/pope-st-pius-v/|Pope St. Pius V]] for his life.",
         "Two years later, on October 7, 1571, the fleet of the Holy League defeated the Ottoman navy near Lepanto, off western Greece. Pius V had asked Christians to pray the Rosary for the outcome, and Rosary confraternities in Rome were processing that day. He attributed the victory to Our Lady's intercession and established a commemoration of Our Lady of Victory. In 1573 his successor, [[/blog/pope-gregory-xiii/|Gregory XIII]], renamed it the feast of the Holy Rosary, kept on the first Sunday of October in churches with a Rosary altar.",
-        "Clement XI extended the feast to the whole Church in 1716 after another victory over Ottoman forces; Pius X later fixed it on October 7; and in 1969 it became the memorial of Our Lady of the Rosary. The story of that feast and how to keep it is told in [[/blog/our-lady-of-the-rosary-october-7-how-to-pray/|Our Lady of the Rosary, October 7]].",
+        "Clement XI extended the feast to the whole Church in 1716 after another victory over Ottoman forces; Pius X later fixed it on October 7; and in 1969 it became the memorial of Our Lady of the Rosary. The story of that feast and how to keep it is told in [[/blog/our-lady-of-the-rosary-october-7-2026-feast-day/|Our Lady of the Rosary, October 7]].",
       ],
     },
     {
@@ -141,7 +141,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/rosary/", label: "Pray the Rosary online with today's mysteries" },
     { href: "/blog/rosary-complete-guide/", label: "The 15 Rosary promises and the Rosary in history" },
     { href: "/blog/saint-dominic-founder-dominicans/", label: "Saint Dominic, founder of the Dominicans" },
-    { href: "/blog/our-lady-of-the-rosary-october-7-how-to-pray/", label: "Our Lady of the Rosary and the battle of Lepanto" },
+    { href: "/blog/our-lady-of-the-rosary-october-7-2026-feast-day/", label: "Our Lady of the Rosary and the battle of Lepanto" },
     { href: "/blog/is-the-rosary-biblical/", label: "Is the Rosary biblical?" },
     { href: "/blog/rosary-in-latin/", label: "The Rosary in Latin" },
     { href: "/blog/catholic-church-history/", label: "Catholic Church history" },

@@ -487,58 +487,6 @@ export const searchGuides: SearchGuide[] = [
     ],
   },
   {
-    slug: "our-lady-of-the-rosary-october-7-how-to-pray",
-    h1: "How to Pray on Our Lady of the Rosary, October 7",
-    title: "Our Lady of the Rosary, October 7: How to Pray | Guide Catholic",
-    description: "What to do on October 7, Our Lady of the Rosary: one Rosary, the story of Lepanto, and how to keep the feast if the day is already gone.",
-    keywords: "our lady of the rosary october 7, feast of our lady of the rosary, october 7 catholic, rosary feast day, our lady of victory",
-    excerpt: "October 7 is the feast of Our Lady of the Rosary. The way to keep it is to pray the Rosary, not to collect facts about 1571 and then leave the beads in a drawer.",
-    crumb: "October 7 Rosary",
-    category: "Prayers & Devotions",
-    readTime: "11 min",
-    answer: "On October 7, pray a Rosary. If you can, pray it with other people. The feast recalls the Battle of Lepanto in 1571 and the title Our Lady of Victory. In 2026 the day fell on a Wednesday and has passed. You can still pray the Rosary tonight. October is the month of the Rosary either way.",
-    cboUrl: "https://catholicbibleonline.com/blog/our-lady-of-the-rosary-october-7-guide-2026/",
-    cboLabel: "Our Lady of the Rosary, October 7 guide",
-    cboNote: "Catholic Bible Online has a 2026 guide to the feast. This page is the hour-by-hour practice: what to pray, what Lepanto is doing in the feast, and what to do if you missed the date.",
-    faqTitle: "Questions about October 7",
-    sections: [
-      {
-        h2: "What the feast is asking you to do",
-        paragraphs: [
-          [t("Pope Pius V asked the Church to pray the Rosary during the crisis of 1571, when a fleet gathered at Lepanto. After the battle he ordered a feast of Our Lady of Victory. Later it became Our Lady of the Rosary, fixed on October 7. The memory is not an excuse to romanticize war. It is a memory that the Church prayed, and told the truth about that prayer afterward.")],
-          [t("So the feast fails if you only read about it. Fifteen decades, or five, prayed today, are the observance. If you do not know the mysteries, use the "), inn("/blog/complete-rosary-guide/", "complete Rosary guide"), t(" and stay with one set. The history of the day is on the "), inn("/blog/our-lady-of-the-rosary-october-7-2026-feast-day/", "October 7 feast page"), t(". The 2026 guide, with the year's framing, is on Catholic Bible Online.")],
-        ],
-      },
-      {
-        h2: "A way to keep the day when you have a job",
-        paragraphs: [
-          [t("Morning: one set of mysteries on the way to work, or in the parish if a door is open. Name an intention for the Church and one for your house. Do not announce it. Noon: the Angelus if you remember, because October 7 sits in a Marian month and the Angelus is the short form of the same faith. Evening: the rest of the Rosary with whoever will sit still. Children can lead a decade. A tired spouse can sit in the room without performing.")],
-          [t("Read "), out("https://catholicbibleonline.com/bible/luke/1/", "Luke 1"), t(" if you want Scripture instead of a second article. The Annunciation and the Visitation are the reason the Hail Mary sounds the way it does. The feast without that chapter becomes a history lecture.")],
-        ],
-      },
-      {
-        h2: "If October 7 has already passed",
-        paragraphs: [
-          [t("In 2026, October 7 was a Wednesday. If you are reading after that, you did not ruin the month. Pray a Rosary today and keep one on Sundays until November 1. The liturgical feast is a day. The devotion is a life. People search for the guide because they want to know whether they are late. You are late for the Mass of the day. You are not late for the Rosary.")],
-          [t("Parishes sometimes move a communal Rosary to the nearest Sunday. Go if yours does. If it does not, invite one person. Two people and a set of beads in a kitchen count. You do not need a program.")],
-        ],
-      },
-      {
-        h2: "What not to turn the feast into",
-        paragraphs: [
-          [t("Do not use Lepanto as a permission slip for contempt of people who are not Catholic. The Rosary is a prayer of the Incarnation: Christ in the mysteries, Mary beside them. A feast kept as an insult is a different religion. Pray for the Church's enemies the way Pius V asked people to pray in a real crisis: on your knees, for victory over sin first.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "What is October 7 in the Catholic Church?", answer: "It is the memorial of Our Lady of the Rosary, once called Our Lady of Victory, linked with the Christian fleet at Lepanto in 1571 and with the Rosary Pius V asked the Church to pray." },
-      { question: "Do I have to pray all 15 decades?", answer: "No. Five decades, one set of mysteries, is a full daily Rosary. On the feast, pray more if you can. Pray five if that is what you will actually finish." },
-      { question: "I missed October 7. Now what?", answer: "Pray the Rosary today. October remains the month of the Rosary. In 2026 the feast fell on Wednesday, October 7, and the month continues." },
-      { question: "Which Gospel goes with the feast?", answer: "Luke 1. The Hail Mary takes its first half from the Annunciation and the Visitation in that chapter." },
-      { question: "Where is the October 7 guide for this year?", answer: "Catholic Bible Online has the 2026 guide to Our Lady of the Rosary. Guide Catholic has the feast-day page and this page on how to pray the day." },
-    ],
-  },
-  {
     slug: "catholic-prayer-before-surgery",
     h1: "Catholic Prayer Before Surgery",
     title: "Catholic Prayer Before Surgery | Guide Catholic",

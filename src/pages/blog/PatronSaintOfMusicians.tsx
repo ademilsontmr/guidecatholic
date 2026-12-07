@@ -203,7 +203,7 @@ export default function PatronSaintOfMusicians() {
                 {" and "}
                 <Link to="/blog/saint-of-the-day/september-17/" className={linkClass}>St. Hildegard of Bingen</Link>
                 {", or browse patrons of other callings in our "}
-                <Link to="/blog/patron-saints-guide/" className={linkClass}>guide to patron saints</Link>.
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>guide to patron saints</Link>.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What the Church Asks of Sacred Music</h2>

@@ -214,7 +214,7 @@ export default function StRitaNovenaImpossibleCauses() {
                 <Link to="/blog/st-jude-novena-prayer-9-days-guide/" className="text-accent underline underline-offset-2">St. Jude 9-day novena prayer guide</Link>,{" "}
                 <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena overview</Link>,{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className="text-accent underline underline-offset-2">list of saints and what they protect</Link>, and{" "}
-                <Link to="/blog/patron-saints-guide/" className="text-accent underline underline-offset-2">patron saints guide</Link>.
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className="text-accent underline underline-offset-2">patron saints guide</Link>.
               </p>
 
 

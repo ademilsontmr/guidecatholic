@@ -131,7 +131,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "Each Luminous Mystery is tied to a sacrament, and that makes the set unusually practical. The Baptism points to your baptism, Cana to marriage, the Proclamation to confession, the Transfiguration to the hope of glory that the sacraments prepare, and the Last Supper to the Eucharist and the priesthood. Praying the set on Thursday can become a weekly review of your sacramental life.",
         "Families with children can give each mystery a simple picture: water, wine, a hand raised in blessing, a bright light, bread. Small children can hold the picture while the others pray. The [[/blog/family-rosary-with-children/|family Rosary guide]] has more ideas for keeping young kids involved without turning the prayer into a lecture.",
-        "If you are new to meditating on mysteries at all, start with the Gospel passage, not with a book about it. Read the scene once, close the Bible, and ask which detail stayed with you. That detail is your meditation for the decade. The [[/blog/rosary-mysteries-meditation/|Rosary mysteries meditation guide]] covers the other fifteen mysteries the same way.",
+        "If you are new to meditating on mysteries at all, start with the Gospel passage, not with a book about it. Read the scene once, close the Bible, and ask which detail stayed with you. That detail is your meditation for the decade. The [[/blog/how-to-pray-the-rosary-complete-guide/|Rosary mysteries meditation guide]] covers the other fifteen mysteries the same way.",
       ],
     },
   ],

@@ -30,8 +30,33 @@ export interface CatholicFeastDateArticleContent {
   faqs: { question: string; answer: string }[];
 }
 
+/**
+ * Feast-date pages that duplicated a fuller guide now 301 to it (public/_redirects,
+ * scripts/blog-redirect-aliases.mjs). Links to them go straight to the guide.
+ */
+export const FEAST_DATE_REDIRECTS: Record<string, string> = {
+  "advent-first-sunday": "/blog/advent/",
+  "all-saints": "/blog/all-saints-day/",
+  "all-souls": "/blog/all-souls-day/",
+  "all-souls-indulgences": "/blog/all-souls-day/",
+  "immaculate-conception": "/blog/immaculate-conception/",
+  "our-lady-of-guadalupe": "/blog/our-lady-of-guadalupe/",
+  "christmas": "/blog/catholic-christmas/",
+  "ash-wednesday": "/blog/ash-wednesday/",
+  "st-joseph": "/blog/solemnity-of-saint-joseph/",
+  "easter-sunday": "/blog/catholic-easter/",
+  "pentecost": "/blog/pentecost-sunday/",
+  "corpus-christi": "/blog/corpus-christi-usa/",
+  "christ-the-king": "/blog/christ-the-king-sunday-2026-usa/",
+  "archangels": "/blog/feast-of-archangels-michaelmas-september-29-2026-guide/",
+};
+
+export function isRedirectedFeastDate(slugOrBlogSlug: string): boolean {
+  return slugOrBlogSlug.replace(/^catholic-feast-days\//, "") in FEAST_DATE_REDIRECTS;
+}
+
 export function catholicFeastDatePath(slug: string): string {
-  return `/blog/catholic-feast-days/${slug}/`;
+  return FEAST_DATE_REDIRECTS[slug] ?? `/blog/catholic-feast-days/${slug}/`;
 }
 
 export function catholicFeastDateBlogSlug(slug: string): string {

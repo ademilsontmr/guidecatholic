@@ -178,7 +178,7 @@ export default function PatronSaintOfStudents() {
                 For patrons of other professions and needs, see our{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>list of saints and what they protect</Link>
                 {" and the "}
-                <Link to="/blog/patron-saints-guide/" className={linkClass}>patron saints guide</Link>
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>patron saints guide</Link>
                 {". Teachers have their own patrons too: see "}
                 <Link to="/blog/patron-saint-of-teachers/" className={linkClass}>the patron saint of teachers</Link>.
               </p>

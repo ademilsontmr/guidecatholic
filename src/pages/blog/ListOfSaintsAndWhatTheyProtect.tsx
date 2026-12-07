@@ -277,12 +277,12 @@ export default function ListOfSaintsAndWhatTheyProtect() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Go deeper on Guide Catholic</h2>
               <p className="text-text leading-relaxed mb-6">
                 Explore our{" "}
-                <Link to="/blog/patron-saints-guide/" className="text-accent underline underline-offset-2">patron saints guide</Link>,{" "}
+                <Link to="/blog/catholic-saints-list/" className="text-accent underline underline-offset-2">Catholic saints list</Link>,{" "}
                 <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena guide</Link>,{" "}
                 <Link to="/blog/st-jude-novena-prayer-9-days-guide/" className="text-accent underline underline-offset-2">St. Jude 9-day prayer guide</Link>,{" "}
                 <Link to="/blog/st-joseph-novena-buying-house-guide/" className="text-accent underline underline-offset-2">St. Joseph for buying a house</Link>,{" "}
                 <Link to="/blog/st-rita-novena-impossible-causes/" className="text-accent underline underline-offset-2">St. Rita novena</Link>, and articles on{" "}
-                <Link to="/blog/when-is-michaelmas-2026/" className="text-accent underline underline-offset-2">Michaelmas</Link>.
+                <Link to="/blog/michaelmas-2026-when-is-it/" className="text-accent underline underline-offset-2">Michaelmas</Link>.
               </p>
               <p className="text-text leading-relaxed mb-6">
                 Patron guides by need: 

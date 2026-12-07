@@ -170,8 +170,8 @@ export default function StDotMichaelsLent2026() {
               <ul className="list-disc list-inside text-text space-y-2 mb-6">
                 <li><Link to="/blog/st-michaels-lent-2026/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link></li>
                 <li><Link to="/blog/michaelmas-2026-when-is-it/" className="text-accent underline underline-offset-2">Michaelmas 2026</Link></li>
-                <li><Link to="/blog/feast-of-st-michael-the-archangel-2026/" className="text-accent underline underline-offset-2">Feast of St. Michael the Archangel 2026</Link></li>
-                <li><Link to="/blog/feast-of-the-archangels-september-29-2026/" className="text-accent underline underline-offset-2">Feast of the Archangels 2026</Link></li>
+                <li><Link to="/blog/michaelmas-2026-when-is-it/" className="text-accent underline underline-offset-2">Feast of St. Michael the Archangel 2026</Link></li>
+                <li><Link to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" className="text-accent underline underline-offset-2">Feast of the Archangels 2026</Link></li>
                 <li><Link to="/blog/st-michaels-lent-novena-prayer-guide-us-2026/" className="text-accent underline underline-offset-2">St. Michael&apos;s Lent novena overview</Link></li>
               </ul>
             </div>

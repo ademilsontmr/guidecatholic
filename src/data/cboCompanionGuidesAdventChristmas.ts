@@ -130,7 +130,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
             [
               "Nov 2",
               "All Souls",
-              "[[/blog/all-souls-day-november-2-2026-prayers-mass-times/|All Souls prayers]]"
+              "[[/blog/all-souls-day/|All Souls prayers]]"
             ],
             [
               "Nov 30",

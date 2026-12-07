@@ -131,7 +131,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "All Saints and All Souls are two different days",
         paragraphs: [
           "All Saints (November 1) rejoices over the saints in heaven. All Souls (November 2) prays for the dead who are still being purified, the state the Church calls purgatory (Catechism 1030–1032). The first is a solemnity of praise. The second is a day of intercession, with violet or black vestments permitted.",
-          "Keeping them distinct protects both. It is a kindness to pray for your dead on November 2 rather than assume they are canonized. It is also right to rejoice on November 1 without turning the feast into a funeral. The [[/blog/all-saints-day-all-souls-day/|All Saints and All Souls guide]] sets the two side by side, and the [[/blog/all-souls-day-november-2-2026-prayers-mass-times/|All Souls' Day 2026 page]] covers Monday's Masses and prayers.",
+          "Keeping them distinct protects both. It is a kindness to pray for your dead on November 2 rather than assume they are canonized. It is also right to rejoice on November 1 without turning the feast into a funeral. The [[/blog/all-saints-day-all-souls-day/|All Saints and All Souls guide]] sets the two side by side, and the [[/blog/all-souls-day/|All Souls' Day 2026 page]] covers Monday's Masses and prayers.",
         ],
       },
       {
@@ -168,7 +168,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     prayer: "Lord God, we thank you for every saint you have brought home, those we can name and those we cannot. Let their prayers help us now, and keep us faithful on the road they finished, until we see your face with them. Amen.",
     related: [
       { href: "/blog/all-saints-day-all-souls-day/", label: "All Saints and All Souls explained together" },
-      { href: "/blog/all-souls-day-november-2-2026-prayers-mass-times/", label: "All Souls' Day 2026: Masses and prayers" },
+      { href: "/blog/all-souls-day/", label: "All Souls' Day 2026: Masses and prayers" },
       { href: "/blog/litany-of-the-saints-catholic/", label: "The Litany of the Saints" },
       { href: "/blog/plenary-indulgence-guide/", label: "How a plenary indulgence works" },
       { href: "/blog/catholic-feast-days/", label: "Catholic feast days calendar" },

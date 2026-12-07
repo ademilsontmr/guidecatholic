@@ -106,7 +106,7 @@ export default function Michaelmas2026WhenIsIt() {
               <p className="text-text leading-relaxed mb-6">
                 They are the same liturgical feast. The Church&apos;s official name is the{" "}
                 <strong>Feast of Saints Michael, Gabriel, and Raphael, Archangels</strong>. &quot;Michaelmas&quot; emphasizes St. Michael; the full feast honors all three archangels named in Scripture. For a complete 2026 guide with prayers and Scripture, see our{" "}
-                <Link to="/blog/feast-of-the-archangels-september-29-2026/" className="text-accent underline underline-offset-2">
+                <Link to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" className="text-accent underline underline-offset-2">
                   Feast of the Archangels 2026 guide
                 </Link>
                 .

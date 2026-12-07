@@ -201,7 +201,7 @@ export default function StRaphaelPrayerForSpouse() {
               </div>
               <p className="text-text leading-relaxed mb-6">
                 A natural time to pray it is September 20 to 28, ending on the eve of the feast of the Archangels; see our guide to the{" "}
-                <Link to="/blog/feast-of-the-archangels-september-29-2026/" className={linkClass}>feast of the Archangels on September 29</Link>
+                <Link to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" className={linkClass}>feast of the Archangels on September 29</Link>
                 {". Before the 1969 calendar reform, Raphael had his own feast on October 24, and some people still pray the novena to end on that date. But any nine days will do."}
               </p>
 

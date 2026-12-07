@@ -215,7 +215,7 @@ export default function PatronSaintOfNurses() {
                 For patrons of other professions and causes, see our{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>list of saints and what they protect</Link>
                 {" and the "}
-                <Link to="/blog/patron-saints-guide/" className={linkClass}>guide to patron saints</Link>
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>guide to patron saints</Link>
                 {". There is also a full profile of "}
                 <Link to="/blog/saint-catherine-of-siena/" className={linkClass}>St. Catherine of Siena</Link>.
               </p>

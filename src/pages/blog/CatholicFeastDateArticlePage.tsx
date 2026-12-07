@@ -11,13 +11,14 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
 import { CATHOLIC_FEAST_DATE_BY_SLUG } from "@/data/catholicFeastDateArticles";
-import { catholicFeastDateBlogSlug, catholicFeastDatePath } from "@/lib/catholicFeastDateSlugs";
+import { catholicFeastDateBlogSlug, catholicFeastDatePath, FEAST_DATE_REDIRECTS } from "@/lib/catholicFeastDateSlugs";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 
 export default function CatholicFeastDateArticlePage() {
   const { feastSlug } = useParams<{ feastSlug: string }>();
   const article = feastSlug ? CATHOLIC_FEAST_DATE_BY_SLUG[feastSlug] : undefined;
+  if (feastSlug && FEAST_DATE_REDIRECTS[feastSlug]) return <Navigate to={FEAST_DATE_REDIRECTS[feastSlug]} replace />;
   if (!article) return <Navigate to="/blog/catholic-feast-days/" replace />;
 
   const canonical = `https://guidecatholic.com${catholicFeastDatePath(article.slug)}`;

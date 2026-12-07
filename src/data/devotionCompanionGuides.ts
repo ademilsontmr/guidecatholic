@@ -75,7 +75,7 @@ export const DEVOTION_COMPANION_GUIDES: LiturgicalFeastGuide[] = [
         heading: "When to begin",
         paragraphs: [
           "Any day. There is no required start date. Some Catholics begin on November 22 so the ninth day is December 1, the memorial of Saint Charles. Others begin the day a diagnosis or a letter arrives. The point is consecutive prayer, not a lucky calendar.",
-          "If the wound is grief rather than a plan you cannot steer, you may need a different novena beside this one — for example the [[/blog/novena-for-holy-souls/|novena for the Holy Souls]] if you are praying for the dead. Abandonment is for the living who still have to walk.",
+          "If the wound is grief rather than a plan you cannot steer, you may need a different novena beside this one — for example the [[/blog/holy-souls-novena-all-souls-2026/|novena for the Holy Souls]] if you are praying for the dead. Abandonment is for the living who still have to walk.",
         ],
       },
       {

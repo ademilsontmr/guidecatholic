@@ -15,6 +15,7 @@ import {
 import { POPE_BLOG_POSTS } from "@/data/popeBlogPosts";
 import { SAINT_OF_DAY_BLOG_POSTS } from "@/data/saintOfDayBlogPosts";
 import { CATHOLIC_FEAST_DATE_BLOG_POSTS } from "@/data/catholicFeastDateBlogPosts";
+import { isRedirectedFeastDate } from "@/lib/catholicFeastDateSlugs";
 
 export interface BlogPost {
   id: number;
@@ -1759,18 +1760,6 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-slate-700"
   },
   {
-    id: 1547,
-    slug: "novena-for-holy-souls",
-    title: "Novena for the Holy Souls: Nine Days of Prayer for the Dead",
-    excerpt: "How to pray a nine-day novena for the Holy Souls — when to start, how it sits beside Mass and indulgences, and where the daily text lives.",
-    date: "2026-11-03",
-    readTime: "10 min",
-    category: "Prayers & Devotions",
-    icon: Flame,
-    bgColor: "bg-slate-100",
-    iconColor: "text-slate-600"
-  },
-  {
     id: 1546,
     slug: "catholic-new-year",
     title: "Catholic New Year 2027: Peace, Grace & a Blessed Year",
@@ -2299,18 +2288,6 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-rose-700"
   },
   {
-    id: 1509,
-    slug: "our-lady-of-the-rosary-october-7-how-to-pray",
-    title: "How to Pray on Our Lady of the Rosary, October 7",
-    excerpt: "What to do on the feast: one Rosary, Luke 1, and what to do if October 7 has already passed.",
-    date: "2026-10-12",
-    readTime: "11 min",
-    category: "Prayers & Devotions",
-    icon: Sparkles,
-    bgColor: "bg-rose-50",
-    iconColor: "text-rose-600"
-  },
-  {
     id: 1510,
     slug: "catholic-prayer-before-surgery",
     title: "Catholic Prayer Before Surgery",
@@ -2537,30 +2514,6 @@ export const blogPosts: BlogPost[] = [
     icon: Heart,
     bgColor: "bg-rose-50",
     iconColor: "text-rose-600"
-  },
-  {
-    id: 1446,
-    slug: "all-saints-day-november-1-2026-holy-day-obligation",
-    title: "All Saints' Day 2026 (November 1): Holy Day of Obligation & Mass Times",
-    excerpt: "November 1, 2026: All Saints' Day — U.S. Holy Day of Obligation, vigil Mass rules, and how to celebrate the communion of saints.",
-    date: "2026-08-31",
-    readTime: "17 min",
-    category: "Saints & Feast Days",
-    icon: Crown,
-    bgColor: "bg-amber-50",
-    iconColor: "text-amber-700"
-  },
-  {
-    id: 1447,
-    slug: "all-souls-day-november-2-2026-prayers-mass-times",
-    title: "All Souls' Day 2026 (November 2): Prayers, Mass & Indulgences Guide",
-    excerpt: "November 2, 2026: All Souls' Day — purgatory, prayers for the dead, plenary indulgence conditions, and U.S. cemetery customs.",
-    date: "2026-08-31",
-    readTime: "18 min",
-    category: "Saints & Feast Days",
-    icon: Flame,
-    bgColor: "bg-stone-100",
-    iconColor: "text-stone-700"
   },
   {
     id: 1448,
@@ -3739,18 +3692,6 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-amber-700"
   },
   {
-    id: 1341,
-    slug: "feast-of-st-michael-the-archangel-2026",
-    title: "Feast of St. Michael the Archangel 2026: Date & Guide",
-    excerpt: "Feast of St. Michael the Archangel 2026 is September 29 (Tuesday). Mass, St. Michael Prayer, Michaelmas, and how U.S. Catholics celebrate.",
-    date: "2026-08-06",
-    readTime: "12 min",
-    category: "Saints & Feast Days",
-    icon: Shield,
-    bgColor: "bg-sky-100",
-    iconColor: "text-sky-700"
-  },
-  {
     id: 1340,
     slug: "michaelmas-2026-when-is-it",
     title: "Michaelmas 2026: When Is It? (September 29 Date)",
@@ -3797,18 +3738,6 @@ export const blogPosts: BlogPost[] = [
     icon: Flower2,
     bgColor: "bg-rose-100",
     iconColor: "text-rose-600"
-  },
-  {
-    id: 1336,
-    slug: "feast-of-the-archangels-september-29-2026",
-    title: "Feast of the Archangels 2026: Michael, Gabriel & Raphael",
-    excerpt: "September 29, 2026 (Michaelmas) — Catholic guide to St. Michael, St. Gabriel, and St. Raphael with prayers and how to celebrate.",
-    date: "2026-07-30",
-    readTime: "15 min",
-    category: "Saints & Feast Days",
-    icon: Shield,
-    bgColor: "bg-sky-100",
-    iconColor: "text-sky-700"
   },
   {
     id: 1335,
@@ -5203,18 +5132,6 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-indigo-500"
   },
   {
-    id: 1125,
-    slug: "patron-saints-guide",
-    title: "Patron Saints List: Find Your Saint by Need (Catholic)",
-    excerpt: "What are patron saints? Browse Catholic patron saints by cause, learn how they intercede, and find your patron saint for work, health, family, or vocation.",
-    date: "2026-04-24",
-    readTime: "15 min",
-    category: "Saints & Intercession",
-    icon: Star,
-    bgColor: "bg-sky-100",
-    iconColor: "text-sky-500"
-  },
-  {
     id: 1101,
     slug: "catholic-bible-guide",
     title: "Catholic Bible Translations: NABRE, RSV-CE & More",
@@ -6125,18 +6042,6 @@ export const blogPosts: BlogPost[] = [
     icon: BookOpen,
     bgColor: "bg-blue-100",
     iconColor: "text-blue-400"
-  },
-  {
-    id: 3,
-    slug: "importance-confession",
-    title: "The Importance of Confession: Why Confess Regularly?",
-    excerpt: "Discover the spiritual benefits of frequent confession and how it transforms our Christian life.",
-    date: "2026-04-12",
-    readTime: "6 min",
-    category: "Sacraments",
-    icon: Church,
-    bgColor: "bg-violet-100",
-    iconColor: "text-violet-400"
   },
   {
     id: 4,
@@ -7208,18 +7113,6 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-rose-600"
   },
   {
-    id: 1120,
-    slug: "rosary-mysteries-meditation",
-    title: "Rosary Mysteries: A Guide to Meditative Prayer on the 20 Mysteries",
-    excerpt: "Learn to meditate on all 20 Rosary mysteries. Discover the Joyful, Sorrowful, Glorious, and Luminous mysteries with reflections for deeper contemplation.",
-    date: "2026-04-16",
-    readTime: "16 min",
-    category: "Catholic Devotions",
-    icon: Heart,
-    bgColor: "bg-pink-100",
-    iconColor: "text-pink-600"
-  },
-  {
     id: 1121,
     slug: "catholic-marriage-preparation",
     title: "Catholic Marriage Preparation: A Complete Guide for Engaged Couples",
@@ -7579,18 +7472,6 @@ export const blogPosts: BlogPost[] = [
   { id: 1256, slug: "catholic-tithing-guide", title: "Catholic Tithing: What the Church Teaches About Giving, Stewardship & the 10% Rule", excerpt: "What does the Catholic Church teach about tithing? A complete guide to Catholic stewardship — the biblical basis for giving, the 10% question, Sunday obligation, and how to give generously.", date: "2026-05-08", readTime: "14 min", category: "Catholic Living", icon: Coins, bgColor: "bg-amber-50", iconColor: "text-amber-600" },
   { id: 1257, slug: "immaculate-conception-guide", title: "The Immaculate Conception: What It Is, What It Means & Why Catholics Believe It", excerpt: "What is the Immaculate Conception? A complete Catholic guide — what the dogma teaches, its biblical basis, the 1854 definition, the Lourdes apparitions, and why it matters for every Catholic.", date: "2026-05-08", readTime: "16 min", category: "Marian Doctrine", icon: Star, bgColor: "bg-sky-50", iconColor: "text-sky-500" },
   { id: 1258, slug: "spiritual-gifts-guide", title: "Spiritual Gifts: The Complete Catholic Guide to Charisms & How to Discover Yours", excerpt: "What are spiritual gifts? The complete Catholic guide to charisms — the 7 gifts of the Holy Spirit, charismatic gifts, how to discover your gifts, and how to use them for the Church.", date: "2026-05-08", readTime: "18 min", category: "Spiritual Life", icon: Flame, bgColor: "bg-orange-50", iconColor: "text-orange-500" },
-  {
-    id: 1451,
-    slug: "when-is-michaelmas-2026",
-    title: "When Is Michaelmas 2026? Date, Meaning & What Catholics Do",
-    excerpt: "When is Michaelmas 2026? Tuesday, September 29 is the Feast of Saints Michael, Gabriel, and Raphael — date, Mass, St. Michael Prayer, fall calendar, and U.S. parish customs without superstition.",
-    date: "2026-09-22",
-    readTime: "24 min",
-    category: "Saints & Feast Days",
-    icon: Shield,
-    bgColor: "bg-indigo-50",
-    iconColor: "text-indigo-700"
-  },
   {
     id: 1452,
     slug: "list-of-saints-and-what-they-protect",
@@ -8037,5 +7918,5 @@ export const blogPosts: BlogPost[] = [
   },
   ...POPE_BLOG_POSTS,
   ...SAINT_OF_DAY_BLOG_POSTS,
-  ...CATHOLIC_FEAST_DATE_BLOG_POSTS,
+  ...CATHOLIC_FEAST_DATE_BLOG_POSTS.filter((p) => !isRedirectedFeastDate(p.slug)),
 ];

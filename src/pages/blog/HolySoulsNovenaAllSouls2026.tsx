@@ -191,8 +191,8 @@ export default function HolySoulsNovenaAllSouls2026() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Related guides</h2>
               <p className="text-text leading-relaxed mb-6">
-                <Link to="/blog/all-saints-day-november-1-2026-holy-day-obligation/" className="text-accent underline underline-offset-2">All Saints 2026</Link> ·{" "}
-                <Link to="/blog/all-souls-day-november-2-2026-prayers-mass-times/" className="text-accent underline underline-offset-2">All Souls 2026</Link> ·{" "}
+                <Link to="/blog/all-saints-day/" className="text-accent underline underline-offset-2">All Saints 2026</Link> ·{" "}
+                <Link to="/blog/all-souls-day/" className="text-accent underline underline-offset-2">All Souls 2026</Link> ·{" "}
                 <Link to="/blog/what-is-purgatory/" className="text-accent underline underline-offset-2">What is purgatory?</Link>
               </p>
 

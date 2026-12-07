@@ -72,7 +72,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "Scripture says nothing about Matthias after Acts 1, so all later details come from tradition, and the sources disagree. Clement of Alexandria and Eusebius say he had been one of the seventy (or seventy-two) disciples sent out by Jesus in Luke 10. Most traditions agree that he preached first in Judea.",
         "Beyond that, accounts vary widely. Some Greek sources say he preached in Cappadocia and near the Caspian Sea. Others send him to \"Ethiopia,\" which in ancient writings may mean either Africa or a region of the Caucasus. One tradition says he was stoned and then beheaded in Jerusalem; another says he was crucified; still another that he died in old age. None of these can be confirmed.",
-        "The Church honors him as a martyr and an apostle without settling these questions. His witness rests on the one thing Scripture makes certain: he was a faithful disciple from the beginning, saw the risen Christ, and was counted among the Twelve when the Holy Spirit came down at [[/blog/catholic-feast-days/pentecost/|Pentecost]].",
+        "The Church honors him as a martyr and an apostle without settling these questions. His witness rests on the one thing Scripture makes certain: he was a faithful disciple from the beginning, saw the risen Christ, and was counted among the Twelve when the Holy Spirit came down at [[/blog/pentecost-sunday/|Pentecost]].",
       ],
     },
     {
@@ -103,7 +103,7 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/twelve-apostles/", label: "The Twelve Apostles: names, lives and feast days" },
     { href: "/blog/saint-peter-apostle/", label: "Saint Peter the Apostle" },
-    { href: "/blog/catholic-feast-days/pentecost/", label: "Pentecost: the coming of the Holy Spirit" },
+    { href: "/blog/pentecost-sunday/", label: "Pentecost: the coming of the Holy Spirit" },
     { href: "/blog/catholic-feast-days/ascension/", label: "The Ascension of the Lord" },
     { href: "/blog/saint-james-the-greater/", label: "Saint James the Greater" },
     { href: "/blog/patron-saint-of-addiction/", label: "Patron saints of addiction" },

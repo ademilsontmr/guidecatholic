@@ -237,7 +237,7 @@ export default function PatronSaintOfFirefighters() {
                 If you are grieving a colleague or a call that went wrong, our{" "}
                 <Link to="/blog/catholic-guide-to-grief-and-loss/" className={linkClass}>Catholic guide to grief and loss</Link>
                 {" may help, and our "}
-                <Link to="/blog/patron-saints-guide/" className={linkClass}>guide to patron saints</Link>
+                <Link to="/blog/list-of-saints-and-what-they-protect/" className={linkClass}>guide to patron saints</Link>
                 {" explains how intercession works."}
               </p>
             </div>
