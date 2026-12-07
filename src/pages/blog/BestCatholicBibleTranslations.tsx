@@ -17,15 +17,15 @@ export default function BestCatholicBibleTranslations() {
   return (
     <>
       <Helmet>
-        <title>Best Catholic Bible Translations: RSV, NAB, Douay-Rheims Compared | Guide Catholic</title>
-        <meta name="description" content="Which Catholic Bible translation is best? Compare the Douay-Rheims, RSV-CE, NAB, NABRE, Jerusalem Bible, and New Jerusalem Bible." />
+        <title>Best Catholic Bible Translations Compared (NABRE, RSV-2CE) | Guide Catholic</title>
+        <meta name="description" content="Which Catholic Bible is best? The NABRE used at Mass in the U.S., the RSV-2CE for study, the Douay-Rheims for traditional prayer, and the Jerusalem Bible, compared." />
         <meta name="keywords" content="best catholic bible translation, catholic bible versions, RSV-CE, NAB bible, douay rheims bible, which bible for catholics" />
         <link rel="canonical" href="https://guidecatholic.com/blog/best-catholic-bible-translations/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="Best Catholic Bible Translations: RSV, NAB, Douay-Rheims Compared"
-        description="Which Catholic Bible translation is best? Compare the Douay-Rheims, RSV-CE, NAB, NABRE, Jerusalem Bible, and New Jerusalem Bible."
+        title="Best Catholic Bible Translations Compared (NABRE, RSV-2CE)"
+        description="Which Catholic Bible is best? The NABRE used at Mass in the U.S., the RSV-2CE for study, the Douay-Rheims for traditional prayer, and the Jerusalem Bible, compared."
         url="https://guidecatholic.com/blog/best-catholic-bible-translations/"
         datePublished="2026-04-20"
         dateModified="2026-04-20"

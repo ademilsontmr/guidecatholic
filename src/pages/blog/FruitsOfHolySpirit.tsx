@@ -17,15 +17,15 @@ export default function FruitsOfHolySpirit() {
   return (
     <>
       <Helmet>
-        <title>The 12 Fruits of the Holy Spirit: Complete Catholic Guide | Guide Catholic</title>
-        <meta name="description" content="The 12 Fruits of the Holy Spirit from Galatians 5: what each fruit means, how they differ from the 7 Gifts, and how to cultivate them in daily life." />
+        <title>12 Fruits of the Holy Spirit: List & Meaning (Catholic) | Guide Catholic</title>
+        <meta name="description" content="The 12 fruits of the Holy Spirit: charity, joy, peace, patience, kindness, goodness, generosity, gentleness, faithfulness, modesty, self-control, chastity, and what each means." />
         <meta name="keywords" content="fruits of the holy spirit, 12 fruits of the holy spirit, fruits of holy spirit catholic, galatians 5 fruits, gifts vs fruits holy spirit" />
         <link rel="canonical" href="https://guidecatholic.com/blog/fruits-of-the-holy-spirit/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="The 12 Fruits of the Holy Spirit: Complete Catholic Guide"
-        description="The 12 Fruits of the Holy Spirit from Galatians 5: what each fruit means, how they differ from the 7 Gifts, and how to cultivate them in daily life."
+        title="12 Fruits of the Holy Spirit: List & Meaning (Catholic)"
+        description="The 12 fruits of the Holy Spirit: charity, joy, peace, patience, kindness, goodness, generosity, gentleness, faithfulness, modesty, self-control, chastity, and what each means."
         url="https://guidecatholic.com/blog/fruits-of-the-holy-spirit/"
       />
       <BreadcrumbSchema

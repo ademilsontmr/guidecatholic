@@ -17,15 +17,15 @@ export default function CanCatholicsEatMeat() {
   return (
     <>
       <Helmet>
-        <title>Can Catholics Eat Meat on Fridays? The Complete Guide | Guide Catholic</title>
-        <meta name="description" content="Can Catholics eat meat on Fridays? Learn the Church's rules on Friday abstinence, what counts as meat, why fish is allowed, and what to do if you forget." />
+        <title>Can Catholics Eat Meat on Fridays? Rules In & Outside Lent | Guide Catholic</title>
+        <meta name="description" content="Not on Fridays of Lent. Outside Lent, U.S. Catholics may eat meat if they do another penance. What counts as meat (yes, chicken), why fish is allowed, and if forgetting is a sin." />
         <meta name="keywords" content="can catholics eat meat on fridays, friday abstinence catholic, catholic meat friday rule, friday penance catholic, no meat friday catholic" />
         <link rel="canonical" href="https://guidecatholic.com/blog/can-catholics-eat-meat-on-fridays/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="Can Catholics Eat Meat on Fridays? The Complete Guide"
-        description="Learn the Catholic Church's rules on Friday abstinence from meat, what counts as meat, why fish is allowed, and the deeper spiritual meaning of Friday penance."
+        title="Can Catholics Eat Meat on Fridays? Rules In & Outside Lent"
+        description="Not on Fridays of Lent. Outside Lent, U.S. Catholics may eat meat if they do another penance. What counts as meat (yes, chicken), why fish is allowed, and if forgetting is a sin."
         url="https://guidecatholic.com/blog/can-catholics-eat-meat-on-fridays/"
         datePublished="2026-04-20"
         dateModified="2026-04-20"

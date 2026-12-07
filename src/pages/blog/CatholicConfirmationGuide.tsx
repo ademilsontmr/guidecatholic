@@ -17,15 +17,15 @@ export default function CatholicConfirmationGuide() {
   return (
     <>
       <Helmet>
-        <title>Catholic Confirmation: What It Is and How to Prepare | Guide Catholic</title>
-        <meta name="description" content="Guide to Catholic Confirmation: what it is, the seven gifts of the Holy Spirit, choosing a sponsor and confirmation name, the rite, and how to prepare." />
+        <title>Catholic Confirmation: Meaning, Age, Sponsor & Name | Guide Catholic</title>
+        <meta name="description" content="Catholic Confirmation explained: its meaning, the usual age (about 12 to 17), the 7 gifts of the Holy Spirit, choosing a sponsor and a confirmation name, and the rite." />
         <meta name="keywords" content="catholic confirmation, confirmation sacrament, preparing for confirmation, confirmation age, confirmation sponsor" />
         <link rel="canonical" href="https://guidecatholic.com/blog/catholic-confirmation-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
         <ArticleSchema
-          title="Catholic Confirmation: What It Is and How to Prepare"
-          description="Guide to Catholic Confirmation: what it is, the seven gifts of the Holy Spirit, choosing a sponsor and confirmation name, the rite, and how to prepare."
+          title="Catholic Confirmation: Meaning, Age, Sponsor & Name"
+          description="Catholic Confirmation explained: its meaning, the usual age (about 12 to 17), the 7 gifts of the Holy Spirit, choosing a sponsor and a confirmation name, and the rite."
           url="https://guidecatholic.com/blog/catholic-confirmation-guide/"
         />
       <BreadcrumbSchema

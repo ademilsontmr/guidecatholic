@@ -17,15 +17,15 @@ export default function CatholicLastRites() {
   return (
     <>
       <Helmet>
-        <title>Catholic Last Rites: What They Are, When to Call a Priest & What Happens | Guide Catholic</title>
-        <meta name="description" content="What are Catholic Last Rites? Anointing of the Sick, Viaticum, and Apostolic Pardon: when to call a priest, what happens, and how to prepare a loved one." />
+        <title>Last Rites: What They Are & When to Call a Priest | Guide Catholic</title>
+        <meta name="description" content="Catholic last rites: Confession, Anointing of the Sick, Viaticum and the Apostolic Pardon. When to call a priest, what happens, and what if he can't come in time." />
         <meta name="keywords" content="catholic last rites, anointing of the sick, viaticum catholic, last rites dying catholic, when to call priest dying, apostolic pardon catholic" />
         <link rel="canonical" href="https://guidecatholic.com/blog/catholic-last-rites-explained/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="Catholic Last Rites: What They Are, When to Call a Priest & What Happens"
-        description="What are Catholic Last Rites? Anointing of the Sick, Viaticum, and Apostolic Pardon: when to call a priest, what happens, and how to prepare a loved one."
+        title="Last Rites: What They Are & When to Call a Priest"
+        description="Catholic last rites: Confession, Anointing of the Sick, Viaticum and the Apostolic Pardon. When to call a priest, what happens, and what if he can't come in time."
         url="https://guidecatholic.com/blog/catholic-last-rites-explained/"
       />
       <BreadcrumbSchema

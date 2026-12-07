@@ -17,15 +17,15 @@ export default function CatholicFirstCommunion() {
   return (
     <>
       <Helmet>
-        <title>First Communion: What It Is, How to Prepare & What to Expect | Guide Catholic</title>
-        <meta name="description" content="Catholic First Communion explained: what it is, the age for First Communion, how to prepare your child, what happens at the Mass, and how to celebrate." />
+        <title>First Holy Communion: Meaning, Age & How to Prepare | Guide Catholic</title>
+        <meta name="description" content="First Holy Communion is a Catholic child's first Eucharist, usually around age 7. How to prepare, First Confession, what happens at the Mass, and how to celebrate." />
         <meta name="keywords" content="catholic first communion, first communion age, first communion preparation, first holy communion catholic, first communion mass, preparing child first communion" />
         <link rel="canonical" href="https://guidecatholic.com/blog/catholic-first-communion-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="First Communion: What It Is, How to Prepare & What to Expect"
-        description="Catholic First Communion explained: what it is, the age for First Communion, how to prepare your child, what happens at the Mass, and how to celebrate."
+        title="First Holy Communion: Meaning, Age & How to Prepare"
+        description="First Holy Communion is a Catholic child's first Eucharist, usually around age 7. How to prepare, First Confession, what happens at the Mass, and how to celebrate."
         url="https://guidecatholic.com/blog/catholic-first-communion-guide/"
       />
       <BreadcrumbSchema

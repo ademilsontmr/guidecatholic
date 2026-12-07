@@ -16,15 +16,15 @@ export default function WhatIsPreCana() {
   return (
     <>
       <Helmet>
-        <title>What Is Pre-Cana? Catholic Marriage Preparation Explained | Guide Catholic</title>
-        <meta name="description" content="What is Pre-Cana? How US dioceses prepare couples for marriage: Engaged Encounter, parish classes, sacrament, communication, NFP, finances, and timelines." />
+        <title>Pre-Cana: What It Is, What to Expect & When to Start | Guide Catholic</title>
+        <meta name="description" content="Pre-Cana is Catholic marriage preparation for engaged couples: parish classes, Engaged Encounter or online, the topics covered, and why to start 6 to 12 months before the wedding." />
         <meta name="keywords" content="what is pre cana, pre cana catholic, catholic pre cana classes, marriage preparation catholic" />
         <link rel="canonical" href="https://guidecatholic.com/blog/what-is-pre-cana/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="What Is Pre-Cana? Catholic Marriage Preparation Explained"
-        description="What is Pre-Cana? How US dioceses prepare couples for marriage: Engaged Encounter, parish classes, sacrament, communication, NFP, finances, and timelines."
+        title="Pre-Cana: What It Is, What to Expect & When to Start"
+        description="Pre-Cana is Catholic marriage preparation for engaged couples: parish classes, Engaged Encounter or online, the topics covered, and why to start 6 to 12 months before the wedding."
         url="https://guidecatholic.com/blog/what-is-pre-cana/"
         datePublished="2026-09-22"
       />

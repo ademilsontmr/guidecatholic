@@ -17,15 +17,15 @@ export default function StAnthonyPrayer() {
   return (
     <>
       <Helmet>
-        <title>St. Anthony Prayer: For Lost Things, Lost People & Impossible Causes | Guide Catholic</title>
-        <meta name="description" content="Prayers to St. Anthony of Padua — patron of lost things. The traditional prayer, the Responsory, novena, and how to ask St." />
+        <title>St. Anthony Prayer to the Patron Saint of Lost Things | Guide Catholic</title>
+        <meta name="description" content="Prayers to St. Anthony of Padua, patron of lost things: the traditional prayer, the short prayer for lost items, the Responsory, a novena, and a prayer for a missing person." />
         <meta name="keywords" content="st anthony prayer, saint anthony prayer, prayer to st anthony for lost things, st anthony lost things, tony tony look around prayer, st anthony novena" />
         <link rel="canonical" href="https://guidecatholic.com/blog/st-anthony-prayer/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="St. Anthony Prayer: For Lost Things, Lost People & Impossible Causes"
-        description="Prayers to St. Anthony of Padua — patron of lost things. The traditional prayer, the Responsory, novena, and how to ask St."
+        title="St. Anthony Prayer to the Patron Saint of Lost Things"
+        description="Prayers to St. Anthony of Padua, patron of lost things: the traditional prayer, the short prayer for lost items, the Responsory, a novena, and a prayer for a missing person."
         url="https://guidecatholic.com/blog/st-anthony-prayer/"
       />
       <BreadcrumbSchema

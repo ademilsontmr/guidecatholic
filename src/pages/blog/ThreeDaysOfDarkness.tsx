@@ -17,15 +17,15 @@ export default function ThreeDaysOfDarkness() {
   return (
     <>
       <Helmet>
-        <title>The Three Days of Darkness: Catholic Prophecy Explained | Guide Catholic</title>
-        <meta name="description" content="The Three Days of Darkness: private revelations of Blessed Anna Maria Taigi and Marie-Julie Jahenny, the conditions, and how to prepare spiritually." />
+        <title>Three Days of Darkness: Catholic Prophecy & Bible Meaning | Guide Catholic</title>
+        <meta name="description" content="The Three Days of Darkness prophecy of Bl. Anna Maria Taigi and Marie-Julie Jahenny, its Bible roots (Exodus 10, Revelation 16), the blessed candles, and why it isn't dogma." />
         <meta name="keywords" content="three days of darkness, catholic prophecy, anna maria taigi prophecy, marie-julie jahenny, blesses candles three days of darkness" />
         <link rel="canonical" href="https://guidecatholic.com/blog/three-days-of-darkness-prophecy/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="The Three Days of Darkness: Catholic Prophecy Explained"
-        description="The Three Days of Darkness: private revelations of Blessed Anna Maria Taigi and Marie-Julie Jahenny, the conditions, and how to prepare spiritually."
+        title="Three Days of Darkness: Catholic Prophecy & Bible Meaning"
+        description="The Three Days of Darkness prophecy of Bl. Anna Maria Taigi and Marie-Julie Jahenny, its Bible roots (Exodus 10, Revelation 16), the blessed candles, and why it isn't dogma."
         url="https://guidecatholic.com/blog/three-days-of-darkness-prophecy/"
       />
       <BreadcrumbSchema
