@@ -31,6 +31,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1689,
+    slug: "hour-of-grace",
+    title: "Hour of Grace 2026 (Dec 8, Noon to 1 PM): How to Pray It",
+    excerpt: "The Hour of Grace is noon to 1 PM on December 8. Its Rosa Mystica origin, what the Church said in 2024, and how to pray it in three steps with Psalm 51.",
+    date: "2026-12-07",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: Clock,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-700"
+  },
+  {
     id: 1688,
     slug: "how-did-the-apostles-die",
     title: "How Did the 12 Apostles Die? What History Tells Us",

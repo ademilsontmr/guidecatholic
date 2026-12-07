@@ -307,6 +307,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
           "Pray the [[/blog/hail-mary-prayer/|Hail Mary]] slowly, stopping on \"full of grace.\"",
           "Pray the [[/blog/litany-of-loreto-catholic/|Litany of Loreto]], which includes \"Queen conceived without original sin.\"",
           "Go to confession during Advent. The feast is about grace overcoming sin.",
+          "Keep the [[/blog/hour-of-grace/|Hour of Grace]], from noon to 1 PM, a private devotion of silent prayer that the Church allows.",
           `Read {{${CBO}luke/1/|Luke 1 at Catholic Bible Online}} with your family before dinner.`,
         ],
       },
