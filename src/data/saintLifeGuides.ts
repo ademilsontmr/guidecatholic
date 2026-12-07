@@ -16,6 +16,8 @@ export interface SaintLifeGuide {
   description: string;
   keywords: string;
   readTime: string;
+  /** ISO date of the last substantial revision; shown as "Updated" and used as dateModified. */
+  dateModified?: string;
   crumb: string;
   lede: string;
   answer: string;
@@ -324,12 +326,14 @@ export const SAINT_LIFE_GUIDES: SaintLifeGuide[] = [
     title: "Saint Lucy of Syracuse: Feast Day, Eyes, and the Real Martyr",
     h1: "Saint Lucy of Syracuse, martyr of December 13",
     description: "Saint Lucy's feast on December 13, the Syracuse martyrdom, and why the story of her eyes is a later legend rather than the earliest account.",
-    keywords: "saint lucy, st lucy feast day december 13, santa lucia, saint lucy eyes, patron saint of eyes",
-    readTime: "18 min",
+    keywords: "saint lucy, st lucy feast day december 13, st lucy feast day 2026, santa lucia, saint lucy eyes, patron saint of eyes, prayer to saint lucy for eyes, st lucy gaudete sunday, cuccia santa lucia, santa lucia italy tradition",
+    readTime: "21 min",
+    dateModified: "2026-12-07",
     crumb: "Saint Lucy",
     lede: "Lucy of Syracuse died for Christ in the early fourth century. The eyes on a plate came later. Light is in her name either way.",
-    answer: "Saint Lucy was a martyr of Syracuse in Sicily, traditionally in 304 during the Diocletian persecution. Her feast is December 13. Her name is linked to the Latin word for light, and she is asked to pray for the blind and for people with eye disease. The story that her eyes were gouged out, or that she removed them herself, is a later legend. It is not the earliest account of her death. A prayer to her does not promise restored sight.",
+    answer: "Saint Lucy was a martyr of Syracuse in Sicily, traditionally in 304 during the Diocletian persecution. Her feast is December 13. Her name is linked to the Latin word for light, and she is asked to pray for the blind and for people with eye disease. The story that her eyes were gouged out, or that she removed them herself, is a later legend. It is not the earliest account of her death. A prayer to her does not promise restored sight. In 2026, December 13 is the Third Sunday of Advent (Gaudete Sunday), so her memorial is not celebrated at Mass this year, though families can still keep her day at home.",
     facts: [
+      { label: "In 2026", value: "Sunday, December 13: Gaudete Sunday takes precedence; no Mass of Saint Lucy" },
       { label: "City", value: "Syracuse, Sicily" },
       { label: "Died", value: "Traditionally 304, under Diocletian" },
       { label: "Feast", value: "December 13" },
@@ -365,6 +369,29 @@ export const SAINT_LIFE_GUIDES: SaintLifeGuide[] = [
         ],
       },
       {
+        heading: "December 13, 2026: Saint Lucy falls on Gaudete Sunday",
+        paragraphs: [
+          "In 2026, December 13 is a Sunday: the Third Sunday of Advent, called Gaudete Sunday from the first word of its entrance antiphon, \"Rejoice.\" In the Church's table of liturgical days, the Sundays of Advent rank above every memorial and even above most solemnities. Saint Lucy's day is an obligatory memorial, so this year it is simply not celebrated at Mass. The priest wears rose or violet, not the red of a martyr, and the readings are those of the Sunday; see the [[/daily-mass-readings/december-13-2026/|Mass readings for December 13, 2026]].",
+          "That does not cancel her day. Where Saint Lucy is the principal patron of a parish, town or diocese, her celebration follows its own local rules, so ask your parish. At home, nothing changes: the candle, the saffron buns, the wheat of Sicily and the prayer for those losing their sight all fit a Sunday that is already about rejoicing because the Light is near. The day before, Saturday, December 12, is [[/blog/our-lady-of-guadalupe/|Our Lady of Guadalupe]].",
+        ],
+      },
+      {
+        heading: "Saint Lucy's Day in Italy: wheat, gifts and a song",
+        paragraphs: [
+          "In Sicily, many families eat cuccìa on December 13: whole wheat berries boiled soft and served with ricotta and sugar, with honey, or savory with chickpeas. Sicilian tradition ties it to a famine of the seventeenth century that ended when ships loaded with grain reached the island on her feast; the hungry people boiled the wheat whole instead of waiting to mill it. To keep the memory, many Sicilians avoid bread and pasta on Saint Lucy's Day.",
+          "In parts of northern Italy, especially around Bergamo, Brescia, Verona, Cremona and Lodi, Santa Lucia is the gift-bringer. Children write to her, and on the night of December 12 they leave out hay or carrots for her donkey before going to sleep; in the morning they find small gifts. In Venice, the relics venerated as hers have been kept since the nineteenth century in the church of San Geremia, after her old church was demolished to build the railway station that still bears her name.",
+          "The famous Neapolitan song \"Santa Lucia\" is not a hymn. It is a nineteenth-century barcarole about the Borgo Santa Lucia, the waterfront district of Naples named for her. It is lovely, but it is not a prayer.",
+        ],
+      },
+      {
+        heading: "A prayer to Saint Lucy for the eyes",
+        paragraphs: [
+          "Catholics ask Saint Lucy to pray for them when their sight is failing, before eye surgery, or for a child born with a disease of the eyes. A prayer like this one asks for her intercession; it does not replace the doctor, and it does not promise a cure. It also asks for the deeper sight she died for: the faith that sees Christ.",
+          "\"Saint Lucy, whose name means light, you kept your eyes fixed on Christ and would not trade him for anything the world offered. Pray for me [or name the person] in this trouble with my eyes. Ask the Lord to guide the hands of the doctors, to give healing if it is his will, and peace in every case. Whatever happens to my sight, keep the eyes of my heart open to Jesus, the Light of the world. Amen.\"",
+          "For other saints invoked for eyesight, including Saint Odile and Saint Raphael, see the guide to the [[/blog/patron-saint-of-eyes/|patron saints of eyes]].",
+        ],
+      },
+      {
         heading: "Why her name is still said at Mass",
         paragraphs: [
           "In the Roman Canon, the first Eucharistic Prayer, the priest names a list of martyrs after the consecration: Felicity, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia, and others. Lucy is not there because of a medieval painting. She is there because the church of Rome was already commemorating her when that prayer took the shape we still use. That is a stronger argument for her historical cult than any passion written centuries later.",
@@ -383,6 +410,10 @@ export const SAINT_LIFE_GUIDES: SaintLifeGuide[] = [
       { question: "Did she really lose her eyes?", answer: "The earliest accounts do not say so. The eyes on a dish are a later symbol, connected to her name and to her patronage. Honor the martyr without teaching the legend as fact." },
       { question: "Is she the patron of eye disease?", answer: "She is traditionally asked to pray for the blind and for people with diseases of the eyes. That devotion does not promise a cure." },
       { question: "Why do some countries crown a girl with candles?", answer: "In Scandinavia, December 13 became a festival of light in midwinter, attached to Lucy's name. It is a regional custom, not a universal Catholic obligation." },
+      { question: "Is Saint Lucy's feast celebrated at Mass in 2026?", answer: "Not in most places. December 13, 2026 is the Third Sunday of Advent (Gaudete Sunday), which takes precedence over her memorial. Where she is the principal patron of a parish or town, local rules apply." },
+      { question: "What is cuccìa?", answer: "A Sicilian dish of whole boiled wheat, often with ricotta and sugar, eaten on Saint Lucy's Day in memory of a famine that, by tradition, ended when grain ships arrived on her feast." },
+      { question: "Is there a prayer to Saint Lucy for the eyes?", answer: "Yes. Catholics ask her intercession for the blind and for diseases of the eyes. This page includes one. It asks for her prayer and for the doctors' skill; it does not promise a cure." },
+      { question: "Is the song \"Santa Lucia\" about the saint?", answer: "Not directly. It is a Neapolitan boat song about the Santa Lucia waterfront in Naples, a district named after her." },
     ],
   },
   {

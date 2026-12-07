@@ -64,6 +64,10 @@ export default function SaintLifeGuidePage() {
 
   const pageUrl = `https://guidecatholic.com/blog/${guide.slug}/`;
   const Icon = ICONS[guide.slug] ?? Church;
+  const published = "2026-10-21";
+  const modified = guide.dateModified ?? published;
+  const formatDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+  const dateLabel = guide.dateModified ? `Updated ${formatDate(guide.dateModified)}` : formatDate(published);
 
   return (
     <>
@@ -78,8 +82,8 @@ export default function SaintLifeGuidePage() {
         title={guide.title}
         description={guide.description}
         url={pageUrl}
-        datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        datePublished={published}
+        dateModified={modified}
       />
       <BreadcrumbSchema
         items={[
@@ -110,7 +114,7 @@ export default function SaintLifeGuidePage() {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Saints & Feast Days</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" />October 21, 2026</span>
+                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" />{dateLabel}</span>
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" aria-hidden="true" />{guide.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">{guide.h1}</h1>
