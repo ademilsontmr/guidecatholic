@@ -74,6 +74,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Rosa Mystica": "/blog/hour-of-grace/",
   "prayer to Our Lady of Guadalupe": "/blog/prayer-to-our-lady-of-guadalupe/",
   "Our Lady of Guadalupe prayer": "/blog/prayer-to-our-lady-of-guadalupe/",
+  "Saint Juan Diego": "/blog/saint-juan-diego/",
+  "St. Juan Diego": "/blog/saint-juan-diego/",
   "Our Lady of Guadalupe": "/blog/our-lady-of-guadalupe/",
   "Catholic Christmas": "/blog/catholic-christmas/",
   "Ash Wednesday": "/blog/ash-wednesday/",

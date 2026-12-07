@@ -31,6 +31,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1691,
+    slug: "saint-juan-diego",
+    title: "Saint Juan Diego: Life, Tilma, Feast Day (Dec 9) & Prayer",
+    excerpt: "Who was Saint Juan Diego? His life, the four days at Tepeyac in December 1531, the tilma, his canonization in 2002, his feast on December 9 and a prayer.",
+    date: "2026-12-07",
+    readTime: "10 min",
+    category: "Saints & Feast Days",
+    icon: Users,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1690,
     slug: "prayer-to-our-lady-of-guadalupe",
     title: "Prayer to Our Lady of Guadalupe: 7 Prayers for Every Need",

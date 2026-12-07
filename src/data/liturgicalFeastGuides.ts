@@ -440,6 +440,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
           `Pray the [[/blog/magnificat-prayer-catholic/|Magnificat]] from {{${CBO}luke/1/|Luke 1}}.`,
           "Bring roses to the parish image or to a home shrine.",
           "Pray a [[/blog/prayer-to-our-lady-of-guadalupe/|prayer to Our Lady of Guadalupe]] for your family and for those you carry.",
+          "On Wednesday, December 9, remember [[/blog/saint-juan-diego/|Saint Juan Diego]], the messenger of Tepeyac.",
           "Pray a decade of the [[/blog/how-to-pray-the-rosary-complete-guide/|Rosary]] for migrants and for the Church in the Americas.",
           "Go to Sunday Mass for Gaudete Sunday that evening or the next day.",
         ],

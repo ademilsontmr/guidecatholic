@@ -129,7 +129,7 @@ const guide: LiturgicalFeastGuide = {
       ],
       list: [
         "From December 3 to 11, pray the [[/blog/our-lady-of-guadalupe-novena-guide/|Our Lady of Guadalupe novena]], nine days before the feast.",
-        "On Wednesday, December 9, remember Saint Juan Diego, whose feast falls on the day of the first apparition.",
+        "On Wednesday, December 9, remember [[/blog/saint-juan-diego/|Saint Juan Diego]], whose feast falls on the day of the first apparition.",
         "On December 12, go to Mass if you can, and bring roses, as Juan Diego carried them in his tilma.",
         "Pray the [[/rosary/|Rosary]] with your family, perhaps the Joyful Mysteries, which begin with the Annunciation and the Visitation.",
         `Read {{${CBO}luke/1/|Luke 1:39–47}}, the Visitation, one of the Gospel readings for the feast.`,
