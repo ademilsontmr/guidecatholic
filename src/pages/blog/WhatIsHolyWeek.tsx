@@ -17,16 +17,18 @@ export default function WhatIsHolyWeek() {
   return (
     <>
       <Helmet>
-        <title>What Is Holy Week? A Complete Guide to the Most Sacred Week of the Year | Guide Catholic</title>
-        <meta name="description" content="What is Holy Week? Complete Catholic guide to Palm Sunday, Holy Thursday, Good Friday, Holy Saturday, and the Easter Vigil." />
-        <meta name="keywords" content="what is holy week, holy week catholic, palm sunday, holy thursday, good friday, holy saturday, easter vigil" />
+        <title>Holy Week 2027 (March 21–28): What Each Day Means for Catholics | Guide Catholic</title>
+        <meta name="description" content="Holy Week 2027 runs from Palm Sunday, March 21, to Easter, March 28. What each day means and what happens at church: Palm Sunday, Holy Thursday, Good Friday, Holy Saturday and the Easter Vigil." />
+        <meta name="keywords" content="holy week 2027, what is holy week, when is holy week 2027, holy week dates 2027, holy week catholic, holy thursday 2027, good friday 2027, holy saturday 2027, easter triduum, maundy thursday, spy wednesday, easter vigil" />
         <link rel="canonical" href="https://guidecatholic.com/blog/what-is-holy-week-catholic/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
         <ArticleSchema
-          title="What Is Holy Week? A Complete Guide to the Most Sacred Week of the Year"
-          description="What is Holy Week? Complete Catholic guide to Palm Sunday, Holy Thursday, Good Friday, Holy Saturday, and the Easter Vigil."
+          title="Holy Week 2027 (March 21–28): What Each Day Means for Catholics"
+          description="Holy Week 2027 runs from Palm Sunday, March 21, to Easter, March 28. What each day means and what happens at church: Palm Sunday, Holy Thursday, Good Friday, Holy Saturday and the Easter Vigil."
           url="https://guidecatholic.com/blog/what-is-holy-week-catholic/"
+          datePublished="2026-04-14"
+          dateModified="2026-12-08"
         />
       <BreadcrumbSchema
         items={[
@@ -75,7 +77,7 @@ export default function WhatIsHolyWeek() {
               </div>
 
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                What Is Holy Week? A Complete Guide to the Most Sacred Week of the Year
+                What Is Holy Week? Holy Week 2027, Day by Day
               </h1>
 
               <p className="text-xl text-text-muted leading-relaxed">
@@ -91,6 +93,19 @@ export default function WhatIsHolyWeek() {
 
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium">Holy Week is the most sacred week of the Christian year — from Palm Sunday through the Triduum (Holy Thursday, Good Friday, Holy Saturday) to Easter. Catholics attend liturgies commemorating Christ&apos;s Passion, death, and Resurrection; the Easter Vigil is the pinnacle of the liturgical year.</p>
+              </div>
+
+              <div className="bg-accent/5 border border-accent/20 rounded-xl p-5 mb-8">
+                <p className="text-text font-semibold mb-2">Holy Week 2027</p>
+                <ul className="text-text text-sm space-y-1">
+                  <li><strong>Palm Sunday:</strong> March 21</li>
+                  <li><strong>Spy Wednesday:</strong> March 24</li>
+                  <li><strong>Holy Thursday:</strong> March 25 (Lent ends with the evening Mass of the Lord&apos;s Supper)</li>
+                  <li><strong>Good Friday:</strong> March 26 (fast and abstinence)</li>
+                  <li><strong>Holy Saturday and the Easter Vigil:</strong> March 27</li>
+                  <li><strong>Easter Sunday:</strong> March 28</li>
+                </ul>
+                <p className="text-text text-sm mt-2">Because March 25 falls on Holy Thursday, the Annunciation is moved to Monday, April 5, 2027.</p>
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -134,7 +149,7 @@ export default function WhatIsHolyWeek() {
                 Holy Thursday evening marks the beginning of the Easter Triduum — the three holiest days of the year. The Mass of the Lord's Supper commemorates the Last Supper, at which Jesus instituted the Eucharist and the priesthood, and washed the feet of His disciples.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-holy-week-catholic">
-                The Mass of the Lord's Supper has several distinctive features. The Gloria is sung for the first time since Ash Wednesday, and the church bells ring joyfully during the Gloria — then fall silent until the Easter Vigil. The washing of feet (the Mandatum) is performed by the priest, who washes the feet of twelve members of the congregation, imitating Jesus' act of humble service. The homily typically focuses on the Eucharist, the priesthood, and the commandment of love.
+                The Mass of the Lord's Supper has several distinctive features. The Gloria, silent on the Sundays of Lent, is sung while the church bells ring — then the bells fall silent until the Easter Vigil. The washing of feet (the Mandatum) follows the homily: the priest washes the feet of a group of the faithful, men and women chosen from the parish (since 2016 the Missal no longer limits them to twelve men), imitating Jesus' act of humble service. The homily typically focuses on the Eucharist, the priesthood, and the commandment of love.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-holy-week-catholic">
                 After Mass, the Blessed Sacrament is transferred in solemn procession to a place of repose — often called the "Altar of Repose" — where the faithful are invited to spend time in adoration throughout the night. This vigil of prayer recalls Jesus' agony in the Garden of Gethsemane, where He asked His disciples to "watch and pray" with Him (Matthew 26:41). Many Catholics spend an hour or more in adoration on Holy Thursday night, keeping watch with Jesus in His hour of suffering.
@@ -177,7 +192,7 @@ export default function WhatIsHolyWeek() {
                 Holy Saturday: The Great Silence
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-holy-week-catholic">
-                Holy Saturday is the day of the Great Silence. There are no sacraments, no Mass, no liturgy during the day. The Church waits in stillness at the tomb of Christ. This silence is not emptiness — it is the silence of the womb, the silence before new life bursts forth. It is the silence of the disciples who did not yet understand, who sat in grief and confusion, not knowing that the story was not over.
+                Holy Saturday is the day of the Great Silence. There is no Mass during the day, and Holy Communion may be given only as Viaticum to the dying; the Church prays the Liturgy of the Hours and waits. The Church waits in stillness at the tomb of Christ. This silence is not emptiness — it is the silence of the womb, the silence before new life bursts forth. It is the silence of the disciples who did not yet understand, who sat in grief and confusion, not knowing that the story was not over.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-holy-week-catholic">
                 Holy Saturday is a day for prayer, fasting, and quiet preparation. Many Catholics spend time in personal prayer, reading the Passion narratives, or visiting the church to pray before the empty tabernacle. It is also a day of practical preparation for the Easter Vigil — the greatest liturgy of the year.
@@ -195,6 +210,7 @@ export default function WhatIsHolyWeek() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-holy-week-catholic">
                 The Easter Vigil is the most appropriate time to receive the sacraments of initiation, and it is the liturgy at which the Church's joy is most fully expressed. The Alleluia — which has been silent since Ash Wednesday — is sung again for the first time, and the church erupts in light and song. To attend the Easter Vigil is to experience the full depth of what it means to be Catholic.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">For a step-by-step guide to the four parts, the readings and how long it lasts, see <Link to="/blog/easter-vigil/" className="text-accent hover:underline">what to expect at the Easter Vigil</Link>.</p>
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mt-10">
                 <p className="text-text italic text-center">
@@ -208,8 +224,16 @@ export default function WhatIsHolyWeek() {
 
             <BlogFAQ faqs={[
               {
+                question: "When is Holy Week 2027?",
+                answer: "Holy Week 2027 begins on Palm Sunday, March 21, and ends with the Easter Vigil on Saturday, March 27. Holy Thursday is March 25, Good Friday March 26, and Easter Sunday March 28."
+              },
+              {
+                question: "Are Holy Thursday and Good Friday holy days of obligation?",
+                answer: "No. Neither is a holy day of obligation, though Catholics are strongly encouraged to take part in their liturgies. Good Friday is a day of fast and abstinence. Easter Sunday is obligatory, and the Easter Vigil Mass fulfills it."
+              },
+              {
                 question: "What is Holy Week in the Catholic Church?",
-                answer: "Holy Week is the final week of Lent, beginning with Palm Sunday and ending with the Easter Vigil on Holy Saturday night. It commemorates the final events of Jesus' earthly life: His entry into Jerusalem, the Last Supper, His arrest and trial, His crucifixion and death, and His resurrection. It is the most sacred week of the Catholic liturgical year."
+                answer: "Holy Week is the week before Easter, beginning with Palm Sunday and ending with the Easter Vigil on Holy Saturday night; Lent itself ends on the evening of Holy Thursday. In 2027 it runs from March 21 to March 28. It commemorates the final events of Jesus' earthly life: His entry into Jerusalem, the Last Supper, His arrest and trial, His crucifixion and death, and His resurrection. It is the most sacred week of the Catholic liturgical year."
               },
               {
                 question: "What is the Easter Triduum?",
@@ -225,7 +249,7 @@ export default function WhatIsHolyWeek() {
               },
               {
                 question: "What is the washing of feet on Holy Thursday?",
-                answer: "The washing of feet (the Mandatum) is a ritual performed during the Mass of the Lord's Supper on Holy Thursday, in which the priest washes the feet of twelve members of the congregation. It imitates Jesus' act of washing His disciples' feet at the Last Supper (John 13:1–15) and symbolizes humble service. The name 'Mandatum' comes from Jesus' words: 'A new commandment (mandatum) I give you: love one another as I have loved you.'"
+                answer: "The washing of feet (the Mandatum) is a ritual performed during the Mass of the Lord's Supper on Holy Thursday, in which the priest washes the feet of a group of the faithful chosen from the congregation. It imitates Jesus' act of washing His disciples' feet at the Last Supper (John 13:1–15) and symbolizes humble service. The name 'Mandatum' comes from Jesus' words: 'A new commandment (mandatum) I give you: love one another as I have loved you.'"
               }
             ]} />
 

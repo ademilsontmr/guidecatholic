@@ -36,6 +36,7 @@ export const INTERLINK_MAP: Record<string, string> = {
   "what to give up for Lent": "/blog/what-to-give-up-for-lent/",
   "Palm Sunday story": "/blog/palm-sunday-bible-story/",
   "triumphal entry": "/blog/palm-sunday-bible-story/",
+  "Easter Vigil": "/blog/easter-vigil/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

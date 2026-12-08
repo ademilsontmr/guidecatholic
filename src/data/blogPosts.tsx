@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1703,
+    slug: "easter-vigil",
+    title: "Easter Vigil 2027 (March 27): What to Expect, Readings & How Long It Lasts",
+    excerpt: "The Easter Vigil on Saturday night, March 27, 2027: its four parts, the seven readings, how long it lasts, whether it counts for Easter Sunday, and tips for first-timers.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Liturgy & Worship",
+    icon: Flame,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1702,
     slug: "palm-sunday-bible-story",
     title: "The Palm Sunday Story in the Bible: Jesus' Entry into Jerusalem",
@@ -5218,8 +5230,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1131,
     slug: "good-friday-prayers",
-    title: "Good Friday Prayers 2026: Prayers for the Passion, Death & the Cross",
-    excerpt: "Powerful Catholic prayers for Good Friday 2026 (April 3) — the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe Good Friday.",
+    title: "Good Friday Prayers 2027: Prayers for the Passion, Death & the Cross",
+    excerpt: "Catholic prayers for Good Friday 2027 (March 26): the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe Good Friday.",
     date: "2026-04-24",
     readTime: "14 min",
     category: "Liturgical Year",
@@ -6754,8 +6766,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 55,
     slug: "what-is-holy-week-catholic",
-    title: "What Is Holy Week? A Complete Guide to the Most Sacred Week of the Year",
-    excerpt: "Complete Catholic guide to Palm Sunday, Holy Thursday, Good Friday, Holy Saturday, and the Easter Vigil. Learn how to participate fully in each day of Holy Week.",
+    title: "Holy Week 2027 (March 21–28): What Each Day Means for Catholics",
+    excerpt: "Holy Week 2027 runs from Palm Sunday, March 21, to Easter, March 28: what each day means, from Palm Sunday and Holy Thursday to Good Friday and the Easter Vigil.",
     date: "2026-04-14",
     readTime: "13 min",
     category: "Liturgy",

@@ -17,16 +17,18 @@ export default function GoodFridayPrayers() {
   return (
     <>
       <Helmet>
-        <title>Good Friday Prayers 2026: Prayers for the Passion, Death & the Cross | Guide Catholic</title>
-        <meta name="description" content="Catholic prayers for Good Friday 2026 (April 3): the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe the day." />
-        <meta name="keywords" content="good friday prayers, good friday 2026, catholic good friday prayers, seven last words jesus, stabat mater, good friday fasting, veneration of the cross" />
+        <title>Good Friday Prayers 2027: Prayers for the Passion, Death & the Cross | Guide Catholic</title>
+        <meta name="description" content="Catholic prayers for Good Friday 2027 (March 26): the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe the day." />
+        <meta name="keywords" content="good friday prayers, good friday 2027, when is good friday 2027, good friday march 26 2027, catholic good friday prayers, seven last words jesus, stabat mater, good friday fasting, veneration of the cross" />
         <link rel="canonical" href="https://guidecatholic.com/blog/good-friday-prayers/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="Good Friday Prayers 2026: Prayers for the Passion, Death & the Cross"
-        description="Catholic prayers for Good Friday 2026 (April 3): the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe the day."
+        title="Good Friday Prayers 2027: Prayers for the Passion, Death & the Cross"
+        description="Catholic prayers for Good Friday 2027 (March 26): the Seven Last Words of Jesus, the Stabat Mater, prayers before the cross, and how to observe the day."
         url="https://guidecatholic.com/blog/good-friday-prayers/"
+        datePublished="2026-04-24"
+        dateModified="2026-12-08"
       />
       <BreadcrumbSchema
         items={[
@@ -64,10 +66,10 @@ export default function GoodFridayPrayers() {
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />14 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                Good Friday Prayers 2026: Prayers for the Passion, Death & the Cross
+                Good Friday Prayers 2027: Prayers for the Passion, Death & the Cross
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                Good Friday 2026 falls on <strong>April 3, 2026</strong>. It is the most solemn day of the Catholic year — the day we stand at the foot of the cross and contemplate the love of God poured out for us. These prayers will help you enter into the mystery of the Passion.
+                Good Friday 2027 falls on <strong>Friday, March 26, 2027</strong>. It is the most solemn day of the Catholic year — the day we stand at the foot of the cross and contemplate the love of God poured out for us. These prayers will help you enter into the mystery of the Passion.
               </p>
             </header>
 
@@ -83,8 +85,8 @@ export default function GoodFridayPrayers() {
               <BlogArticleAd slot="1906776249" />
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-5 mb-8">
-                <p className="text-text font-semibold mb-1">📅 Good Friday 2026</p>
-                <p className="text-text text-sm"><strong>Date:</strong> Friday, April 3, 2026<br /><strong>Celebration of the Lord's Passion:</strong> Typically at 3pm (the hour of Christ's death)<br /><strong>Fasting & Abstinence:</strong> Required for all Catholics of age</p>
+                <p className="text-text font-semibold mb-1">📅 Good Friday 2027</p>
+                <p className="text-text text-sm"><strong>Date:</strong> Friday, March 26, 2027 (Easter is March 28)<br /><strong>Celebration of the Lord's Passion:</strong> Typically at 3pm (the hour of Christ's death)<br /><strong>Fasting & Abstinence:</strong> Fast for ages 18–59; no meat from age 14</p>
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Is Good Friday?</h2>
@@ -98,7 +100,7 @@ export default function GoodFridayPrayers() {
                 The name "Good Friday" may seem paradoxical — what is "good" about the day Jesus died? The word "good" here is used in the archaic sense of "holy" or "sacred." In some languages, the day is called "Holy Friday" (Viernes Santo in Spanish, Vendredi Saint in French).
               </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Good Friday Fasting Rules 2026</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Good Friday Fasting Rules 2027</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="good-friday-prayers">
                 Good Friday is the most solemn fast day of the year — even more austere than Ash Wednesday.
               </LinkedText>
@@ -182,7 +184,8 @@ export default function GoodFridayPrayers() {
             </div>
 
             <BlogFAQ faqs={[
-              { question: "When is Good Friday 2026?", answer: "Good Friday 2026 is April 3, 2026. It is the second day of the Easter Triduum (Holy Thursday, Good Friday, Holy Saturday/Easter Vigil). Easter Sunday 2026 is April 5, 2026." },
+              { question: "When is Good Friday 2027?", answer: "Good Friday 2027 is Friday, March 26, 2027. It is the second day of the Easter Triduum (Holy Thursday, Good Friday, Holy Saturday/Easter Vigil). Easter Sunday 2027 is March 28." },
+              { question: "Is Good Friday a holy day of obligation?", answer: "No. There is no Mass to attend, and the Celebration of the Lord's Passion is not obligatory, though Catholics are strongly encouraged to take part. Good Friday is, however, a required day of fast and abstinence." },
               { question: "Is there Mass on Good Friday?", answer: "No. Good Friday is the only day of the year when Mass is not celebrated. Instead, the Church holds the Celebration of the Lord's Passion — typically at 3pm. This liturgy includes the reading of the Passion, the Veneration of the Cross, and the distribution of Communion from the reserved Blessed Sacrament." },
               { question: "What are the fasting rules for Good Friday?", answer: "Good Friday is a day of both fasting and abstinence — the most solemn fast day of the year. Catholics between 18 and 59 must fast (one full meal and two smaller meals). Catholics 14 and older must abstain from meat. The Church recommends fasting as strictly as possible on Good Friday." },
               { question: "What are the Seven Last Words of Jesus?", answer: "The Seven Last Words are the seven statements Jesus made from the cross: (1) 'Father, forgive them' (Luke 23:34); (2) 'Today you will be with me in paradise' (Luke 23:43); (3) 'Woman, behold your son' (John 19:26-27); (4) 'My God, my God, why have you forsaken me?' (Matthew 27:46); (5) 'I thirst' (John 19:28); (6) 'It is finished' (John 19:30); (7) 'Father, into your hands I commit my spirit' (Luke 23:46)." },

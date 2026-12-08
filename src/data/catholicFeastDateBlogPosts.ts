@@ -282,7 +282,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5023,
     "slug": "catholic-feast-days/chrism-mass",
-    "title": "Chrism Mass: Catholic Meaning & Traditions",
+    "title": "What Is the Chrism Mass? The Holy Oils and the Renewal of Priestly Promises",
     "excerpt": "Chrism Mass — Bishop, Priests & Oils for the Year's Sacraments. The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism.",
     "date": "2026-05-30",
     "readTime": "9 min",
