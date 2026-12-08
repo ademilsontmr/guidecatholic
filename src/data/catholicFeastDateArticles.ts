@@ -731,8 +731,8 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Christmas",
     "titleHook": "The Father's Voice over the Jordan",
-    "title": "Baptism of the Lord: Catholic Meaning & Traditions",
-    "metaDescription": "Baptism of the Lord explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
+    "title": "What Is the Baptism of the Lord? Meaning & Catholic Traditions",
+    "metaDescription": "What the Baptism of the Lord celebrates, its Scripture and Mass, and Catholic traditions. In 2027 it is Sunday, January 10, the last day of the Christmas season.",
     "excerpt": "Baptism of the Lord — The Father's Voice over the Jordan. Concludes the Christmas season in the current Roman calendar, replacing the older Octave ending.",
     "readTime": "9 min",
     "directAnswer": "Baptism of the Lord is a feast of the Lord or the Blessed Virgin Mary celebrated on Sunday after Epiphany (moveable). Concludes the Christmas season in the current Roman calendar, replacing the older Octave ending. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
@@ -762,11 +762,11 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       },
       {
         "question": "When is Baptism of the Lord celebrated?",
-        "answer": "Baptism of the Lord follows a moveable schedule: Sunday after Epiphany (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "answer": "On the Sunday after the Epiphany. In 2027 that is Sunday, January 10, and Ordinary Time begins on Monday, January 11. In the United States, when the Epiphany falls on January 7 or 8, the Baptism of the Lord moves to the following Monday."
       },
       {
         "question": "Is Baptism of the Lord a Holy Day of Obligation in the United States?",
-        "answer": "No. Baptism of the Lord is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Christmas, and Catholics are encouraged to attend Mass when available."
+        "answer": "It is not a separate Holy Day, but it is almost always kept on a Sunday, so the Sunday Mass obligation applies. In 2027 it falls on Sunday, January 10. In years when it moves to a Monday, Mass that day is not obligatory."
       },
       {
         "question": "How do Catholics celebrate Baptism of the Lord?",

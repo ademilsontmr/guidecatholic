@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Droplets, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -52,6 +52,7 @@ const ICONS: Record<string, LucideIcon> = {
   "12-days-of-christmas": Gift,
   "epiphany": Star,
   "three-kings-day": Gift,
+  "why-was-jesus-baptized": Droplets,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

@@ -29,6 +29,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Día de Reyes": "/blog/three-kings-day/",
   "Rosca de Reyes": "/blog/three-kings-day/",
   "Baptism of the Lord": "/blog/baptism-of-the-lord-prayer-feast-guide/",
+  "why Jesus was baptized": "/blog/why-was-jesus-baptized/",
+  "baptism of Jesus": "/blog/why-was-jesus-baptized/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

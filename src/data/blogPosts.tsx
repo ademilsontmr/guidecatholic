@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1699,
+    slug: "why-was-jesus-baptized",
+    title: "Why Was Jesus Baptized If He Had No Sin? A Catholic Answer",
+    excerpt: "Why was Jesus baptized if he was without sin? What the four Gospels say, the Catechism's answer, where it happened at the Jordan, and what it means for your baptism.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Catholic Faith",
+    icon: Droplets,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1698,
     slug: "three-kings-day",
     title: "Three Kings Day 2027 (Jan 6): Día de Reyes, Rosca & Traditions",
@@ -1402,8 +1414,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1584,
     slug: "baptism-of-the-lord-prayer-feast-guide",
-    title: "Baptism of the Lord: Prayer and Feast on January 10, 2027",
-    excerpt: "Baptism of the Lord on Sunday, January 10, 2027: the Jordan in Matthew 3, the end of Christmas Time, and the renewal of baptismal promises.",
+    title: "Baptism of the Lord 2027 (Jan 10): Meaning, Readings & End of Christmas",
+    excerpt: "Baptism of the Lord on Sunday, January 10, 2027: the Jordan in Mark 1, the end of Christmas Time, and the renewal of baptismal promises.",
     date: "2026-11-07",
     readTime: "16 min",
     category: "Saints & Feast Days",

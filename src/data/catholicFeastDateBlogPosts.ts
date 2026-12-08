@@ -150,7 +150,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5012,
     "slug": "catholic-feast-days/baptism-of-the-lord",
-    "title": "Baptism of the Lord: Catholic Meaning & Traditions",
+    "title": "What Is the Baptism of the Lord? Meaning & Catholic Traditions",
     "excerpt": "Baptism of the Lord — The Father's Voice over the Jordan. Concludes the Christmas season in the current Roman calendar, replacing the older Octave ending.",
     "date": "2026-05-30",
     "readTime": "9 min",

@@ -413,12 +413,12 @@ export const CBO_COMPANION_JANUARY: LiturgicalFeastGuide[] = [
   },
   {
     slug: "baptism-of-the-lord-prayer-feast-guide",
-    title: "Baptism of the Lord: Prayer and Feast on January 10, 2027",
+    title: "Baptism of the Lord 2027 (Jan 10): Meaning, Readings & End of Christmas",
     h1: "The Baptism of the Lord: Sunday, January 10, 2027",
     description:
       "Baptism of the Lord on Sunday, January 10, 2027: the Jordan in Mark 1, the end of Christmas Time, and the renewal of baptismal promises.",
     keywords:
-      "baptism of the lord 2027, baptism of the lord prayer, january 10 2027 catholic, christmas season ends, renewal of baptismal promises, matthew 3 jordan",
+      "baptism of the lord 2027, baptism of the lord, baptism of the lord readings 2027, baptism of the lord prayer, january 10 2027 catholic, when does christmas season end 2027, christmas season ends, renewal of baptismal promises, mark 1 jordan",
     readTime: "16 min",
     datePublished: "2026-11-07",
     crumb: "Baptism of the Lord",
@@ -472,6 +472,7 @@ export const CBO_COMPANION_JANUARY: LiturgicalFeastGuide[] = [
         paragraphs: [
           "John's baptism was a sign of repentance. Jesus has nothing to repent. The Church's answer is solidarity and consecration, and the Catechism says it with care. At his baptism the Lord accepts and begins his mission as the suffering Servant. He allows himself to be numbered among sinners. He is already the Lamb who takes away the sin of the world, and he is already anticipating the baptism of his own death (CCC 536; " + `{{${CBO}luke/12/|Luke 12:50}}` + "). The water does not cleanse him. He cleanses the water, which is why the Church will bless fonts in his name.",
           "The voice from heaven is the Father's delight, spoken before any sermon and before the Cross: You are my beloved Son; with you I am well pleased. Isaiah's servant song, one of the first readings the Church allows in Year B, is the script that voice fulfills. The servant brings justice to the nations, quietly, and he is given as a covenant and a light (" + `{{${CBO}isaiah/42/|Isaiah 42:1–4, 6–7}}` + "). Acts 10 then lets Peter preach the consequence: God anointed Jesus of Nazareth with the Holy Spirit and with power, and he went about doing good (" + `{{${CBO}acts/10/|Acts 10:34–38}}` + "). Epiphany showed him to the nations. This feast shows the mission those nations will hear.",
+          "For the four Gospel accounts, the five reasons the Church gives and where the baptism took place, see [[/blog/why-was-jesus-baptized/|why was Jesus baptized]].",
         ],
       },
       {
