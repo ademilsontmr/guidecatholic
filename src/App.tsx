@@ -991,7 +991,8 @@ export function AppRoutes() {
             {/* Seasonal / Liturgical Year Series */}
             <Route path="/blog/ash-wednesday-2026/" element={<AshWednesday2026 />} />
             <Route path="/blog/lent-prayers/" element={<LentPrayers />} />
-            <Route path="/blog/easter-mass-times-2026/" element={<EasterMassTimes />} />
+            <Route path="/blog/easter-mass-times/" element={<EasterMassTimes />} />
+            <Route path="/blog/easter-mass-times-2026/" element={<Navigate to="/blog/easter-mass-times/" replace />} />
             <Route path="/blog/advent-prayers/" element={<AdventPrayers />} />
             <Route path="/blog/christmas-mass-near-me/" element={<ChristmasMassNearMe />} />
             <Route path="/blog/good-friday-prayers/" element={<GoodFridayPrayers />} />
@@ -1332,6 +1333,7 @@ export function AppRoutes() {
             <Route path="/blog/what-to-give-up-for-lent/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/palm-sunday-bible-story/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/easter-vigil/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/easter-prayers/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-juan-diego/" element={<LiturgicalFeastGuidePage />} />

@@ -36,6 +36,8 @@ export const BLOG_REDIRECT_ALIASES = [
   { from: "/blog/catholic-feast-days/good-friday-veneration/", to: "/blog/good-friday-prayers/" },
   { from: "/blog/catholic-feast-days/holy-saturday-easter-vigil/", to: "/blog/easter-vigil/" },
   { from: "/blog/catholic-feast-days/easter-vigil-readings/", to: "/blog/easter-vigil/" },
+  { from: "/blog/easter-mass-times-2026/", to: "/blog/easter-mass-times/" },
+  { from: "/blog/catholic-feast-days/easter-octave/", to: "/blog/catholic-easter/" },
   { from: "/blog/catholic-feast-days/st-joseph/", to: "/blog/solemnity-of-saint-joseph/" },
   { from: "/blog/catholic-feast-days/easter-sunday/", to: "/blog/catholic-easter/" },
   { from: "/blog/catholic-feast-days/pentecost/", to: "/blog/pentecost-sunday/" },

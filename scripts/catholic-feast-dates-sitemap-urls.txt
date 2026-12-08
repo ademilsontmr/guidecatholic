@@ -13,7 +13,6 @@
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/lent-fasting-rules/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/laetare-sunday/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/chrism-mass/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/easter-octave/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/divine-mercy-sunday/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/ascension/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/pentecost-novena/</loc><lastmod>2026-05-30</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>

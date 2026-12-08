@@ -390,7 +390,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5032,
     "slug": "catholic-feast-days/divine-mercy-sunday",
-    "title": "Divine Mercy Sunday: Catholic Meaning & Traditions",
+    "title": "Divine Mercy Sunday 2027 (April 4): Meaning, Indulgence & Prayers",
     "excerpt": "Divine Mercy Sunday — Fountain of Mercy Opened on the Octave Day. Instituted by St. John Paul II on April 30, 2000, during St. Faustina Kowalska's canonization.",
     "date": "2026-05-30",
     "readTime": "9 min",

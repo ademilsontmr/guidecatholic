@@ -1067,14 +1067,14 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         ],
         callout: {
           label: "Does the Vigil count for Easter Sunday?",
-          text: "Yes. The Easter Vigil is the first Mass of Easter and fulfills the Sunday obligation. It is long, often two to three hours, and worth attending at least once.",
+          text: "Yes. The Easter Vigil is the first Mass of Easter and fulfills the Sunday obligation. It is long, often two to three hours, and worth attending at least once; see [[/blog/easter-vigil/|what to expect at the Easter Vigil]].",
         },
       },
       {
         id: "readings",
         heading: "The Easter Gospels",
         paragraphs: [
-          "Each Gospel tells the Resurrection differently. At Easter Sunday Mass the Church reads John's account of the empty tomb, and the obligatory sequence Victimae paschali laudes is sung before the Gospel.",
+          "Each Gospel tells the Resurrection differently. At Easter Sunday Mass the Church reads John's account of the empty tomb, and the obligatory sequence Victimae paschali laudes is sung before the Alleluia; its text and the other Easter prayers are in our guide to [[/blog/easter-prayers/|Catholic Easter prayers]].",
         ],
         list: [
           `{{${CBO}john/20/|John 20}}: Mary Magdalene, Peter, and the beloved disciple at the empty tomb.`,
@@ -1124,7 +1124,10 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     ],
     prayer: "Risen Lord Jesus, you broke the power of death and came out of the tomb. Raise our hearts with you this Easter, renew the grace of our baptism, and send us out to tell the world that you live. Alleluia. Amen.",
     related: [
-      { href: "/blog/what-is-holy-week-catholic/", label: "Holy Week explained" },
+      { href: "/blog/what-is-holy-week-catholic/", label: "Holy Week 2027" },
+      { href: "/blog/easter-vigil/", label: "The Easter Vigil" },
+      { href: "/blog/easter-prayers/", label: "Easter prayers" },
+      { href: "/blog/easter-mass-times/", label: "Easter Mass times 2027" },
       { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
       { href: "/blog/pentecost-sunday/", label: "Pentecost 2027" },
       { href: "/blog/regina-caeli-prayer/", label: "The Regina Caeli for Eastertide" },

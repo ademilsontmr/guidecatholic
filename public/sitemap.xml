@@ -3625,7 +3625,7 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/catholic-easter/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4458,8 +4458,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://guidecatholic.com/blog/easter-mass-times-2026/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://guidecatholic.com/blog/easter-mass-times/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7973,7 +7973,6 @@
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/lent-fasting-rules/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/laetare-sunday/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/chrism-mass/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/easter-octave/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/divine-mercy-sunday/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/ascension/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/pentecost-novena/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
@@ -8234,6 +8233,12 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/easter-vigil/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://guidecatholic.com/blog/easter-prayers/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1704,
+    slug: "easter-prayers",
+    title: "Easter Prayers: Catholic Prayers for Easter Sunday, Dinner & the 50 Days",
+    excerpt: "Catholic Easter prayers: an Easter morning prayer, the Easter Sequence, the Regina Caeli, a blessing for Easter dinner, prayers for the newly baptized and the dead, and the fifty days.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Sun,
+    bgColor: "bg-yellow-50",
+    iconColor: "text-yellow-600"
+  },
+  {
     id: 1703,
     slug: "easter-vigil",
     title: "Easter Vigil 2027 (March 27): What to Expect, Readings & How Long It Lasts",
@@ -5193,9 +5205,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1128,
-    slug: "easter-mass-times-2026",
-    title: "Easter Mass Times 2026: How to Find Mass Near You for Easter Sunday",
-    excerpt: "How to find Easter Mass times 2026 near you — Easter Sunday is April 5, 2026. Best tools to find Mass, what to expect at Easter Vigil, and how to prepare for Easter.",
+    slug: "easter-mass-times",
+    title: "Easter Mass Times 2027: How to Find Mass Near You for Easter Sunday",
+    excerpt: "Easter Sunday is March 28, 2027, and the Vigil is the night of March 27: how to find Easter Mass times near you, typical schedules, and what to expect.",
     date: "2026-04-24",
     readTime: "12 min",
     category: "Liturgical Year",

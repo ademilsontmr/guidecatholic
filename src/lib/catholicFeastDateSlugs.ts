@@ -52,6 +52,7 @@ export const FEAST_DATE_REDIRECTS: Record<string, string> = {
   "good-friday-veneration": "/blog/good-friday-prayers/",
   "holy-saturday-easter-vigil": "/blog/easter-vigil/",
   "easter-vigil-readings": "/blog/easter-vigil/",
+  "easter-octave": "/blog/catholic-easter/",
   "st-joseph": "/blog/solemnity-of-saint-joseph/",
   "easter-sunday": "/blog/catholic-easter/",
   "pentecost": "/blog/pentecost-sunday/",
