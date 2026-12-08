@@ -31,6 +31,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Baptism of the Lord": "/blog/baptism-of-the-lord-prayer-feast-guide/",
   "why Jesus was baptized": "/blog/why-was-jesus-baptized/",
   "baptism of Jesus": "/blog/why-was-jesus-baptized/",
+  "Nunc Dimittis": "/blog/nunc-dimittis-canticle-of-simeon/",
+  "Canticle of Simeon": "/blog/nunc-dimittis-canticle-of-simeon/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

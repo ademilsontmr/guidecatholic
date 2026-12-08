@@ -796,11 +796,11 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Light for Revelation to the Gentiles",
-    "title": "Presentation of the Lord (Candlemas): Catholic Guide",
-    "metaDescription": "Presentation of the Lord (Candlemas) explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
+    "title": "What Is Candlemas? The Presentation of the Lord Explained",
+    "metaDescription": "What Candlemas, the Presentation of the Lord, celebrates: Luke 2, the blessing of candles and Catholic traditions. In 2027 it is Tuesday, February 2, and not a Holy Day of Obligation.",
     "excerpt": "Presentation of the Lord (Candlemas) — Light for Revelation to the Gentiles. Marks 40 days after Christmas, when Mary completed ritual purification and...",
     "readTime": "9 min",
-    "directAnswer": "Presentation of the Lord (Candlemas) is a feast of the Lord or the Blessed Virgin Mary observed each year on February 2 (fixed). Marks 40 days after Christmas, when Mary completed ritual purification and presented Jesus in the Temple. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
+    "directAnswer": "Presentation of the Lord (Candlemas) is a feast of the Lord observed each year on February 2 (fixed). Marks 40 days after Christmas, when Mary completed ritual purification and presented Jesus in the Temple. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
     "intro": "Light for Revelation to the Gentiles — that is the spiritual key Catholics reach for when Candlemas arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Candlemas. Simeon's canticle (Nunc dimittis) is prayed at Night Prayer of the Liturgy of the Hours. That detail is what most Catholics actually search when they type “Candlemas” into a browser.",
     "scriptureAndTradition": "Candlemas is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. Called Candlemas because candles were blessed and carried in procession, symbolizing Christ as light. Keep this fact in view when explaining Candlemas to children or RCIA candidates — specificity beats slogans. Groundhog Day shares this date—a folk echo of weather lore tied to Candlemas in Europe. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The Roman Missal's collects and prefaces for Candlemas already catechize: doctrine prayed aloud by the assembly.",
     "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Candlemas borrows that steady Gospel weather. You are not inventing piety on Candlemas; you are entering a stream older than your parish founding date.",
@@ -823,11 +823,11 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "faqs": [
       {
         "question": "What is Presentation of the Lord (Candlemas) in the Catholic Church?",
-        "answer": "Presentation of the Lord (Candlemas) is a feast of the Lord or the Blessed Virgin Mary. It is observed each year on February 2 (fixed). Marks 40 days after Christmas, when Mary completed ritual purification and presented Jesus in the Temple. Catholics honor it through Mass, prayer, and customs such as: Blessing of candles at Mass for use at home during the year; Procession with lighted candles in some parishes; and Some families keep blessed candles for storms, baptisms, or sick calls."
+        "answer": "Presentation of the Lord (Candlemas) is a feast of the Lord. It is observed each year on February 2 (fixed). Marks 40 days after Christmas, when Mary completed ritual purification and presented Jesus in the Temple. Catholics honor it through Mass, prayer, and customs such as: Blessing of candles at Mass for use at home during the year; Procession with lighted candles in some parishes; and Some families keep blessed candles for storms, baptisms, or sick calls."
       },
       {
         "question": "When is Candlemas celebrated?",
-        "answer": "Candlemas is celebrated each year on February 2 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
+        "answer": "Every year on February 2, forty days after Christmas. In 2027 that is Tuesday, February 2, eight days before Ash Wednesday (February 10). When February 2 falls on a Sunday, as it next does in 2031, the feast replaces that Sunday's Mass of Ordinary Time."
       },
       {
         "question": "Is Candlemas a Holy Day of Obligation in the United States?",

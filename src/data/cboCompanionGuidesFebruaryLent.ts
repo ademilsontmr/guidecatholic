@@ -17,10 +17,10 @@ const GC_FASTING = "https://catholicbibleonline.com/blog/catholic-fasting-prayer
 export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
   {
     slug: "presentation-of-the-lord-prayer-catholic-guide",
-    title: "Presentation of the Lord Prayer Guide: Candlemas 2027",
+    title: "Candlemas 2027 (Feb 2): Presentation of the Lord Meaning & Prayers",
     h1: "Candlemas: Presentation of the Lord (February 2)",
-    description: "Candlemas 2027 on February 2: Presentation of the Lord prayers, blessing of candles, Luke 2, Simeon's Canticle, and the fortieth day after Christmas.",
-    keywords: "presentation of the lord prayer, candlemas 2027, february 2 candlemas, blessing of candles catholic, simeon nunc dimittis, forty days after christmas",
+    description: "Candlemas is Tuesday, February 2, 2027: what the Presentation of the Lord means, why candles are blessed, Luke 2, Simeon and Anna, and prayers for the feast.",
+    keywords: "candlemas 2027, presentation of the lord 2027, what is candlemas, presentation of the lord prayer, february 2 candlemas, candlemas meaning, blessing of candles catholic, presentation of jesus in the temple, simeon and anna, nunc dimittis, forty days after christmas, is candlemas a holy day of obligation",
     readTime: "16 min",
     datePublished: "2026-11-07",
     crumb: "Presentation of the Lord",
@@ -37,7 +37,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
       ".",
     facts: [
       { label: "Date 2027", value: "Tuesday, February 2, 2027" },
-      { label: "Forty days", value: "From December 25 to February 2 in ordinary years" },
+      { label: "Forty days", value: "February 2 is the fortieth day counting from December 25" },
       { label: "Gospel", value: "Luke 2:22–40" },
       { label: "Also called", value: "Candlemas; Hypapante (Meeting of the Lord)" },
       { label: "Liturgical color", value: "White" },
@@ -85,7 +85,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
         id: "nunc-dimittis",
         heading: "Simeon's canticle",
         paragraphs: [
-          "Lord, now you let your servant go in peace—the Nunc dimittis is not only poetry. It is an old man recognizing that history's hinge has passed through his arms. Evening Prayer in the Liturgy of the Hours ends with these words on countless nights, which is why Candlemas belongs to Vespers as much as to wax.",
+          "Lord, now you let your servant go in peace—the Nunc dimittis is not only poetry. It is an old man recognizing that history's hinge has passed through his arms. Night Prayer (Compline) in the Liturgy of the Hours sings these words every night of the year, so Candlemas belongs to the Church's bedtime prayer as much as to wax. The full text in English and Latin, and what each line means, is in our guide to the [[/blog/nunc-dimittis-canticle-of-simeon/|Nunc Dimittis]].",
           "Children grasp the scene when you act it briefly: someone holds a doll or icon while the family reads the canticle once aloud and once in silence. Ask what it would mean to be ready to die because you have already met Christ in the sacraments. That is sober catechesis, not morbid theater.",
         ],
       },
@@ -93,7 +93,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
         id: "mary-and-sword",
         heading: "Mary and the sword",
         paragraphs: [
-          "Simeon tells Mary that a sword will pierce her soul. Candlemas therefore refuses to trap the feast in sweetness. The joy of meeting the Messiah already carries Golgotha in its shadow, and Catholic Marian devotion here is not competition with Christ but honesty about co-redemptive suffering.",
+          "Simeon tells Mary that a sword will pierce her soul. Candlemas therefore refuses to trap the feast in sweetness. The joy of meeting the Messiah already carries Golgotha in its shadow, and Catholic Marian devotion here is not competition with Christ but honesty about a mother's share in her Son's suffering; this prophecy is the first of her Seven Sorrows.",
           "Widows, grieving parents, and disciples carrying chronic sorrow can claim this feast without pretending happiness is the only Christian face. Anna widowed many years still praised God in the courts where others bargained. Her patience is part of the same mystery.",
         ],
       },
@@ -101,7 +101,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
         id: "candlemas-lent-hinge",
         heading: "From Candlemas to Ash Wednesday",
         paragraphs: [
-          "Ash Wednesday in 2027 is February 10, one week after Candlemas. The interval is a practical corridor: finish Christmas customs, schedule confession, choose a Lenten rule, and place charity on the calendar before soot meets the forehead.",
+          "Ash Wednesday in 2027 is February 10, eight days after Candlemas. The interval is a practical corridor: finish Christmas customs, schedule confession, choose a Lenten rule, and place charity on the calendar before soot meets the forehead.",
           "Use " +
       `{{${CBO_LENT}|Catholic Bible Online's Lent calendar}}` +
       " to map fast days, Palm Sunday on March 21, Good Friday on March 26, and Easter on March 28 so Holy Week does not ambush a busy household.",
@@ -123,8 +123,10 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
         id: "candlemas-2027",
         heading: "Candlemas in parish life, February 2027",
         paragraphs: [
-          "When February 2 falls on a weekday, candle blessings may land after a sparsely attended morning Mass or at a well-lit evening Lucernarium; either is valid. Music directors should rehearse the Nunc dimittis once in January so February does not scramble tenors. Finance councils buying beeswax in bulk save sacristans from gas-station tapers that gutter in drafts. Families with autistic children who fear flames can bless an unlit candle at home while reading Luke 2 and still receive the spiritual fruit of the feast, provided parents explain light as symbol. Fire departments sometimes visit Catholic schools during Candlemas week—cooperate with their safety talks instead of resenting secular oversight. In 2027 the week after Candlemas is also the first week of ordinary Lenten discipline planning; place one blessed candle on the kitchen table and extinguish it after dinner prayer until Ash Wednesday, when the same shelf will hold fasting reminders. The presentation is not a footnote: it is the Church naming Christ before Gentiles while ashes wait seven days away.",
-          "Sacristans labeling boxes of leftover Christmas altar roses know they will become next year's ashes; mention that cycle in children's catechesis so death and hope stay linked. Cantors who struggle with Latin endings on the canticle may use approved vernacular settings without apologizing for not being choirmasters. Ecumenical visitors at Candlemas Liturgy should receive printed explanations of what Catholics believe about Mary and the temple, because curiosity at the door beats confusion at the parking lot. Read Luke 2 at home before February 2 so the blessing rite does not feel improvised. Keep one copy of the Nunc dimittis near the crib box you store in the attic. Link to GC_PRESENTATION on Catholic Bible Online when sharing with godparents overseas who use different feast customs.",
+          "When February 2 falls on a weekday, candle blessings may land after a sparsely attended morning Mass or at a well-lit evening Lucernarium; either is valid. Music directors should rehearse the Nunc dimittis once in January so February does not scramble tenors. Finance councils buying beeswax in bulk save sacristans from gas-station tapers that gutter in drafts. Families with autistic children who fear flames can bless an unlit candle at home while reading Luke 2 and still receive the spiritual fruit of the feast, provided parents explain light as symbol. In 2027 the week after Candlemas is also the first week of ordinary Lenten discipline planning; place one blessed candle on the kitchen table and extinguish it after dinner prayer until Ash Wednesday, when the same shelf will hold fasting reminders. The presentation is not a footnote: it is the Church naming Christ before Gentiles while ashes wait eight days away.",
+          "The ashes for February 10 come from the palms blessed on last year's Palm Sunday; mention that cycle in children's catechesis so death and hope stay linked. Cantors who struggle with Latin endings on the canticle may use approved vernacular settings without apologizing for not being choirmasters. Ecumenical visitors at Candlemas Liturgy should receive printed explanations of what Catholics believe about Mary and the temple, because curiosity at the door beats confusion at the parking lot. Read Luke 2 at home before February 2 so the blessing rite does not feel improvised. Keep one copy of the Nunc dimittis near the crib box you store in the attic. When sharing with godparents overseas who keep different feast customs, send them " +
+            `{{${GC_PRESENTATION}|Catholic Bible Online's Candlemas prayers}}` +
+            ".",
           "Teach children three names: Presentation, Candlemas, and Meeting of the Lord, so vocabulary matches missal and grandmother. If your priest travels for funerals on February 2, ask whether candle blessing moves to the nearest Saturday without treating delay as scandal.",
         ],
       },
@@ -132,6 +134,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
     prayer: "Almighty and ever-living God,\nwhen Mary and Joseph presented your Son in the temple,\nSimeon and Anna recognized the light of every nation.\nBless these candles and our homes,\nthat we may walk in the brightness of Christ\nuntil we see you face to face.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\nGod, for ever and ever. Amen.",
     prayerHeading: "Prayer for Candlemas",
     related: [
+      { href: "/blog/nunc-dimittis-canticle-of-simeon/", label: "The Nunc Dimittis (Canticle of Simeon)" },
       { href: "/blog/epiphany-prayer-three-kings-house-blessing/", label: "Epiphany house blessing" },
       { href: "/blog/christmas-day/", label: "Christmas season" },
       { href: "/blog/lent-preparation-prayer-guide/", label: "Lent preparation" },

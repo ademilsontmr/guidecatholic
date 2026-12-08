@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Droplets, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Droplets, Music, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -53,6 +53,7 @@ const ICONS: Record<string, LucideIcon> = {
   "epiphany": Star,
   "three-kings-day": Gift,
   "why-was-jesus-baptized": Droplets,
+  "nunc-dimittis-canticle-of-simeon": Music,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };
@@ -214,7 +215,7 @@ export default function LiturgicalFeastGuidePage() {
               <section key={section.id} aria-labelledby={section.id}>
                 <h2 id={section.id} className="scroll-mt-24 font-display text-2xl font-bold text-text mt-10 mb-4">{section.heading}</h2>
                 {section.paragraphs?.map((paragraph) => (
-                  <p key={paragraph.slice(0, 48)} className="text-text leading-relaxed mb-6">
+                  <p key={paragraph.slice(0, 48)} className="whitespace-pre-line text-text leading-relaxed mb-6">
                     <Rich text={paragraph} />
                   </p>
                 ))}

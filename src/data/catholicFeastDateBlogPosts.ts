@@ -162,7 +162,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5013,
     "slug": "catholic-feast-days/presentation-candlemas",
-    "title": "Presentation of the Lord (Candlemas): Catholic Guide",
+    "title": "What Is Candlemas? The Presentation of the Lord Explained",
     "excerpt": "Presentation of the Lord (Candlemas) — Light for Revelation to the Gentiles. Marks 40 days after Christmas, when Mary completed ritual purification and...",
     "date": "2026-05-30",
     "readTime": "9 min",

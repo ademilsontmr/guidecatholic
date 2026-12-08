@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1700,
+    slug: "nunc-dimittis-canticle-of-simeon",
+    title: "Nunc Dimittis: The Canticle of Simeon (Text, Latin & Meaning)",
+    excerpt: "The Nunc Dimittis (Luke 2:29–32) in English and Latin: who Simeon was, what each line means, and why Catholics pray it at Compline and on Candlemas.",
+    date: "2026-12-08",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: Music,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1699,
     slug: "why-was-jesus-baptized",
     title: "Why Was Jesus Baptized If He Had No Sin? A Catholic Answer",
@@ -1486,7 +1498,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1578,
     slug: "presentation-of-the-lord-prayer-catholic-guide",
-    title: "Presentation of the Lord Prayer Guide: Candlemas 2027",
+    title: "Candlemas 2027 (Feb 2): Presentation of the Lord Meaning & Prayers",
     excerpt: "Candlemas 2027 on February 2: Presentation of the Lord prayers, blessing of candles, Luke 2, Simeon's Canticle, and how Catholics mark the fortieth day after Christmas before Lent.",
     date: "2026-11-07",
     readTime: "16 min",
