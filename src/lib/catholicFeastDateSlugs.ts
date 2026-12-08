@@ -43,6 +43,8 @@ export const FEAST_DATE_REDIRECTS: Record<string, string> = {
   "our-lady-of-guadalupe": "/blog/our-lady-of-guadalupe/",
   "christmas": "/blog/catholic-christmas/",
   "ash-wednesday": "/blog/ash-wednesday/",
+  "palm-sunday": "/blog/palm-sunday-catholic-guide/",
+  "holy-week-palm-branches": "/blog/palm-sunday-catholic-guide/",
   "st-joseph": "/blog/solemnity-of-saint-joseph/",
   "easter-sunday": "/blog/catholic-easter/",
   "pentecost": "/blog/pentecost-sunday/",

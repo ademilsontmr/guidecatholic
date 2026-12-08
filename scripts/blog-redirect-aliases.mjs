@@ -27,6 +27,8 @@ export const BLOG_REDIRECT_ALIASES = [
   { from: "/blog/catholic-feast-days/our-lady-of-guadalupe/", to: "/blog/our-lady-of-guadalupe/" },
   { from: "/blog/catholic-feast-days/christmas/", to: "/blog/catholic-christmas/" },
   { from: "/blog/catholic-feast-days/ash-wednesday/", to: "/blog/ash-wednesday/" },
+  { from: "/blog/catholic-feast-days/palm-sunday/", to: "/blog/palm-sunday-catholic-guide/" },
+  { from: "/blog/catholic-feast-days/holy-week-palm-branches/", to: "/blog/palm-sunday-catholic-guide/" },
   { from: "/blog/catholic-feast-days/st-joseph/", to: "/blog/solemnity-of-saint-joseph/" },
   { from: "/blog/catholic-feast-days/easter-sunday/", to: "/blog/catholic-easter/" },
   { from: "/blog/catholic-feast-days/pentecost/", to: "/blog/pentecost-sunday/" },

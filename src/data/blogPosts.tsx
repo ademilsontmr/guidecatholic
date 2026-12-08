@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1702,
+    slug: "palm-sunday-bible-story",
+    title: "The Palm Sunday Story in the Bible: Jesus' Entry into Jerusalem",
+    excerpt: "The Palm Sunday story in all four Gospels: why Jesus rode a donkey, what Hosanna means, why the crowd waved palms, and how the week turned from Hosanna to Crucify.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Bible & Faith",
+    icon: TreePine,
+    bgColor: "bg-green-50",
+    iconColor: "text-green-700"
+  },
+  {
     id: 1701,
     slug: "what-to-give-up-for-lent",
     title: "What to Give Up for Lent: 50 Catholic Ideas and How to Choose",
@@ -4426,8 +4438,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1288,
     slug: "palm-sunday-catholic-guide",
-    title: "Palm Sunday Catholic Guide: Mass, Palms & Holy Week Start (USA)",
-    excerpt: "Palm Sunday for Catholics in the U.S. — blessing of palms, procession, Passion Gospel, what to do with palms at home, and how Holy Week begins.",
+    title: "Palm Sunday 2027 (March 21): Mass, Palms & Holy Week Catholic Guide",
+    excerpt: "Palm Sunday 2027 is March 21: the blessing of palms, the Passion according to Mark, Holy Week dates through Easter on March 28, and what to do with palms at home.",
     date: "2026-05-30",
     readTime: "11 min",
     category: "Liturgy & Worship",

@@ -55,6 +55,7 @@ const ICONS: Record<string, LucideIcon> = {
   "why-was-jesus-baptized": Droplets,
   "nunc-dimittis-canticle-of-simeon": Music,
   "what-to-give-up-for-lent": Leaf,
+  "palm-sunday-bible-story": TreePine,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

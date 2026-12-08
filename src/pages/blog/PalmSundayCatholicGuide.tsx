@@ -17,13 +17,13 @@ export default function PalmSundayCatholicGuide() {
   return (
     <>
       <Helmet>
-        <title>Palm Sunday Catholic Guide: Mass, Palms & Holy Week Start (USA) | Guide Catholic</title>
-        <meta name="description" content="Palm Sunday explained for Catholics in the U.S. — blessing of palms, procession, Mass readings, what to do with palms at home, and how Holy Week begins." />
-        <meta name="keywords" content="palm sunday catholic, palm sunday mass, blessing of palms, holy week starts, palm sunday 2026, what to do with palm branches" />
+        <title>Palm Sunday 2027 (March 21): Mass, Palms & Holy Week Catholic Guide | Guide Catholic</title>
+        <meta name="description" content="Palm Sunday 2027 is Sunday, March 21: the blessing of palms and procession, the Passion according to Mark, Holy Week dates through Easter on March 28, and what to do with palms at home." />
+        <meta name="keywords" content="palm sunday 2027, when is palm sunday 2027, palm sunday march 21 2027, palm sunday catholic, palm sunday mass, blessing of palms, palm sunday gospel 2027, holy week 2027, what to do with palm branches, is palm sunday a holy day of obligation" />
         <link rel="canonical" href="https://guidecatholic.com/blog/palm-sunday-catholic-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title="Palm Sunday Catholic Guide: Mass, Palms & Holy Week Start (USA)" description="Palm Sunday explained for Catholics in the U.S. — blessing of palms, procession, Mass readings, what to do with palms at home, and how Holy Week begins." url="https://guidecatholic.com/blog/palm-sunday-catholic-guide/" datePublished="2026-05-30" />
+      <ArticleSchema title="Palm Sunday 2027 (March 21): Mass, Palms & Holy Week Catholic Guide" description="Palm Sunday 2027 is Sunday, March 21: the blessing of palms and procession, the Passion according to Mark, Holy Week dates through Easter on March 28, and what to do with palms at home." url="https://guidecatholic.com/blog/palm-sunday-catholic-guide/" datePublished="2026-05-30" dateModified="2026-12-08" />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -53,13 +53,13 @@ export default function PalmSundayCatholicGuide() {
                 <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />May 30, 2026</span>
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />16 min read</span>
               </div>
-              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">Palm Sunday Catholic Guide: Mass, Palms & Holy Week Start (USA)</h1>
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">Palm Sunday 2027: Sunday, March 21</h1>
               <p className="text-xl text-text-muted leading-relaxed">Palm Sunday opens Holy Week with joy and solemnity — crowds welcome Christ the King, then the Passion is proclaimed. Here is what American Catholics experience at Mass and at home.</p>
             </header>
             <div className="aspect-video bg-green-100 rounded-2xl flex items-center justify-center mb-10"><TreePine className="w-24 h-24 text-green-700" strokeWidth={1.5} /></div>
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium">Palm Sunday begins Holy Week — Catholics carry blessed palms commemorating Christ&apos;s entry into Jerusalem, then hear the Passion Gospel. It is not a Holy Day of Obligation separate from Sunday Mass in the U.S.; palms are kept at home as sacramentals or returned to the church for burning into next year&apos;s ashes.</p>
+                <p className="text-lg text-text leading-relaxed font-medium">Palm Sunday begins Holy Week — Catholics carry blessed palms commemorating Christ&apos;s entry into Jerusalem, then hear the Passion Gospel. In 2027 Palm Sunday is March 21, one week before Easter, and the Passion is read from the Gospel of Mark. Because it is a Sunday, the usual Sunday Mass obligation applies. Palms are kept at home as sacramentals or returned to the church for burning into next year&apos;s ashes.</p>
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -84,15 +84,17 @@ export default function PalmSundayCatholicGuide() {
 
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="palm-sunday-catholic-guide">All four Gospels record Jesus entering Jerusalem (Matthew 21, Mark 11, Luke 19, John 12), though only John mentions palms; Matthew and Mark speak of branches cut from the fields, and Luke of cloaks spread on the road. Matthew and John cite Zechariah 9:9, the king who comes humble and riding on a donkey. The crowd&apos;s cry Hosanna comes from Psalm 118:25–26 and originally meant save, we pray, before becoming a shout of praise.</LinkedText>
 
+              <p className="text-text leading-relaxed mb-6">For the full story in each Gospel, why Jesus chose a donkey and what the branches meant, see <Link to="/blog/palm-sunday-bible-story/" className="text-accent hover:underline">the Palm Sunday story in the Bible</Link>.</p>
+
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="palm-sunday-catholic-guide">The earliest detailed description of a palm procession comes from Egeria, a pilgrim who visited Jerusalem in the late fourth century. She described the bishop and people gathering on the Mount of Olives on the Sunday before Easter and walking down into the city carrying branches and singing Blessed is he who comes in the name of the Lord, with children carried on their parents&apos; shoulders. The practice spread across the Christian world over the following centuries, and the Holy Week reforms of Pope Pius XII in the 1950s restored much of its prominence in the Roman Rite.</LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Holy Week Schedule (Typical U.S. Parish)</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Holy Week 2027</h2>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
-                <li><strong>Palm Sunday</strong> — Passion Sunday; Mass obligatory.</li>
-                <li><strong>Holy Thursday</strong> — Evening Mass of the Lord&apos;s Supper; adoration after (no daily Mass Friday in the usual form).</li>
-                <li><strong>Good Friday</strong> — Passion service (not a Mass); veneration of the Cross.</li>
-                <li><strong>Holy Saturday</strong> — Easter Vigil after dark; baptisms and Confirmations common.</li>
-                <li><strong>Easter Sunday</strong> — The greatest feast; Mass obligatory.</li>
+                <li><strong>Palm Sunday, March 21</strong> — Passion Sunday; Mass obligatory.</li>
+                <li><strong>Holy Thursday, March 25</strong> — Evening Mass of the Lord&apos;s Supper; adoration after (no daily Mass Friday in the usual form).</li>
+                <li><strong>Good Friday, March 26</strong> — Passion service (not a Mass); veneration of the Cross.</li>
+                <li><strong>Holy Saturday, March 27</strong> — Easter Vigil after dark; baptisms and Confirmations common.</li>
+                <li><strong>Easter Sunday, March 28</strong> — The greatest feast; Mass obligatory.</li>
               </ul>
 
               <QuizCTA title="Prepare for Holy Week" description="Take the Catholic life assessment for guidance on Lent, Easter, and parish life." />
@@ -112,7 +114,7 @@ export default function PalmSundayCatholicGuide() {
               { question: "Is Palm Sunday a Holy Day of Obligation?", answer: "Every Sunday is a day of obligation. Palm Sunday is the Sunday before Easter and requires Mass attendance like any other Sunday." },
               { question: "Why do we use palms?", answer: "Palms recall the crowds who spread branches before Jesus entering Jerusalem, hailing him as Messiah and King." },
               { question: "Can I keep palms from year to year?", answer: "You may keep them as a sacramental in the home. When replacing them, return old palms to the church for respectful burning." },
-              { question: "When is Palm Sunday 2026?", answer: "In 2026, Palm Sunday falls on March 29. The date moves each year because it depends on the date of Easter." },
+              { question: "What Gospel is read on Palm Sunday 2027?", answer: "2027 follows Year B. At the blessing of palms the Gospel of the entry is Mark 11:1–10 (or John 12:12–16); at Mass the Passion is read from Mark 14:1–15:47, or the shorter form, Mark 15:1–39." },
               { question: "What color do priests wear on Palm Sunday?", answer: "Red — the color of the Passion and of martyrs, used because the Passion Gospel is proclaimed." },
               { question: "Can I receive Communion on Palm Sunday?", answer: "Yes, if you are in a state of grace after Confession if needed. Palm Sunday is a full Mass with Eucharist." },
               { question: "What are the readings on Palm Sunday?", answer: "Isaiah 50:4–7, Psalm 22, and Philippians 2:6–11 every year, followed by the Passion according to Matthew (Year A), Mark (Year B), or Luke (Year C). A separate Gospel of the Lord's entry is read at the blessing of palms." },
