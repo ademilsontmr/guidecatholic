@@ -1339,6 +1339,7 @@ export function AppRoutes() {
             <Route path="/blog/athanasian-creed/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/benediction-of-the-blessed-sacrament/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/litany-of-the-sacred-heart/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/five-first-saturdays-devotion/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-juan-diego/" element={<LiturgicalFeastGuidePage />} />

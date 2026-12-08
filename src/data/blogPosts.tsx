@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1710,
+    slug: "five-first-saturdays-devotion",
+    title: "Five First Saturdays Devotion: How to Make It, the Promise and 2027 Dates",
+    excerpt: "How to make the Five First Saturdays of reparation to the Immaculate Heart of Mary: the four conditions, the 1925 Pontevedra promise, why five, and the First Saturday dates for 2027.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1709,
     slug: "litany-of-the-sacred-heart",
     title: "Litany of the Sacred Heart of Jesus: Full Text, Meaning and When to Pray It",

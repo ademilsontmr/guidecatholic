@@ -2626,7 +2626,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "slug": "immaculate-heart",
     "name": "Memorial of the Immaculate Heart of Mary",
     "shortName": "Immaculate Heart",
-    "dateLabel": "Saturday after Sacred Heart solemnity (moveable)",
+    "dateLabel": "Saturday after the Solemnity of the Sacred Heart (moveable)",
     "month": null,
     "day": null,
     "isMoveable": true,
@@ -2635,54 +2635,53 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Mary's Heart Pierced with Sorrow and Love",
-    "title": "Memorial of the Immaculate Heart of Mary: Catholic Guide",
-    "metaDescription": "Memorial of the Immaculate Heart of Mary explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Memorial of the Immaculate Heart of Mary — Mary's Heart Pierced with Sorrow and Love. Paired with Sacred Heart since 1944 when Pius XII moved it to the...",
-    "readTime": "9 min",
-    "directAnswer": "Memorial of the Immaculate Heart of Mary is a memorial observed throughout the Church celebrated on Saturday after Sacred Heart solemnity (moveable). Paired with Sacred Heart since 1944 when Pius XII moved it to the day after that solemnity. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "When Immaculate Heart comes around in the Ordinary Time season, Mary's Heart Pierced with Sorrow and Love names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Memorial of the Immaculate Heart of Mary — its readings, rank, and lived practice. Simeon's prophecy—'a sword will pierce your own soul'—is read on this memorial. Keep this fact in view when explaining Immaculate Heart to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "What Catholics celebrate on Immaculate Heart is received faith — biblical memory handed on in the Church's worship. Our Lady of Fatima linked devotion to her Immaculate Heart with world peace in 1917. Homilists and parents can build an entire short talk from this single concrete point about Immaculate Heart. Consecration to Mary's Immaculate Heart is practiced by millions of Catholics worldwide. Homilists and parents can build an entire short talk from this single concrete point about Immaculate Heart. Reading the proper orations for Immaculate Heart before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Without Christmas or Easter fireworks, Immaculate Heart still asks for discipleship in the semi-continuous readings. Liturgical historians show how local churches kept memory until observances like Immaculate Heart entered wider calendars.",
-    "theologicalMeaning": "Immaculate Heart is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Paired with Sacred Heart since 1944 when Pius XII moved it to the day after that solemnity. Keep this fact in view when explaining Immaculate Heart to children or RCIA candidates — specificity beats slogans. Memorials insert a saint or mystery into seasonal prayer, proving holiness has names and dates. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Mary's Heart Pierced with Sorrow and Love.",
-    "liturgicalCelebration": "Memorial of the Immaculate Heart of Mary is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; readings on Mary's fidelity and sorrow. Optional memorial may be observed as a feast in some Marian shrines. Collect emphasizes Mary's cooperation in redemption. Proper collects and prefaces belong to Immaculate Heart — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Treat the Missal texts of Immaculate Heart as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Immaculate Heart should feel like aftershocks of Mass, not competitors to it. First Saturday devotion—Mass, confession, rosary, and meditation; Consecration prayers of St. Louis de Montfort in parish groups; and Blue and white flowers at Mary's altar. Ask older parishioners how they kept Immaculate Heart; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Immaculate Heart beats a cluttered checklist.",
-    "howToCelebrate": "Immaculate Heart is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Preview the readings for Immaculate Heart so the liturgy is recognition, not surprise. First Saturday devotion—Mass, confession, rosary, and meditation. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Immaculate Heart, then go when you can.",
-    "holyDayAndMassObligation": "Memorial of the Immaculate Heart of Mary is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Immaculate Heart reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Immaculate Heart belongs to that long obedience of Sundays and weekdays. Mary's Heart Pierced with Sorrow and Love answers grief when families need hope more than decoration. Guide Catholic keeps this feast guide detailed so English-speaking Catholics can prepare Immaculate Heart with substance, not last-minute generic quotes.",
+    "title": "Immaculate Heart of Mary 2027 (June 5): Feast Day Readings, Meaning & Traditions",
+    "metaDescription": "The memorial of the Immaculate Heart of Mary is Saturday, June 5, 2027, the day after the Sacred Heart. What it celebrates, the readings, its history from 1944 to today, Fatima and the First Saturdays, and how to keep the day.",
+    "excerpt": "The Immaculate Heart of Mary 2027 is Saturday, June 5, the day after the Sacred Heart and also a First Saturday. Readings, meaning, history and traditions.",
+    "readTime": "7 min",
+    "directAnswer": "The memorial of the Immaculate Heart of Mary is kept on the Saturday after the Solemnity of the Sacred Heart of Jesus: in 2027, Saturday, June 5, which is also a First Saturday. It honors Mary's heart as the place where she kept and pondered the mysteries of her Son. Pius XII extended the feast to the whole Church in 1944 on August 22; the 1969 calendar reform moved it to its present date, and John Paul II made it an obligatory memorial in 1996. It is not a holy day of obligation.",
+    "intro": "The day after the Church honors the Heart of Jesus, it turns to the heart of his Mother. Luke twice says that Mary kept the events of her Son's life and pondered them in her heart (Luke 2:19, 51). The memorial celebrates that heart: free from sin, wholly given to God, pierced by sorrow at the Cross and open to all her children.",
+    "scriptureAndTradition": "Devotion to the heart of Mary grew alongside devotion to the Heart of Jesus. In the seventeenth century St. John Eudes composed Masses and offices in honor of the Hearts of Jesus and Mary. At Fatima in 1917 Our Lady asked for devotion to her Immaculate Heart, and on October 31, 1942, Pius XII consecrated the world to it. In 1944 he extended the feast to the whole Church on August 22, the octave day of the Assumption. After the 1969 reform it was placed on the Saturday after the Sacred Heart, at first as an optional memorial; in 1996 John Paul II made it obligatory. Later consecrations to the Immaculate Heart were made by John Paul II in 1984 and by Pope Francis, for Russia and Ukraine, in 2022.",
+    "biblicalRoots": "The Gospel of the memorial is Luke 2:41–51, the finding of the twelve-year-old Jesus in the Temple, which ends: \"his mother kept all these things in her heart.\" Simeon's prophecy that a sword would pierce her soul (Luke 2:35) and Mary standing at the foot of the Cross (John 19:25–27) show the sorrow of that heart. The first reading, Isaiah 61:9–11, rejoices: \"I rejoice heartily in the Lord,\" and the responsorial is Hannah's song from 1 Samuel 2, an echo of the Magnificat.",
+    "theologicalMeaning": "Mary's heart is called immaculate because she was preserved from all sin from her conception. It is not honored apart from Christ: her heart is wholly turned toward her Son and toward the will of the Father, and so it becomes a model for the Church and a refuge for sinners. Placing the memorial the day after the Sacred Heart shows the order: the Heart of the Son is the source; the heart of the Mother receives, keeps and shares that love.",
+    "liturgicalCelebration": "White vestments. Readings: Isaiah 61:9–11; 1 Samuel 2:1, 4–8 as the responsorial; Luke 2:41–51. As a memorial it has no Gloria or Creed. When it falls on the same day as another obligatory memorial, both become optional. In 2027 June 5 is also the memorial of St. Boniface, so a parish may celebrate either one.",
+    "traditionsAndDevotions": "The First Saturday devotion asked for at Fatima (confession, Communion, five decades of the Rosary and fifteen minutes of meditation, in reparation to the Immaculate Heart) is the classic way to honor her, and in 2027 the memorial falls on a First Saturday. Families renew a consecration to the Immaculate Heart, crown a statue of Mary, or enthrone images of the Sacred Heart and the Immaculate Heart together at home.",
+    "howToCelebrate": "Go to Mass if your parish keeps the memorial, then pray the Rosary as a family. Begin or continue the Five First Saturdays on June 5, 2027. Read Luke 2:41–51 and talk about what Mary kept in her heart. Renew your consecration to Mary, or place flowers before her image.",
+    "holyDayAndMassObligation": "The Immaculate Heart of Mary is a memorial, not a holy day of obligation. Saturday Mass is encouraged but not required. An evening Mass that Saturday is usually the vigil of the following Sunday.",
+    "whyItMatters": "Mary teaches the Church how to keep the Gospel: not only to hear it but to treasure it and ponder it until it shapes a life. Honoring her heart the day after the Sacred Heart is a reminder that devotion to her always leads back to her Son.",
     "highlights": [
-      "Date: Saturday after Sacred Heart solemnity (moveable)",
-      "Liturgical season: Ordinary Time",
-      "Rank: memorial",
+      "Date: Saturday, June 5, 2027 (the day after the Sacred Heart)",
+      "Also a First Saturday in 2027",
+      "Rank: obligatory memorial since 1996",
       "Liturgical color: white",
-      "Paired with Sacred Heart since 1944 when Pius XII moved it to the day after that solemnity.",
-      "Simeon's prophecy—'a sword will pierce your own soul'—is read on this memorial.",
-      "Our Lady of Fatima linked devotion to her Immaculate Heart with world peace in 1917.",
-      "Consecration to Mary's Immaculate Heart is practiced by millions of Catholics worldwide."
+      "Gospel: Luke 2:41–51, \"his mother kept all these things in her heart\"",
+      "Extended to the whole Church by Pius XII in 1944, on August 22; moved to its present date in 1969",
+      "Not a holy day of obligation"
     ],
     "faqs": [
       {
-        "question": "What is Memorial of the Immaculate Heart of Mary in the Catholic Church?",
-        "answer": "Memorial of the Immaculate Heart of Mary is a memorial observed throughout the Church. It is celebrated on Saturday after Sacred Heart solemnity (moveable). Paired with Sacred Heart since 1944 when Pius XII moved it to the day after that solemnity. Catholics honor it through Mass, prayer, and customs such as: First Saturday devotion—Mass, confession, rosary, and meditation; Consecration prayers of St. Louis de Montfort in parish groups; and Blue and white flowers at Mary's altar."
+        "question": "When is the Immaculate Heart of Mary in 2027?",
+        "answer": "Saturday, June 5, 2027, the day after the Solemnity of the Sacred Heart of Jesus (Friday, June 4). It is also a First Saturday."
       },
       {
-        "question": "When is Immaculate Heart celebrated?",
-        "answer": "Immaculate Heart follows a moveable schedule: Saturday after Sacred Heart solemnity (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "Is the Immaculate Heart of Mary a holy day of obligation?",
+        "answer": "No. It is a memorial. Attending Mass is encouraged but not required."
       },
       {
-        "question": "Is Immaculate Heart a Holy Day of Obligation in the United States?",
-        "answer": "No. Memorial of the Immaculate Heart of Mary is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "What is the Gospel for the Immaculate Heart of Mary?",
+        "answer": "Luke 2:41–51, the finding of Jesus in the Temple, ending with \"his mother kept all these things in her heart.\""
       },
       {
-        "question": "How do Catholics celebrate Immaculate Heart?",
-        "answer": "First Saturday devotion—Mass, confession, rosary, and meditation; Consecration prayers of St. Louis de Montfort in parish groups; and Blue and white flowers at Mary's altar. At Mass, White vestments; readings on Mary's fidelity and sorrow. Optional memorial may be observed as a feast in some Marian shrines. Collect emphasizes Mary's cooperation in redemption."
+        "question": "When was the feast of the Immaculate Heart established?",
+        "answer": "Pius XII extended it to the whole Church in 1944, on August 22. The 1969 reform moved it to the Saturday after the Sacred Heart, and John Paul II made it an obligatory memorial in 1996."
       },
       {
-        "question": "Why is Immaculate Heart important for Catholic faith?",
-        "answer": "Simeon's prophecy—'a sword will pierce your own soul'—is read on this memorial. Our Lady of Fatima linked devotion to her Immaculate Heart with world peace in 1917. Mary's Heart Pierced with Sorrow and Love summarizes why the Church keeps returning to this observance in every generation."
+        "question": "What is the connection between the Immaculate Heart and Fatima?",
+        "answer": "At Fatima in 1917 Our Lady asked for devotion to her Immaculate Heart, the consecration of Russia and the Communion of reparation on First Saturdays, which Sister Lucia reported she requested in 1925."
       },
       {
-        "question": "What Catholic feast comes before Immaculate Heart in the liturgical year?",
-        "answer": "First Friday (First Friday of each month (year-round devotion)) precedes Immaculate Heart in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Why is the Immaculate Heart the day after the Sacred Heart?",
+        "answer": "To show that Mary's heart is united to and dependent on the Heart of her Son. Her love receives and reflects his."
       }
     ]
   },

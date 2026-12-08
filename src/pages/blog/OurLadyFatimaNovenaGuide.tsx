@@ -27,6 +27,8 @@ export default function OurLadyFatimaNovenaGuide() {
         title="Our Lady of Fatima Novena Guide: How to Pray the 9-Day Prayer"
         description="Guide to the Our Lady of Fatima Novena: the message of Fatima, how to pray the 9-day novena step by step, the Fatima Prayer, and where to pray it online."
         url="https://guidecatholic.com/blog/our-lady-of-fatima-novena-guide/"
+        datePublished="2026-05-01"
+        dateModified="2026-12-08"
       />
       <BreadcrumbSchema
         items={[
@@ -115,7 +117,7 @@ export default function OurLadyFatimaNovenaGuide() {
               </LinkedText>
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Adding the Five First Saturdays</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-fatima-novena-guide">
-                In 1925, at Pontevedra in Spain, Lucia reported a further apparition in which Our Lady asked for the Communion of reparation on five first Saturdays in a row. The practice has four parts, all offered in reparation to her Immaculate Heart: going to Confession, receiving Holy Communion, praying five decades of the Rosary, and spending fifteen minutes meditating on its mysteries. If your novena overlaps the first Saturday of the month, it is a natural moment to begin the series.
+                In 1925, at Pontevedra in Spain, Lucia reported a further apparition in which Our Lady asked for the Communion of reparation on five first Saturdays in a row. The practice has four parts, all offered in reparation to her Immaculate Heart: going to Confession, receiving Holy Communion, praying five decades of the Rosary, and spending fifteen minutes meditating on its mysteries. If your novena overlaps the first Saturday of the month, it is a natural moment to begin the series; see the Five First Saturdays devotion guide for the 2027 dates.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-fatima-novena-guide">
                 For a feast-day novena, start on May 4 and finish on May 12 so that you arrive at Mass on May 13 ready to celebrate. For the October anniversary, begin on October 4. The memorial of Our Lady of Fatima on May 13 was added to the General Roman Calendar in 2002 and is kept in U.S. parishes as an optional memorial.

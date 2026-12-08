@@ -27,6 +27,8 @@ export default function OurLadyOfFatimaGuide() {
           title="Our Lady of Fatima: Complete Guide to the 1917 Apparitions & Secrets"
           description="Discover the complete story of Fatima apparitions, the three secrets, the miracle of the sun, and why these messages matter for Catholics today."
           url="https://guidecatholic.com/blog/our-lady-of-fatima-guide/"
+          datePublished="2026-04-16"
+          dateModified="2026-12-08"
         />
       <BreadcrumbSchema
         items={[
@@ -213,19 +215,20 @@ export default function OurLadyOfFatimaGuide() {
                 The Five First Saturdays Devotion
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-fatima-guide">
-                During the July 13 apparition, Mary promised: "I promise to assist at the hour of death, with the graces necessary for salvation, all those who, on the first Saturday of five consecutive months, shall confess, receive Holy Communion, recite five decades of the Rosary, and keep me company for fifteen minutes while meditating on the fifteen mysteries of the Rosary, with the intention of making reparation to me."
+                On July 13, 1917, Mary said she would come to ask for the Communion of reparation on the First Saturdays. Sister Lucia reported that she did so on December 10, 1925, at Pontevedra, Spain, with this promise: "I promise to assist at the hour of death, with the graces necessary for salvation, all those who, on the first Saturday of five consecutive months, shall confess, receive Holy Communion, recite five decades of the Rosary, and keep me company for fifteen minutes while meditating on the fifteen mysteries of the Rosary, with the intention of making reparation to me."
               </LinkedText>
               
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <h3 className="font-display text-lg font-bold text-text mb-4">Requirements for the Five First Saturdays</h3>
                 <ol className="list-decimal list-inside text-text space-y-2">
-                  <li><strong>Confession:</strong> Sacramental Confession within 8 days before or after the First Saturday</li>
+                  <li><strong>Confession:</strong> Sacramental Confession, usually within about 8 days before or after the First Saturday, provided Communion is received in a state of grace</li>
                   <li><strong>Communion:</strong> Receive Holy Communion in a state of grace</li>
                   <li><strong>Rosary:</strong> Pray five decades of the Rosary</li>
                   <li><strong>Meditation:</strong> Spend 15 minutes meditating on the mysteries of the Rosary</li>
                   <li><strong>Intention:</strong> Do all this with the intention of making reparation to Mary</li>
                 </ol>
               </div>
+              <p className="text-text leading-relaxed mb-6">For the reasons behind the five Saturdays, practical questions and the 2027 dates, see the <Link to="/blog/five-first-saturdays-devotion/" className="text-accent hover:underline">Five First Saturdays devotion guide</Link>.</p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
                 The Lives of the Seers

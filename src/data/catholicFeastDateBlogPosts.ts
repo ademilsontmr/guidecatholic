@@ -498,8 +498,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5041,
     "slug": "catholic-feast-days/immaculate-heart",
-    "title": "Memorial of the Immaculate Heart of Mary: Catholic Guide",
-    "excerpt": "Memorial of the Immaculate Heart of Mary — Mary's Heart Pierced with Sorrow and Love. Paired with Sacred Heart since 1944 when Pius XII moved it to the...",
+    "title": "Immaculate Heart of Mary 2027 (June 5): Feast Day Readings, Meaning & Traditions",
+    "excerpt": "The Immaculate Heart of Mary 2027 is Saturday, June 5, the day after the Sacred Heart and also a First Saturday. Readings, meaning, history and traditions.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",
