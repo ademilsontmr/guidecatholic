@@ -1325,6 +1325,8 @@ export function AppRoutes() {
             <Route path="/blog/gaudete-sunday-2026/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/christmas-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/three-kings-day/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-juan-diego/" element={<LiturgicalFeastGuidePage />} />

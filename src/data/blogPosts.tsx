@@ -32,6 +32,30 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1698,
+    slug: "three-kings-day",
+    title: "Three Kings Day 2027 (Jan 6): Día de Reyes, Rosca & Traditions",
+    excerpt: "Three Kings Day is Wednesday, January 6, 2027. The Rosca de Reyes and the hidden baby, shoes and hay for the camels, and customs from Mexico, Puerto Rico and Spain.",
+    date: "2026-12-08",
+    readTime: "8 min",
+    category: "Saints & Feast Days",
+    icon: Crown,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
+    id: 1697,
+    slug: "epiphany",
+    title: "Epiphany 2027: Sunday, January 3 (USA) or January 6? Meaning & Mass",
+    excerpt: "Epiphany 2027 is Sunday, January 3, in the U.S. and January 6 elsewhere. Is it a holy day, the readings, the Magi's gifts and the 2027 Easter proclamation.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Liturgy & Worship",
+    icon: Star,
+    bgColor: "bg-yellow-50",
+    iconColor: "text-yellow-600"
+  },
+  {
     id: 1696,
     slug: "12-days-of-christmas",
     title: "12 Days of Christmas 2026: When They Start, End & What They Mean",

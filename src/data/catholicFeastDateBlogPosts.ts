@@ -126,7 +126,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5010,
     "slug": "catholic-feast-days/epiphany",
-    "title": "Epiphany of the Lord: Catholic Meaning & Traditions",
+    "title": "What Is the Epiphany? Meaning, Magi & Catholic Traditions",
     "excerpt": "Epiphany of the Lord — Kings from the East Reveal Christ to the Nations. Epiphany means 'manifestation'—Christ revealed to the Magi as Savior of all peoples.",
     "date": "2026-05-30",
     "readTime": "9 min",
