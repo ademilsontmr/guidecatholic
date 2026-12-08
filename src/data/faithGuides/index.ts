@@ -29,6 +29,7 @@ import palmSundayBibleStory from "./palm-sunday-bible-story";
 import easterVigil from "./easter-vigil";
 import easterPrayers from "./easter-prayers";
 import ascensionOfJesus from "./ascension-of-jesus";
+import veniCreatorSpiritus from "./veni-creator-spiritus";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -64,6 +65,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   easterVigil,
   easterPrayers,
   ascensionOfJesus,
+  veniCreatorSpiritus,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];

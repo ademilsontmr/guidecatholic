@@ -59,6 +59,7 @@ const ICONS: Record<string, LucideIcon> = {
   "easter-vigil": Flame,
   "easter-prayers": Sun,
   "ascension-of-jesus": Cloud,
+  "veni-creator-spiritus": Flame,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };
@@ -246,7 +247,7 @@ export default function LiturgicalFeastGuidePage() {
                         {section.table.rows.map((row) => (
                           <tr key={row.join("|")} className="border-t border-border align-top">
                             {row.map((cell, index) => (
-                              <td key={`${index}-${cell.slice(0, 16)}`} className="px-4 py-3 text-text leading-relaxed">
+                              <td key={`${index}-${cell.slice(0, 16)}`} className="px-4 py-3 text-text leading-relaxed whitespace-pre-line">
                                 <Rich text={cell} />
                               </td>
                             ))}

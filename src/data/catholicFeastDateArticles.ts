@@ -2221,63 +2221,66 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "slug": "pentecost-novena",
     "name": "Novena to the Holy Spirit",
     "shortName": "Pentecost Novena",
-    "dateLabel": "Nine days before Pentecost (Ascension to Pentecost Eve)",
+    "dateLabel": "Nine days before Pentecost (Friday after Ascension Thursday to the Saturday before Pentecost)",
     "month": null,
     "day": null,
     "isMoveable": true,
     "rank": "devotion",
     "holyDayUS": false,
-    "liturgicalColor": "red",
+    "liturgicalColor": "white",
     "season": "Easter",
     "titleHook": "Nine Days of Prayer with Mary in the Upper Room",
-    "title": "Novena to the Holy Spirit: Catholic Meaning & Traditions",
-    "metaDescription": "Novena to the Holy Spirit explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Novena to the Holy Spirit — Nine Days of Prayer with Mary in the Upper Room. The apostles and Mary prayed for nine days between Ascension and Pentecost...",
-    "readTime": "9 min",
-    "directAnswer": "Novena to the Holy Spirit is a widely practiced Catholic devotion tied to the calendar celebrated on Nine days before Pentecost (Ascension to Pentecost Eve). The apostles and Mary prayed for nine days between Ascension and Pentecost (Acts 1:14). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Pentecost Novena sits inside Easter with a clear purpose: Nine Days of Prayer with Mary in the Upper Room. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Pentecost Novena fits the wider liturgical year. The Church's first novena models this period of expectant prayer for the Spirit. That detail is what most Catholics actually search when they type “Pentecost Novena” into a browser.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Pentecost Novena collapses into a themed Sunday; with them, it becomes proclamation. St. John Paul II encouraged revival of the Pentecost Novena in the late 20th century. Keep this fact in view when explaining Pentecost Novena to children or RCIA candidates — specificity beats slogans. Each day traditionally meditates on one of the seven gifts of the Holy Spirit. Homilists and parents can build an entire short talk from this single concrete point about Pentecost Novena. When a homilist ties the readings of Pentecost Novena to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "Fifty days of alleluia keep the biblical shock of Easter from collapsing into a single brunch. Celebrating Pentecost Novena places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Pentecost Novena is enacted first at the altar, then explained in classrooms and homes. The apostles and Mary prayed for nine days between Ascension and Pentecost (Acts 1:14). It is the kind of precision that separates a useful feast guide from recycled seasonal filler. Calendar devotions make doctrine tactile — candles, processions, and novenas children can remember. If you need one sentence for children, use Nine Days of Prayer with Mary in the Upper Room and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Novena to the Holy Spirit is celebrated in the Easter season with red vestments unless rubrics direct otherwise. Liturgy of the Hours includes proper antiphons in the days before Pentecost. Homilies during the novena often catechize on the Spirit's gifts and fruits. Confirmation Masses are often scheduled near Pentecost. Proper collects and prefaces belong to Pentecost Novena — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Pentecost Novena customs are repeatable: simple enough for next year, rich enough to form memory. Parish novenas with daily Mass or prayer services; Family prayer to the Holy Spirit at dinner during the nine days; and RCIA and confirmation candidates praying for outpouring of the Spirit. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Pentecost Novena beats a cluttered checklist.",
-    "howToCelebrate": "Pentecost Novena is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Pentecost Novena. Parish novenas with daily Mass or prayer services. Let alleluia and mercy mark the fifty days; resist collapsing Easter back into ordinary routine on Monday. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Novena to the Holy Spirit is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Easter. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Pentecost Novena reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Alleluia season is formation for a world that prefers cynicism. Nine Days of Prayer with Mary in the Upper Room names gratitude when abundance makes prayer feel optional. Returning to Pentecost Novena each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "Novena to the Holy Spirit 2027 (May 7–15): Daily Themes, Prayers & Meaning",
+    "metaDescription": "The Novena to the Holy Spirit before Pentecost 2027 runs from Friday, May 7, to Saturday, May 15. What it is, the theme of each day, the prayers to use, and why the Church prays it.",
+    "excerpt": "The Novena to the Holy Spirit in 2027: May 7 to 15, before Pentecost on May 16. The first novena, a day-by-day plan with the seven gifts, and the prayers to use.",
+    "readTime": "8 min",
+    "directAnswer": "The Novena to the Holy Spirit is nine days of prayer before Pentecost, modeled on the apostles, who prayed with Mary in the upper room between the Ascension and the coming of the Spirit (Acts 1:14). It begins on the Friday after Ascension Thursday and ends on the Saturday before Pentecost: in 2027, from Friday, May 7, to Saturday, May 15, before Pentecost on Sunday, May 16. It is a devotion, not an obligation, and it is the novena Pope Leo XIII asked every parish to pray.",
+    "intro": "Every Catholic novena traces back to these nine days. After the Ascension, Jesus told the apostles to wait in Jerusalem for \"the promise of the Father\" (Acts 1:4), and they \"devoted themselves with one accord to prayer, together with some women, and Mary the mother of Jesus\" (Acts 1:14). On the tenth day, Pentecost, the Spirit came. Praying the same nine days each year joins the Church's oldest pattern of waiting on God.",
+    "scriptureAndTradition": "Pope Leo XIII, in his 1897 encyclical on the Holy Spirit, Divinum Illud Munus, decreed that a novena be made before Pentecost in every parish church and granted indulgences to those who took part. Since then the novena has been a fixed part of Catholic life in the weeks after Easter. Many parishes pray it after Mass or at Evening Prayer, and confirmation candidates are often invited to pray it for their own outpouring of the Spirit.",
+    "biblicalRoots": "Acts 1:12–14 places the first novena in the upper room in Jerusalem, where the Eleven gathered with Mary, the women and the brothers of the Lord. During those days Peter led the community in choosing Matthias to replace Judas (Acts 1:15–26). The gifts they asked for were promised long before: the sevenfold Spirit of Isaiah 11:2–3 and the new heart and spirit of Ezekiel 36:26.",
+    "theologicalMeaning": "A novena is not a technique for obtaining favors; it is persevering prayer that prepares us to receive what God wants to give. The Spirit was promised to the apostles before they prayed, yet they prayed for nine days. The Catechism describes the Spirit as the one who teaches us to pray and prays in us (CCC 2650, 2672). Praying the novena with Mary, who was overshadowed by the same Spirit at the Annunciation, keeps it in the shape of the first one.",
+    "liturgicalCelebration": "The novena falls on the weekdays of the Seventh Week of Easter, so the Mass of each day is the Easter weekday Mass, in white vestments. The readings from Acts and from the Last Supper discourse in John speak of the Spirit and the Church, and the prefaces of the Ascension or of Easter may be used. The novena itself is prayed outside Mass or after it. It ends on Saturday, May 15, 2027, which in the evening becomes the Vigil of Pentecost.",
+    "traditionsAndDevotions": "The most widely used version gives each day a theme: Day 1 (Friday, May 7, 2027) the Holy Spirit; Day 2 the gift of fear of the Lord; Day 3 piety; Day 4 fortitude; Day 5 knowledge; Day 6 understanding; Day 7 counsel; Day 8 wisdom; Day 9 (Saturday, May 15) the fruits of the Holy Spirit. Each day many people pray the Veni Creator Spiritus or the Come, Holy Spirit prayer, a short reflection on the gift and an Our Father, Hail Mary and Glory Be.",
+    "howToCelebrate": "Start on the Friday after Ascension Thursday, May 7, 2027, even if your diocese celebrates the Ascension on Sunday. Choose a fixed time each day, ask for one gift of the Spirit, and pray for one concrete intention: a decision, a person preparing for confirmation, the unity of the Church. Pray at least one day with others, at your parish or as a family. Finish with Mass on Pentecost, and if you can, sing or recite the Veni Creator with your parish that day for the plenary indulgence.",
+    "holyDayAndMassObligation": "The novena is a devotion: nobody is bound to pray it, and the weekdays it falls on carry no Mass obligation. Pentecost itself is always a Sunday, so the Sunday obligation applies on May 16, 2027 (or at the Vigil Mass on Saturday evening, May 15). Daily Mass during the nine days is a fitting way to keep the novena but is not required.",
+    "whyItMatters": "Pentecost can arrive as one more Sunday unless we wait for it. The novena teaches the Church to ask for the Spirit rather than assume him, to pray with Mary, and to be ready for a mission, as the apostles were when the doors of the upper room opened.",
     "highlights": [
-      "Date: Nine days before Pentecost (Ascension to Pentecost Eve)",
-      "Liturgical season: Easter",
-      "Rank: devotion",
-      "Liturgical color: red",
-      "The apostles and Mary prayed for nine days between Ascension and Pentecost (Acts 1:14).",
-      "The Church's first novena models this period of expectant prayer for the Spirit.",
-      "St. John Paul II encouraged revival of the Pentecost Novena in the late 20th century.",
-      "Each day traditionally meditates on one of the seven gifts of the Holy Spirit."
+      "Dates in 2027: Friday, May 7, to Saturday, May 15",
+      "Pentecost 2027: Sunday, May 16",
+      "Model: the apostles and Mary in the upper room (Acts 1:14)",
+      "Leo XIII asked every parish to pray it (Divinum Illud Munus, 1897)",
+      "Most days focus on one of the seven gifts of the Holy Spirit",
+      "Prayers often used: the Veni Creator Spiritus and Come, Holy Spirit",
+      "A devotion, not an obligation; the Masses of the days are Easter weekdays in white"
     ],
     "faqs": [
       {
-        "question": "What is Novena to the Holy Spirit in the Catholic Church?",
-        "answer": "Novena to the Holy Spirit is a widely practiced Catholic devotion tied to the calendar. It is celebrated on Nine days before Pentecost (Ascension to Pentecost Eve). The apostles and Mary prayed for nine days between Ascension and Pentecost (Acts 1:14). Catholics honor it through Mass, prayer, and customs such as: Parish novenas with daily Mass or prayer services; Family prayer to the Holy Spirit at dinner during the nine days; and RCIA and confirmation candidates praying for outpouring of the Spirit."
+        "question": "When is the Novena to the Holy Spirit in 2027?",
+        "answer": "From Friday, May 7, to Saturday, May 15, 2027, ending the day before Pentecost on Sunday, May 16."
       },
       {
-        "question": "When is Pentecost Novena celebrated?",
-        "answer": "Pentecost Novena follows a moveable schedule: Nine days before Pentecost (Ascension to Pentecost Eve). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "When do I start the Pentecost novena if my diocese moves the Ascension to Sunday?",
+        "answer": "Start on Friday, May 7, 2027, the day after Ascension Thursday. The novena counts nine days back from Pentecost, whatever day your diocese keeps the Ascension."
       },
       {
-        "question": "Is Pentecost Novena a Holy Day of Obligation in the United States?",
-        "answer": "No. Novena to the Holy Spirit is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Easter, and Catholics are encouraged to attend Mass when available."
+        "question": "What are the daily themes of the Novena to the Holy Spirit?",
+        "answer": "In the most common version: Day 1 the Holy Spirit; then the gifts of fear of the Lord, piety, fortitude, knowledge, understanding, counsel and wisdom; and Day 9 the fruits of the Holy Spirit."
       },
       {
-        "question": "How do Catholics celebrate Pentecost Novena?",
-        "answer": "Parish novenas with daily Mass or prayer services; Family prayer to the Holy Spirit at dinner during the nine days; and RCIA and confirmation candidates praying for outpouring of the Spirit. At Mass, Liturgy of the Hours includes proper antiphons in the days before Pentecost. Homilies during the novena often catechize on the Spirit's gifts and fruits. Confirmation Masses are often scheduled near Pentecost."
+        "question": "What prayers are used in the Pentecost novena?",
+        "answer": "Many people pray the Veni Creator Spiritus or the short Come, Holy Spirit prayer each day, with a reflection on that day's gift and an Our Father, Hail Mary and Glory Be. Any sincere prayer for the Spirit over nine days keeps the novena."
       },
       {
-        "question": "Why is Pentecost Novena important for Catholic faith?",
-        "answer": "The Church's first novena models this period of expectant prayer for the Spirit. St. John Paul II encouraged revival of the Pentecost Novena in the late 20th century. Nine Days of Prayer with Mary in the Upper Room summarizes why the Church keeps returning to this observance in every generation."
+        "question": "Why is it called the first novena?",
+        "answer": "Because the apostles prayed with Mary for the nine days between the Ascension and Pentecost (Acts 1:14). Every later Catholic novena imitates those nine days."
       },
       {
-        "question": "What Catholic feast comes before Pentecost Novena in the liturgical year?",
-        "answer": "Pentecost (50th day after Easter (moveable)) precedes Pentecost Novena in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Who asked Catholics to pray the Pentecost novena?",
+        "answer": "Pope Leo XIII, in the encyclical Divinum Illud Munus (1897), decreed that a novena to the Holy Spirit be held before Pentecost in all parish churches and attached indulgences to it."
+      },
+      {
+        "question": "What comes before and after the Pentecost novena?",
+        "answer": "The Ascension comes before it (Thursday, May 6, 2027, or Sunday, May 9, in most U.S. dioceses), and Pentecost Sunday, May 16, follows it."
       }
     ]
   },

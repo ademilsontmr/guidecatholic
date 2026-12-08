@@ -5401,7 +5401,7 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/pentecost-sunday/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7153,7 +7153,7 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/what-is-pentecost-catholic/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7975,7 +7975,7 @@
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/chrism-mass/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/divine-mercy-sunday/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/ascension/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/pentecost-novena/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/pentecost-novena/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/trinity-sunday/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/corpus-christi-procession/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/sacred-heart/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
@@ -8245,6 +8245,12 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/ascension-of-jesus/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://guidecatholic.com/blog/veni-creator-spiritus/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

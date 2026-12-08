@@ -426,8 +426,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5035,
     "slug": "catholic-feast-days/pentecost-novena",
-    "title": "Novena to the Holy Spirit: Catholic Meaning & Traditions",
-    "excerpt": "Novena to the Holy Spirit — Nine Days of Prayer with Mary in the Upper Room. The apostles and Mary prayed for nine days between Ascension and Pentecost...",
+    "title": "Novena to the Holy Spirit 2027 (May 7–15): Daily Themes, Prayers & Meaning",
+    "excerpt": "The Novena to the Holy Spirit in 2027: May 7 to 15, before Pentecost on May 16. The first novena, a day-by-day plan with the seven gifts, and the prayers to use.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

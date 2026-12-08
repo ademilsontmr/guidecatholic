@@ -24,7 +24,9 @@ export default function CatholicFeastDateArticlePage() {
   const canonical = `https://guidecatholic.com${catholicFeastDatePath(article.slug)}`;
   const blogSlug = catholicFeastDateBlogSlug(article.slug);
 
-  const sorted = [...Object.values(CATHOLIC_FEAST_DATE_BY_SLUG)].sort((a, b) => a.sortOrder - b.sortOrder);
+  const sorted = [...Object.values(CATHOLIC_FEAST_DATE_BY_SLUG)]
+    .filter((a) => a.slug === article.slug || !FEAST_DATE_REDIRECTS[a.slug])
+    .sort((a, b) => a.sortOrder - b.sortOrder);
   const idx = sorted.findIndex((a) => a.slug === article.slug);
   const prevArticle = idx > 0 ? sorted[idx - 1] : null;
   const nextArticle = idx < sorted.length - 1 ? sorted[idx + 1] : null;

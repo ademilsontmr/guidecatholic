@@ -19,7 +19,7 @@ export default function WhatIsPentecost() {
       <Helmet>
         <title>Pentecost Explained: Holy Spirit Feast for Catholics | Guide Catholic</title>
         <meta name="description" content="What is Pentecost in the Catholic Church? Descent of the Holy Spirit, Acts 2, how Catholics celebrate, and why it is the birthday of the Church." />
-        <meta name="keywords" content="pentecost, what is pentecost catholic, pentecost feast holy spirit, pentecost sunday 2026, descent holy spirit pentecost, pentecost meaning catholic" />
+        <meta name="keywords" content="pentecost, what is pentecost catholic, pentecost feast holy spirit, pentecost sunday 2027, pentecost 2027, descent holy spirit pentecost, pentecost meaning catholic" />
         <link rel="canonical" href="https://guidecatholic.com/blog/what-is-pentecost-catholic/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
@@ -27,6 +27,8 @@ export default function WhatIsPentecost() {
         title="Pentecost Explained: Holy Spirit Feast for Catholics"
         description="What is Pentecost in the Catholic Church? Descent of the Holy Spirit, Acts 2, how Catholics celebrate, and why it is the birthday of the Church."
         url="https://guidecatholic.com/blog/what-is-pentecost-catholic/"
+        datePublished="2026-04-24"
+        dateModified="2026-12-08"
       />
       <BreadcrumbSchema
         items={[
@@ -78,7 +80,7 @@ export default function WhatIsPentecost() {
               <BlogArticleAd slot="1906776249" />
 
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-pentecost-catholic">
-                In 2026, Pentecost Sunday falls on May 24. It comes fifty days after Easter Sunday, closing the Easter Season with a great outpouring of the Spirit. Understanding Pentecost — its biblical roots, its theological meaning, and how the Church celebrates it — is essential for any Catholic who wants to live the liturgical year with depth and devotion.
+                In 2027, Pentecost Sunday falls on May 16. It comes fifty days after Easter Sunday, closing the Easter Season with a great outpouring of the Spirit. Understanding Pentecost — its biblical roots, its theological meaning, and how the Church celebrates it — is essential for any Catholic who wants to live the liturgical year with depth and devotion.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Biblical Event: Acts of the Apostles, Chapter 2</h2>
@@ -130,12 +132,12 @@ export default function WhatIsPentecost() {
                 description="Take our assessment and receive a personalized guide to understanding the Holy Spirit and the Catholic liturgical year."
               />
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Pentecost 2026: When Is It?</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Pentecost 2027: When Is It?</h2>
               <p className="text-text leading-relaxed mb-6">
-                Pentecost Sunday is always celebrated fifty days after Easter Sunday. In 2026, Easter falls on April 5, which means Pentecost Sunday is on <strong>May 24, 2026</strong>. The Vigil of Pentecost (Saturday evening) is May 23, 2026.
+                Pentecost Sunday is always celebrated fifty days after Easter Sunday. In 2027, Easter falls on March 28, which means Pentecost Sunday is on <strong>May 16, 2027</strong>. The Vigil of Pentecost (Saturday evening) is May 15, 2027. Because Pentecost is always a Sunday, the Sunday Mass obligation applies, and the Saturday evening Vigil Mass fulfills it. For the full 2027 calendar, readings and customs, see <Link to="/blog/pentecost-sunday/" className="text-accent hover:underline">Pentecost 2027 (May 16)</Link>.
               </p>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-pentecost-catholic">
-                The day after Pentecost Sunday — Monday — is celebrated in many countries as Whit Monday, a continuation of the feast. In the traditional Roman Rite, the entire week following Pentecost (Whitsuntide) was treated as a prolonged celebration of the feast.
+                The day after Pentecost Sunday — Monday — is celebrated in many countries as Whit Monday, a continuation of the feast. In the traditional Roman Rite, the entire week following Pentecost (Whitsuntide) was kept as an octave. The 1969 calendar reform removed that octave, and the Easter season now ends on Pentecost Sunday itself. Since 2018 the Monday after Pentecost has been the memorial of the Blessed Virgin Mary, Mother of the Church, which in 2027 falls on May 17.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How Catholics Celebrate Pentecost</h2>
@@ -150,7 +152,7 @@ export default function WhatIsPentecost() {
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">The Sequence: Veni Sancte Spiritus</h3>
               <p className="text-text leading-relaxed mb-6">
-                One of the most distinctive features of the Pentecost Mass is the Sequence — a special hymn sung before the Gospel. The Pentecost Sequence, <em>Veni Sancte Spiritus</em> ("Come, Holy Spirit"), is one of the most beautiful prayers in the Catholic tradition. It is attributed to various medieval authors and has been called the "Golden Sequence" for its poetic beauty. It invokes the Holy Spirit under seven titles: Comforter, Light, Father of the poor, Giver of gifts, Flame of love, Healer, and Strength.
+                One of the most distinctive features of the Pentecost Mass is the Sequence — a special hymn sung before the Gospel Alleluia. Only Easter and Pentecost have a required sequence. The Pentecost Sequence, <em>Veni Sancte Spiritus</em> ("Come, Holy Spirit"), is one of the most beautiful prayers in the Catholic tradition. It is attributed to various medieval authors and has been called the "Golden Sequence" for its poetic beauty. It invokes the Holy Spirit under seven titles: Comforter, Light, Father of the poor, Giver of gifts, Flame of love, Healer, and Strength.
               </p>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <h3 className="font-display text-lg font-bold text-text mb-3">Veni Sancte Spiritus (Opening Verses)</h3>
@@ -166,10 +168,13 @@ export default function WhatIsPentecost() {
                   Sweet refreshment here below...
                 </p>
               </div>
+              <p className="text-text leading-relaxed mb-6">
+                The other great Pentecost hymn is the <Link to="/blog/veni-creator-spiritus/" className="text-accent hover:underline">Veni Creator Spiritus</Link>, sung at Evening Prayer on the feast. The Church grants a plenary indulgence, under the usual conditions, to those who recite or sing it publicly on Pentecost.
+              </p>
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">The Novena to the Holy Spirit</h3>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="what-is-pentecost-catholic">
-                The nine days between the Ascension and Pentecost are the original novena — the first novena in Christian history. Many Catholics pray a Novena to the Holy Spirit during these nine days, asking for the seven gifts of the Spirit: wisdom, understanding, counsel, fortitude, knowledge, piety, and fear of the Lord (Isaiah 11:2–3). This is a beautiful way to prepare for Pentecost and to renew one's openness to the Spirit's action in one's life.
+                The nine days between the Ascension and Pentecost are the original novena — the first novena in Christian history. Many Catholics pray a Novena to the Holy Spirit during these nine days, asking for the seven gifts of the Spirit: wisdom, understanding, counsel, fortitude, knowledge, piety, and fear of the Lord (Isaiah 11:2–3). This is a beautiful way to prepare for Pentecost and to renew one's openness to the Spirit's action in one's life. In 2027 the novena runs from Friday, May 7, to Saturday, May 15.
               </LinkedText>
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">The Color Red</h3>
@@ -195,9 +200,11 @@ export default function WhatIsPentecost() {
 
             <BlogFAQ faqs={[
               { question: "What is Pentecost in the Catholic Church?", answer: "Pentecost is the feast that celebrates the descent of the Holy Spirit upon the Apostles and Mary, fifty days after Easter Sunday. It is described in Acts 2:1–13 and is considered the 'birthday of the Church.' The Holy Spirit came as a mighty wind and tongues of fire, filling the disciples with courage and the gift of tongues. Three thousand people were baptized that day." },
-              { question: "When is Pentecost 2026?", answer: "Pentecost Sunday 2026 falls on May 24, 2026 — fifty days after Easter Sunday (April 5, 2026). The Vigil of Pentecost is Saturday, May 23, 2026." },
+              { question: "When is Pentecost 2027?", answer: "Pentecost Sunday 2027 falls on May 16, 2027 — fifty days after Easter Sunday (March 28, 2027). The Vigil of Pentecost is Saturday evening, May 15, 2027." },
+              { question: "Is Pentecost a holy day of obligation?", answer: "Pentecost always falls on a Sunday, so the Sunday Mass obligation applies. A Vigil Mass on Saturday evening also fulfills it." },
+              { question: "What is the difference between the Veni Sancte Spiritus and the Veni Creator Spiritus?", answer: "The Veni Sancte Spiritus is the Sequence sung at Mass on Pentecost Sunday, written around 1200. The Veni Creator Spiritus is a ninth-century hymn sung at Evening Prayer on Pentecost, at ordinations and at conclaves; reciting it publicly on Pentecost carries a plenary indulgence under the usual conditions." },
               { question: "Why do priests wear red on Pentecost?", answer: "Priests wear red vestments on Pentecost because red is the liturgical color of fire and blood. It symbolizes the tongues of fire that descended on the Apostles at Pentecost and the blood of the martyrs who bore witness to the faith. Some parishes encourage the faithful to wear red to Mass on Pentecost Sunday as well." },
-              { question: "What is the Veni Sancte Spiritus?", answer: "Veni Sancte Spiritus ('Come, Holy Spirit') is the Sequence — a special hymn — sung at the Pentecost Mass before the Gospel. Known as the 'Golden Sequence,' it is one of the most beautiful prayers in the Catholic tradition, invoking the Holy Spirit under seven titles: Comforter, Light, Father of the poor, Giver of gifts, Flame of love, Healer, and Strength." },
+              { question: "What is the Veni Sancte Spiritus?", answer: "Veni Sancte Spiritus ('Come, Holy Spirit') is the Sequence — a special hymn — sung at the Pentecost Mass before the Gospel Alleluia. Known as the 'Golden Sequence,' it is one of the most beautiful prayers in the Catholic tradition, invoking the Holy Spirit under seven titles: Comforter, Light, Father of the poor, Giver of gifts, Flame of love, Healer, and Strength." },
               { question: "What is the connection between Pentecost and the Jewish feast of Shavuot?", answer: "Pentecost takes its name from the Greek word for 'fiftieth' and corresponds to the Jewish feast of Shavuot, celebrated fifty days after Passover. Shavuot commemorated the giving of the Torah on Mount Sinai. The Church Fathers saw a profound parallel: just as God gave the Law written on stone at Sinai, at Pentecost He gave the Holy Spirit — the Law written on human hearts (Jeremiah 31:33). Pentecost is the 'Christian Sinai.'" },
             ]} />
 

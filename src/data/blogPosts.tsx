@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1706,
+    slug: "veni-creator-spiritus",
+    title: "Veni Creator Spiritus: Latin and English Text, Meaning and the Pentecost Indulgence",
+    excerpt: "The Veni Creator Spiritus in Latin and English, verse by verse: who wrote it, when the Church sings it at Pentecost, ordinations and conclaves, and the plenary indulgence on Pentecost and January 1.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Flame,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
     id: 1705,
     slug: "ascension-of-jesus",
     title: "The Ascension of Jesus in the Bible: What Happened, Where and Why",

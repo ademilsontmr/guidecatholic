@@ -1152,6 +1152,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     keywords: "pentecost 2027, when is pentecost 2027, pentecost sunday may 16 2027, catholic pentecost meaning, seven gifts of the holy spirit, pentecost novena, veni sancte spiritus, mary mother of the church 2027",
     readTime: "7 min",
     crumb: "Pentecost Sunday",
+    dateModified: "2026-12-08",
     category: "Liturgy & Worship",
     lede: "Fifty days after Easter, the Church celebrates the gift of the Holy Spirit to the apostles in Jerusalem. In 2027 Pentecost is May 16, and it closes the Easter season.",
     answer: "Pentecost Sunday is May 16, 2027, fifty days after Easter (March 28). It celebrates the descent of the Holy Spirit on the apostles and Mary, told in Acts 2, and the beginning of the Church's mission. The vestments are red, and the sequence Veni Sancte Spiritus is sung. The Easter season ends that day, and Ordinary Time resumes on Monday with the memorial of Mary, Mother of the Church.",
@@ -1163,7 +1164,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     ],
     timeline: [
       { when: "Sunday, March 28", what: "Easter Sunday." },
-      { when: "Thursday, May 6", what: "Ascension Thursday; most U.S. provinces transfer it to Sunday, May 9." },
+      { when: "Thursday, May 6", what: "[[/blog/catholic-feast-days/ascension/|Ascension Thursday]]; most U.S. provinces transfer it to Sunday, May 9." },
       { when: "May 7–15", what: "The nine days of prayer before Pentecost, the pattern of every novena." },
       { when: "Saturday, May 15", what: "Vigil of Pentecost, with an optional extended form of readings." },
       { when: "Sunday, May 16", what: "Pentecost. The Easter season ends." },
@@ -1212,7 +1213,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "The first novena",
         paragraphs: [
           "Between the Ascension and Pentecost, the apostles \"devoted themselves with one accord to prayer, together with some women, and Mary the mother of Jesus\" ({{https://catholicbibleonline.com/bible/acts/1/|Acts 1}}). Those nine days are the model for every novena in Catholic practice.",
-          "Many parishes and families pray a Novena to the Holy Spirit from the Friday after Ascension Thursday to the Saturday before Pentecost, May 7 to 15 in 2027. The point is not a technique for obtaining favors; the [[/blog/novenas-explained/|novenas explained]] page covers what a novena is and is not.",
+          "Many parishes and families pray a [[/blog/catholic-feast-days/pentecost-novena/|Novena to the Holy Spirit]] from the Friday after Ascension Thursday to the Saturday before Pentecost, May 7 to 15 in 2027. The point is not a technique for obtaining favors; the [[/blog/novenas-explained/|novenas explained]] page covers what a novena is and is not.",
         ],
       },
       {
@@ -1243,7 +1244,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         ],
         list: [
           "Wear red to Mass if your parish invites it.",
-          "Pray the Veni Sancte Spiritus or the Veni Creator Spiritus as a family.",
+          "Pray the Veni Sancte Spiritus or the [[/blog/veni-creator-spiritus/|Veni Creator Spiritus]] as a family. Singing the Veni Creator publicly on Pentecost carries a plenary indulgence under the usual conditions.",
           "Pray for those preparing for confirmation, and renew your own baptismal promises.",
           "Pick one gift of the Spirit and ask for it daily until Corpus Christi.",
           "Read Acts 2 aloud; it is the Church's founding story.",
@@ -1253,6 +1254,9 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     prayer: "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love. On this Pentecost, renew your Church, give us courage to speak of Christ, and make us one in faith and charity. Amen.",
     related: [
       { href: "/blog/what-is-pentecost-catholic/", label: "What is Pentecost? Catholic explainer" },
+      { href: "/blog/veni-creator-spiritus/", label: "Veni Creator Spiritus: Latin and English" },
+      { href: "/blog/catholic-feast-days/pentecost-novena/", label: "Novena to the Holy Spirit 2027 (May 7–15)" },
+      { href: "/blog/ascension-of-jesus/", label: "The Ascension of Jesus" },
       { href: "/blog/catholic-easter/", label: "Catholic Easter 2027" },
       { href: "/blog/corpus-christi-usa/", label: "Corpus Christi 2027 in the USA" },
       { href: "/blog/catholic-confirmation-guide/", label: "The sacrament of confirmation" },
