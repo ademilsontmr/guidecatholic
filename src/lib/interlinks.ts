@@ -38,6 +38,7 @@ export const INTERLINK_MAP: Record<string, string> = {
   "triumphal entry": "/blog/palm-sunday-bible-story/",
   "Easter Vigil": "/blog/easter-vigil/",
   "Easter prayers": "/blog/easter-prayers/",
+  "Ascension of Jesus": "/blog/ascension-of-jesus/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

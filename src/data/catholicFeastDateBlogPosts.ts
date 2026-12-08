@@ -402,8 +402,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5033,
     "slug": "catholic-feast-days/ascension",
-    "title": "Ascension of the Lord: Catholic Meaning & Traditions",
-    "excerpt": "Ascension of the Lord — Christ Returns to the Father—Mission Begins. Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3).",
+    "title": "Ascension of the Lord 2027 (May 6 or May 9): Mass, Readings & Traditions",
+    "excerpt": "Ascension of the Lord 2027: Thursday, May 6, or Sunday, May 9, in most U.S. dioceses. The holy day obligation, the readings and the traditions of the feast.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

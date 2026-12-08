@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1705,
+    slug: "ascension-of-jesus",
+    title: "The Ascension of Jesus in the Bible: What Happened, Where and Why",
+    excerpt: "The Ascension of Jesus in Luke, Acts and Mark: what happened on the Mount of Olives, why forty days, the cloud and the two men in white, and what the Ascension means for Catholics.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Bible & Faith",
+    icon: Cloud,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1704,
     slug: "easter-prayers",
     title: "Easter Prayers: Catholic Prayers for Easter Sunday, Dinner & the 50 Days",

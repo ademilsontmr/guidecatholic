@@ -1096,7 +1096,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "The octave and the fifty days",
         paragraphs: [
           "The eight days from Easter Sunday to the Second Sunday of Easter are celebrated as one long Easter day: the Gloria is sung daily, and the dismissal adds a double Alleluia. The octave closes on Divine Mercy Sunday, April 4, 2027, the title John Paul II gave that Sunday in 2000; see the [[/blog/divine-mercy-chaplet/|Divine Mercy Chaplet]] page.",
-          "Because March 25, 2027 was Holy Thursday, the Annunciation moves to Monday, April 5, the first free day after the octave. The Easter season continues through the Ascension (Thursday, May 6, transferred to Sunday, May 9, in most U.S. provinces) to Pentecost, May 16. During those weeks the [[/blog/regina-caeli-prayer/|Regina Caeli]] replaces the Angelus.",
+          "Because March 25, 2027 was Holy Thursday, the Annunciation moves to Monday, April 5, the first free day after the octave. The Easter season continues through the [[/blog/catholic-feast-days/ascension/|Ascension]] (Thursday, May 6, transferred to Sunday, May 9, in most U.S. provinces) to Pentecost, May 16. During those weeks the [[/blog/regina-caeli-prayer/|Regina Caeli]] replaces the Angelus.",
         ],
       },
       {

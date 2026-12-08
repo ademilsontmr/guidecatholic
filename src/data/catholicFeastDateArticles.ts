@@ -2092,58 +2092,62 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "day": null,
     "isMoveable": true,
     "rank": "solemnity",
-    "holyDayUS": false,
+    "holyDayUS": true,
     "liturgicalColor": "white",
     "season": "Easter",
     "titleHook": "Christ Returns to the Father—Mission Begins",
-    "title": "Ascension of the Lord: Catholic Meaning & Traditions",
-    "metaDescription": "Ascension of the Lord explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Ascension of the Lord — Christ Returns to the Father—Mission Begins. Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3).",
-    "readTime": "9 min",
-    "directAnswer": "Ascension of the Lord is a solemnity — among the highest ranks on the Catholic calendar celebrated on 40th day after Easter (Thursday; observed Sunday in most U.S. dioceses). Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "When Ascension comes around in the Easter season, Christ Returns to the Father—Mission Begins names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Ascension of the Lord — its readings, rank, and lived practice. Most U.S. ecclesiastical provinces transfer the solemnity to the Seventh Sunday of Easter. That detail is what most Catholics actually search when they type “Ascension” into a browser.",
-    "scriptureAndTradition": "What Catholics celebrate on Ascension is received faith — biblical memory handed on in the Church's worship. Christ's Ascension does not mean absence but enthronement—he reigns and sends the Spirit. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The Paschal candle is extinguished after Gospel on Ascension in many parishes, ending its primary season. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. Reading the proper orations for Ascension before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Resurrection appearances and empty-tomb accounts supply the biblical fuel for Ascension. Liturgical historians show how local churches kept memory until observances like Ascension entered wider calendars.",
-    "theologicalMeaning": "Ascension is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3). It is the kind of precision that separates a useful feast guide from recycled seasonal filler. Solemnities carry Creed-level weight — Gloria, Creed, and the Church's fuller ceremonial when rubrics allow. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Christ Returns to the Father—Mission Begins.",
-    "liturgicalCelebration": "Ascension of the Lord is celebrated in the Easter season with white vestments unless rubrics direct otherwise. White vestments; Gloria and Creed. Gospel: Luke 24:46–53 or Mark 16:15–20 or Acts 1:1–11. Preface of the Ascension is used. Proper collects and prefaces belong to Ascension — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Treat the Missal texts of Ascension as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Ascension should feel like aftershocks of Mass, not competitors to it. Some dioceses still observe Ascension Thursday as a Holy Day of Obligation; Praying the Novena to the Holy Spirit beginning after Ascension; and Blessing of fruits and harvest in rural Catholic communities. Ask older parishioners how they kept Ascension; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Ascension beats a cluttered checklist.",
-    "howToCelebrate": "Ascension is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Preview the readings for Ascension so the liturgy is recognition, not surprise. Some dioceses still observe Ascension Thursday as a Holy Day of Obligation. Let alleluia and mercy mark the fifty days; resist collapsing Easter back into ordinary routine on Monday. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Ascension, then go when you can.",
-    "holyDayAndMassObligation": "Ascension of the Lord is not among U.S. Holy Days of Obligation, yet it keeps solemnity rank — among the Church's highest ordinary celebrations. Prioritize Mass, unnecessary work rest, and home marking of the day when extra liturgies are offered. Moveable dating means the parish bulletin and USCCB calendar are authoritative each year for Ascension. Your presence encourages pastors who add confessions, novenas, or processions when the faithful ask.",
-    "whyItMatters": "Ascension keeps resurrection faith from becoming a single emotional high. Christ Returns to the Father—Mission Begins answers grief when families need hope more than decoration. Guide Catholic keeps this feast guide detailed so English-speaking Catholics can prepare Ascension with substance, not last-minute generic quotes.",
+    "title": "Ascension of the Lord 2027 (May 6 or May 9): Mass, Readings & Traditions",
+    "metaDescription": "The Ascension of the Lord in 2027: Thursday, May 6, or Sunday, May 9, in most U.S. dioceses. Whether it is a holy day of obligation, the Year B readings, what the feast celebrates, and Catholic traditions.",
+    "excerpt": "Ascension of the Lord 2027: Thursday, May 6, or Sunday, May 9, in most U.S. dioceses. The holy day obligation, the readings and the traditions of the feast.",
+    "readTime": "8 min",
+    "directAnswer": "The Ascension of the Lord is a solemnity celebrated forty days after Easter, on Thursday, May 6, 2027. Most U.S. dioceses transfer it to the following Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation in the United States either way: where it stays on Thursday, Catholics must attend Mass that day (or at a vigil Mass on Wednesday evening), and where it moves to Sunday, the Sunday Mass fulfills it.",
+    "intro": "The Ascension celebrates the day Jesus, forty days after rising from the dead, blessed his apostles on the Mount of Olives and was taken up into heaven (Acts 1:3–11). It closes the time of the Resurrection appearances and opens the nine days of prayer that lead to Pentecost. The Church does not mark it as a farewell: the Creed's \"he ascended into heaven and is seated at the right hand of the Father\" means that Christ reigns, intercedes for us and has taken our human nature into God's glory. For the story itself, verse by verse, see the Ascension of Jesus guide.",
+    "scriptureAndTradition": "Luke tells the story twice, at the end of his Gospel (Luke 24:50–53) and at the start of Acts (Acts 1:1–11); Mark adds that Jesus \"took his seat at the right hand of God\" (Mark 16:19). The two men in white ask the apostles why they stand looking at the sky and promise that Jesus will return the same way. Saint Augustine, preaching on the feast, urged his people to let their hearts ascend with Christ, so that while he is in heaven he is still with us and we are already with him. The feast is attested across the Church by the late fourth century; before then the Ascension was often celebrated together with Pentecost.",
+    "biblicalRoots": "Forty days in the Bible mark a time of preparation: the flood, Moses on Sinai, Elijah on the way to Horeb, Jesus in the desert. The cloud that takes Jesus from sight is the cloud of God's presence that led Israel and filled the Temple, and it recalls Daniel's vision of the Son of Man coming on the clouds to receive an everlasting kingdom (Daniel 7:13–14). In Jerusalem, a round church stood on the summit of the Mount of Olives by the end of the fourth century, and the pilgrim Egeria described the liturgy kept there.",
+    "theologicalMeaning": "The Catechism (659–667) gives the meaning in a few lines. Christ's humanity enters the glory of God, so that where the Head has gone the members hope to follow (CCC 666). He sits at the right hand of the Father, which means his reign has begun (CCC 664). He is our high priest who \"always lives to make intercession\" for us (Hebrews 7:25; CCC 662). And he is not absent: he promised to be with us always (Matthew 28:20), told the apostles it was better for them that he go so the Spirit would come (John 16:7), and remains present in his Church and above all in the Eucharist.",
+    "liturgicalCelebration": "White vestments, the Gloria and the Creed, and the proper Preface of the Ascension. The readings change with the three-year cycle; 2027 is Year B: Acts 1:1–11; Psalm 47, \"God mounts his throne amid shouts of joy\"; Ephesians 1:17–23 or Ephesians 4:1–13; and the Gospel Mark 16:15–20. Year A reads Matthew 28:16–20 and Year C Luke 24:46–53. Where the feast moves to Sunday, it replaces the Seventh Sunday of Easter. The Paschal candle stays lit at Mass through Pentecost; the old custom of extinguishing it after the Gospel on Ascension Thursday was dropped in the 1970 Missal.",
+    "traditionsAndDevotions": "The best-known custom is the Novena to the Holy Spirit, prayed in the nine days between the Ascension and Pentecost in imitation of the apostles, who waited in the upper room with Mary (Acts 1:14); in 2027 it runs from Friday, May 7, to Saturday, May 15. Older customs include an Ascension procession, eating a bird on the feast in parts of Europe, and climbing a hill or mountain. The Ascension is also the second Glorious Mystery of the Rosary, with the fruit of hope.",
+    "howToCelebrate": "Check whether your diocese keeps the Ascension on Thursday, May 6, or on Sunday, May 9, and plan Mass accordingly. Read Acts 1:1–11 as a family the evening before, and ask what the angels' question \"Why are you standing there looking at the sky?\" asks of you. Begin the Novena to the Holy Spirit the next day, and pray the Glorious Mysteries. Keep celebrating Easter: the alleluias and the Regina Caeli continue until Pentecost on May 16.",
+    "holyDayAndMassObligation": "Yes. The Ascension is one of the six holy days of obligation in the United States. Where it is kept on Thursday, May 6, 2027, Catholics must attend Mass that day or at a vigil Mass on the evening of Wednesday, May 5. Where it is transferred to Sunday, May 9, the Sunday Mass is the Ascension Mass and fulfills the obligation; no Thursday Mass is required. The Saturday-or-Monday rule that lifts some U.S. holy day obligations does not apply to the Ascension. Because each ecclesiastical province decides, confirm with your diocese; see the Holy Days of Obligation 2027 guide for the full year.",
+    "whyItMatters": "The Ascension keeps Easter from ending at the empty tomb. It tells Christians that a human being is now at the right hand of the Father, that the risen Lord still works through his Church, and that he will come again. It also gives the Church her first nine days of prayer: the apostles did not stand looking at the sky, they went back to the city and prayed for the Spirit.",
     "highlights": [
-      "Date: 40th day after Easter (Thursday; observed Sunday in most U.S. dioceses)",
+      "Date: 40th day after Easter; Thursday, May 6, 2027, or Sunday, May 9, in most U.S. dioceses",
       "Liturgical season: Easter",
       "Rank: solemnity",
       "Liturgical color: white",
-      "Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3).",
-      "Most U.S. ecclesiastical provinces transfer the solemnity to the Seventh Sunday of Easter.",
-      "Christ's Ascension does not mean absence but enthronement—he reigns and sends the Spirit.",
-      "The Paschal candle is extinguished after Gospel on Ascension in many parishes, ending its primary season."
+      "A U.S. holy day of obligation, whether kept on Thursday or on Sunday",
+      "Thursday is kept in the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia",
+      "Year B Gospel (2027): Mark 16:15–20",
+      "Novena to the Holy Spirit: May 7–15, 2027, before Pentecost on May 16"
     ],
     "faqs": [
       {
-        "question": "What is Ascension of the Lord in the Catholic Church?",
-        "answer": "Ascension of the Lord is a solemnity — among the highest ranks on the Catholic calendar. It is celebrated on 40th day after Easter (Thursday; observed Sunday in most U.S. dioceses). Commemorates Jesus' ascent into heaven 40 days after the Resurrection (Acts 1:3). Catholics honor it through Mass, prayer, and customs such as: Some dioceses still observe Ascension Thursday as a Holy Day of Obligation; Praying the Novena to the Holy Spirit beginning after Ascension; and Blessing of fruits and harvest in rural Catholic communities."
+        "question": "When is the Ascension in 2027?",
+        "answer": "Thursday, May 6, 2027, forty days after Easter (March 28). Most U.S. dioceses celebrate it on Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday."
       },
       {
-        "question": "When is Ascension celebrated?",
-        "answer": "Ascension follows a moveable schedule: 40th day after Easter (Thursday; observed Sunday in most U.S. dioceses). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "Is Ascension Thursday a holy day of obligation?",
+        "answer": "Yes, in the U.S. dioceses that keep it on Thursday: Catholics must attend Mass on May 6, 2027, or at a vigil Mass on Wednesday evening, May 5. Where it is moved to Sunday, May 9, the Sunday Mass fulfills the obligation."
       },
       {
-        "question": "Is Ascension a Holy Day of Obligation in the United States?",
-        "answer": "No. Ascension of the Lord is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Easter, and Catholics are encouraged to attend Mass when available."
+        "question": "Which U.S. dioceses celebrate the Ascension on Thursday?",
+        "answer": "In recent years, every diocese in the ecclesiastical provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia: roughly New England, New York, New Jersey, Pennsylvania and Nebraska. All other U.S. provinces transfer it to Sunday. Confirm with your diocese, since each province decides."
       },
       {
-        "question": "How do Catholics celebrate Ascension?",
-        "answer": "Some dioceses still observe Ascension Thursday as a Holy Day of Obligation; Praying the Novena to the Holy Spirit beginning after Ascension; and Blessing of fruits and harvest in rural Catholic communities. At Mass, White vestments; Gloria and Creed. Gospel: Luke 24:46–53 or Mark 16:15–20 or Acts 1:1–11. Preface of the Ascension is used."
+        "question": "What are the Ascension readings in 2027?",
+        "answer": "Year B: Acts 1:1–11; Psalm 47; Ephesians 1:17–23 or Ephesians 4:1–13; and Mark 16:15–20."
       },
       {
-        "question": "Why is Ascension important for Catholic faith?",
-        "answer": "Most U.S. ecclesiastical provinces transfer the solemnity to the Seventh Sunday of Easter. Christ's Ascension does not mean absence but enthronement—he reigns and sends the Spirit. Christ Returns to the Father—Mission Begins summarizes why the Church keeps returning to this observance in every generation."
+        "question": "Why is the Ascension 40 days after Easter?",
+        "answer": "Acts 1:3 says the risen Jesus appeared to the apostles \"during forty days.\" Counting Easter Sunday as the first day, the fortieth falls on a Thursday."
       },
       {
-        "question": "What Catholic feast comes before Ascension in the liturgical year?",
-        "answer": "Divine Mercy Sunday (Second Sunday of Easter (moveable)) precedes Ascension in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Is the Paschal candle put out on Ascension Thursday?",
+        "answer": "Not anymore. Before 1970 it was extinguished after the Gospel on the Ascension. Today it stays lit at the liturgy through Pentecost Sunday and is then kept near the baptismal font."
+      },
+      {
+        "question": "What Catholic feast comes before the Ascension in the liturgical year?",
+        "answer": "Divine Mercy Sunday, the Second Sunday of Easter (April 4 in 2027). After the Ascension come the Novena to the Holy Spirit and Pentecost on May 16."
       }
     ]
   },

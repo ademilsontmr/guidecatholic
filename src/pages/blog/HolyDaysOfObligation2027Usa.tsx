@@ -201,6 +201,11 @@ export default function HolyDaysOfObligation2027Usa() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>
                 In recent years the ecclesiastical provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept the Ascension on Thursday. A province includes every diocese under that archdiocese, not just the see city, so a Catholic in Connecticut, New Jersey, Pennsylvania, Nebraska, upstate New York or much of New England may be in one of them. Because the bishops of each province decide this and can revise it, check your diocesan website or parish bulletin in the spring. If yours keeps Thursday, plan for Mass on May 6 or at a vigil Mass on the evening of Wednesday, May 5.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                For what the feast celebrates, see the{" "}
+                <Link to="/blog/ascension-of-jesus/" className={linkClass}>Ascension of Jesus in the Bible</Link> and our{" "}
+                <Link to="/blog/catholic-feast-days/ascension/" className={linkClass}>Ascension feast day guide</Link>.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Assumption Falls on a Sunday</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>

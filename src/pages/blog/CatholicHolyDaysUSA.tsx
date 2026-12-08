@@ -99,8 +99,8 @@ export default function CatholicHolyDaysUSA() {
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <h3 className="font-display text-lg font-bold text-text mb-4">2. Ascension of the Lord — 40 days after Easter</h3>
-                <p className="text-text leading-relaxed text-sm mb-2"><strong>2026 date:</strong> Thursday, May 29, 2026 (traditional) — but most US dioceses transfer to Sunday, June 1, 2026</p>
-                <p className="text-text leading-relaxed text-sm">The Ascension celebrates Jesus's return to the Father forty days after the Resurrection. Traditionally celebrated on Thursday (the 40th day after Easter Sunday), most US dioceses have transferred it to the following Sunday for pastoral reasons. Check your diocese — a significant minority still celebrates on Thursday. In dioceses that celebrate on Sunday, the obligation is fulfilled by attending Sunday Mass.</p>
+                <p className="text-text leading-relaxed text-sm mb-2"><strong>2026 date:</strong> Thursday, May 14, 2026 (traditional) — but most US dioceses transfer to Sunday, May 17, 2026. <strong>2027:</strong> Thursday, May 6, or Sunday, May 9</p>
+                <p className="text-text leading-relaxed text-sm">The Ascension celebrates Jesus's return to the Father forty days after the Resurrection. Traditionally celebrated on Thursday (the 40th day after Easter Sunday), most US dioceses have transferred it to the following Sunday for pastoral reasons. Check your diocese — six provinces still celebrate on Thursday. The obligation applies on whichever day your diocese keeps the feast; in dioceses that celebrate on Sunday, it is fulfilled by attending Sunday Mass. For the story and meaning of the feast, see <Link to="/blog/ascension-of-jesus/" className="text-accent hover:underline">the Ascension of Jesus</Link>.</p>
               </div>
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
@@ -134,12 +134,13 @@ export default function CatholicHolyDaysUSA() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Saturday/Monday Dispensation Rule — Explained</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-holy-days-of-obligation-usa">
-                This is the rule that confuses most American Catholics. The USCCB has established that when a Holy Day of Obligation falls on a Saturday or a Monday, the obligation is lifted. Here is the exact rule:
+                This is the rule that confuses most American Catholics. The USCCB has established that when certain Holy Days of Obligation fall on a Saturday or a Monday, the obligation is lifted. The rule covers only three feasts: Mary, Mother of God (January 1), the Assumption (August 15) and All Saints (November 1). Here is how it works for those three:
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li><strong>Holy Day on Saturday:</strong> No obligation. Catholics are encouraged but not required to attend Mass. (Reason: it would require attending Mass on both Saturday and Sunday, which the bishops judged to be too burdensome.)</li>
                 <li><strong>Holy Day on Monday:</strong> No obligation. Catholics are encouraged but not required to attend Mass. (Reason: it would require attending Mass on both Sunday and Monday.)</li>
                 <li><strong>Holy Day on any other day (Tuesday–Friday):</strong> Full obligation applies. Catholics must attend Mass.</li>
+                <li><strong>Christmas, the Immaculate Conception and the Ascension:</strong> The Saturday/Monday rule does not apply. Christmas and December 8 are obligatory on any weekday, and the Ascension is obligatory on whichever day your diocese keeps it. (When December 8 falls on a Sunday, the Immaculate Conception moves to Monday, December 9, without the obligation.)</li>
                 <li><strong>Holy Day on Sunday:</strong> The Sunday Mass obligation automatically fulfills the Holy Day obligation.</li>
               </ul>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-holy-days-of-obligation-usa">
@@ -151,7 +152,7 @@ export default function CatholicHolyDaysUSA() {
                 The Ascension is the most complicated Holy Day in the US because different dioceses celebrate it on different days. The traditional date is Thursday (40 days after Easter Sunday). However, the USCCB has permitted dioceses to transfer it to the following Sunday.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-holy-days-of-obligation-usa">
-                As of 2026, the following US ecclesiastical provinces still celebrate the Ascension on Thursday: Boston, Hartford, New York, Newark, Omaha, Philadelphia, and Seattle. All other provinces celebrate it on Sunday. If you are unsure about your diocese, check your diocesan website or call your parish.
+                As of 2026, the following US ecclesiastical provinces still celebrate the Ascension on Thursday: Boston, Hartford, New York, Newark, Omaha, and Philadelphia. All other provinces, Seattle included, celebrate it on Sunday. In 2027 that means Thursday, May 6, in those six provinces and Sunday, May 9, everywhere else. If you are unsure about your diocese, check your diocesan website or call your parish.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Happens If You Miss a Holy Day of Obligation?</h2>
@@ -162,7 +163,7 @@ export default function CatholicHolyDaysUSA() {
                 If you miss a Holy Day of Obligation without a serious reason, you should confess this in the Sacrament of Reconciliation before receiving Communion again. The priest will give you absolution and a penance.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-holy-days-of-obligation-usa">
-                It is worth noting that the obligation is lifted when a Holy Day falls on a Saturday or Monday (as explained above), so missing Mass on those days is not a sin.
+                It is worth noting that the obligation is lifted when January 1, August 15 or November 1 falls on a Saturday or Monday (as explained above), so missing Mass on those days is not a sin.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Holy Days as Celebration, Not Just Obligation</h2>
@@ -180,7 +181,7 @@ export default function CatholicHolyDaysUSA() {
                 <p className="text-text font-semibold text-center mb-4">2026 Holy Days of Obligation — Quick Reference (USA)</p>
                 <div className="text-text text-sm space-y-2">
                   <p>✅ <strong>Jan 1</strong> — Mary, Mother of God (Thursday) — <strong>Obligation applies</strong></p>
-                  <p>✅ <strong>May 29 / Jun 1</strong> — Ascension (Thu/Sun depending on diocese)</p>
+                  <p>✅ <strong>May 14 / May 17</strong> — Ascension (Thu/Sun depending on diocese) — <strong>Obligation applies</strong></p>
                   <p>⚠️ <strong>Aug 15</strong> — Assumption (Saturday) — <strong>Obligation LIFTED</strong></p>
                   <p>✅ <strong>Nov 1</strong> — All Saints' Day (Sunday) — <strong>Fulfilled by Sunday Mass</strong></p>
                   <p>✅ <strong>Dec 8</strong> — Immaculate Conception (Tuesday) — <strong>Obligation applies</strong></p>
@@ -191,8 +192,8 @@ export default function CatholicHolyDaysUSA() {
 
             <BlogFAQ faqs={[
               { question: "How many Holy Days of Obligation are there in the United States?", answer: "There are six Holy Days of Obligation in the United States: Mary, Mother of God (January 1), the Ascension of the Lord (40 days after Easter), the Assumption of Mary (August 15), All Saints' Day (November 1), the Immaculate Conception (December 8), and Christmas (December 25). This is fewer than the universal list of ten, as the USCCB has suppressed some days with Vatican approval." },
-              { question: "What is the Saturday/Monday dispensation rule for Holy Days?", answer: "The USCCB has ruled that when a Holy Day of Obligation falls on a Saturday or a Monday, the obligation is lifted — Catholics are encouraged but not required to attend Mass. This is because attending Mass on both Saturday and Sunday (or Sunday and Monday) was judged to be too burdensome. The obligation applies in full on any other weekday (Tuesday through Friday)." },
-              { question: "Is the Ascension celebrated on Thursday or Sunday in the US?", answer: "It depends on your diocese. The traditional date is Thursday (40 days after Easter). However, most US dioceses have transferred it to the following Sunday. As of 2026, the following provinces still celebrate on Thursday: Boston, Hartford, New York, Newark, Omaha, Philadelphia, and Seattle. Check your diocesan website to confirm." },
+              { question: "What is the Saturday/Monday dispensation rule for Holy Days?", answer: "The USCCB has ruled that when Mary, Mother of God (January 1), the Assumption (August 15) or All Saints (November 1) falls on a Saturday or a Monday, the obligation is lifted — Catholics are encouraged but not required to attend Mass. This is because attending Mass on both Saturday and Sunday (or Sunday and Monday) was judged to be too burdensome. The rule does not apply to Christmas, the Immaculate Conception or the Ascension." },
+              { question: "Is the Ascension celebrated on Thursday or Sunday in the US?", answer: "It depends on your diocese. The traditional date is Thursday (40 days after Easter). However, most US dioceses have transferred it to the following Sunday. As of 2026, the following provinces still celebrate on Thursday: Boston, Hartford, New York, Newark, Omaha, and Philadelphia (Seattle and all other provinces use Sunday). In 2027 that means Thursday, May 6, or Sunday, May 9. The obligation applies on either day. Check your diocesan website to confirm." },
               { question: "Is it a mortal sin to miss a Holy Day of Obligation?", answer: "Missing a Holy Day of Obligation without a serious reason is considered a mortal sin, the same as missing Sunday Mass without cause. Serious reasons include illness, caring for a sick person, inability to travel safely, or the unavailability of Mass. If you miss a Holy Day without a serious reason, you should confess this before receiving Communion again." },
               { question: "Do the Holy Day rules in the US apply when I travel abroad?", answer: "No. When you travel to another country, you follow the Holy Day rules of that country. Many countries have more Holy Days of Obligation than the US, and the Saturday/Monday dispensation is specific to the United States. If you are unsure about the rules in a country you are visiting, check with a local parish." },
             ]} />
