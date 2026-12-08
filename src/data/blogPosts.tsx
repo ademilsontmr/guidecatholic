@@ -32,6 +32,30 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1693,
+    slug: "lent-2027",
+    title: "Lent 2027 Dates: When Does Lent Start and End?",
+    excerpt: "Lent 2027 runs from Ash Wednesday, February 10, to Holy Thursday, March 25, before Easter on March 28. Every date, the forty days, and Orthodox Lent 2027.",
+    date: "2026-12-08",
+    readTime: "8 min",
+    category: "Liturgy & Worship",
+    icon: Calendar,
+    bgColor: "bg-violet-50",
+    iconColor: "text-violet-700"
+  },
+  {
+    id: 1692,
+    slug: "psalm-51",
+    title: "Psalm 51 Catholic: Full Text, Meaning & How to Pray the Miserere",
+    excerpt: "Psalm 51, \"Have mercy on me, O God\": the full Catholic text, why it is Psalm 50 in older Bibles, what the key verses mean, and when the Church prays it.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: BookOpen,
+    bgColor: "bg-violet-50",
+    iconColor: "text-violet-600"
+  },
+  {
     id: 1691,
     slug: "saint-juan-diego",
     title: "Saint Juan Diego: Life, Tilma, Feast Day (Dec 9) & Prayer",

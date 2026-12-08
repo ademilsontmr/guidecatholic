@@ -186,10 +186,10 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
   },
   {
     slug: "immaculate-conception",
-    title: "Immaculate Conception 2026 (Tue, Dec 8): Holy Day of Obligation?",
+    title: "Solemnity of the Immaculate Conception 2026: Holy Day? (Dec 8)",
     h1: "The Immaculate Conception 2026: Tuesday, December 8",
-    description: "Yes: Tuesday, December 8, 2026 is a Holy Day of Obligation in the U.S. Vigil Mass on Dec 7, what the dogma means (Mary, not Jesus), readings and prayers.",
-    keywords: "immaculate conception 2026, december 8 2026 holy day of obligation, what is the immaculate conception, ineffabilis deus, patroness of the united states, immaculate conception mass",
+    description: "Yes: the Feast of the Immaculate Conception, Tuesday, December 8, 2026, is a Holy Day of Obligation in the U.S. What it means (Mary, not Jesus), Mass and prayers.",
+    keywords: "immaculate conception 2026, solemnity of the immaculate conception, feast of the immaculate conception, immaculate conception holy day of obligation, december 8 2026 holy day of obligation, what is the immaculate conception, ineffabilis deus, patroness of the united states, immaculate conception mass",
     readTime: "9 min",
     crumb: "Immaculate Conception",
     category: "Saints & Feast Days",
@@ -661,7 +661,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         ],
         list: [
           `First reading: {{${CBO}joel/2/|Joel 2:12-18}}, "Rend your hearts, not your garments."`,
-          `Responsorial psalm: {{${CBO}psalms/51/|Psalm 51}}, "Be merciful, O Lord, for we have sinned."`,
+          `Responsorial psalm: [[/blog/psalm-51/|Psalm 51]], "Be merciful, O Lord, for we have sinned."`,
           `Second reading: {{${CBO}2-corinthians/5/|2 Corinthians 5:20 to 6:2}}, "Now is a very acceptable time; behold, now is the day of salvation."`,
           `Gospel: {{${CBO}matthew/6/|Matthew 6:1-6, 16-18}}, almsgiving, prayer, and fasting done in secret.`,
         ],
@@ -691,6 +691,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         paragraphs: [
           "Lent runs from Ash Wednesday until the evening Mass of the Lord's Supper on Holy Thursday, when the Easter Triduum begins. Sundays keep their Lenten readings and violet vestments, except Laetare Sunday, when rose may be worn, but they are not fast days.",
           "Because March 25 falls on Holy Thursday in 2027, the Solemnity of the Annunciation is moved to Monday, April 5, 2027, after the Easter Octave.",
+          "For every Friday, the counting of the forty days and the dates of Orthodox Great Lent, see [[/blog/lent-2027/|Lent 2027 dates]].",
         ],
         table: {
           caption: "Lent and Holy Week 2027",
@@ -735,6 +736,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     ],
     prayer: "Merciful Father, as we begin this Lent marked with ashes, remind us that we are dust and that you love us still. Give us honest repentance, steady prayer, and open hands, and bring us with joy to Easter. Amen.",
     related: [
+      { href: "/blog/lent-2027/", label: "Lent 2027 dates: start, end and every Friday" },
       { href: "/blog/ash-wednesday-guide/", label: "What Ash Wednesday means" },
       { href: "/blog/ash-wednesday-2026/", label: "Ash Wednesday fasting rules" },
       { href: "/blog/ash-wednesday-prayer-catholic-guide/", label: "An Ash Wednesday evening prayer" },

@@ -15,6 +15,8 @@ import saintMatthiasApostle from "./saint-matthias-apostle";
 import howDidTheApostlesDie from "./how-did-the-apostles-die";
 import dailyMassReadingsCatholic from "./daily-mass-readings-catholic";
 import hourOfGrace from "./hour-of-grace";
+import psalm51 from "./psalm-51";
+import lent2027 from "./lent-2027";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -36,6 +38,8 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   howDidTheApostlesDie,
   dailyMassReadingsCatholic,
   hourOfGrace,
+  psalm51,
+  lent2027,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];

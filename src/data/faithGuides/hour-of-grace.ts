@@ -5,12 +5,13 @@ const READINGS = "/daily-mass-readings/december-8-2026/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "hour-of-grace",
-  title: "Hour of Grace 2026 (Dec 8, Noon to 1 PM): How to Pray It",
+  title: "Hour of Grace Dec 8, 2026: Psalm 51 Prayer, Noon to 1 PM",
   h1: "The Hour of Grace: December 8, 2026, from Noon to 1 PM",
-  description: "The Hour of Grace is noon to 1 PM on December 8. Its Rosa Mystica origin, what the Church said in 2024, and how to pray it in three steps with Psalm 51.",
-  keywords: "hour of grace, hour of grace december 8, hour of grace 2026, hour of grace prayer, rosa mystica hour of grace, hour of grace noon, miserere psalm 51 hour of grace, montichiari rosa mystica, pierina gilli",
+  description: "The Hour of Grace is noon to 1 PM on December 8, the Feast of the Immaculate Conception. How to pray it, with the full Catholic text of Psalm 51 (the Miserere).",
+  keywords: "hour of grace, hour of grace psalm 51, psalm 51 catholic, psalm 51 text, miserere prayer, hour of grace feast of the immaculate conception, hour of grace 8th december, hour of grace december 8, hour of grace 2026, hour of grace prayer, rosa mystica hour of grace, hour of grace noon, miserere psalm 51 hour of grace, montichiari rosa mystica, pierina gilli",
   readTime: "8 min",
   datePublished: "2026-12-07",
+  dateModified: "2026-12-08",
   crumb: "Hour of Grace",
   category: "Prayers & Devotions",
   lede: "Every December 8, on the Solemnity of the Immaculate Conception, many Catholics set aside the hour from noon to 1 PM for silent prayer. The practice comes from the Rosa Mystica devotion of Montichiari, Italy, and in 2024 the Holy See allowed the faithful to live it freely.",
@@ -77,6 +78,24 @@ const guide: LiturgicalFeastGuide = {
       ],
     },
     {
+      id: "psalm-51",
+      heading: "Psalm 51 (the Miserere): the full Catholic text",
+      paragraphs: [
+        "This is the psalm at the heart of the Hour of Grace. The text below is the Douay-Rheims Bible, the classic English Catholic translation, where it is numbered Psalm 50 (verses 3–21; verses 1–2 are the title, \"a psalm of David, when Nathan the prophet came to him\"). Pray it slowly; many pray it three times between noon and 1 PM.",
+        "Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity. Wash me yet more from my iniquity, and cleanse me from my sin. For I know my iniquity, and my sin is always before me.",
+        "To thee only have I sinned, and have done evil before thee: that thou mayst be justified in thy words, and mayst overcome when thou art judged. For behold I was conceived in iniquities; and in sins did my mother conceive me. For behold thou hast loved truth: the uncertain and hidden things of thy wisdom thou hast made manifest to me.",
+        "Thou shalt sprinkle me with hyssop, and I shall be cleansed: thou shalt wash me, and I shall be made whiter than snow. To my hearing thou shalt give joy and gladness: and the bones that have been humbled shall rejoice. Turn away thy face from my sins, and blot out all my iniquities.",
+        "Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit.",
+        "I will teach the unjust thy ways: and the wicked shall be converted to thee. Deliver me from blood, O God, thou God of my salvation: and my tongue shall extol thy justice. O Lord, thou wilt open my lips: and my mouth shall declare thy praise.",
+        "For if thou hadst desired sacrifice, I would indeed have given it: with burnt offerings thou wilt not be delighted. A sacrifice to God is an afflicted spirit: a contrite and humbled heart, O God, thou wilt not despise. Deal favourably, O Lord, in thy good will with Sion; that the walls of Jerusalem may be built up. Then shalt thou accept the sacrifice of justice, oblations and whole burnt offerings: then shall they lay calves upon thy altar.",
+        "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+      ],
+      callout: {
+        label: "Why Psalm 51",
+        text: `King David prayed it after the prophet Nathan confronted him over his sin with Bathsheba (2 Samuel 12). It is the Church's great psalm of repentance: it is prayed every Friday at Morning Prayer in the Liturgy of the Hours and on Ash Wednesday. Its story, the meaning of each verse and why it is numbered 50 in older Bibles are in the [[/blog/psalm-51/|Psalm 51 guide]]. A modern translation is on {{${CBO}psalms/51/|Catholic Bible Online}}.`,
+      },
+    },
+    {
       id: "sample-hour",
       heading: "A simple plan for the hour",
       paragraphs: [
@@ -116,6 +135,7 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Mary, Mystical Rose, conceived without sin, on this day of your Immaculate Conception I give this hour to God. Obtain for me true sorrow for my sins and a heart that prays. I place before you those I love who are far from your Son. Bring them home to him, as you brought the servants at Cana to listen to him. Do not let me ask for graces and forget the Giver. Lead me always to Jesus, who alone saves. Amen.",
   related: [
     { href: "/blog/immaculate-conception/", label: "The Immaculate Conception 2026" },
+    { href: "/blog/psalm-51/", label: "Psalm 51 (the Miserere): text and meaning" },
     { href: READINGS, label: "Mass readings for December 8, 2026" },
     { href: "/blog/apparitions-of-our-lady/", label: "Apparitions of Our Lady" },
     { href: "/blog/how-to-go-to-confession/", label: "How to go to confession" },

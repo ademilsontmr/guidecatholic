@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Church, CircleDot, Clock, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -45,6 +45,8 @@ const ICONS: Record<string, LucideIcon> = {
   "how-did-the-apostles-die": Cross,
   "daily-mass-readings-catholic": Sun,
   "hour-of-grace": Clock,
+  "psalm-51": BookOpen,
+  "lent-2027": Calendar,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

@@ -210,7 +210,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5017,
     "slug": "catholic-feast-days/lent-overview",
-    "title": "Season of Lent: Catholic Meaning & Traditions",
+    "title": "What Is Lent? Meaning, 40 Days & Catholic Traditions",
     "excerpt": "Season of Lent — Forty Days with the Lord in the Desert. Lent mirrors Jesus' 40 days of fasting in the wilderness before his public ministry.",
     "date": "2026-05-30",
     "readTime": "9 min",
