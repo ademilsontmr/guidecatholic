@@ -726,7 +726,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         id: "a-plan",
         heading: "A simple plan for Lent 2027",
         paragraphs: [
-          "Choose one practice for each of the three works named in the Ash Wednesday Gospel and decide it before February 10 rather than at the end of Mass. Keep it small enough to last until March 25.",
+          "Choose one practice for each of the three works named in the Ash Wednesday Gospel and decide it before February 10 rather than at the end of Mass. Keep it small enough to last until March 25. For fifty ideas and a way to choose, see [[/blog/what-to-give-up-for-lent/|what to give up for Lent]].",
         ],
         list: [
           "Prayer: the [[/blog/stations-of-the-cross/|Stations of the Cross]] on Fridays of Lent, or the daily Mass readings each morning.",
@@ -741,7 +741,8 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
       { href: "/blog/lent-2027/", label: "Lent 2027 dates: start, end and every Friday" },
       { href: "/blog/ash-wednesday-guide/", label: "What Ash Wednesday means" },
       { href: "/blog/ash-wednesday-2026/", label: "Ash Wednesday fasting rules" },
-      { href: "/blog/ash-wednesday-prayer-catholic-guide/", label: "An Ash Wednesday evening prayer" },
+      { href: "/blog/ash-wednesday-prayer-catholic-guide/", label: "Ash Wednesday prayers" },
+      { href: "/blog/what-to-give-up-for-lent/", label: "What to give up for Lent" },
       { href: "/blog/complete-catholic-lent-guide/", label: "The complete Catholic Lent guide" },
       { href: "/blog/catholic-fasting-rules/", label: "Catholic fasting rules" },
       { href: "/blog/catholic-easter/", label: "Catholic Easter 2027" },

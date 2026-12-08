@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1701,
+    slug: "what-to-give-up-for-lent",
+    title: "What to Give Up for Lent: 50 Catholic Ideas and How to Choose",
+    excerpt: "Fifty Catholic ideas for Lent 2027: food, phone and social media, comforts, habits, and what to add instead. Plus the Sunday question and what the Church requires.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Catholic Faith",
+    icon: Leaf,
+    bgColor: "bg-violet-50",
+    iconColor: "text-violet-600"
+  },
+  {
     id: 1700,
     slug: "nunc-dimittis-canticle-of-simeon",
     title: "Nunc Dimittis: The Canticle of Simeon (Text, Latin & Meaning)",
@@ -1582,8 +1594,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1571,
     slug: "ash-wednesday-prayer-catholic-guide",
-    title: "Ash Wednesday Prayer: An Evening Prayer to Begin Lent",
-    excerpt: "Ash Wednesday 2027 on February 10: Mass, ashes, US fast and abstinence norms, and prayers opening Lent toward Easter March 28.",
+    title: "Ash Wednesday Prayers 2027: Before Ashes, After Mass & at Home",
+    excerpt: "Prayers for Ash Wednesday, February 10, 2027: before and after receiving ashes, an evening prayer at home, and what \"Remember you are dust\" means.",
     date: "2026-11-07",
     readTime: "17 min",
     category: "Prayers & Devotions",

@@ -901,110 +901,92 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
   },
   {
     slug: "ash-wednesday-prayer-catholic-guide",
-    title: "Ash Wednesday Prayer: An Evening Prayer to Begin Lent",
-    h1: "Ash Wednesday: Catholic Prayers, Ashes, and Fast",
-    description: "A Catholic Ash Wednesday prayer for the evening, what the ashes on your forehead mean, keeping the day at home after Mass, and hidden versus showy penance.",
-    keywords: "ash wednesday prayer 2027, february 10 ash wednesday, ashes prayer catholic, ash wednesday fast",
-    readTime: "17 min",
+    title: "Ash Wednesday Prayers 2027: Before Ashes, After Mass & at Home",
+    h1: "Ash Wednesday Prayers: Receiving Ashes and Beginning Lent",
+    description: "Catholic prayers for Ash Wednesday, February 10, 2027: before and after receiving ashes, an evening prayer at home, what the words \"Remember you are dust\" mean, and how to keep the day.",
+    keywords: "ash wednesday prayer, ash wednesday prayer 2027, prayer for receiving ashes, ash wednesday blessing, remember you are dust prayer, ash wednesday evening prayer, ash wednesday family prayer, prayer to begin lent, february 10 2027 ash wednesday",
+    readTime: "9 min",
     datePublished: "2026-11-07",
-    crumb: "Ash Wednesday",
+    dateModified: "2026-12-08",
+    crumb: "Ash Wednesday Prayers",
     category: "Prayers & Devotions",
-    lede: "Remember you are dust is not nihilism; it is honesty that makes room for grace. On Wednesday, February 10, 2027, Catholics wear ashes, fast where bound, abstain from meat where bound, and step into Lent with Joel and Matthew on their lips.",
+    lede: "\"Remember that you are dust\" is not a threat; it is the truth that makes room for grace. On Wednesday, February 10, 2027, Catholics receive ashes, fast and abstain, and begin Lent. Here are prayers for each part of the day, and what the ashes ask of us.",
     answer:
-      "Ash Wednesday is Wednesday, February 10, 2027, a day of fast and abstinence in the Latin Church. " +
-      "Ashes signify repentance in the spirit of " +
+      "Ash Wednesday is Wednesday, February 10, 2027, the first day of Lent and a day of fast and abstinence in the Latin Church. " +
+      "As the priest or minister traces the cross of ashes, he says either \"Repent, and believe in the Gospel\" (Mark 1:15) or \"Remember that you are dust, and to dust you shall return\" (Genesis 3:19). " +
+      "The Gospel of the day, " +
       `{{${CBO}matthew/6/|Matthew 6:1–6, 16–18}}` +
-      ", where Jesus rewards hidden penance seen by the Father. " +
-      "In the United States, abstinence from meat binds those fourteen and older; fasting binds those eighteen through fifty-nine on this day with the usual one full meal and two smaller meals. " +
-      "Mass texts, imposition formulas, and evening prayer are on " +
+      ", names the three works of Lent: prayer, fasting and almsgiving, done for the Father who sees in secret. " +
+      "Below are short prayers for before and after receiving ashes and an evening prayer for home; the date, Mass schedule and fasting norms are on our [[/blog/ash-wednesday/|Ash Wednesday 2027]] page, and more prayers are on " +
       `{{${GC_ASH_WED}|Catholic Bible Online's Ash Wednesday prayer guide}}` +
-      " alongside [[/blog/ash-wednesday/|Ash Wednesday]] dates and norms.",
+      ".",
     facts: [
-      { label: "Date", value: "February 10, 2027" },
-      { label: "Fast", value: "Ages 18–59 US norms" },
-      { label: "Abstinence", value: "Age 14+, no meat" },
-      { label: "Easter", value: "March 28, 2027" },
-      { label: "Formulas", value: "Repent and believe; or Remember you are dust" },
-      { label: "Ashes", value: "Sacramental sign, not indulgence" },
-      { label: "US holy day", value: "Not a holy day of obligation" },
-      { label: "Confession", value: "Complements ashes; does not replace" },
+      { label: "Date", value: "Wednesday, February 10, 2027" },
+      { label: "Formulas", value: "\"Repent, and believe in the Gospel\" or \"Remember that you are dust\"" },
+      { label: "Fast", value: "Ages 18 to 59: one full meal and two smaller meals" },
+      { label: "Abstinence", value: "Age 14 and older: no meat" },
+      { label: "Obligation", value: "Not a Holy Day of Obligation" },
+      { label: "The ashes", value: "Burned palms from the previous Palm Sunday" },
     ],
+    timelineHeading: "Ash Wednesday and the weeks after",
     timeline: [
-      { when: "Joel 2", what: "Return with whole heart; first reading option." },
-      { when: "Matthew 6", what: "Gospel on almsgiving, prayer, fasting." },
-      { when: "February 10 morning", what: "Parishes impose ashes." },
-      { when: "February 10 day", what: "Fast and abstinence for those bound." },
-      { when: "First Lent Friday", what: "February 13 abstinence from meat." },
-      { when: "March 26", what: "Good Friday second obligatory fast." },
-      { when: "March 28", what: "Easter toward which ashes aim." },
-      { when: "Year B", what: "Mark on Sundays through Lent." },
+      { when: "Tuesday, February 9", what: "Mardi Gras, or Shrove Tuesday: a traditional day for confession before Lent." },
+      { when: "Wednesday, February 10", what: "Ash Wednesday: ashes, fast and abstinence." },
+      { when: "Friday, February 12", what: "First Friday of Lent: abstinence from meat." },
+      { when: "Sunday, February 14", what: "First Sunday of Lent: the temptation in the desert (Mark 1:12–15)." },
+      { when: "Sunday, March 21", what: "Palm Sunday: the palms blessed today become next year's ashes." },
+      { when: "Friday, March 26", what: "Good Friday: the second day of fast and abstinence." },
+      { when: "Sunday, March 28", what: "Easter Sunday." },
     ],
     sections: [
       {
         id: "ashes",
-        heading: "Ashes on the forehead",
+        heading: "What the ashes mean",
         paragraphs: [
-          "Burned palms from last Passiontide become grey dust traced in a cross. The sign is public penance for a day, not a holiness contest. Mass with Word and Eucharist is the norm; ashes outside Mass are pastoral exceptions, not the ideal. Ashes are a sacramental sign of repentance and mortality; they do not absolve sin the way sacramental confession does.",
-          "Palm ashes from last Passiontide recall that the crowd praised Christ before Good Friday silence. Ashes are dust plus memory, not magic powder. Campus ministries stock gluten-free hosts and clear ash instructions for students with celiac concerns. In the United States, abstinence from meat binds from age fourteen; the fast of Ash Wednesday binds ages eighteen through fifty-nine, health permitting.",
-          "Fasting diabetics consult physicians before Ash Wednesday; catechesis repeats that health excuses are real. Snow days moving ashes to Thursday still keep Wednesday fast if bishop confirms; check diocesan websites.",
+          "The ashes come from the palms blessed on the previous Palm Sunday, burned and blessed again at the Ash Wednesday liturgy. The branches that greeted Christ as king become the dust of our repentance. In Scripture, ashes and sackcloth are the sign of a people turning back to God: Job repents \"in dust and ashes\" (Job 42:6), and the king of Nineveh sits in ashes when Jonah preaches (Jonah 3:6).",
+          "The two formulas say the same thing from two sides. \"Remember that you are dust\" repeats what God said to Adam: life is short and belongs to God. \"Repent, and believe in the Gospel\" repeats the first words of Jesus' preaching in Mark: turn around, because good news has come. The ashes are a sacramental, a sign that disposes us to receive grace; they do not forgive sins the way the sacrament of confession does.",
+          "In the United States the minister usually traces a cross on the forehead. In Rome and much of Europe ashes are sprinkled on the crown of the head. Both follow the Roman Missal.",
         ],
       },
       {
-        id: "fast-table",
-        heading: "Fast and abstinence explained",
+        id: "before",
+        heading: "A prayer before receiving ashes",
         paragraphs: [
-          "One full meal plus two snacks that do not equal another full meal for fast obligors. No meat for abstainers. Coffee and juice between meals still count as the small intakes United States norms allow on fast days when they do not equal another full meal. Diabetics deserve preaching that medicine is not betrayal of the law.",
-          "Priests remind assemblies that ashes are not tickets to skip confession if mortal sin burdens conscience. Muslims and Jews fasting same calendar week invite interfaith sobriety conversations without syncretism.",
+          "Pray this in the pew while the ashes are blessed, or in line:",
+          "Lord, I am dust, and you love me still.\nI come forward to receive this sign\nnot to be seen by others, but to be seen by you.\nTurn my heart back to you.\nShow me the sin I need to leave behind,\nand give me the grace to begin again. Amen.",
         ],
-        table: {
-          caption: "Ash Wednesday obligations (U.S. Latin Church)",
-          headers: ["Rule", "Who"],
-          rows: [
-            ["Abstain from meat", "Age 14 and older"],
-            ["Fast", "Ages 18–59 if health permits"],
-            ["Encouraged penance", "All the baptized"],
-          ],
-        },
       },
       {
-        id: "hypocrisy",
-        heading: "Hidden versus showy penance",
+        id: "after",
+        heading: "A prayer after receiving ashes",
         paragraphs: [
-          "Jesus warns against trumpets for alms. Wear ashes without filming them for applause. Workplaces that ban religious symbols may still let employees return after lunch with ashes if safety policy allows; know labor law, not only rubrics. Photography policies in some parishes discourage flash during imposition; humility includes restraint on social media.",
-          "February 10, 2027 binds Latin Catholics in the United States to fast for those ages eighteen through fifty-nine who are healthy, and to abstain from meat for those fourteen and older, beginning at midnight and continuing through the day until the fast is broken after suitable prayer. Pastors repeat health exemptions plainly so diabetics are not shamed and nursing mothers are not bullied into hunger that harms infants.",
+          "Back in your place, or as you leave the church:",
+          "Lord Jesus, you fasted forty days for me.\nLet this cross on my forehead be written on my heart.\nKeep me faithful to prayer, honest in fasting,\nand generous to the poor this Lent,\nso that I may rise with you at Easter. Amen.",
+        ],
+      },
+      {
+        id: "the-day",
+        heading: "Keeping the day",
+        paragraphs: [
+          "The fast begins at midnight, not when you receive ashes. Catholics from 18 through 59 eat one full meal and may take two smaller meals that together do not equal it; water and other drinks do not break the fast. Everyone 14 and older abstains from meat. The sick, pregnant and nursing women, and others with a serious reason are excused. The full rules are on the [[/blog/ash-wednesday-2026/|fasting and abstinence]] page.",
+          "There is no rule about how long to keep the ashes on. Many people leave them until evening as a quiet witness; if work or health requires washing them off, nothing is lost. What matters is the Gospel of the day: Jesus warns against practicing piety \"to be seen,\" so the ashes are not a badge but a reminder.",
+          "Ash Wednesday is a good day to settle your Lenten practice if you have not yet. For ideas and a way to choose, see [[/blog/what-to-give-up-for-lent/|what to give up for Lent]].",
         ],
       },
       {
         id: "evening",
-        heading: "After Mass at home",
+        heading: "An evening prayer at home",
         paragraphs: [
-          "Simple supper, one Lent book opened, schedule confession within two weeks. Families who cannot attend morning Mass because of school may seek parishes with evening imposition while remembering that fast began at midnight, not at the moment of ashes.",
-          "Ashes on bald heads trace the cross no less than on hair; servers should not joke about visibility. Imposition of ashes is a sacramental sign, not second baptism; communicants in mortal sin still need confession even when the cross is visible on the commute. Preachers who name that sequence protect the sacramental system from folk theology that treats soot as automatic forgiveness.",
+          "At supper or before bed, gather the household. Read the Gospel of the day, Matthew 6:1–6, 16–18, and pray [[/blog/psalm-51/|Psalm 51]], the psalm of the Mass, together. Let each person name the one practice they will keep this Lent. Then pray the prayer below and end with the Our Father.",
+          "If you could not get to church, you can still pray this. Ashes are not required, and the fast and abstinence bind whether or not you received them.",
         ],
       },
       {
-        id: "ecumenical",
-        heading: "Ashes beyond Catholic parishes",
+        id: "lent-ahead",
+        heading: "The Sundays of Lent 2027",
         paragraphs: [
-          "Some Christians receive ashes ecumenically; Catholics continue catechesis on full communion. Hospital chaplains impose ashes on wards when patients cannot reach church; dignity matters more than choir quality.",
-          "Imposition on infants is pastoral custom in some cultures; catechists explain it is parental hope, not infant penance. Evening Mass crowds on Ash Wednesday include nurses, cooks, and warehouse staff who could not attend morning liturgy; ushers who count fire-code capacity early prevent the shame of turning away penitents at the door. Mercy includes logistics.",
-        ],
-      },
-      {
-        id: "forty-days",
-        heading: "Enter the weekly map",
-        paragraphs: [
-          "Begin [[/blog/forty-days-lent-prayers-reflections-guide/|forty days guide]] tonight with Palm Sunday March 21 marked. Campus ministries stock extra ashes for evening Masses when students miss morning labs.",
-          "Evening Mass crowds need ushers trained for fire code capacity when everyone arrives after work. Palm ashes from Passiontide 2026 carried in brass urns link dust to the Hosanna crowd soon shouting Crucify; catechists explain continuity so children do not think the priest scooped gravel from the parking lot.",
-        ],
-      },
-      {
-        id: "ash-wednesday-2027-day",
-        heading: "February 10, 2027 across the day",
-        paragraphs: [
-          "Latin Rite ministers trace the cross on foreheads while some Eastern Catholics receive ashes differently; visitors should follow local rubrics without arguing at the Communion rail. Employers who photograph employees for marketing must respect workers wearing ashes unless safety law forbids residue near food plants. First Communicants wearing ashes to soccer practice witness honestly if coaches explain the sign means repentance, not dirtiness. Night Prayer after a sparse supper completes the day better than complaining online about hunger performatively. Commuters pack face wipes not to erase the cross but to clean hands before keyboards while keeping forehead witness until aftercare allows. Diabetics receive preaching that fast law includes medical exemption forms pastors sign without eyebrow raises.",
-          "Evening Mass crowds need childcare volunteers trained in ash smudges on toddlers’ bangs. Sand trucks spreading salt on icy Ash Wednesday sidewalks cooperate with ministries when parking lots freeze after evening Mass. Employers posting dress-code photos of ashen foreheads need legal counsel; catechists supply one sentence on witness versus brand policy. GC_ASH_WED plus /blog/ash-wednesday/ cover obligation ages and meal pattern. Fast on February 10 ends Catholic eating pattern for obligors until modest meals later. Bring non-Catholic friends to Mass with explanation beforehand. Pray evening prayer after ashes even if dinner is sparse. Ashes washed for healthcare compliance still left the soul marked if confession follows; catechists teach both body and conscience.",
-          "Employers scheduling lunch meetings on Ash Wednesday should offer modest meal windows for fasting employees without ridicule. Evening polling on whether to eat meat accidentally on the first day of abstinence belongs to honest examination, not shame spirals. Collecting alms at the doors on Ash Wednesday funds Lent poor boxes if announced transparently. Ministers trace the cross while saying repent and believe in the Gospel; the formula is proclamation, not talisman. Catechists teach that wiping ashes before dinner does not undo fasting begun at midnight, because the law binds the baptized body, not only the stained forehead selfies display.",
+          "In 2027 the Sunday readings follow Year B. The first two Sundays read Mark: the temptation in the desert (Mark 1:12–15) and the Transfiguration (Mark 9:2–10). The next three read John: the cleansing of the Temple (John 2:13–25), \"God so loved the world\" (John 3:14–21), and the grain of wheat that must die (John 12:20–33). Parishes with catechumens may use the Year A Gospels of the Samaritan woman, the man born blind and Lazarus on the third, fourth and fifth Sundays.",
+          "For every date between the ashes and Easter, see [[/blog/lent-2027/|Lent 2027 dates]].",
         ],
       },
     ],
@@ -1012,23 +994,21 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
     prayerHeading: "Ash Wednesday evening prayer",
     related: [
       { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+      { href: "/blog/what-to-give-up-for-lent/", label: "What to give up for Lent" },
+      { href: "/blog/ash-wednesday-guide/", label: "What Ash Wednesday means" },
       { href: "/blog/shrove-tuesday-catholic-prayer-guide/", label: "Shrove Tuesday" },
       { href: "/blog/forty-days-lent-prayers-reflections-guide/", label: "Forty days of Lent" },
-      { href: "/blog/catholic-fasting-prayer-lent-guide/", label: "Fasting prayer" },
       { href: "/blog/lent-repentance-examination-conscience-guide/", label: "Examination of conscience" },
-      { href: "/blog/complete-catholic-fasting-guide/", label: "Complete fasting guide" },
     ],
     faqs: [
-      { question: "When is Ash Wednesday 2027?", answer: "February 10, 2027." },
-      { question: "Holy day of obligation?", answer: "Not in the United States." },
-      { question: "Meat allowed?", answer: "No for those bound by abstinence." },
-      { question: "Who fasts?", answer: "Ages 18–59 unless exempt." },
-      { question: "Forehead or head?", answer: "Roman Rite custom is forehead." },
-      { question: "Wash ashes off?", answer: "Traditionally worn through the day." },
-      { question: "Do ashes forgive?", answer: "No; sign only." },
-      { question: "Children fast?", answer: "Young children not obliged." },
-      { question: "Where is the Ash Wednesday twin on Catholic Bible Online?", answer: "Catholic Bible Online publishes the matching Ash Wednesday prayer guide under the same slug as Guide Catholic." },
-      { question: "When is Easter 2027?", answer: "Easter Sunday falls on March 28, 2027." },
+      { question: "What is a good prayer for Ash Wednesday?", answer: "Psalm 51, the psalm of the Ash Wednesday Mass (\"Have mercy on me, O God\"), is the Church's own prayer for the day. The short prayers above are for before and after receiving ashes and for the evening at home." },
+      { question: "What does the priest say when giving ashes?", answer: "Either \"Repent, and believe in the Gospel\" (Mark 1:15) or \"Remember that you are dust, and to dust you shall return\" (Genesis 3:19)." },
+      { question: "When is Ash Wednesday 2027?", answer: "Wednesday, February 10, 2027. Easter follows on Sunday, March 28." },
+      { question: "Is Ash Wednesday a Holy Day of Obligation?", answer: "No. Mass is strongly encouraged but not required. The fast and abstinence still apply." },
+      { question: "How long do you keep ashes on?", answer: "There is no rule. Many people keep them on through the day; washing them off for work or any other reason is fine." },
+      { question: "Do ashes forgive sins?", answer: "No. Ashes are a sacramental, a sign of repentance. Mortal sins are forgiven in the sacrament of confession." },
+      { question: "Can children receive ashes?", answer: "Yes, anyone can, including children and babies. Children under 14 are not bound by abstinence, and those under 18 are not bound to fast." },
+      { question: "When is Easter 2027?", answer: "Sunday, March 28, 2027." },
     ],
   },
   {

@@ -24,6 +24,7 @@ import epiphany from "./epiphany";
 import threeKingsDay from "./three-kings-day";
 import whyWasJesusBaptized from "./why-was-jesus-baptized";
 import nuncDimittis from "./nunc-dimittis-canticle-of-simeon";
+import whatToGiveUpForLent from "./what-to-give-up-for-lent";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -54,6 +55,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   threeKingsDay,
   whyWasJesusBaptized,
   nuncDimittis,
+  whatToGiveUpForLent,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];
