@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1711,
+    slug: "saint-john-the-baptist",
+    title: "Saint John the Baptist: Life, Death, Feast Days and Meaning",
+    excerpt: "Who was St. John the Baptist? His birth to Zechariah and Elizabeth, his preaching at the Jordan, the Lamb of God, his martyrdom under Herod, and his feast days in 2027.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Saints & Feast Days",
+    icon: Droplets,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1710,
     slug: "five-first-saturdays-devotion",
     title: "Five First Saturdays Devotion: How to Make It, the Promise and 2027 Dates",

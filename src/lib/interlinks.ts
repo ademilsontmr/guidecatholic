@@ -45,6 +45,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Benediction of the Blessed Sacrament": "/blog/benediction-of-the-blessed-sacrament/",
   "Litany of the Sacred Heart": "/blog/litany-of-the-sacred-heart/",
   "Five First Saturdays": "/blog/five-first-saturdays-devotion/",
+  "Saint John the Baptist": "/blog/saint-john-the-baptist/",
+  "John the Baptist": "/blog/saint-john-the-baptist/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

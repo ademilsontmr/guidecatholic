@@ -510,8 +510,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5042,
     "slug": "catholic-feast-days/nativity-of-john-baptist",
-    "title": "Nativity of St. John the Baptist: Catholic Meaning & Traditions",
-    "excerpt": "Nativity of St. John the Baptist — Voice in the Wilderness—Six Months Before Christ. One of only three birthdays celebrated in the liturgical calendar...",
+    "title": "Nativity of St. John the Baptist 2027 (June 24): Readings, Meaning & Traditions",
+    "excerpt": "The Nativity of St. John the Baptist 2027 is Thursday, June 24. Why the Church keeps his birthday, the Vigil and Day readings, and St. John's Eve traditions.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",
