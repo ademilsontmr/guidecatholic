@@ -693,7 +693,7 @@ export const SAINT_LIFE_GUIDES: SaintLifeGuide[] = [
     readTime: "18 min",
     crumb: "Saint Monica",
     lede: "Monica followed her son from North Africa to Milan and died at Ostia once he had been baptized. Augustine wrote the story himself. It is the best case we have of a parent's long prayer. It is not a formula.",
-    answer: "Saint Monica was born at Thagaste, in present-day Algeria, around 331, and died at Ostia, near Rome, in 387. She was the mother of [[/blog/saint-augustine-of-hippo/|Saint Augustine]]. Her feast is August 27. Augustine's Confessions, especially Book IX, are the source for her last days. Christians ask her to pray for children who have left the faith. Her story does not promise that any particular child will return.",
+    answer: "Saint Monica was born at Thagaste, in present-day Algeria, around 331, and died at Ostia, near Rome, in 387. She was the mother of Saint Augustine. Her feast is August 27. Augustine's Confessions, especially Book IX, are the source for her last days. Christians ask her to pray for children who have left the faith. Her story does not promise that any particular child will return.",
     facts: [
       { label: "Born", value: "About 331, at Thagaste (Souk Ahras, Algeria)" },
       { label: "Died", value: "387, at Ostia, age 56" },

@@ -60,6 +60,7 @@ const ICONS: Record<string, LucideIcon> = {
   "easter-prayers": Sun,
   "ascension-of-jesus": Cloud,
   "veni-creator-spiritus": Flame,
+  "athanasian-creed": BookOpen,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

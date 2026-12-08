@@ -41,6 +41,7 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Ascension of Jesus": "/blog/ascension-of-jesus/",
   "Veni Creator Spiritus": "/blog/veni-creator-spiritus/",
   "Veni Creator": "/blog/veni-creator-spiritus/",
+  "Athanasian Creed": "/blog/athanasian-creed/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

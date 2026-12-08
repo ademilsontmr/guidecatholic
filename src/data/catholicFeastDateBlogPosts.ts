@@ -438,8 +438,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5036,
     "slug": "catholic-feast-days/trinity-sunday",
-    "title": "Solemnity of the Most Holy Trinity: Catholic Guide",
-    "excerpt": "Solemnity of the Most Holy Trinity — One God in Three Persons—Faith's Central Mystery. Instituted by Pope John XXII in 1334, originally as a local...",
+    "title": "Trinity Sunday 2027 (May 23): Readings, Meaning & Traditions",
+    "excerpt": "Trinity Sunday 2027 is May 23, the Sunday after Pentecost. The Year B readings, the history of the feast since 1334, the Mass obligation and ways to keep the day.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

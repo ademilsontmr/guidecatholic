@@ -27,6 +27,8 @@ export default function WhatIsTheTrinity() {
         title="Holy Trinity Explained: 1 God in 3 Persons (Catholic)"
         description="What is the Holy Trinity? Plain-English Catholic guide to Father, Son, and Holy Spirit — one God in three Persons, with Scripture and Creed."
         url="https://guidecatholic.com/blog/what-is-the-holy-trinity/"
+        datePublished="2026-04-24"
+        dateModified="2026-12-08"
       />
       <BreadcrumbSchema
         items={[
@@ -141,6 +143,9 @@ export default function WhatIsTheTrinity() {
                 <li><strong>Macedonianism</strong> (4th century) — Some accepted the full divinity of the Son but denied the full divinity of the Holy Spirit. The Council of Constantinople (381 AD) defined the full divinity of the Holy Spirit and completed the Nicene Creed.</li>
                 <li><strong>Modalism</strong> — The teaching that Father, Son, and Holy Spirit are not distinct Persons but three modes or masks of one Person. This was condemned as heresy.</li>
               </ul>
+              <p className="text-text leading-relaxed mb-6">
+                The fullest of the ancient statements of this faith is the <Link to="/blog/athanasian-creed/" className="text-accent hover:underline">Athanasian Creed</Link> (Quicumque vult), a Latin creed from around the year 500 that teaches we worship &ldquo;one God in Trinity, and Trinity in unity, neither confusing the Persons nor dividing the substance.&rdquo;
+              </p>
 
               <QuizCTA
                 title="How deep is your Catholic faith?"
@@ -169,8 +174,8 @@ export default function WhatIsTheTrinity() {
                 <li><strong>Prayer</strong> — Catholics pray to the Father, through the Son, in the Holy Spirit. The Mass is addressed to the Father, offered through Christ, in the power of the Spirit.</li>
                 <li><strong>Baptism</strong> — Baptism is performed "in the name of the Father, and of the Son, and of the Holy Spirit" — the person is incorporated into the life of the Trinity.</li>
                 <li><strong>The Sign of the Cross</strong> — The most basic Catholic prayer is a profession of Trinitarian faith.</li>
-                <li><strong>The Gloria</strong> — "Glory be to the Father, and to the Son, and to the Holy Spirit" — the doxology that ends every decade of the Rosary and many other prayers.</li>
-                <li><strong>Trinity Sunday</strong> — The Sunday after Pentecost is dedicated to the mystery of the Trinity. In 2026, Trinity Sunday falls on May 31.</li>
+                <li><strong>The Glory Be</strong> — "Glory be to the Father, and to the Son, and to the Holy Spirit" — the doxology that ends every decade of the Rosary, the psalms of the Divine Office and many other prayers. (The Gloria sung at Mass, "Glory to God in the highest," is a different hymn, though it too praises the three Persons.)</li>
+                <li><strong>Trinity Sunday</strong> — The Sunday after Pentecost is dedicated to the mystery of the Trinity. In 2027, Trinity Sunday falls on May 23.</li>
               </ul>
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
@@ -197,7 +202,7 @@ export default function WhatIsTheTrinity() {
               { question: "What is the Holy Trinity?", answer: "The Holy Trinity is the central mystery of the Christian faith — the teaching that God is one Being in three distinct Persons: Father, Son, and Holy Spirit. The three Persons are distinct (the Father is not the Son, etc.) but share one divine nature. This is not a contradiction: God is one in nature but three in Person." },
               { question: "Is the Trinity in the Bible?", answer: "The word 'Trinity' does not appear in the Bible, but the doctrine is drawn from the totality of biblical revelation. Key texts include Matthew 28:19 (the baptismal formula), John 1:1 (the Word was God), John 14:16-17 (the promise of the Holy Spirit), and the account of Jesus's baptism (Matthew 3:16-17), where all three Persons are present simultaneously." },
               { question: "What is the difference between the Father, Son, and Holy Spirit?", answer: "The three Persons of the Trinity are distinguished by their eternal relations: the Father is the unoriginated origin who eternally generates the Son; the Son is eternally begotten of the Father; and the Holy Spirit eternally proceeds from the Father and the Son. These relations are eternal — there was never a time when the Son did not exist or the Spirit did not proceed." },
-              { question: "When is Trinity Sunday?", answer: "Trinity Sunday is the Sunday after Pentecost, dedicated to the mystery of the Holy Trinity. In 2026, Trinity Sunday falls on May 31. It is followed by Corpus Christi on June 4 (or June 7 in countries where it is transferred to Sunday)." },
+              { question: "When is Trinity Sunday?", answer: "Trinity Sunday is the Sunday after Pentecost, dedicated to the mystery of the Holy Trinity. In 2027, Trinity Sunday falls on May 23. It is followed by Corpus Christi on Thursday, May 27 (or Sunday, May 30, in the United States and other countries where it is transferred to Sunday)." },
               { question: "How do Catholics pray to the Trinity?", answer: "Catholics pray to the Father, through the Son, in the Holy Spirit. The Mass is addressed to the Father, offered through Christ, in the power of the Spirit. The Sign of the Cross, the Glory Be, and the baptismal formula are all Trinitarian prayers. Every Catholic prayer is implicitly Trinitarian." },
             ]} />
 

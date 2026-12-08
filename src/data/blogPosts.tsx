@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1707,
+    slug: "athanasian-creed",
+    title: "The Athanasian Creed (Quicumque Vult): Full Text in Latin and English, Meaning and History",
+    excerpt: "The Athanasian Creed in Latin and English: who wrote it, what it teaches about the Trinity and the Incarnation, how to read its warnings, and why it was prayed on Trinity Sunday.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Bible & Faith",
+    icon: BookOpen,
+    bgColor: "bg-indigo-50",
+    iconColor: "text-indigo-600"
+  },
+  {
     id: 1706,
     slug: "veni-creator-spiritus",
     title: "Veni Creator Spiritus: Latin and English Text, Meaning and the Pentecost Indulgence",
