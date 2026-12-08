@@ -2423,7 +2423,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "slug": "corpus-christi-procession",
     "name": "Corpus Christi Procession",
     "shortName": "Eucharistic Procession",
-    "dateLabel": "Corpus Christi solemnity (moveable)",
+    "dateLabel": "Corpus Christi (Thursday after Trinity Sunday; Sunday in the U.S.)",
     "month": null,
     "day": null,
     "isMoveable": true,
@@ -2432,54 +2432,56 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Christ Walks Among His People in the Host",
-    "title": "Corpus Christi Procession: Catholic Meaning & Traditions",
-    "metaDescription": "Corpus Christi Procession explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Corpus Christi Procession — Christ Walks Among His People in the Host. Eucharistic processions became widespread after the feast's institution in the...",
-    "readTime": "9 min",
-    "directAnswer": "Corpus Christi Procession is a widely practiced Catholic devotion tied to the calendar celebrated on Corpus Christi solemnity (moveable). Eucharistic processions became widespread after the feast's institution in the 13th century. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Christ Walks Among His People in the Host — that is the spiritual key Catholics reach for when Eucharistic Procession arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Eucharistic Procession. Canon law encourages public witness to faith, including processions on this day. Keep this fact in view when explaining Eucharistic Procession to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "Eucharistic Procession is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. Four altars at corners represent the four Gospels or stages of salvation history in some traditions. Keep this fact in view when explaining Eucharistic Procession to children or RCIA candidates — specificity beats slogans. Pope Francis restored the Rome procession along Via Merulana after a pandemic pause. Keep this fact in view when explaining Eucharistic Procession to children or RCIA candidates — specificity beats slogans. The Roman Missal's collects and prefaces for Eucharistic Procession already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Eucharistic Procession borrows that steady Gospel weather. You are not inventing piety on Eucharistic Procession; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Eucharistic Procession, they are invited to believe more deeply — liturgy and doctrine refuse to split. Eucharistic processions became widespread after the feast's institution in the 13th century. Keep this fact in view when explaining Eucharistic Procession to children or RCIA candidates — specificity beats slogans. Calendar devotions make doctrine tactile — candles, processions, and novenas children can remember. Christ Walks Among His People in the Host is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Corpus Christi Procession is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. Procession follows Mass; Tantum ergo sung at benediction. Humeral veil covers the priest bearing the monstrance. Proper prayers for Eucharistic processions in the Roman Ritual. Proper collects and prefaces belong to Eucharistic Procession — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Eucharistic Procession extend worship into kitchens and sidewalks without replacing the Eucharist. Children strewing flower petals before the monstrance; Multiple parishes converging at a central shrine in large cities; and Benediction at outdoor altars along the route. Immigrant communities frequently keep Eucharistic Procession with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Eucharistic Procession beats a cluttered checklist.",
-    "howToCelebrate": "Eucharistic Procession is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Children strewing flower petals before the monstrance. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Corpus Christi Procession is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Eucharistic Procession reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Ordinary Time is discipleship without seasonal spotlight — steady fidelity. Christ Walks Among His People in the Host opens a door to reconciliation that secular “fresh starts” rarely offer. You will meet Eucharistic Procession again next year as a different person — that is why repetition is mercy.",
+    "title": "Corpus Christi Procession 2027: What Happens, the Route & How to Take Part",
+    "metaDescription": "The Corpus Christi procession in 2027 (Sunday, May 30, in the U.S.; Thursday, May 27, elsewhere): what happens, the canopy, monstrance and outdoor altars, Benediction, the plenary indulgence, and how to take part.",
+    "excerpt": "The Eucharistic procession of Corpus Christi 2027: May 30 in the U.S., May 27 elsewhere. What happens, the outdoor altars and Benediction, the indulgence, and etiquette for taking part.",
+    "readTime": "8 min",
+    "directAnswer": "The Corpus Christi procession is the public procession in which the Eucharist, carried in a monstrance under a canopy, is taken through the streets after Mass on the Solemnity of the Most Holy Body and Blood of Christ. In 2027 it takes place on Sunday, May 30, in the United States, where the feast is moved to Sunday, and on Thursday, May 27, where the feast is kept on Thursday. Canon law asks for it where the bishop judges it possible (canon 944), and devoutly taking part carries a plenary indulgence under the usual conditions. Taking part is encouraged, not required.",
+    "intro": "On most days the Eucharist stays inside the church. On Corpus Christi the Church carries it out into the streets, so that the Lord who walked the roads of Galilee passes through the neighborhoods where his people live and work. The procession is a public act of faith that the Host is not a symbol but Christ himself, and an act of blessing on the city.",
+    "scriptureAndTradition": "Processions with the Eucharist spread soon after Pope Urban IV extended the feast of Corpus Christi to the whole Latin Church in 1264, and by the fourteenth century they had become the feast's signature. The Council of Trent (1551) defended them as a public profession of faith in the Real Presence. In German-speaking lands the procession traditionally stops at four outdoor altars, where the opening of each of the four Gospels is read and a blessing is given. In Rome the procession goes from the Basilica of Saint John Lateran along the Via Merulana to Saint Mary Major.",
+    "biblicalRoots": "Israel carried the Ark of the Covenant, the sign of God's presence, in procession, and David danced before it as it entered Jerusalem (2 Samuel 6:12–15). The crowds walked with Jesus into Jerusalem with branches and song (Mark 11:8–10). Christians see in the procession the same God dwelling with his people, now under the sign of bread, and the pilgrim Church walking with Christ toward the heavenly city.",
+    "theologicalMeaning": "The Church teaches that Christ is truly, really and substantially present in the Eucharist and remains present as long as the appearances of bread remain (Catechism 1374–1377). Because he is present, he is adored, \"not only during Mass but also outside of it\" (Catechism 1378). The procession expresses that faith publicly and joins adoration to mission: the Lord received at the altar is carried to the world he came to save.",
+    "liturgicalCelebration": "According to the Church's ritual for worship of the Eucharist outside Mass, the procession preferably follows the Mass at which the Host to be carried was consecrated. The priest or deacon wears a humeral veil and carries the monstrance, usually under a canopy, with candles and incense; the faithful follow with hymns such as the Pange Lingua, Lauda Sion and other Eucharistic songs. The procession may stop at outdoor altars for Benediction, and it ends with Benediction of the Blessed Sacrament in church, with the Tantum Ergo, before the Host is returned to the tabernacle.",
+    "traditionsAndDevotions": "Children who have just made their First Communion often walk in their First Communion clothes and scatter flower petals before the monstrance. Families along the route decorate doors and windows with flowers, candles and images, and in some countries streets are covered with carpets of flowers or colored sawdust. Bells ring, banners and confraternities lead the way, and the outdoor altars are dressed by parishes or neighborhoods. In many U.S. cities several parishes combine for one large procession.",
+    "howToCelebrate": "Go to the Corpus Christi Mass, Sunday, May 30, 2027, in the United States, and stay for the procession. Walk behind the Blessed Sacrament rather than in front of it, unless you have a role. Kneel when the monstrance passes or at the blessings, or bow deeply if you cannot kneel. Sing, pray or keep silence rather than chat. If your parish does not process outdoors, take part in adoration after Mass or join a neighboring parish's procession.",
+    "holyDayAndMassObligation": "Taking part in the procession is not obligatory. In the United States Corpus Christi is celebrated on Sunday, so the Sunday Mass obligation applies on May 30, 2027. Where the feast is kept on Thursday and is a holy day of obligation, as in some European and Latin American countries, Mass is required that day.",
+    "whyItMatters": "Processions show that faith is not only a private matter. When Catholics walk behind the Eucharist through ordinary streets, they confess that Christ is Lord of the whole city, and they bring his blessing to people who might never enter a church.",
     "highlights": [
-      "Date: Corpus Christi solemnity (moveable)",
-      "Liturgical season: Ordinary Time",
-      "Rank: devotion",
-      "Liturgical color: white",
-      "Eucharistic processions became widespread after the feast's institution in the 13th century.",
-      "Canon law encourages public witness to faith, including processions on this day.",
-      "Four altars at corners represent the four Gospels or stages of salvation history in some traditions.",
-      "Pope Francis restored the Rome procession along Via Merulana after a pandemic pause."
+      "2027: Sunday, May 30, in the U.S.; Thursday, May 27, where the feast stays on Thursday",
+      "The Host is carried in a monstrance, usually under a canopy, by a priest or deacon",
+      "Canon 944 asks for a public procession on Corpus Christi where the bishop judges it possible",
+      "May stop at outdoor altars for Benediction; ends with Benediction in church",
+      "Plenary indulgence for devoutly taking part, under the usual conditions",
+      "Customs: First Communion children, flower petals, carpets of flowers, four outdoor altars"
     ],
     "faqs": [
       {
-        "question": "What is Corpus Christi Procession in the Catholic Church?",
-        "answer": "Corpus Christi Procession is a widely practiced Catholic devotion tied to the calendar. It is celebrated on Corpus Christi solemnity (moveable). Eucharistic processions became widespread after the feast's institution in the 13th century. Catholics honor it through Mass, prayer, and customs such as: Children strewing flower petals before the monstrance; Multiple parishes converging at a central shrine in large cities; and Benediction at outdoor altars along the route."
+        "question": "When is the Corpus Christi procession in 2027?",
+        "answer": "In the United States, on Sunday, May 30, 2027, usually right after a Corpus Christi Mass. Where the feast is kept on Thursday, the procession is on Thursday, May 27, or sometimes on the following Sunday."
       },
       {
-        "question": "When is Eucharistic Procession celebrated?",
-        "answer": "Eucharistic Procession follows a moveable schedule: Corpus Christi solemnity (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "What happens during a Corpus Christi procession?",
+        "answer": "After Mass, the priest or deacon carries the consecrated Host in a monstrance, usually under a canopy, through the streets with candles, incense and hymns. The procession may stop at outdoor altars for Benediction and ends with Benediction in church."
       },
       {
-        "question": "Is Eucharistic Procession a Holy Day of Obligation in the United States?",
-        "answer": "No. Corpus Christi Procession is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "Is there an indulgence for the Corpus Christi procession?",
+        "answer": "Yes. A plenary indulgence is granted to those who devoutly take part in a solemn Eucharistic procession, especially on Corpus Christi, under the usual conditions of confession, Communion, prayer for the Pope's intentions and detachment from sin."
       },
       {
-        "question": "How do Catholics celebrate Eucharistic Procession?",
-        "answer": "Children strewing flower petals before the monstrance; Multiple parishes converging at a central shrine in large cities; and Benediction at outdoor altars along the route. At Mass, Procession follows Mass; Tantum ergo sung at benediction. Humeral veil covers the priest bearing the monstrance. Proper prayers for Eucharistic processions in the Roman Ritual."
+        "question": "Do I have to take part in the procession?",
+        "answer": "No. Mass is the obligation (in the U.S., the Sunday obligation on May 30, 2027); the procession is a devotion the Church strongly encourages."
       },
       {
-        "question": "Why is Eucharistic Procession important for Catholic faith?",
-        "answer": "Canon law encourages public witness to faith, including processions on this day. Four altars at corners represent the four Gospels or stages of salvation history in some traditions. Christ Walks Among His People in the Host summarizes why the Church keeps returning to this observance in every generation."
+        "question": "Why are there four altars in some Corpus Christi processions?",
+        "answer": "In the German tradition, the procession stops at four outdoor altars, where the opening of each of the four Gospels is read and the people are blessed with the Sacrament, a sign of blessing on the whole town."
       },
       {
-        "question": "What Catholic feast comes before Eucharistic Procession in the liturgical year?",
-        "answer": "Corpus Christi (Thursday after Trinity Sunday (observed Sunday in U.S.)) precedes Eucharistic Procession in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "How should I behave during a Eucharistic procession?",
+        "answer": "Walk behind the Blessed Sacrament, sing or pray, kneel or bow when it passes or at the blessings, dress modestly and keep phones away."
+      },
+      {
+        "question": "What comes before the Corpus Christi procession in the liturgical year?",
+        "answer": "Trinity Sunday (May 23, 2027) comes the Sunday before Corpus Christi; the Sacred Heart of Jesus follows on Friday, June 4, 2027."
       }
     ]
   },

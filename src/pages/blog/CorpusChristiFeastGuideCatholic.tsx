@@ -23,7 +23,7 @@ export default function CorpusChristiFeastGuideCatholic() {
         <link rel="canonical" href="https://guidecatholic.com/blog/corpus-christi-feast-guide-catholic/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title="Corpus Christi: Catholic Feast Day Guide (Meaning, Mass & Processions)" description="Corpus Christi feast day guide — Real Presence, Mass, Eucharistic processions, and how U.S. Catholics celebrate." url="https://guidecatholic.com/blog/corpus-christi-feast-guide-catholic/" datePublished="2026-05-30" />
+      <ArticleSchema title="Corpus Christi: Catholic Feast Day Guide (Meaning, Mass & Processions)" description="Corpus Christi feast day guide — Real Presence, Mass, Eucharistic processions, and how U.S. Catholics celebrate." url="https://guidecatholic.com/blog/corpus-christi-feast-guide-catholic/" datePublished="2026-05-30" dateModified="2026-12-08" />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -59,11 +59,11 @@ export default function CorpusChristiFeastGuideCatholic() {
             <div className="aspect-video bg-yellow-100 rounded-2xl flex items-center justify-center mb-10"><Sun className="w-24 h-24 text-yellow-700" strokeWidth={1.5} /></div>
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium">Corpus Christi honors Christ truly present in the Eucharist — in the U.S. celebrated on the Sunday after Trinity Sunday (June 7, 2026) with Mass and often outdoor processions with the Blessed Sacrament in a monstrance.</p>
+                <p className="text-lg text-text leading-relaxed font-medium">Corpus Christi honors Christ truly present in the Eucharist — in the U.S. celebrated on the Sunday after Trinity Sunday (May 30, 2027) with Mass and often outdoor processions with the Blessed Sacrament in a monstrance.</p>
               </div>
               <BlogArticleAd slot="1906776249" />
 
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-feast-guide-catholic">Corpus Christi falls on the Thursday after Trinity Sunday (or the following Sunday in many countries). In the United States, the bishops transfer the solemnity to Sunday so more faithful can participate. In 2026, Corpus Christi Sunday is June 7.</LinkedText>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-feast-guide-catholic">Corpus Christi falls on the Thursday after Trinity Sunday (or the following Sunday in many countries). In the United States, the bishops transfer the solemnity to Sunday so more faithful can participate. In 2027, Corpus Christi Sunday is May 30; the universal date is Thursday, May 27.</LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Corpus Christi Celebrates</h2>
               <p className="text-text leading-relaxed mb-6">Unlike Christmas or Easter, Corpus Christi is not primarily about a past event. It honors a present mystery: Jesus Christ is truly, really, and substantially present in the consecrated Host. The Catechism teaches that the whole Christ is contained in the Eucharist (CCC 1374).</p>
@@ -72,8 +72,8 @@ export default function CorpusChristiFeastGuideCatholic() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Happens at Corpus Christi Mass</h2>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li>White vestments symbolizing joy and glory.</li>
-                <li>Reading from John 6 — the Bread of Life discourse.</li>
-                <li>The sequence Lauda Sion before the Gospel (where the rubrics provide for it).</li>
+                <li>Readings that change each year: in 2027 (Year B), Exodus 24, Hebrews 9 and Mark 14, the Last Supper; Year A reads John 6, the Bread of Life discourse, and Year C the multiplication of the loaves in Luke 9.</li>
+                <li>The sequence Lauda Sion, which is optional on this feast and is sung before the Gospel Alleluia.</li>
                 <li>Renewed profession of faith in the Real Presence through homily and hymns.</li>
                 <li>Many parishes expose the Blessed Sacrament after Mass for adoration.</li>
               </ul>
@@ -89,7 +89,7 @@ export default function CorpusChristiFeastGuideCatholic() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Eucharistic Processions in the USA</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-feast-guide-catholic">The Eucharistic procession is Corpus Christi&apos;s most visible custom. The priest carries the Blessed Sacrament in a monstrance under a canopy; the faithful follow singing hymns. Cities with strong Catholic heritage — Chicago, New Orleans, Philadelphia, Los Angeles — often hold outdoor processions. The National Eucharistic Revival has renewed this practice in many dioceses.</LinkedText>
-              <p className="text-text leading-relaxed mb-6">Processions may stop at outdoor altars for benediction. Kneel when the Host passes. Dress modestly. Processions are public witness: Catholics proclaim that Christ is not a symbol but truly present.</p>
+              <p className="text-text leading-relaxed mb-6">Processions may stop at outdoor altars for <Link to="/blog/benediction-of-the-blessed-sacrament/" className="text-accent hover:underline">Benediction</Link> and end with Benediction in church. Kneel when the Host passes. Dress modestly. Processions are public witness: Catholics proclaim that Christ is not a symbol but truly present.</p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Is Corpus Christi a Holy Day of Obligation?</h2>
               <p className="text-text leading-relaxed mb-6">In the United States, Corpus Christi is celebrated on Sunday and is not a separate weekday Holy Day of Obligation. Catholics fulfill their Sunday duty by attending Mass that weekend. In some other countries, the Thursday observance remains a day of obligation.</p>
@@ -107,7 +107,7 @@ export default function CorpusChristiFeastGuideCatholic() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-feast-guide-catholic">Surveys show many U.S. Catholics do not believe in the Real Presence. Corpus Christi is the Church&apos;s annual answer: Christ is here, now, in every tabernacle. The feast invites renewed catechesis, adoration, and reverence at Communion — genuflecting, fasting one hour, and receiving on the tongue or hand with devotion.</LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Tantum Ergo — Eucharistic Hymn (English)</h2>
-              <p className="text-text leading-relaxed mb-4">St. Thomas Aquinas composed this hymn for Corpus Christi. Catholics pray it during Benediction and after adoration. The final two verses are often sung at every Eucharistic procession:</p>
+              <p className="text-text leading-relaxed mb-4">The Tantum Ergo is the last two stanzas of the Pange Lingua, the hymn St. Thomas Aquinas wrote for Vespers of Corpus Christi. Catholics sing it at Benediction, just before the blessing, and at the end of every Eucharistic procession:</p>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-6 text-text text-sm leading-relaxed space-y-2">
                 <p><em>Down in adoration falling, Lo! the sacred Host we hail; Lo! o&apos;er ancient forms departing, newer rites of grace prevail; Faith for all defects supplying, where the feeble senses fail.</em></p>
                 <p><em>To the everlasting Father, and the Son who reigns on high, with the Spirit blessed proceeding forth from each eternally, be salvation, honor, blessing, might and endless majesty. Amen.</em></p>
@@ -134,7 +134,7 @@ export default function CorpusChristiFeastGuideCatholic() {
               </ul>
             </div>
             <BlogFAQ faqs={[
-              { question: "When is Corpus Christi 2026 in the United States?", answer: "In 2026, Corpus Christi is celebrated on Sunday, June 7, in the U.S. (transferred from the Thursday after Trinity Sunday, which would be June 4)." },
+              { question: "When is Corpus Christi 2027 in the United States?", answer: "In 2027, Corpus Christi is celebrated on Sunday, May 30, in the U.S. (transferred from the Thursday after Trinity Sunday, May 27)." },
               { question: "Is Corpus Christi a Holy Day of Obligation in the USA?", answer: "No separate weekday obligation applies. Because the U.S. celebrates Corpus Christi on Sunday, Catholics attend Mass as on any Sunday." },
               { question: "What is a Corpus Christi procession?", answer: "A public procession in which the Blessed Sacrament is carried in a monstrance under a canopy while the faithful sing and pray — a witness to belief in the Real Presence." },
               { question: "What should I do if my parish has no procession?", answer: "Attend Mass, spend time in adoration if offered, pray the Tantum Ergo at home, and consider visiting a nearby parish that holds a procession." },

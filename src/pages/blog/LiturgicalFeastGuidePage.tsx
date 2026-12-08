@@ -61,6 +61,7 @@ const ICONS: Record<string, LucideIcon> = {
   "ascension-of-jesus": Cloud,
   "veni-creator-spiritus": Flame,
   "athanasian-creed": BookOpen,
+  "benediction-of-the-blessed-sacrament": Sun,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

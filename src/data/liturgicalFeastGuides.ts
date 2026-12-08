@@ -1281,6 +1281,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     keywords: "corpus christi 2027, corpus christi 2027 usa, when is corpus christi 2027, solemnity of the most holy body and blood of christ, eucharistic procession, real presence, lauda sion, corpus christi thursday or sunday",
     readTime: "8 min",
     crumb: "Corpus Christi USA",
+    dateModified: "2026-12-08",
     category: "Liturgy & Worship",
     lede: "Corpus Christi, the Solemnity of the Most Holy Body and Blood of Christ, celebrates the Real Presence of Jesus in the Eucharist. In the United States it is kept on Sunday, May 30, 2027.",
     answer: "In the United States, Corpus Christi is celebrated on Sunday, May 30, 2027, because the U.S. bishops transfer the solemnity from Thursday to Sunday. The universal calendar date is Thursday, May 27, 2027, the Thursday after Trinity Sunday. The feast honors the Real Presence of Christ, Body, Blood, soul, and divinity, in the Eucharist, and is traditionally marked by a Eucharistic procession.",
@@ -1373,7 +1374,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "The Eucharistic procession",
         paragraphs: [
           "Canon 944 encourages a public procession through the streets on this solemnity, where it can be done well. The priest carries the Blessed Sacrament in a monstrance, often under a canopy, with candles, incense, hymns, and the faithful following. Children who have just made their First Communion sometimes scatter flower petals.",
-          "Many processions stop at outdoor altars for Benediction, and end with Benediction in the church. If a parish cannot process outdoors, an extended period of [[/blog/eucharistic-adoration/|Eucharistic adoration]] after Mass keeps the feast. Kneel when the Sacrament passes, or bow deeply if you cannot kneel.",
+          "Many processions stop at outdoor altars for Benediction, and end with [[/blog/benediction-of-the-blessed-sacrament/|Benediction of the Blessed Sacrament]] in the church. Devoutly taking part in a solemn Eucharistic procession, especially on Corpus Christi, carries a plenary indulgence under the usual conditions; see the [[/blog/catholic-feast-days/corpus-christi-procession/|Corpus Christi procession]] page. If a parish cannot process outdoors, an extended period of [[/blog/eucharistic-adoration/|Eucharistic adoration]] after Mass keeps the feast. Kneel when the Sacrament passes, or bow deeply if you cannot kneel.",
         ],
       },
       {
@@ -1394,6 +1395,8 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     prayer: "Lord Jesus Christ, truly present in the Most Holy Sacrament, we adore you on this feast. Receive our processions and our silence, make us one Body in you, and send us out to serve the hungry you love. Amen.",
     related: [
       { href: "/blog/corpus-christi-feast-guide-catholic/", label: "Corpus Christi feast guide" },
+      { href: "/blog/benediction-of-the-blessed-sacrament/", label: "Benediction of the Blessed Sacrament" },
+      { href: "/blog/catholic-feast-days/corpus-christi-procession/", label: "The Corpus Christi procession 2027" },
       { href: "/blog/what-is-transubstantiation/", label: "What is transubstantiation?" },
       { href: "/blog/eucharistic-adoration/", label: "Eucharistic adoration" },
       { href: "/blog/pentecost-sunday/", label: "Pentecost 2027" },

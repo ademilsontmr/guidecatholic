@@ -462,8 +462,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5038,
     "slug": "catholic-feast-days/corpus-christi-procession",
-    "title": "Corpus Christi Procession: Catholic Meaning & Traditions",
-    "excerpt": "Corpus Christi Procession — Christ Walks Among His People in the Host. Eucharistic processions became widespread after the feast's institution in the...",
+    "title": "Corpus Christi Procession 2027: What Happens, the Route & How to Take Part",
+    "excerpt": "The Eucharistic procession of Corpus Christi 2027: May 30 in the U.S., May 27 elsewhere. What happens, the outdoor altars and Benediction, the indulgence, and etiquette for taking part.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

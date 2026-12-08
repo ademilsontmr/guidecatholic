@@ -19,7 +19,7 @@ export default function CorpusChristiCatholic() {
       <Helmet>
         <title>Corpus Christi: The Feast of the Body and Blood of Christ | Guide Catholic</title>
         <meta name="description" content="What is Corpus Christi? Learn about the feast of the Body and Blood of Christ — its history, the Eucharistic procession, the prayers of St." />
-        <meta name="keywords" content="corpus christi catholic, feast of corpus christi, body and blood of christ, corpus christi procession, corpus christi 2026, eucharist feast day, thomas aquinas corpus christi" />
+        <meta name="keywords" content="corpus christi catholic, feast of corpus christi, body and blood of christ, corpus christi procession, corpus christi 2027, eucharist feast day, thomas aquinas corpus christi" />
         <link rel="canonical" href="https://guidecatholic.com/blog/corpus-christi-catholic/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
@@ -27,6 +27,8 @@ export default function CorpusChristiCatholic() {
         title="Corpus Christi: The Feast of the Body and Blood of Christ"
         description="What is Corpus Christi? Learn about the feast of the Body and Blood of Christ — its history, the Eucharistic procession, the prayers of St."
         url="https://guidecatholic.com/blog/corpus-christi-catholic/"
+        datePublished="2026-04-24"
+        dateModified="2026-12-08"
       />
       <BreadcrumbSchema
         items={[
@@ -83,7 +85,7 @@ export default function CorpusChristiCatholic() {
               <BlogArticleAd slot="1906776249" />
 
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
-                Corpus Christi — Latin for "Body of Christ" — is the solemnity that celebrates the Real Presence of Jesus Christ in the Eucharist. It is celebrated on the Thursday after Trinity Sunday (or, in some countries, on the following Sunday), approximately 60 days after Easter. In 2026, Corpus Christi falls on June 4.
+                Corpus Christi — Latin for "Body of Christ" — is the solemnity that celebrates the Real Presence of Jesus Christ in the Eucharist. It is celebrated on the Thursday after Trinity Sunday (or, in some countries, on the following Sunday), 60 days after Easter. In 2027, Corpus Christi falls on Thursday, May 27, and is celebrated in the United States on Sunday, May 30.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
                 The feast is distinctive in the Catholic calendar because it is not primarily about a historical event (like Christmas or Easter) but about a present reality: the ongoing presence of Christ in the Blessed Sacrament. Every Mass, every tabernacle, every monstrance in every Catholic church in the world contains what the Church believes to be the Body, Blood, Soul, and Divinity of Jesus Christ. Corpus Christi is the feast that celebrates this extraordinary truth.
@@ -131,7 +133,7 @@ export default function CorpusChristiCatholic() {
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">Lauda Sion (Praise, O Zion)</h3>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
-                The Lauda Sion is the sequence (a special hymn sung before the Gospel) for the Corpus Christi Mass. It is a theological masterpiece — a precise and beautiful exposition of Catholic Eucharistic doctrine in verse. It teaches that Christ is wholly present under each species (bread and wine), that the accidents (appearances) of bread and wine remain while the substance changes, and that the Eucharist is the same sacrifice as Calvary.
+                The Lauda Sion is the sequence of the Corpus Christi Mass, a special hymn that may be sung before the Gospel Alleluia. Unlike the Easter and Pentecost sequences it is optional, and a shorter form beginning 'Ecce panis angelorum' ('Behold the bread of angels') may be used. It is a theological masterpiece — a precise and beautiful exposition of Catholic Eucharistic doctrine in verse. It teaches that Christ is wholly present under each species (bread and wine) and in every fragment, that the appearances of bread and wine remain while the substance changes, and that the figures of the Old Testament — Isaac, the paschal lamb, the manna — pointed to this Bread.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Eucharistic Procession</h2>
@@ -167,15 +169,15 @@ export default function CorpusChristiCatholic() {
                 This teaching is based on the words of Jesus himself at the Last Supper ("This is my body... This is my blood") and in the Bread of Life discourse in John 6, where Jesus says: "My flesh is real food and my blood is real drink. Whoever eats my flesh and drinks my blood remains in me, and I in them" (John 6:55-56).
               </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Corpus Christi 2026: When and How to Celebrate</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Corpus Christi 2027: When and How to Celebrate</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
-                In 2026, the solemnity of Corpus Christi falls on Thursday, June 4 (or Sunday, June 7, in countries where it is transferred to Sunday). It is a Holy Day of Obligation in some countries (including parts of Europe and Latin America) but not in the United States, where it is celebrated on the Sunday after Trinity Sunday.
+                In 2027, the solemnity of Corpus Christi falls on Thursday, May 27, or on Sunday, May 30, in countries where it is transferred to Sunday, including the United States. Where it is kept on Thursday it is a Holy Day of Obligation in some countries (including parts of Europe and Latin America). In the United States it is celebrated on Sunday, so the Sunday Mass obligation covers it.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
                 Ways to celebrate Corpus Christi:
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
-                <li><strong>Attend Mass.</strong> The Corpus Christi Mass is one of the most beautiful in the liturgical year, with the Lauda Sion sequence and the Tantum Ergo at the end.</li>
+                <li><strong>Attend Mass.</strong> The Corpus Christi Mass is one of the most beautiful in the liturgical year, with the Lauda Sion sequence; where a procession or Benediction follows, the Tantum Ergo is sung at the end.</li>
                 <li><strong>Participate in the procession.</strong> If your parish holds a Corpus Christi procession, participate. It is a powerful act of public faith.</li>
                 <li><strong>Make a Holy Hour.</strong> Spend an hour in Eucharistic adoration before the Blessed Sacrament, meditating on the Real Presence.</li>
                 <li><strong>Read about the Eucharist.</strong> Deepen your understanding of the Real Presence by reading the Bread of Life discourse (John 6), the Catechism's section on the Eucharist (CCC 1322-1419), or a book on Eucharistic theology.</li>
@@ -184,7 +186,7 @@ export default function CorpusChristiCatholic() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Eucharistic Revival</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
-                In recent years, the Catholic Church in the United States has launched a National Eucharistic Revival — a multi-year initiative to renew Catholics' faith in and devotion to the Real Presence of Christ in the Eucharist. Studies have shown that a significant percentage of Catholics do not believe in the Real Presence — a crisis that the bishops have sought to address through catechesis, adoration, and renewed Eucharistic devotion.
+                From 2022 to 2025, the Catholic Church in the United States held a National Eucharistic Revival — a multi-year initiative to renew Catholics' faith in and devotion to the Real Presence of Christ in the Eucharist, with a National Eucharistic Congress in Indianapolis in July 2024. Studies have shown that a significant percentage of Catholics do not believe in the Real Presence — a crisis that the bishops have sought to address through catechesis, adoration, and renewed Eucharistic devotion.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="corpus-christi-catholic">
                 Corpus Christi is the feast that stands at the heart of this revival. It is the Church's annual declaration that the Eucharist is not a symbol, not a memorial, not a spiritual metaphor — but the living Body and Blood of Jesus Christ, present in every tabernacle, offered at every Mass, received by every communicant who approaches with faith and love.
@@ -199,11 +201,11 @@ export default function CorpusChristiCatholic() {
             </div>
 
             <BlogFAQ faqs={[
-              { question: "What is Corpus Christi?", answer: "Corpus Christi (Latin for 'Body of Christ') is a Catholic solemnity that celebrates the Real Presence of Jesus Christ in the Eucharist. It is celebrated on the Thursday after Trinity Sunday (or the following Sunday in some countries), approximately 60 days after Easter. In 2026, it falls on June 4." },
+              { question: "What is Corpus Christi?", answer: "Corpus Christi (Latin for 'Body of Christ') is a Catholic solemnity that celebrates the Real Presence of Jesus Christ in the Eucharist. It is celebrated on the Thursday after Trinity Sunday (or the following Sunday in some countries), 60 days after Easter. In 2027, it falls on Thursday, May 27, and is celebrated in the United States on Sunday, May 30." },
               { question: "Who started the feast of Corpus Christi?", answer: "The feast was largely promoted by St. Juliana of Liège (1193–1258), a Belgian mystic who had a vision that the liturgical calendar lacked a feast dedicated to the Eucharist. Pope Urban IV instituted it for the universal Church in 1264, after the Miracle of Bolsena. He commissioned St. Thomas Aquinas to compose the liturgy." },
               { question: "What is the Corpus Christi procession?", answer: "The Corpus Christi procession is a public procession in which the consecrated Host is carried through the streets in a monstrance under a canopy, accompanied by the faithful singing hymns. It is a public act of faith in the Real Presence of Christ in the Eucharist. The procession typically stops at four outdoor altars, where the priest blesses the four directions of the compass." },
-              { question: "What hymns are sung at Corpus Christi?", answer: "The two most famous hymns of Corpus Christi were composed by St. Thomas Aquinas: the Pange Lingua (whose last two stanzas, the Tantum Ergo, are sung at Benediction throughout the year) and the Lauda Sion (the sequence sung before the Gospel at the Corpus Christi Mass). Both are masterpieces of medieval Latin poetry and Eucharistic theology." },
-              { question: "Is Corpus Christi a Holy Day of Obligation?", answer: "In some countries (parts of Europe and Latin America), Corpus Christi is a Holy Day of Obligation. In the United States, it is not a Holy Day of Obligation, but it is celebrated on the Sunday after Trinity Sunday. Catholics are encouraged to attend Mass and participate in Eucharistic processions on this day." },
+              { question: "What hymns are sung at Corpus Christi?", answer: "The two most famous hymns of Corpus Christi were composed by St. Thomas Aquinas: the Pange Lingua (whose last two stanzas, the Tantum Ergo, are sung at Benediction throughout the year) and the Lauda Sion (the optional sequence sung before the Gospel Alleluia at the Corpus Christi Mass). Both are masterpieces of medieval Latin poetry and Eucharistic theology." },
+              { question: "Is Corpus Christi a Holy Day of Obligation?", answer: "In some countries (parts of Europe and Latin America), Corpus Christi is a Holy Day of Obligation. In the United States it is celebrated on the Sunday after Trinity Sunday (May 30 in 2027), so the Sunday Mass obligation applies and there is no separate weekday obligation. Catholics are encouraged to take part in Eucharistic processions and Benediction on this day." },
             ]} />
 
             <RelatedArticles currentSlug="corpus-christi-catholic" />

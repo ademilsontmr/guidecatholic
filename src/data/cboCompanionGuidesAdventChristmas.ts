@@ -1126,7 +1126,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
       },
       {
         "label": "Magnificat",
-        "value": "{{https://catholicbibleonline.com/bible/luke/1/|Luke 1:46–55}} fits domestic Vespers"
+        "value": "Luke 1:46–55 fits domestic Vespers"
       },
       {
         "label": "DOGM",

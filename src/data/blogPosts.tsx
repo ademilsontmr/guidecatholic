@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1708,
+    slug: "benediction-of-the-blessed-sacrament",
+    title: "Benediction of the Blessed Sacrament: What Happens, the Prayers and the Hymns",
+    excerpt: "What happens at Benediction, step by step: exposition, adoration, the O Salutaris and Tantum Ergo in Latin and English, the blessing with the monstrance, the Divine Praises, and Corpus Christi.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Liturgy & Worship",
+    icon: Sun,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1707,
     slug: "athanasian-creed",
     title: "The Athanasian Creed (Quicumque Vult): Full Text in Latin and English, Meaning and History",

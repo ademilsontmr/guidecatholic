@@ -4351,19 +4351,19 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/corpus-christi-catholic/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/corpus-christi-feast-guide-catholic/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/corpus-christi-usa/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7977,7 +7977,7 @@
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/ascension/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/pentecost-novena/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/trinity-sunday/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/corpus-christi-procession/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/corpus-christi-procession/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/sacred-heart/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/sacred-heart-first-friday/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/immaculate-heart/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
@@ -8257,6 +8257,12 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/athanasian-creed/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://guidecatholic.com/blog/benediction-of-the-blessed-sacrament/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
