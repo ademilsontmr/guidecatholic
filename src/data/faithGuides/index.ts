@@ -32,6 +32,7 @@ import ascensionOfJesus from "./ascension-of-jesus";
 import veniCreatorSpiritus from "./veni-creator-spiritus";
 import athanasianCreed from "./athanasian-creed";
 import benedictionOfTheBlessedSacrament from "./benediction-of-the-blessed-sacrament";
+import litanyOfTheSacredHeart from "./litany-of-the-sacred-heart";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -70,6 +71,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   veniCreatorSpiritus,
   athanasianCreed,
   benedictionOfTheBlessedSacrament,
+  litanyOfTheSacredHeart,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];

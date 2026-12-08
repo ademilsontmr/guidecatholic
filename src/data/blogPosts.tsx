@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1709,
+    slug: "litany-of-the-sacred-heart",
+    title: "Litany of the Sacred Heart of Jesus: Full Text, Meaning and When to Pray It",
+    excerpt: "The full Litany of the Sacred Heart with its 33 invocations, the Bible verse behind each, its approval by Leo XIII in 1899, and when to pray it: First Fridays, June and the Solemnity on June 4, 2027.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-rose-50",
+    iconColor: "text-rose-600"
+  },
+  {
     id: 1708,
     slug: "benediction-of-the-blessed-sacrament",
     title: "Benediction of the Blessed Sacrament: What Happens, the Prayers and the Hymns",

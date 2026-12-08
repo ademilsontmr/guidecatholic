@@ -2490,7 +2490,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "slug": "sacred-heart",
     "name": "Solemnity of the Most Sacred Heart of Jesus",
     "shortName": "Sacred Heart",
-    "dateLabel": "Friday after the second Sunday after Pentecost (moveable)",
+    "dateLabel": "Friday after the second Sunday after Pentecost (19 days after Pentecost)",
     "month": null,
     "day": null,
     "isMoveable": true,
@@ -2499,54 +2499,58 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Burning Love That Pierced the Cross",
-    "title": "Solemnity of the Most Sacred Heart of Jesus: Catholic Guide",
-    "metaDescription": "Solemnity of the Most Sacred Heart of Jesus explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Solemnity of the Most Sacred Heart of Jesus — Burning Love That Pierced the Cross. Devotion promoted after St. Margaret Mary Alacoque's visions in...",
-    "readTime": "9 min",
-    "directAnswer": "Solemnity of the Most Sacred Heart of Jesus is a solemnity — among the highest ranks on the Catholic calendar celebrated on Friday after the second Sunday after Pentecost (moveable). Devotion promoted after St. Margaret Mary Alacoque's visions in Paray-le-Monial (1673–1675). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "When Sacred Heart comes around in the Ordinary Time season, Burning Love That Pierced the Cross names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Solemnity of the Most Sacred Heart of Jesus — its readings, rank, and lived practice. Jesus requested a feast on the Friday after Corpus Christi octave—now calculated from Pentecost. That detail is what most Catholics actually search when they type “Sacred Heart” into a browser.",
-    "scriptureAndTradition": "What Catholics celebrate on Sacred Heart is received faith — biblical memory handed on in the Church's worship. The pierced heart symbolizes Christ's love revealed on the Cross and in the Eucharist. Homilists and parents can build an entire short talk from this single concrete point about Sacred Heart. Pope Leo XIII consecrated the human race to the Sacred Heart in 1899. Keep this fact in view when explaining Sacred Heart to children or RCIA candidates — specificity beats slogans. Reading the proper orations for Sacred Heart before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Without Christmas or Easter fireworks, Sacred Heart still asks for discipleship in the semi-continuous readings. Liturgical historians show how local churches kept memory until observances like Sacred Heart entered wider calendars.",
-    "theologicalMeaning": "Sacred Heart is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Devotion promoted after St. Margaret Mary Alacoque's visions in Paray-le-Monial (1673–1675). That detail is what most Catholics actually search when they type “Sacred Heart” into a browser. Solemnities carry Creed-level weight — Gloria, Creed, and the Church's fuller ceremonial when rubrics allow. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Burning Love That Pierced the Cross.",
-    "liturgicalCelebration": "Solemnity of the Most Sacred Heart of Jesus is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria and Creed. Gospel from John 19 or Luke 15 on divine love. Preface of the Sacred Heart may be used. Proper collects and prefaces belong to Sacred Heart — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Treat the Missal texts of Sacred Heart as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Sacred Heart should feel like aftershocks of Mass, not competitors to it. Enthronement of the Sacred Heart image in Catholic homes; First Friday Mass and confession devotion; and National consecrations renewed in times of crisis. Ask older parishioners how they kept Sacred Heart; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Sacred Heart beats a cluttered checklist.",
-    "howToCelebrate": "Sacred Heart is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Preview the readings for Sacred Heart so the liturgy is recognition, not surprise. Enthronement of the Sacred Heart image in Catholic homes. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Sacred Heart, then go when you can.",
-    "holyDayAndMassObligation": "Solemnity of the Most Sacred Heart of Jesus is not among U.S. Holy Days of Obligation, yet it keeps solemnity rank — among the Church's highest ordinary celebrations. Prioritize Mass, unnecessary work rest, and home marking of the day when extra liturgies are offered. Moveable dating means the parish bulletin and USCCB calendar are authoritative each year for Sacred Heart. Your presence encourages pastors who add confessions, novenas, or processions when the faithful ask.",
-    "whyItMatters": "Sacred Heart belongs to that long obedience of Sundays and weekdays. Burning Love That Pierced the Cross names gratitude when abundance makes prayer feel optional. Returning to Sacred Heart each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "Sacred Heart of Jesus 2027 (June 4): Feast Day Readings, Meaning & Traditions",
+    "metaDescription": "The Solemnity of the Most Sacred Heart of Jesus is Friday, June 4, 2027. What it celebrates, the Year B readings, its history from Paray-le-Monial to Dilexit Nos, the Friday abstinence, and how to keep the day.",
+    "excerpt": "The Sacred Heart of Jesus 2027 is Friday, June 4. What the solemnity celebrates, the Year B readings, its history, the lifted Friday abstinence, and ways to honor the day.",
+    "readTime": "8 min",
+    "directAnswer": "The Solemnity of the Most Sacred Heart of Jesus falls on the Friday after the Second Sunday after Pentecost, nineteen days after Pentecost: in 2027, Friday, June 4. It honors the love of Christ, God and man, under the sign of his Heart pierced on the Cross. It is not a holy day of obligation in the United States, but because it is a solemnity the usual Friday abstinence from meat does not apply that day. The next day, Saturday, June 5, 2027, is the memorial of the Immaculate Heart of Mary.",
+    "intro": "The Church keeps this solemnity at the end of the great feasts that follow Easter: Pentecost, the Trinity, Corpus Christi and then the Heart of Christ, the source of all of them. The Catechism says that the Heart of Jesus, pierced by our sins and for our salvation, is \"the chief sign and symbol\" of the love with which he loves the Father and every human being (CCC 478). The feast invites a personal response: love for love, and reparation for the coldness with which that love is met.",
+    "scriptureAndTradition": "Devotion to the wounded side of Christ goes back to the Fathers and the medieval mystics, but its modern form comes from Saint Margaret Mary Alacoque, a Visitation nun at Paray-le-Monial, France, who reported visions of Christ between 1673 and 1675. In them Jesus asked for Communion on First Fridays, a holy hour and a feast of his Heart on the Friday after the octave of Corpus Christi. Her Jesuit confessor, Saint Claude de la Colombière, spread the devotion. Clement XIII allowed the feast in some places in 1765; Pius IX extended it to the whole Church in 1856; Leo XIII consecrated the human race to the Sacred Heart in 1899; Pius XII wrote Haurietis Aquas in 1956; and Pope Francis published Dilexit Nos in 2024, on the 350th anniversary of the apparitions.",
+    "biblicalRoots": "In the Bible the heart is the center of the person, the seat of thought, will and love. Jesus calls himself \"meek and humble of heart\" (Matthew 11:29) and promises that rivers of living water will flow from within him (John 7:37–39). On the Cross a soldier opens his side with a lance and blood and water flow out (John 19:34), which the Fathers read as the birth of the Church and her sacraments. The prophets had already spoken of God's own heart: \"My heart is overwhelmed, my pity is stirred\" (Hosea 11:8).",
+    "theologicalMeaning": "The devotion is not to an organ but to the person of the Word made flesh, loved and adored in his human heart, which is united to his divinity. That heart is the sign of a threefold love: the divine love of the Son, the burning charity of his human will, and his human feelings. The feast calls for consecration, giving ourselves to a love that gave itself first, and for reparation, consoling Christ by loving him and making amends for sins against his love.",
+    "liturgicalCelebration": "White vestments, the Gloria and the Creed, and the proper Preface of the Sacred Heart. The readings follow the three-year cycle. In Year B, as in 2027: Hosea 11:1, 3–4, 8–9; Isaiah 12 as the responsorial; Ephesians 3:8–12, 14–19; and John 19:31–37, the piercing of Christ's side. Year A reads Deuteronomy 7:6–11, 1 John 4:7–16 and Matthew 11:25–30; Year C reads Ezekiel 34:11–16, Romans 5:5–11 and Luke 15:3–7. Since 2002 the solemnity is also the World Day of Prayer for the Sanctification of Priests.",
+    "traditionsAndDevotions": "The Litany of the Sacred Heart, the Sacred Heart novena (in 2027 from May 26 to June 3), and the renewal of a family's consecration or enthronement of the Sacred Heart are the classic ways to keep the day. Many Catholics also make a holy hour, recalling the hour Christ asked Margaret Mary to keep with him on Thursday nights, and begin or continue the nine First Fridays. June as a whole is traditionally the month of the Sacred Heart.",
+    "howToCelebrate": "Go to Mass on Friday, June 4, 2027, if you can, and receive Communion in reparation. Pray the Litany of the Sacred Heart as a family, place or crown an image of the Sacred Heart in your home, and renew your consecration to him. Enjoy a festive meal: the Friday abstinence does not apply on a solemnity. Pray for priests, since it is their day of sanctification.",
+    "holyDayAndMassObligation": "The Sacred Heart is not a holy day of obligation in the United States, so Mass that Friday is encouraged but not required. Because it is a solemnity, canon 1251 lifts the obligation to abstain from meat on that Friday.",
+    "whyItMatters": "The devotion answers the oldest temptation, to think God is distant or indifferent. A Heart that was pierced and still loves says the opposite. That is why popes from Leo XIII to Francis have returned to it in times of coldness and division, and why it has shaped the prayer of ordinary Catholics for three centuries.",
     "highlights": [
-      "Date: Friday after the second Sunday after Pentecost (moveable)",
+      "Date: Friday, June 4, 2027 (19 days after Pentecost)",
       "Liturgical season: Ordinary Time",
       "Rank: solemnity",
       "Liturgical color: white",
-      "Devotion promoted after St. Margaret Mary Alacoque's visions in Paray-le-Monial (1673–1675).",
-      "Jesus requested a feast on the Friday after Corpus Christi octave—now calculated from Pentecost.",
-      "The pierced heart symbolizes Christ's love revealed on the Cross and in the Eucharist.",
-      "Pope Leo XIII consecrated the human race to the Sacred Heart in 1899."
+      "Year B Gospel (2027): John 19:31–37, the pierced side",
+      "Friday abstinence lifted (canon 1251); not a U.S. holy day of obligation",
+      "World Day of Prayer for the Sanctification of Priests",
+      "Followed by the Immaculate Heart of Mary on Saturday, June 5, 2027"
     ],
     "faqs": [
       {
-        "question": "What is Solemnity of the Most Sacred Heart of Jesus in the Catholic Church?",
-        "answer": "Solemnity of the Most Sacred Heart of Jesus is a solemnity — among the highest ranks on the Catholic calendar. It is celebrated on Friday after the second Sunday after Pentecost (moveable). Devotion promoted after St. Margaret Mary Alacoque's visions in Paray-le-Monial (1673–1675). Catholics honor it through Mass, prayer, and customs such as: Enthronement of the Sacred Heart image in Catholic homes; First Friday Mass and confession devotion; and National consecrations renewed in times of crisis."
+        "question": "When is the Feast of the Sacred Heart in 2027?",
+        "answer": "Friday, June 4, 2027, nineteen days after Pentecost (May 16). In 2028 it falls on June 23."
       },
       {
-        "question": "When is Sacred Heart celebrated?",
-        "answer": "Sacred Heart follows a moveable schedule: Friday after the second Sunday after Pentecost (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "Is the Sacred Heart a holy day of obligation?",
+        "answer": "No, not in the United States. Mass is encouraged but not required. Because it is a solemnity, the Friday abstinence from meat does not apply that day."
       },
       {
-        "question": "Is Sacred Heart a Holy Day of Obligation in the United States?",
-        "answer": "No. Solemnity of the Most Sacred Heart of Jesus is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "What are the readings for the Sacred Heart in 2027?",
+        "answer": "Year B: Hosea 11:1, 3–4, 8–9; Isaiah 12; Ephesians 3:8–12, 14–19; and John 19:31–37."
       },
       {
-        "question": "How do Catholics celebrate Sacred Heart?",
-        "answer": "Enthronement of the Sacred Heart image in Catholic homes; First Friday Mass and confession devotion; and National consecrations renewed in times of crisis. At Mass, White vestments; Gloria and Creed. Gospel from John 19 or Luke 15 on divine love. Preface of the Sacred Heart may be used."
+        "question": "Who started devotion to the Sacred Heart?",
+        "answer": "Its modern form comes from the visions of St. Margaret Mary Alacoque at Paray-le-Monial, France (1673–1675), spread by St. Claude de la Colombière. Pius IX extended the feast to the whole Church in 1856."
       },
       {
-        "question": "Why is Sacred Heart important for Catholic faith?",
-        "answer": "Jesus requested a feast on the Friday after Corpus Christi octave—now calculated from Pentecost. The pierced heart symbolizes Christ's love revealed on the Cross and in the Eucharist. Burning Love That Pierced the Cross summarizes why the Church keeps returning to this observance in every generation."
+        "question": "How is the date of the Sacred Heart calculated?",
+        "answer": "It is the Friday after the Second Sunday after Pentecost, which is always nineteen days after Pentecost and the day after the octave of the Thursday Corpus Christi."
       },
       {
-        "question": "What Catholic feast comes before Sacred Heart in the liturgical year?",
-        "answer": "Eucharistic Procession (Corpus Christi solemnity (moveable)) precedes Sacred Heart in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "What prayers are said on the Sacred Heart?",
+        "answer": "The Litany of the Sacred Heart, an act of consecration, the Sacred Heart novena in the nine days before, and the short prayer \"Sacred Heart of Jesus, I place all my trust in you.\""
+      },
+      {
+        "question": "What feast comes after the Sacred Heart?",
+        "answer": "The memorial of the Immaculate Heart of Mary, on Saturday, June 5, 2027."
       }
     ]
   },
@@ -2564,54 +2568,56 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Nine First Fridays for the Love of Christ",
-    "title": "First Friday Devotion: Catholic Meaning & Traditions",
-    "metaDescription": "First Friday Devotion explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "First Friday Devotion — Nine First Fridays for the Love of Christ. St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation.",
-    "readTime": "9 min",
-    "directAnswer": "First Friday Devotion is a widely practiced Catholic devotion tied to the calendar celebrated on First Friday of each month (year-round devotion). St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Nine First Fridays for the Love of Christ — that is the spiritual key Catholics reach for when First Friday arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep First Friday. Jesus promised special help at death and grace for final perseverance to those who complete the devotion. Keep this fact in view when explaining First Friday to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "First Friday is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. First Friday Masses surged in American parishes during the 20th century. That detail is what most Catholics actually search when they type “First Friday” into a browser. The devotion complements the Sacred Heart solemnity without replacing Sunday obligation. That detail is what most Catholics actually search when they type “First Friday” into a browser. The Roman Missal's collects and prefaces for First Friday already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; First Friday borrows that steady Gospel weather. You are not inventing piety on First Friday; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on First Friday, they are invited to believe more deeply — liturgy and doctrine refuse to split. St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation. Keep this fact in view when explaining First Friday to children or RCIA candidates — specificity beats slogans. Calendar devotions make doctrine tactile — candles, processions, and novenas children can remember. Nine First Fridays for the Love of Christ is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "First Friday Devotion is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. Votive Mass of the Sacred Heart may be celebrated. Homilies often address reparation and frequent Communion. Forty Hours or extended adoration common on First Fridays. Proper collects and prefaces belong to First Friday — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for First Friday extend worship into kitchens and sidewalks without replacing the Eucharist. Morning Mass and evening adoration on First Fridays; Family consecration to the Sacred Heart on the first Friday of the month; and St. Alphonsus Liguori's prayers of reparation in parish pamphlets. Immigrant communities frequently keep First Friday with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on First Friday beats a cluttered checklist.",
-    "howToCelebrate": "First Friday is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Morning Mass and evening adoration on First Fridays. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "First Friday Devotion is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in First Friday reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Ordinary Time is discipleship without seasonal spotlight — steady fidelity. Nine First Fridays for the Love of Christ names gratitude when abundance makes prayer feel optional. Returning to First Friday each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "First Friday Devotion: The Nine First Fridays, 2027 Dates & How to Make Them",
+    "metaDescription": "The First Friday devotion to the Sacred Heart: what the nine First Fridays are, the promise to St. Margaret Mary, what you need to do, the First Friday dates for 2027, and how parishes keep the day.",
+    "excerpt": "The nine First Fridays to the Sacred Heart: the promise to St. Margaret Mary, what the devotion asks, the 2027 First Friday dates, and how to make them well.",
+    "readTime": "8 min",
+    "directAnswer": "The First Friday devotion is the practice of receiving Holy Communion on the first Friday of nine consecutive months in honor of the Sacred Heart of Jesus and in reparation for sins. It comes from the visions of St. Margaret Mary Alacoque (1673–1675), in which Christ promised the grace of final repentance to those who complete it. It is a devotion, not an obligation. The First Fridays of 2027 are January 1, February 5, March 5, April 2, May 7, June 4, July 2, August 6, September 3, October 1, November 5 and December 3.",
+    "intro": "Among the promises St. Margaret Mary reported, the last and best known concerns the First Fridays: \"I promise you in the excessive mercy of my Heart that my all-powerful love will grant to all those who receive Communion on the First Fridays for nine consecutive months the grace of final repentance.\" The practice spread through parishes, schools and families until the First Friday Mass became a fixture of Catholic life.",
+    "scriptureAndTradition": "Margaret Mary, a Visitation nun at Paray-le-Monial in France, reported that Christ asked for Communion in reparation on the first Friday of each month and a holy hour on Thursday nights. Her confessor, St. Claude de la Colombière, and the Jesuits spread the devotion; the Church approved the feast of the Sacred Heart for the whole Church in 1856 and canonized Margaret Mary in 1920. Popes since Leo XIII have commended the First Fridays, and parishes in the United States added First Friday confessions, adoration and Masses for schoolchildren.",
+    "biblicalRoots": "The devotion rests on the Eucharist and on the pierced side of Christ: \"one soldier thrust his lance into his side, and immediately blood and water flowed out\" (John 19:34). Jesus invites the weary to come to him, \"for I am meek and humble of heart\" (Matthew 11:28–29). Friday is the day of the Passion, and the first Friday of the month gives that weekly remembrance a monthly focus.",
+    "theologicalMeaning": "The First Fridays are a school of love and reparation: love for love, and amends for the indifference and sin that wound the Body of Christ. The promise is not a guarantee that works mechanically. It is a sign of trust in God's mercy, and it supposes that the person receives Communion worthily and wants to persevere. Completing the nine Fridays is meant to form a habit of frequent Communion and confession that lasts beyond them.",
+    "liturgicalCelebration": "On First Fridays the Church allows a votive Mass of the Sacred Heart, unless a feast or season of higher rank takes precedence. Many parishes add confessions, Eucharistic adoration and Benediction, and the Litany of the Sacred Heart. When the first Friday falls on a solemnity, such as January 1, 2027, the Mass of the solemnity is celebrated and Communion that day still counts for the devotion.",
+    "traditionsAndDevotions": "Common practices include a holy hour on the Thursday night before, the Litany of the Sacred Heart, an act of consecration or reparation, and keeping an image of the Sacred Heart in the home. The First Saturday devotion to the Immaculate Heart of Mary, from the Fatima apparitions, is often made the next day, as the Sacred Heart and the Immaculate Heart are honored together.",
+    "howToCelebrate": "Choose a month to begin and mark the nine dates; a series begun on January 1, 2027 ends on September 3, 2027. Go to Mass and receive Communion in a state of grace, going to confession beforehand if you are conscious of serious sin. Offer the Communion in honor of the Sacred Heart and in reparation. If you miss a month, begin again; the promise speaks of nine consecutive months.",
+    "holyDayAndMassObligation": "First Fridays are not days of obligation. Attending Mass is voluntary, though it is the heart of the devotion. Note that January 1, 2027 is both a First Friday and the Solemnity of Mary, Mother of God, a U.S. holy day of obligation, so Mass that day is required anyway.",
+    "whyItMatters": "Nine months of returning to the altar on the same day forms a rhythm of prayer that many Catholics keep for life. The devotion reminds the Church that the Eucharist is a gift of a Heart that loves, and invites a personal answer.",
     "highlights": [
-      "Date: First Friday of each month (year-round devotion)",
-      "Liturgical season: Ordinary Time",
-      "Rank: devotion",
-      "Liturgical color: white",
-      "St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation.",
-      "Jesus promised special help at death and grace for final perseverance to those who complete the devotion.",
-      "First Friday Masses surged in American parishes during the 20th century.",
-      "The devotion complements the Sacred Heart solemnity without replacing Sunday obligation."
+      "Communion on the first Friday of nine consecutive months",
+      "Promise of the grace of final repentance, from the visions of St. Margaret Mary (1673–1675)",
+      "2027 First Fridays: Jan 1, Feb 5, Mar 5, Apr 2, May 7, Jun 4, Jul 2, Aug 6, Sep 3, Oct 1, Nov 5, Dec 3",
+      "June 4, 2027 is both a First Friday and the Solemnity of the Sacred Heart",
+      "A votive Mass of the Sacred Heart is permitted on First Fridays",
+      "A devotion, not an obligation"
     ],
     "faqs": [
       {
-        "question": "What is First Friday Devotion in the Catholic Church?",
-        "answer": "First Friday Devotion is a widely practiced Catholic devotion tied to the calendar. It is celebrated on First Friday of each month (year-round devotion). St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation. Catholics honor it through Mass, prayer, and customs such as: Morning Mass and evening adoration on First Fridays; Family consecration to the Sacred Heart on the first Friday of the month; and St. Alphonsus Liguori's prayers of reparation in parish pamphlets."
+        "question": "What are the First Friday dates in 2027?",
+        "answer": "January 1, February 5, March 5, April 2, May 7, June 4, July 2, August 6, September 3, October 1, November 5 and December 3, 2027."
       },
       {
-        "question": "When is First Friday celebrated?",
-        "answer": "First Friday follows a moveable schedule: First Friday of each month (year-round devotion). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "What do I need to do for the nine First Fridays?",
+        "answer": "Receive Holy Communion worthily on the first Friday of nine consecutive months, with the intention of honoring the Sacred Heart and making reparation. Go to confession beforehand if you are conscious of serious sin."
       },
       {
-        "question": "Is First Friday a Holy Day of Obligation in the United States?",
-        "answer": "No. First Friday Devotion is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "What is the First Friday promise?",
+        "answer": "St. Margaret Mary reported that Christ promised the grace of final repentance to those who receive Communion on nine consecutive First Fridays: that they would not die in his disfavor or without the sacraments."
       },
       {
-        "question": "How do Catholics celebrate First Friday?",
-        "answer": "Morning Mass and evening adoration on First Fridays; Family consecration to the Sacred Heart on the first Friday of the month; and St. Alphonsus Liguori's prayers of reparation in parish pamphlets. At Mass, Votive Mass of the Sacred Heart may be celebrated. Homilies often address reparation and frequent Communion. Forty Hours or extended adoration common on First Fridays."
+        "question": "What if I miss a First Friday?",
+        "answer": "The promise speaks of nine consecutive months, so the usual advice is to begin again. The devotion is meant to form a habit, and every First Friday Communion is a grace in itself."
       },
       {
-        "question": "Why is First Friday important for Catholic faith?",
-        "answer": "Jesus promised special help at death and grace for final perseverance to those who complete the devotion. First Friday Masses surged in American parishes during the 20th century. Nine First Fridays for the Love of Christ summarizes why the Church keeps returning to this observance in every generation."
+        "question": "Is the First Friday a day of obligation?",
+        "answer": "No. It is a devotion. In 2027 the first First Friday, January 1, is also a holy day of obligation because it is the Solemnity of Mary, Mother of God."
       },
       {
-        "question": "What Catholic feast comes before First Friday in the liturgical year?",
-        "answer": "Sacred Heart (Friday after the second Sunday after Pentecost (moveable)) precedes First Friday in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Is First Friday the same as First Saturday?",
+        "answer": "No. The First Fridays honor the Sacred Heart of Jesus (Paray-le-Monial). The five First Saturdays honor the Immaculate Heart of Mary (Fatima). Many Catholics make both."
+      },
+      {
+        "question": "When is the Feast of the Sacred Heart in 2027?",
+        "answer": "Friday, June 4, 2027, which is also a First Friday."
       }
     ]
   },

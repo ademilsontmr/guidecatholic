@@ -474,8 +474,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5039,
     "slug": "catholic-feast-days/sacred-heart",
-    "title": "Solemnity of the Most Sacred Heart of Jesus: Catholic Guide",
-    "excerpt": "Solemnity of the Most Sacred Heart of Jesus — Burning Love That Pierced the Cross. Devotion promoted after St. Margaret Mary Alacoque's visions in...",
+    "title": "Sacred Heart of Jesus 2027 (June 4): Feast Day Readings, Meaning & Traditions",
+    "excerpt": "The Sacred Heart of Jesus 2027 is Friday, June 4. What the solemnity celebrates, the Year B readings, its history, the lifted Friday abstinence, and ways to honor the day.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",
@@ -486,8 +486,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5040,
     "slug": "catholic-feast-days/sacred-heart-first-friday",
-    "title": "First Friday Devotion: Catholic Meaning & Traditions",
-    "excerpt": "First Friday Devotion — Nine First Fridays for the Love of Christ. St. Margaret Mary promoted Communion on nine consecutive First Fridays in reparation.",
+    "title": "First Friday Devotion: The Nine First Fridays, 2027 Dates & How to Make Them",
+    "excerpt": "The nine First Fridays to the Sacred Heart: the promise to St. Margaret Mary, what the devotion asks, the 2027 First Friday dates, and how to make them well.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

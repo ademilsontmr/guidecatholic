@@ -62,6 +62,7 @@ const ICONS: Record<string, LucideIcon> = {
   "veni-creator-spiritus": Flame,
   "athanasian-creed": BookOpen,
   "benediction-of-the-blessed-sacrament": Sun,
+  "litany-of-the-sacred-heart": Heart,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };
@@ -291,7 +292,7 @@ export default function LiturgicalFeastGuidePage() {
                 {section.callout && (
                   <aside className="mb-6 rounded-xl border-l-4 border-accent bg-accent/5 p-5">
                     <p className="text-sm font-semibold uppercase tracking-wide text-accent mb-2">{section.callout.label}</p>
-                    <p className="text-text leading-relaxed"><Rich text={section.callout.text} /></p>
+                    <p className="text-text leading-relaxed whitespace-pre-line"><Rich text={section.callout.text} /></p>
                   </aside>
                 )}
               </section>
