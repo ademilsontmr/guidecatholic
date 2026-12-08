@@ -48,6 +48,8 @@ const ICONS: Record<string, LucideIcon> = {
   "psalm-51": BookOpen,
   "lent-2027": Calendar,
   "gaudete-sunday-2026": Flame,
+  "christmas-novena": Star,
+  "12-days-of-christmas": Gift,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };

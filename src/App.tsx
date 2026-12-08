@@ -1323,6 +1323,8 @@ export function AppRoutes() {
             <Route path="/blog/psalm-51/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/lent-2027/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/gaudete-sunday-2026/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/christmas-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-juan-diego/" element={<LiturgicalFeastGuidePage />} />

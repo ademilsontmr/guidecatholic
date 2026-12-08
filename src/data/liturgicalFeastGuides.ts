@@ -585,6 +585,8 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     ],
     prayer: "Lord Jesus, Word made flesh, born for us at Bethlehem, receive our Christmas worship and our unfinished lives. Give peace to our homes, light to those in darkness, and keep us near Mary and Joseph all through this season. Amen.",
     related: [
+      { href: "/blog/christmas-novena/", label: "The Christmas Novena (December 16–24)" },
+      { href: "/blog/12-days-of-christmas/", label: "The 12 Days of Christmas" },
       { href: "/blog/christmas-day/", label: "Christmas Day: the Nativity, hour by hour" },
       { href: "/blog/christmas-tree/", label: "The Christmas tree" },
       { href: "/blog/christmas-lights/", label: "Christmas lights" },

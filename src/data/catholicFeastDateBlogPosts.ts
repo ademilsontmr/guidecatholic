@@ -90,7 +90,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5007,
     "slug": "catholic-feast-days/christmas-midnight-mass",
-    "title": "Christmas Midnight Mass: Catholic Meaning & Traditions",
+    "title": "Christmas Midnight Mass 2026: Time, Readings & Meaning",
     "excerpt": "Christmas Midnight Mass — When Angels Broke the Silence of Night. Midnight Mass tradition links to the belief that Christ was born at the darkest hour,...",
     "date": "2026-05-30",
     "readTime": "9 min",

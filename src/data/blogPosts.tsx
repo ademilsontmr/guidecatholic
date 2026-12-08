@@ -32,6 +32,30 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1696,
+    slug: "12-days-of-christmas",
+    title: "12 Days of Christmas 2026: When They Start, End & What They Mean",
+    excerpt: "The 12 Days of Christmas run from December 25 to January 5. The feast of each day in 2026-27, when the Christmas season ends, and the truth about the song.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Liturgy & Worship",
+    icon: Gift,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
+    id: 1695,
+    slug: "christmas-novena",
+    title: "Christmas Novena 2026 (Dec 16–24): Prayers for All 9 Days",
+    excerpt: "Pray the Christmas Novena from December 16 to 24, 2026: a prayer for each of the nine days following the O Antiphons, plus the Novena de Aguinaldos.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Prayers & Devotions",
+    icon: Star,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1694,
     slug: "gaudete-sunday-2026",
     title: "Gaudete Sunday 2026 (Dec 13): Third Sunday of Advent & Pink Candle",

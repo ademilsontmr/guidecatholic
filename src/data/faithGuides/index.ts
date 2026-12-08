@@ -18,6 +18,8 @@ import hourOfGrace from "./hour-of-grace";
 import psalm51 from "./psalm-51";
 import lent2027 from "./lent-2027";
 import gaudeteSunday2026 from "./gaudete-sunday-2026";
+import christmasNovena from "./christmas-novena";
+import twelveDaysOfChristmas from "./12-days-of-christmas";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -42,6 +44,8 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   psalm51,
   lent2027,
   gaudeteSunday2026,
+  christmasNovena,
+  twelveDaysOfChristmas,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];
