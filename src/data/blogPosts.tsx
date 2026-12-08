@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1694,
+    slug: "gaudete-sunday-2026",
+    title: "Gaudete Sunday 2026 (Dec 13): Third Sunday of Advent & Pink Candle",
+    excerpt: "Gaudete Sunday is December 13, 2026. Why the third Advent candle and the vestments are pink (rose), the Year B readings, and Saint Lucy on the same day.",
+    date: "2026-12-08",
+    readTime: "7 min",
+    category: "Liturgy & Worship",
+    icon: Flame,
+    bgColor: "bg-pink-50",
+    iconColor: "text-pink-600"
+  },
+  {
     id: 1693,
     slug: "lent-2027",
     title: "Lent 2027 Dates: When Does Lent Start and End?",

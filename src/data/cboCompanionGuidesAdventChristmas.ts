@@ -862,7 +862,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     "title": "Advent Wreath: Blessing, Prayers & Catholic Custom",
     "h1": "Advent Wreath Blessing and Prayers for Catholic Homes",
     "description": "Bless an Advent wreath at home: four candles, rose Sunday, sample prayers, what is Church law versus family custom, and Advent 2026 start November 29.",
-    "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, four candles advent, gaudete rose candle",
+    "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, four candles advent, gaudete rose candle, pink candle advent, why is one advent candle pink, advent candle colors",
     "readTime": "17 min",
     "datePublished": "2026-11-07",
     "crumb": "Advent Wreath",
@@ -998,9 +998,9 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
       },
       {
         "id": "gaudete-rose",
-        "heading": "Rose candle and Gaudete realism",
+        "heading": "The pink (rose) candle and Gaudete Sunday",
         "paragraphs": [
-          "Catholics approaching Gaudete Sunday need clarity before sentiment. Rose vestments at Mass mirror the candle. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Joy is commanded, not performative.",
+          "Why is one Advent candle pink? The third candle, lit on [[/blog/gaudete-sunday-2026/|Gaudete Sunday]] (December 13, 2026), is rose, which most people call pink, because the priest may wear rose vestments that day as a sign of joy that Christmas is near. Catholics approaching Gaudete Sunday need clarity before sentiment. Rose vestments at Mass mirror the candle. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Joy is commanded, not performative.",
           "Grief at the wreath is allowed; hope is deeper than mood. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Widows and deployed spouses may weep while the candle burns.",
           "Joy in the Lord can coexist with tears. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when Gaudete Sunday surfaces sin you have avoided naming."
         ]
@@ -1079,7 +1079,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
       },
       {
         "question": "What colors should candles be?",
-        "answer": "Three violet or blue and one rose for Gaudete; white optional on Christmas Eve."
+        "answer": "Three violet or blue and one rose, often called pink, lit on Gaudete Sunday, the third Sunday of Advent; white optional on Christmas Eve."
       },
       {
         "question": "Can a priest bless our wreath?",

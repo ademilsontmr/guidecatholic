@@ -47,6 +47,7 @@ const ICONS: Record<string, LucideIcon> = {
   "hour-of-grace": Clock,
   "psalm-51": BookOpen,
   "lent-2027": Calendar,
+  "gaudete-sunday-2026": Flame,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };
