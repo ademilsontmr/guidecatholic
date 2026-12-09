@@ -2837,54 +2837,58 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Glory Revealed on Mount Tabor",
-    "title": "Feast of the Transfiguration: Catholic Meaning & Traditions",
-    "metaDescription": "Feast of the Transfiguration explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Feast of the Transfiguration — Glory Revealed on Mount Tabor. Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17).",
-    "readTime": "9 min",
-    "directAnswer": "Feast of the Transfiguration is a feast of the Lord or the Blessed Virgin Mary observed each year on August 6 (fixed). Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Transfiguration sits inside Ordinary Time with a clear purpose: Glory Revealed on Mount Tabor. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Transfiguration fits the wider liturgical year. The feast was observed in the East by the 9th century and extended to the West in 1457. It is the kind of precision that separates a useful feast guide from recycled seasonal filler.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Transfiguration collapses into a themed Sunday; with them, it becomes proclamation. Pope Calixtus III linked August 6 to victory at Belgrade (1456), giving the date political resonance. Keep this fact in view when explaining Transfiguration to children or RCIA candidates — specificity beats slogans. Moses and Elijah appear, representing the Law and the Prophets bearing witness to Jesus. That detail is what most Catholics actually search when they type “Transfiguration” into a browser. When a homilist ties the readings of Transfiguration to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "The biblical gift of Ordinary Time is patience — Transfiguration participates in that long obedience. Celebrating Transfiguration places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Transfiguration is enacted first at the altar, then explained in classrooms and homes. Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17). That detail is what most Catholics actually search when they type “Transfiguration” into a browser. Feasts of the Lord or Mary spotlight particular facets of salvation without diluting the Sunday mystery. If you need one sentence for children, use Glory Revealed on Mount Tabor and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Feast of the Transfiguration is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria. Gospel Mark 9:2–10 or parallel accounts. Preface of the Transfiguration when approved for the diocese. Proper collects and prefaces belong to Transfiguration — worth reading aloud at home before Mass. The fixed date (August 6 (fixed)) lets parishes publish music and minister schedules early. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Transfiguration customs are repeatable: simple enough for next year, rich enough to form memory. Blessing of grapes and summer fruit in some Eastern Catholic parishes in the U.S; Mountain pilgrimages at shrines named for the Transfiguration; and Meditation on Christ's divinity before the Passion narratives of August. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Transfiguration beats a cluttered checklist.",
-    "howToCelebrate": "Transfiguration is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Transfiguration. Blessing of grapes and summer fruit in some Eastern Catholic parishes in the U.S. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Feast of the Transfiguration is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark August 6 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Transfiguration reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Holiness here is practiced, not performed for holidays. Glory Revealed on Mount Tabor names gratitude when abundance makes prayer feel optional. Returning to Transfiguration each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "Feast of the Transfiguration 2027 (August 6): Readings, Meaning & Traditions",
+    "metaDescription": "The Feast of the Transfiguration of the Lord is Friday, August 6, 2027. What it celebrates, the readings (Year B Gospel Mark 9:2–10), its history from the East to Calixtus III in 1457, and how to keep the day.",
+    "excerpt": "The Transfiguration of the Lord 2027 is Friday, August 6. The readings, the Year B Gospel, the history of the feast, and traditions such as the blessing of fruit.",
+    "readTime": "7 min",
+    "directAnswer": "The Feast of the Transfiguration of the Lord is celebrated every year on August 6; in 2027 it falls on Friday, August 6. It recalls the moment on a high mountain, traditionally Mount Tabor, when Jesus was transfigured before Peter, James and John, Moses and Elijah appeared, and the Father's voice said, \"This is my beloved Son. Listen to him.\" It is a feast of the Lord, not a holy day of obligation. When August 6 falls on a Sunday, the feast replaces the Sunday in Ordinary Time.",
+    "intro": "Six weeks after Peter and Paul and a few days before the Assumption, the Church climbs the mountain with three apostles. The Transfiguration is also read every year on the Second Sunday of Lent; on August 6 it gets a day of its own, a summer feast of light that looks ahead to the glory of the Resurrection.",
+    "scriptureAndTradition": "The feast began in the East, where it was widely kept by the eighth century and became one of the Twelve Great Feasts of the Byzantine year; the date may recall the dedication of the basilica on Mount Tabor. In the West it spread locally from the tenth century. On July 22, 1456, Christian forces lifted the Ottoman siege of Belgrade, and news of the victory reached Rome on August 6; in thanksgiving, Pope Callixtus III extended the feast to the whole Latin Church in 1457.",
+    "biblicalRoots": "The Gospel changes with the Sunday cycle: Matthew 17:1–9 in Year A, Mark 9:2–10 in Year B (2027), Luke 9:28b–36 in Year C. The first reading, Daniel 7:9–10, 13–14, describes the Ancient of Days and \"one like a Son of man\" coming on the clouds; the second, 2 Peter 1:16–19, is Peter's own testimony: \"we had been eyewitnesses of his majesty… we ourselves heard this voice come from heaven while we were with him on the holy mountain.\"",
+    "theologicalMeaning": "The Transfiguration reveals who Jesus is, the beloved Son, and what his Passion will lead to. The Catechism says Christ showed his glory to strengthen the apostles before the Cross and that the Transfiguration gives us a foretaste of his glorious coming (CCC 555–556). The whole Trinity is revealed: the Father in the voice, the Son in his humanity, the Spirit in the bright cloud. It also shows the destiny of believers, whose bodies Christ will conform to his glorified body (Philippians 3:21).",
+    "liturgicalCelebration": "White vestments, the Gloria and the proper Preface of the Transfiguration; there is no Creed on a weekday feast. Readings: Daniel 7:9–10, 13–14; Psalm 97 (\"The Lord is king, the most high over all the earth\"); 2 Peter 1:16–19; and the Gospel of the year, Mark 9:2–10 in 2027. Because it is a feast of the Lord, it takes the place of a Sunday when August 6 falls on one.",
+    "traditionsAndDevotions": "In the Byzantine tradition, and in Eastern Catholic parishes in the United States, grapes and other fruit are blessed on August 6 as first fruits of the harvest and signs of the transformation of creation. Pilgrims climb Mount Tabor to the Franciscan Basilica of the Transfiguration. Catholics pray the fourth Luminous Mystery of the Rosary. August 6 is also the anniversary of the atomic bombing of Hiroshima in 1945 and of the death of Pope Paul VI in 1978, and many parishes pray for peace.",
+    "howToCelebrate": "Go to Mass on Friday, August 6, 2027, if you can. Read Mark 9:2–10 and 2 Peter 1:16–19, pray the Luminous Mysteries, and spend a few minutes in silence before Jesus, as the Father said: \"Listen to him.\" Bless or share summer fruit at the family table, and pray for peace.",
+    "holyDayAndMassObligation": "The Transfiguration is a feast, not a holy day of obligation, so weekday Mass is encouraged but not required. Because it is a feast and not a solemnity, the ordinary Friday penance still applies on Friday, August 6, 2027; in the United States Catholics may keep it by abstaining from meat or by another act of penance.",
+    "whyItMatters": "Everyone needs a moment on the mountain before the valley. The Transfiguration reminds Christians that suffering is not the last word: the face that would be struck in the Passion is the face that shone like the sun.",
     "highlights": [
-      "Date: August 6 (fixed)",
+      "Date: Friday, August 6, 2027",
       "Liturgical season: Ordinary Time",
-      "Rank: feast",
+      "Rank: feast of the Lord",
       "Liturgical color: white",
-      "Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17).",
-      "The feast was observed in the East by the 9th century and extended to the West in 1457.",
-      "Pope Calixtus III linked August 6 to victory at Belgrade (1456), giving the date political resonance.",
-      "Moses and Elijah appear, representing the Law and the Prophets bearing witness to Jesus."
+      "Year B Gospel (2027): Mark 9:2–10",
+      "Extended to the whole Latin Church by Callixtus III in 1457",
+      "Also read every year on the Second Sunday of Lent (February 21, 2027)",
+      "Fourth Luminous Mystery of the Rosary"
     ],
     "faqs": [
       {
-        "question": "What is Feast of the Transfiguration in the Catholic Church?",
-        "answer": "Feast of the Transfiguration is a feast of the Lord or the Blessed Virgin Mary. It is observed each year on August 6 (fixed). Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17). Catholics honor it through Mass, prayer, and customs such as: Blessing of grapes and summer fruit in some Eastern Catholic parishes in the U.S; Mountain pilgrimages at shrines named for the Transfiguration; and Meditation on Christ's divinity before the Passion narratives of August."
+        "question": "When is the Feast of the Transfiguration in 2027?",
+        "answer": "Friday, August 6, 2027."
       },
       {
-        "question": "When is Transfiguration celebrated?",
-        "answer": "Transfiguration is celebrated each year on August 6 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
+        "question": "Is the Transfiguration a holy day of obligation?",
+        "answer": "No. It is a feast of the Lord. Mass is encouraged but not required."
       },
       {
-        "question": "Is Transfiguration a Holy Day of Obligation in the United States?",
-        "answer": "No. Feast of the Transfiguration is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "What are the readings for the Transfiguration in 2027?",
+        "answer": "Daniel 7:9–10, 13–14; Psalm 97; 2 Peter 1:16–19; and, in Year B, Mark 9:2–10."
       },
       {
-        "question": "How do Catholics celebrate Transfiguration?",
-        "answer": "Blessing of grapes and summer fruit in some Eastern Catholic parishes in the U.S; Mountain pilgrimages at shrines named for the Transfiguration; and Meditation on Christ's divinity before the Passion narratives of August. At Mass, White vestments; Gloria. Gospel Mark 9:2–10 or parallel accounts. Preface of the Transfiguration when approved for the diocese."
+        "question": "Why is the Transfiguration celebrated on August 6?",
+        "answer": "The date comes from the Eastern Churches, where the feast was kept by the eighth century. Pope Callixtus III extended it to the whole Latin Church in 1457, in thanksgiving for the victory at Belgrade, news of which reached Rome on August 6, 1456."
       },
       {
-        "question": "Why is Transfiguration important for Catholic faith?",
-        "answer": "The feast was observed in the East by the 9th century and extended to the West in 1457. Pope Calixtus III linked August 6 to victory at Belgrade (1456), giving the date political resonance. Glory Revealed on Mount Tabor summarizes why the Church keeps returning to this observance in every generation."
+        "question": "Do Catholics abstain from meat on the Transfiguration when it falls on a Friday?",
+        "answer": "Yes, the Friday penance still applies, because only solemnities lift it. In the United States Catholics may abstain from meat or choose another act of penance."
       },
       {
-        "question": "What Catholic feast comes before Transfiguration in the liturgical year?",
-        "answer": "Peter & Paul (June 29 (fixed)) precedes Transfiguration in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "What happens when August 6 falls on a Sunday?",
+        "answer": "Because it is a feast of the Lord, the Transfiguration replaces the Sunday in Ordinary Time, as it did in 2023."
+      },
+      {
+        "question": "Why are grapes blessed on the Transfiguration?",
+        "answer": "In the Byzantine tradition August 6 is the day for blessing the first fruits of the harvest, especially grapes, as a sign of creation transformed in Christ."
       }
     ]
   },

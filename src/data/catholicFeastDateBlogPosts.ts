@@ -534,8 +534,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5044,
     "slug": "catholic-feast-days/transfiguration",
-    "title": "Feast of the Transfiguration: Catholic Meaning & Traditions",
-    "excerpt": "Feast of the Transfiguration — Glory Revealed on Mount Tabor. Commemorates Christ's radiant transformation before Peter, James, and John (Matthew 17).",
+    "title": "Feast of the Transfiguration 2027 (August 6): Readings, Meaning & Traditions",
+    "excerpt": "The Transfiguration of the Lord 2027 is Friday, August 6. The readings, the Year B Gospel, the history of the feast, and traditions such as the blessing of fruit.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

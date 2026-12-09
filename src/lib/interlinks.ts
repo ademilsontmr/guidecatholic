@@ -49,6 +49,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "John the Baptist": "/blog/saint-john-the-baptist/",
   "Peter's tomb": "/blog/tombs-of-saints-peter-and-paul/",
   "Basilica of Saint Paul Outside the Walls": "/blog/tombs-of-saints-peter-and-paul/",
+  "Transfiguration of Jesus": "/blog/transfiguration-of-jesus/",
+  "Mount Tabor": "/blog/transfiguration-of-jesus/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

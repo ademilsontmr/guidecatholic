@@ -7810,7 +7810,7 @@
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-3/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-4/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-5/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-6/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-6/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-7/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-8/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
   <url><loc>https://guidecatholic.com/blog/saint-of-the-day/august-9/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.85</priority></url>
@@ -7983,7 +7983,7 @@
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/immaculate-heart/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/nativity-of-john-baptist/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/saints-peter-and-paul/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/transfiguration/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://guidecatholic.com/blog/catholic-feast-days/transfiguration/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/assumption/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/queenship-of-mary/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
   <url><loc>https://guidecatholic.com/blog/catholic-feast-days/nativity-of-mary/</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.88</priority></url>
@@ -8287,6 +8287,12 @@
   </url>
   <url>
     <loc>https://guidecatholic.com/blog/tombs-of-saints-peter-and-paul/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://guidecatholic.com/blog/transfiguration-of-jesus/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

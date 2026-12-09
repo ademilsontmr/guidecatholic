@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1713,
+    slug: "transfiguration-of-jesus",
+    title: "The Transfiguration of Jesus: Bible Story, Meaning and Mount Tabor",
+    excerpt: "The Transfiguration in Matthew 17, Mark 9 and Luke 9: why Moses and Elijah appeared, what the voice from the cloud said, Mount Tabor, and what the Catechism teaches.",
+    date: "2026-12-08",
+    readTime: "9 min",
+    category: "Bible & Faith",
+    icon: Sun,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1712,
     slug: "tombs-of-saints-peter-and-paul",
     title: "Where Are Saints Peter and Paul Buried? The Tombs, the Scavi and the Relics",

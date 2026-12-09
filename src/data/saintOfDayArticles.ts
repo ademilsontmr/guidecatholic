@@ -12887,7 +12887,7 @@ export const SAINT_OF_DAY_ARTICLES: SaintOfDayArticleContent[] = [
     "excerpt": "Transfiguration of the Lord (August 6) — Feast of Christ's Glory Revealed on Mount Tabor. Jesus revealed his divine glory to Peter, James, and John on...",
     "readTime": "9 min",
     "feastDateLabel": "August 6",
-    "category": "solemnity",
+    "category": "feast",
     "patronOf": [
       "mountains",
       "retreats",
@@ -12895,20 +12895,20 @@ export const SAINT_OF_DAY_ARTICLES: SaintOfDayArticleContent[] = [
     ],
     "intro": "On August 6 the Roman Rite proclaims Transfiguration of the Lord, summarized as Feast of Christ's Glory Revealed on Mount Tabor. Jesus revealed his divine glory to Peter, James, and John on Mount Tabor. It is the sort of specific witness that separates Transfiguration of the Lord from generic “holy person” summaries. Roman Rite communities treat the date as living doctrine — prayed, not merely remembered. Below, Scripture-memory, doctrine, Mass shape, and household practice are separated so each section adds something Transfiguration of the Lord uniquely requires.",
     "earlyLife": "Moses and Elijah appeared speaking with Christ about his coming Passion. It is the sort of specific witness that separates Transfiguration of the Lord from generic “holy person” summaries. The Father's voice declared: This is my beloved Son; listen to him. It is the sort of specific witness that separates Transfiguration of the Lord from generic “holy person” summaries. The calendar date is a catechetical technology older than textbooks: repeat Transfiguration of the Lord every year until it shapes instinct.",
-    "vocationAndMinistry": "Feast established to commemorate victory over Islam at Belgrade in 1456. It is the sort of specific witness that separates Transfiguration of the Lord from generic “holy person” summaries. Good preaching on August 6 ties the mystery to baptismal identity and Eucharistic life, not only to feelings. Feast of Christ's Glory Revealed on Mount Tabor remains a one-line catechesis children can carry after the decorations come down.",
-    "historicalContext": "Gloria, Creed, and fuller ceremonial appear when rank and rubrics allow — check locally rather than assuming every year looks identical. In the United States, if diocesan law makes the date a Holy Day of Obligation, planning travel around Mass becomes part of the witness. Arrive a few minutes early: silence before the opening hymn is often the difference between “checking a box” and receiving the feast.",
+    "vocationAndMinistry": "The feast began in the Eastern Churches and was kept widely there by the eighth century. Pope Callixtus III extended it to the whole Latin Church in 1457, in thanksgiving for the lifting of the siege of Belgrade, news of which reached Rome on August 6, 1456. Good preaching on August 6 ties the mystery to baptismal identity and Eucharistic life, not only to feelings. Feast of Christ's Glory Revealed on Mount Tabor remains a one-line catechesis children can carry after the decorations come down.",
+    "historicalContext": "It is a feast of the Lord: white vestments, the Gloria and the proper Preface of the Transfiguration, with no Creed on a weekday. When August 6 falls on a Sunday, the feast replaces the Sunday. It is not a Holy Day of Obligation. In 2027 it falls on Friday, August 6, and the Year B Gospel is Mark 9:2–10. Arrive a few minutes early: silence before the opening hymn is often the difference between “checking a box” and receiving the feast.",
     "miraclesAndDevotion": "Foods and processions from ethnic parishes can enrich August 6 when they stay tethered to the liturgy. Charity tied to the feast — a gift, a visit, a forgiven grudge — keeps Transfiguration of the Lord from collapsing into sentiment. The Church asks for conversion and mission flowing from revelation, not nostalgia for childhood aesthetics.",
     "patronages": "Intentions on this day often place mountains, retreats, and the divinity of Christ under the care of Transfiguration of the Lord and the wider communion of saints. Pray the Collect from the Roman Missal if you have a missal or online text — it is the Church's own summary of what to ask. Families can renew baptismal promises, bless children, or read the related Gospel passage before bed on August 6.",
     "legacy": "The feast answers modern questions by pointing to God's action named in Transfiguration of the Lord, not to human self-improvement slogans. Guide Catholic publishes this guide so English readers can prepare the day with substance — Scripture, meaning, and practice — instead of last-minute generic quotes.",
     "howToHonorToday": "Begin with Mass when schedule or obligation allows; silence before the liturgy is already a gift on August 6. Read the Gospel the night before and choose one phrase to carry into the day. If an octave or extended season belongs to this mystery, do not crush the celebration into a single hurried hour. Close with one work of mercy — visiting the sick, sharing food, or reconciling a relationship — as a lived Amen to Transfiguration of the Lord.",
     "highlights": [
       "Feast date: August 6",
-      "Liturgical observance: solemnity",
+      "Liturgical observance: feast of the Lord",
       "Origin / setting: Mount Tabor, Galilee (c. AD 30)",
       "Jesus revealed his divine glory to Peter, James, and John on Mount Tabor",
       "Moses and Elijah appeared speaking with Christ about his coming Passion",
       "The Father's voice declared: This is my beloved Son; listen to him",
-      "Feast established to commemorate victory over Islam at Belgrade in 1456"
+      "Extended to the whole Latin Church by Callixtus III in 1457, after the victory at Belgrade (1456)"
     ],
     "faqs": [
       {
@@ -12917,11 +12917,11 @@ export const SAINT_OF_DAY_ARTICLES: SaintOfDayArticleContent[] = [
       },
       {
         "question": "Why is Transfiguration of the Lord important in Catholic faith?",
-        "answer": "The Father's voice declared: This is my beloved Son; listen to him. Feast established to commemorate victory over Islam at Belgrade in 1456. Feast of Christ's Glory Revealed on Mount Tabor summarizes the heart of the feast."
+        "answer": "The Father's voice declared: This is my beloved Son; listen to him. Callixtus III extended the feast to the whole Latin Church in 1457. Feast of Christ's Glory Revealed on Mount Tabor summarizes the heart of the feast."
       },
       {
         "question": "How should Catholics observe August 6?",
-        "answer": "Attend Mass when possible, read the proper Scripture texts, and mark the day at home with prayer and charity. Check your diocese for Holy Day schedules if the date carries obligation in the United States."
+        "answer": "Attend Mass when possible, read the proper Scripture texts, and mark the day at home with prayer and charity. It is not a Holy Day of Obligation in the United States."
       },
       {
         "question": "Who was yesterday's saint of the day?",

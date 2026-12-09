@@ -66,6 +66,7 @@ const ICONS: Record<string, LucideIcon> = {
   "five-first-saturdays-devotion": Heart,
   "saint-john-the-baptist": Droplets,
   "tombs-of-saints-peter-and-paul": Church,
+  "transfiguration-of-jesus": Sun,
   "prayer-to-our-lady-of-guadalupe": Heart,
   "saint-juan-diego": Users,
 };
