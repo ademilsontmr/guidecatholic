@@ -2906,54 +2906,58 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Ordinary Time",
     "titleHook": "Mary Taken Body and Soul into Heaven",
-    "title": "Assumption of the Blessed Virgin Mary: Catholic Guide",
-    "metaDescription": "Assumption of the Blessed Virgin Mary explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Assumption of the Blessed Virgin Mary — Mary Taken Body and Soul into Heaven. Defined as dogma by Pope Pius XII in Munificentissimus Deus on November 1, 1950.",
-    "readTime": "9 min",
-    "directAnswer": "Assumption of the Blessed Virgin Mary is a solemnity — among the highest ranks on the Catholic calendar observed each year on August 15 (fixed). Defined as dogma by Pope Pius XII in Munificentissimus Deus on November 1, 1950. It is a Holy Day of Obligation in the United States.",
-    "intro": "When Assumption comes around in the Ordinary Time season, Mary Taken Body and Soul into Heaven names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Assumption of the Blessed Virgin Mary — its readings, rank, and lived practice. The Assumption means Mary was taken into heavenly glory at the end of her earthly life. It is the kind of precision that separates a useful feast guide from recycled seasonal filler.",
-    "scriptureAndTradition": "What Catholics celebrate on Assumption is received faith — biblical memory handed on in the Church's worship. One of six Holy Days of Obligation in the United States. That detail is what most Catholics actually search when they type “Assumption” into a browser. Eastern Churches celebrate the Dormition (Falling Asleep) of the Theotokos on the same date. That detail is what most Catholics actually search when they type “Assumption” into a browser. Reading the proper orations for Assumption before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Without Christmas or Easter fireworks, Assumption still asks for discipleship in the semi-continuous readings. Liturgical historians show how local churches kept memory until observances like Assumption entered wider calendars.",
-    "theologicalMeaning": "Assumption is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Defined as dogma by Pope Pius XII in Munificentissimus Deus on November 1, 1950. That detail is what most Catholics actually search when they type “Assumption” into a browser. Solemnities carry Creed-level weight — Gloria, Creed, and the Church's fuller ceremonial when rubrics allow. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Mary Taken Body and Soul into Heaven.",
-    "liturgicalCelebration": "Assumption of the Blessed Virgin Mary is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria and Creed. First reading often Revelation 11:19–12:1 (woman clothed with the sun). Preface of the Assumption emphasizes Mary's share in Christ's resurrection. Proper collects and prefaces belong to Assumption — worth reading aloud at home before Mass. The fixed date (August 15 (fixed)) lets parishes publish music and minister schedules early. Treat the Missal texts of Assumption as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Assumption should feel like aftershocks of Mass, not competitors to it. Attending Mass as a Holy Day of Obligation; Blessing of herbs and flowers in some ethnic parishes; and Marian processions in Polish and Hispanic-American communities. Ask older parishioners how they kept Assumption; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Assumption beats a cluttered checklist.",
-    "howToCelebrate": "Assumption is a Holy Day of Obligation in the United States. Schedule Mass on the feast or an authorized vigil, and verify diocesan rules if the date falls near a weekend. Preview the readings for Assumption so the liturgy is recognition, not surprise. Attending Mass as a Holy Day of Obligation. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Assumption, then go when you can.",
-    "holyDayAndMassObligation": "Assumption of the Blessed Virgin Mary binds Catholics in the United States to Mass on the feast itself or at an evening vigil where the diocese permits anticipation. Serious illness, care for infants, and impeded travel remain legitimate pastoral excuses; ask parish staff when unsure. If the solemnity falls on Saturday or Monday, check whether the bishops' conference transfers or suspends obligation that year. Even when obligation is lifted, liturgical rank remains: proper readings, Gloria where required, Creed on solemnities. Confession before major feasts is classic preparation for Communion with a quiet conscience — especially fitting around Assumption.",
-    "whyItMatters": "Assumption belongs to that long obedience of Sundays and weekdays. Mary Taken Body and Soul into Heaven names gratitude when abundance makes prayer feel optional. Returning to Assumption each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "Assumption of Mary 2027 (Sunday, August 15): Mass Obligation, Readings & Meaning",
+    "metaDescription": "The Assumption of the Blessed Virgin Mary is Sunday, August 15, 2027. One Mass fulfills Sunday and the holy day. The Vigil and Day readings, the dogma defined in 1950, the Saturday/Monday rule, and traditions.",
+    "excerpt": "The Assumption 2027 falls on Sunday, August 15: one Mass covers both obligations. Readings, the 1950 dogma, the U.S. Saturday/Monday rule and traditions.",
+    "readTime": "8 min",
+    "directAnswer": "The Solemnity of the Assumption of the Blessed Virgin Mary is August 15; in 2027 it falls on Sunday, August 15. Because it outranks an ordinary Sunday, the Assumption Mass replaces the Twentieth Sunday in Ordinary Time, with a Vigil Mass on Saturday evening, August 14. One Mass fulfills both the Sunday and the holy day obligation. The feast celebrates the dogma, defined by Pius XII on November 1, 1950, that Mary was taken up body and soul into heavenly glory at the end of her earthly life.",
+    "intro": "The Assumption is the oldest of the Marian feasts and, in the United States, one of the six holy days of obligation. It celebrates the end of Mary's earthly journey and the beginning of her glory, and with it the hope of every Christian: what God has done for her body he promises to do for ours.",
+    "scriptureAndTradition": "Jerusalem kept a feast of Mary on August 15 by the fifth century. Around 600 Emperor Maurice ordered the Dormition kept on that day throughout the Byzantine Empire, and by the late seventh century Pope Sergius I prescribed a procession in Rome for the feast. Eighth-century preachers such as St. John Damascene taught that Mary's body did not see corruption. After a consultation of the world's bishops in 1946, Pius XII defined the dogma in the apostolic constitution Munificentissimus Deus on November 1, 1950.",
+    "biblicalRoots": "Scripture does not narrate the Assumption, but the readings show its meaning. The Vigil reads of David bringing the Ark of the Covenant into its tent (1 Chronicles 15–16) and of Jesus calling blessed those who hear the word of God and observe it (Luke 11:27–28). The Day Mass reads of the woman clothed with the sun (Revelation 12), Christ as the firstfruits of those who have fallen asleep (1 Corinthians 15:20–27), and the Visitation with the Magnificat (Luke 1:39–56): \"From this day all generations will call me blessed.\"",
+    "theologicalMeaning": "The Catechism calls the Assumption \"a singular participation in her Son's Resurrection and an anticipation of the resurrection of other Christians\" (CCC 966). Mary, preserved from sin by her Immaculate Conception and united to Christ as his Mother, shares first and fully in his victory over death. The dogma does not settle whether she died; the common tradition of East and West holds that she did, and the Eastern Churches call the feast the Dormition.",
+    "liturgicalCelebration": "White vestments, the Gloria and the Creed, and the proper Preface of the Assumption. Vigil Mass (evening of August 14): 1 Chronicles 15:3–4, 15–16; 16:1–2; Psalm 132; 1 Corinthians 15:54b–57; Luke 11:27–28. Mass during the Day: Revelation 11:19a; 12:1–6a, 10ab; Psalm 45 (\"The queen stands at your right hand, arrayed in gold\"); 1 Corinthians 15:20–27; Luke 1:39–56. The readings are the same every year.",
+    "traditionsAndDevotions": "In many Catholic countries August 15 is a public holiday, kept with processions and fireworks; in Italy it is Ferragosto. Central European and Polish communities bless herbs and flowers on the feast, recalling the tradition that the apostles found lilies and roses in Mary's empty tomb. Byzantine Catholics keep a two-week Dormition fast from August 1. Many families pray the Glorious Mysteries of the Rosary, whose fourth mystery is the Assumption.",
+    "howToCelebrate": "In 2027, go to the Vigil Mass on Saturday evening, August 14, or Mass on Sunday, August 15. Pray the fourth Glorious Mystery, bring flowers or herbs to be blessed if your parish offers it, and share a festive Sunday meal. Read Luke 1:39–56 and pray the Magnificat together.",
+    "holyDayAndMassObligation": "The Assumption is a holy day of obligation in the United States. In 2027 it falls on a Sunday, so one Mass, at the Saturday evening Vigil or on Sunday, fulfills both obligations. In other years, by the U.S. bishops' norm approved by the Holy See, when August 15 falls on a Saturday or a Monday the obligation to attend Mass is lifted, though the solemnity is still celebrated; this is what happened in 2026, when it fell on a Saturday.",
+    "whyItMatters": "The Assumption answers the question every grave raises. Mary's glory is not an exception that leaves the rest of us behind but a promise of where the Church is going: the whole person, body and soul, with God.",
     "highlights": [
-      "Date: August 15 (fixed)",
+      "Date: Sunday, August 15, 2027 (Vigil Mass on the evening of August 14)",
       "Liturgical season: Ordinary Time",
-      "Rank: solemnity — Holy Day of Obligation (USA)",
+      "Rank: solemnity; replaces the 20th Sunday in Ordinary Time in 2027",
       "Liturgical color: white",
-      "Defined as dogma by Pope Pius XII in Munificentissimus Deus on November 1, 1950.",
-      "The Assumption means Mary was taken into heavenly glory at the end of her earthly life.",
-      "One of six Holy Days of Obligation in the United States.",
-      "Eastern Churches celebrate the Dormition (Falling Asleep) of the Theotokos on the same date."
+      "U.S. holy day of obligation; one Mass covers Sunday and the holy day in 2027",
+      "Defined as dogma by Pius XII on November 1, 1950 (Munificentissimus Deus)",
+      "Day Gospel: Luke 1:39–56, the Visitation and the Magnificat",
+      "The Queenship of Mary (August 22) falls on a Sunday in 2027 and is not celebrated"
     ],
     "faqs": [
       {
-        "question": "What is Assumption of the Blessed Virgin Mary in the Catholic Church?",
-        "answer": "Assumption of the Blessed Virgin Mary is a solemnity — among the highest ranks on the Catholic calendar. It is observed each year on August 15 (fixed). Defined as dogma by Pope Pius XII in Munificentissimus Deus on November 1, 1950. Catholics honor it through Mass, prayer, and customs such as: Attending Mass as a Holy Day of Obligation; Blessing of herbs and flowers in some ethnic parishes; and Marian processions in Polish and Hispanic-American communities."
+        "question": "When is the Assumption in 2027?",
+        "answer": "Sunday, August 15, 2027, with a Vigil Mass on Saturday evening, August 14."
       },
       {
-        "question": "When is Assumption celebrated?",
-        "answer": "Assumption is celebrated each year on August 15 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
+        "question": "Is the Assumption a holy day of obligation in 2027?",
+        "answer": "Yes, and because it falls on a Sunday, one Mass fulfills both the Sunday and the holy day obligation."
       },
       {
-        "question": "Is Assumption a Holy Day of Obligation in the United States?",
-        "answer": "Yes. Assumption of the Blessed Virgin Mary is a Holy Day of Obligation for Catholics in the United States. Faithful are required to attend Mass unless legitimately excused; verify diocesan transfers when the feast falls near a weekend."
+        "question": "Is the Assumption still an obligation when it falls on a Saturday or Monday?",
+        "answer": "No. In the United States, when August 15 falls on a Saturday or a Monday, the obligation to attend Mass is lifted, though the solemnity is still celebrated."
       },
       {
-        "question": "How do Catholics celebrate Assumption?",
-        "answer": "Attending Mass as a Holy Day of Obligation; Blessing of herbs and flowers in some ethnic parishes; and Marian processions in Polish and Hispanic-American communities. At Mass, White vestments; Gloria and Creed. First reading often Revelation 11:19–12:1 (woman clothed with the sun). Preface of the Assumption emphasizes Mary's share in Christ's resurrection."
+        "question": "What are the readings for the Assumption?",
+        "answer": "Vigil: 1 Chronicles 15:3–4, 15–16; 16:1–2; Psalm 132; 1 Corinthians 15:54b–57; Luke 11:27–28. Day: Revelation 11:19a; 12:1–6a, 10ab; Psalm 45; 1 Corinthians 15:20–27; Luke 1:39–56."
       },
       {
-        "question": "Why is Assumption important for Catholic faith?",
-        "answer": "The Assumption means Mary was taken into heavenly glory at the end of her earthly life. One of six Holy Days of Obligation in the United States. Mary Taken Body and Soul into Heaven summarizes why the Church keeps returning to this observance in every generation."
+        "question": "When was the Assumption defined as a dogma?",
+        "answer": "On November 1, 1950, by Pope Pius XII in the apostolic constitution Munificentissimus Deus."
       },
       {
-        "question": "What Catholic feast comes before Assumption in the liturgical year?",
-        "answer": "Transfiguration (August 6 (fixed)) precedes Assumption in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Did Mary die before her Assumption?",
+        "answer": "The dogma does not define it. The common tradition of East and West holds that she died and was then taken up; the Eastern Churches call the feast the Dormition."
+      },
+      {
+        "question": "What color are the vestments on the Assumption?",
+        "answer": "White."
       }
     ]
   },
@@ -2975,11 +2979,11 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "metaDescription": "Memorial of the Queenship of Mary explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
     "excerpt": "Memorial of the Queenship of Mary — Coronation of the Mother of the King. Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave...",
     "readTime": "9 min",
-    "directAnswer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave day in former calendar). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
+    "directAnswer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
     "intro": "Coronation of the Mother of the King — that is the spiritual key Catholics reach for when Queenship of Mary arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Queenship of Mary. Mary's queenship flows from her role as Mother of Christ the King, not from independent power. Homilists and parents can build an entire short talk from this single concrete point about Queenship of Mary.",
     "scriptureAndTradition": "Queenship of Mary is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. The fifth Glorious Mystery of the rosary meditates on the Coronation. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. Litany of Loreto invokes Mary as Queen of Angels, Patriarchs, Prophets, and Apostles. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. The Roman Missal's collects and prefaces for Queenship of Mary already catechize: doctrine prayed aloud by the assembly.",
     "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Queenship of Mary borrows that steady Gospel weather. You are not inventing piety on Queenship of Mary; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Queenship of Mary, they are invited to believe more deeply — liturgy and doctrine refuse to split. Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave day in former calendar). Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. Memorials insert a saint or mystery into seasonal prayer, proving holiness has names and dates. Coronation of the Mother of the King is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
+    "theologicalMeaning": "What Catholics celebrate on Queenship of Mary, they are invited to believe more deeply — liturgy and doctrine refuse to split. Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. Memorials insert a saint or mystery into seasonal prayer, proving holiness has names and dates. Coronation of the Mother of the King is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
     "liturgicalCelebration": "Memorial of the Queenship of Mary is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Marian collect. Gospel may be Luke 1:39–56 (Magnificat). Memorial ranks below Assumption but above optional memorials. Proper collects and prefaces belong to Queenship of Mary — worth reading aloud at home before Mass. The fixed date (August 22 (fixed)) lets parishes publish music and minister schedules early. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
     "traditionsAndDevotions": "Popular customs for Queenship of Mary extend worship into kitchens and sidewalks without replacing the Eucharist. Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts. Immigrant communities frequently keep Queenship of Mary with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Queenship of Mary beats a cluttered checklist.",
     "howToCelebrate": "Queenship of Mary is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Crowning statue of Mary with a floral wreath in August. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
@@ -2990,7 +2994,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       "Liturgical season: Ordinary Time",
       "Rank: memorial",
       "Liturgical color: white",
-      "Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave day in former calendar).",
+      "Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated.",
       "Mary's queenship flows from her role as Mother of Christ the King, not from independent power.",
       "The fifth Glorious Mystery of the rosary meditates on the Coronation.",
       "Litany of Loreto invokes Mary as Queen of Angels, Patriarchs, Prophets, and Apostles."
@@ -2998,7 +3002,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "faqs": [
       {
         "question": "What is Memorial of the Queenship of Mary in the Catholic Church?",
-        "answer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church. It is observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave day in former calendar). Catholics honor it through Mass, prayer, and customs such as: Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts."
+        "answer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church. It is observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. Catholics honor it through Mass, prayer, and customs such as: Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts."
       },
       {
         "question": "When is Queenship of Mary celebrated?",

@@ -51,6 +51,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Basilica of Saint Paul Outside the Walls": "/blog/tombs-of-saints-peter-and-paul/",
   "Transfiguration of Jesus": "/blog/transfiguration-of-jesus/",
   "Mount Tabor": "/blog/transfiguration-of-jesus/",
+  "Munificentissimus Deus": "/blog/dogma-of-the-assumption/",
+  "dogma of the Assumption": "/blog/dogma-of-the-assumption/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

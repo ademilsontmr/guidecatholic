@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1714,
+    slug: "dogma-of-the-assumption",
+    title: "The Dogma of the Assumption: Munificentissimus Deus, Did Mary Die, and Why Catholics Believe It",
+    excerpt: "What Pius XII defined on November 1, 1950, the 1946 consultation of bishops, whether Mary died, the reasons the Church gives, and the Assumption on Sunday, August 15, 2027.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Bible & Faith",
+    icon: Star,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1713,
     slug: "transfiguration-of-jesus",
     title: "The Transfiguration of Jesus: Bible Story, Meaning and Mount Tabor",

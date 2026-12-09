@@ -23,7 +23,7 @@ export default function QueenshipOfMaryCatholicGuide() {
         <link rel="canonical" href="https://guidecatholic.com/blog/queenship-of-mary-catholic-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title="Queenship of Mary: Catholic Feast Day Guide (August 22)" description="Queenship of Mary — Catholic teaching on Mary as Queen, feast day meaning, and prayers for August 22." url="https://guidecatholic.com/blog/queenship-of-mary-catholic-guide/" datePublished="2026-05-30" />
+      <ArticleSchema title="Queenship of Mary: Catholic Feast Day Guide (August 22)" description="Queenship of Mary — Catholic teaching on Mary as Queen, feast day meaning, and prayers for August 22." url="https://guidecatholic.com/blog/queenship-of-mary-catholic-guide/" datePublished="2026-05-30" dateModified="2026-12-08" />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -63,7 +63,7 @@ export default function QueenshipOfMaryCatholicGuide() {
               </div>
               <BlogArticleAd slot="1906776249" />
 
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="queenship-of-mary-catholic-guide">The Memorial of the Queenship of the Blessed Virgin Mary is celebrated on August 22. Pope Pius XII established the feast in 1954, linking it to the Assumption and to the centenary of the dogma of the Immaculate Conception. It crowns the Marian feasts at the end of summer in the U.S. liturgical calendar.</LinkedText>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="queenship-of-mary-catholic-guide">The Memorial of the Queenship of the Blessed Virgin Mary is celebrated on August 22. Pope Pius XII established the feast in 1954, the Marian Year marking the centenary of the dogma of the Immaculate Conception, and set it on May 31; the 1969 calendar moved it to August 22, the octave day of the Assumption. In 2027 August 22 falls on a Sunday, so the memorial is not celebrated that year.</LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Why Catholics Call Mary Queen</h2>
               <p className="text-text leading-relaxed mb-6">In ancient Israel, the mother of the king held a royal office — the queen mother interceded with the king on behalf of the people (see 1 Kings 2:19–20). Mary is Mother of Christ the King; her queenship flows from her divine motherhood and her cooperation in redemption.</p>
@@ -125,7 +125,7 @@ export default function QueenshipOfMaryCatholicGuide() {
               <p className="text-text leading-relaxed mb-6">Parishes named Queen of Peace, Queen of Angels, or Our Lady Queen of Heaven dot the American landscape. Immigrant communities brought crowned images of Mary in processions — Polish, Italian, Filipino, and Latin American traditions enrich August devotions. The feast reminds U.S. Catholics that Mary&apos;s maternal care extends to every parish and household.</p>
             </div>
             <BlogFAQ faqs={[
-              { question: "When is the Queenship of Mary celebrated?", answer: "August 22 each year — one week after the Assumption (August 15). Pope Pius XII established the feast in 1954." },
+              { question: "When is the Queenship of Mary celebrated?", answer: "August 22 each year, one week after the Assumption (August 15). Pope Pius XII established the feast in 1954 on May 31; it moved to August 22 in 1969. In 2027 August 22 is a Sunday, so the memorial is not celebrated." },
               { question: "Is August 22 a Holy Day of Obligation?", answer: "No. The Queenship of Mary is a memorial, not a Holy Day of Obligation in the United States. Catholics are still encouraged to honor Mary at Mass that day." },
               { question: "Why is Mary called Queen if Christ is King?", answer: "In the Davidic kingdom, the king&apos;s mother held a royal office of intercession. Mary is Queen because she is Mother of Christ the King, not as his rival but as his closest collaborator in salvation." },
               { question: "What prayer is best for the Queenship of Mary?", answer: "The Salve Regina (Hail, Holy Queen) and the Litany of Loreto — with its many Queen titles — are classic prayers. The Rosary&apos;s fifth Glorious Mystery also meditates on Mary&apos;s Coronation." },
