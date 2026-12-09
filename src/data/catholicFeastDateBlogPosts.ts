@@ -522,8 +522,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5043,
     "slug": "catholic-feast-days/saints-peter-and-paul",
-    "title": "Solemnity of Saints Peter and Paul: Catholic Guide",
-    "excerpt": "Solemnity of Saints Peter and Paul — Pillars of the Church—Rome's Patron Saints. Commemorates the martyrdom of both apostles in Rome under Nero,...",
+    "title": "Saints Peter and Paul 2027 (June 29): Feast Day Readings, Meaning & Traditions",
+    "excerpt": "Saints Peter and Paul 2027 is Tuesday, June 29. Why the apostles share one feast, the Vigil and Day readings, the pallium and Peter's Pence, and how to keep the day.",
     "date": "2026-05-30",
     "readTime": "9 min",
     "category": "Catholic Feast Days",

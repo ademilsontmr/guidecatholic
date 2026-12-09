@@ -2767,55 +2767,59 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "holyDayUS": false,
     "liturgicalColor": "red",
     "season": "Ordinary Time",
-    "titleHook": "Pillars of the Church—Rome's Patron Saints",
-    "title": "Solemnity of Saints Peter and Paul: Catholic Guide",
-    "metaDescription": "Solemnity of Saints Peter and Paul explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Solemnity of Saints Peter and Paul — Pillars of the Church—Rome's Patron Saints. Commemorates the martyrdom of both apostles in Rome under Nero,...",
-    "readTime": "9 min",
-    "directAnswer": "Solemnity of Saints Peter and Paul is a solemnity — among the highest ranks on the Catholic calendar observed each year on June 29 (fixed). Commemorates the martyrdom of both apostles in Rome under Nero, tradition holds on the same date. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Pillars of the Church—Rome's Patron Saints — that is the spiritual key Catholics reach for when Peter & Paul arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Peter & Paul. Peter received the keys (Matthew 16); Paul received the mission to the Gentiles (Acts 9). That detail is what most Catholics actually search when they type “Peter & Paul” into a browser.",
-    "scriptureAndTradition": "Peter & Paul is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. The pope blesses the pallium for new metropolitan archbishops at St. Peter's on this day. That detail is what most Catholics actually search when they type “Peter & Paul” into a browser. Anglican-Roman Catholic dialogues often note this feast as a shared apostolic foundation. That detail is what most Catholics actually search when they type “Peter & Paul” into a browser. The Roman Missal's collects and prefaces for Peter & Paul already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Peter & Paul borrows that steady Gospel weather. You are not inventing piety on Peter & Paul; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Peter & Paul, they are invited to believe more deeply — liturgy and doctrine refuse to split. Commemorates the martyrdom of both apostles in Rome under Nero, tradition holds on the same date. That detail is what most Catholics actually search when they type “Peter & Paul” into a browser. Solemnities carry Creed-level weight — Gloria, Creed, and the Church's fuller ceremonial when rubrics allow. Pillars of the Church—Rome's Patron Saints is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Solemnity of Saints Peter and Paul is celebrated in the Ordinary Time season with red vestments unless rubrics direct otherwise. Red vestments; Gloria and Creed. Readings from Acts on Peter and Paul; Gospel Matthew 16:13–19. Solemnity takes precedence over the weekday in Ordinary Time. Proper collects and prefaces belong to Peter & Paul — worth reading aloud at home before Mass. The fixed date (June 29 (fixed)) lets parishes publish music and minister schedules early. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Peter & Paul extend worship into kitchens and sidewalks without replacing the Eucharist. Special prayers for the Pope's ministry; Italian-American festivals (Sagra) on the weekend of June 29; and Red vestments and martyr imagery in parish bulletins. Immigrant communities frequently keep Peter & Paul with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Peter & Paul beats a cluttered checklist.",
-    "howToCelebrate": "Peter & Paul is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Special prayers for the Pope's ministry. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Solemnity of Saints Peter and Paul is not among U.S. Holy Days of Obligation, yet it keeps solemnity rank — among the Church's highest ordinary celebrations. Prioritize Mass, unnecessary work rest, and home marking of the day when extra liturgies are offered. The stable date June 29 (fixed) helps families and RCIA teams plan around Peter & Paul. Your presence encourages pastors who add confessions, novenas, or processions when the faithful ask.",
-    "whyItMatters": "Ordinary Time is discipleship without seasonal spotlight — steady fidelity. Pillars of the Church—Rome's Patron Saints speaks into fear without pretending the calendar erases it. Keep Peter & Paul on your household calendar the way you keep birthdays — as a date that forms identity.",
+    "titleHook": "Pillars of the Church, Rome's Patron Saints",
+    "title": "Saints Peter and Paul 2027 (June 29): Feast Day Readings, Meaning & Traditions",
+    "metaDescription": "The Solemnity of Saints Peter and Paul is Tuesday, June 29, 2027. Why the two apostles share one feast, the Vigil and Day readings, the pallium, Peter's Pence, and whether it is a holy day of obligation.",
+    "excerpt": "Saints Peter and Paul 2027 is Tuesday, June 29. Why the apostles share one feast, the Vigil and Day readings, the pallium and Peter's Pence, and how to keep the day.",
+    "readTime": "8 min",
+    "directAnswer": "The Solemnity of Saints Peter and Paul is celebrated every year on June 29; in 2027 it falls on Tuesday, June 29, with a Vigil Mass on the evening of Monday, June 28. It honors the two apostles martyred in Rome under Nero: Peter, the rock on whom Christ built his Church, and Paul, the apostle to the Gentiles. It is not a holy day of obligation in the United States. When June 29 falls on a Sunday, the solemnity replaces the Sunday in Ordinary Time.",
+    "intro": "Peter and Paul were very different men: a Galilean fisherman and a learned Pharisee from Tarsus, one called while mending nets, the other knocked to the ground on the road to Damascus. They even clashed at Antioch (Galatians 2:11–14). Yet the Church has honored them together on one day since at least the third century, because both gave their lives for Christ in Rome and together founded the Church of that city.",
+    "scriptureAndTradition": "The joint feast on June 29 is among the oldest in the Roman calendar; the Depositio Martyrum of 354 already lists it, and the date probably recalls a translation of relics in 258 rather than the day both died. Tradition holds that Peter was crucified head downward on the Vatican Hill and Paul, a Roman citizen, was beheaded on the road to Ostia, during Nero's persecution around AD 64–67. Their tombs lie beneath St. Peter's Basilica and St. Paul Outside the Walls.",
+    "biblicalRoots": "The Day Mass Gospel is Matthew 16:13–19: Peter confesses \"You are the Christ, the Son of the living God,\" and Jesus answers, \"You are Peter, and upon this rock I will build my church… I will give you the keys to the kingdom of heaven.\" The first reading, Acts 12:1–11, tells of an angel freeing Peter from Herod's prison; the second, 2 Timothy 4:6–8, 17–18, is Paul's farewell: \"I have competed well; I have finished the race; I have kept the faith.\" The Vigil Gospel, John 21:15–19, is the risen Christ's threefold \"Feed my sheep.\"",
+    "theologicalMeaning": "Peter stands for the unity and authority of the Church, continued in the ministry of the Pope, the Bishop of Rome; Paul stands for its missionary drive to every nation. The Church needs both. The feast is therefore a day to pray for the Pope and to recommit to sharing the faith, and the Preface speaks of Peter as foremost in confessing the faith and Paul as its outstanding preacher.",
+    "liturgicalCelebration": "Red vestments for martyrs, the Gloria and the Creed, and the proper Preface of the Apostles Peter and Paul. Vigil (evening of June 28): Acts 3:1–10; Psalm 19; Galatians 1:11–20; John 21:15–19. Day: Acts 12:1–11; Psalm 34; 2 Timothy 4:6–8, 17–18; Matthew 16:13–19. The readings are the same every year. In Rome the Pope celebrates Mass at St. Peter's and blesses the pallia, wool stoles for metropolitan archbishops named in the past year, as a sign of their communion with the successor of Peter.",
+    "traditionsAndDevotions": "In the United States, the Peter's Pence collection, which supports the charitable works and ministry of the Pope, is usually taken up on the weekend closest to the feast. Rome keeps June 29 as a city holiday, with an infiorata of flower carpets near St. Peter's. Italian-American and Maltese communities hold festas, and parishes named for either apostle celebrate their patronal feast.",
+    "howToCelebrate": "Go to Mass on Tuesday, June 29, 2027, or at the Vigil on Monday evening. Pray for the Pope and your bishop; give to Peter's Pence; read Acts 12 or 2 Timothy 4 as a family; and pray the Apostles' Creed together, the faith for which both men died.",
+    "holyDayAndMassObligation": "Saints Peter and Paul is not a holy day of obligation in the United States, so Mass is encouraged but not required. It is a holy day of obligation in the universal law of the Church (canon 1246) and some countries keep it as one. In 2027 it falls on a Tuesday.",
+    "whyItMatters": "Celebrating the two apostles together says that unity and mission belong together: a Church that only guards its unity grows inward, and a Church that only goes out loses its center. Peter and Paul, both forgiven sinners, show that Christ builds his Church on weak men made strong by grace.",
     "highlights": [
-      "Date: June 29 (fixed)",
+      "Date: Tuesday, June 29, 2027 (Vigil Mass on the evening of June 28)",
       "Liturgical season: Ordinary Time",
       "Rank: solemnity",
       "Liturgical color: red",
-      "Commemorates the martyrdom of both apostles in Rome under Nero, tradition holds on the same date.",
-      "Peter received the keys (Matthew 16); Paul received the mission to the Gentiles (Acts 9).",
-      "The pope blesses the pallium for new metropolitan archbishops at St. Peter's on this day.",
-      "Anglican-Roman Catholic dialogues often note this feast as a shared apostolic foundation."
+      "Day Gospel: Matthew 16:13–19, \"You are Peter\"",
+      "The Pope blesses the pallia for new metropolitan archbishops",
+      "U.S. Peter's Pence collection usually on the nearest weekend",
+      "Not a U.S. holy day of obligation"
     ],
     "faqs": [
       {
-        "question": "What is Solemnity of Saints Peter and Paul in the Catholic Church?",
-        "answer": "Solemnity of Saints Peter and Paul is a solemnity — among the highest ranks on the Catholic calendar. It is observed each year on June 29 (fixed). Commemorates the martyrdom of both apostles in Rome under Nero, tradition holds on the same date. Catholics honor it through Mass, prayer, and customs such as: Special prayers for the Pope's ministry; Italian-American festivals (Sagra) on the weekend of June 29; and Red vestments and martyr imagery in parish bulletins."
+        "question": "When is the feast of Saints Peter and Paul in 2027?",
+        "answer": "Tuesday, June 29, 2027. The Vigil Mass is celebrated on the evening of Monday, June 28."
       },
       {
-        "question": "When is Peter & Paul celebrated?",
-        "answer": "Peter & Paul is celebrated each year on June 29 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
+        "question": "Is Saints Peter and Paul a holy day of obligation?",
+        "answer": "Not in the United States. It is a solemnity, so Mass is encouraged. It is on the universal list of holy days in canon 1246, and some countries keep it as one."
       },
       {
-        "question": "Is Peter & Paul a Holy Day of Obligation in the United States?",
-        "answer": "No. Solemnity of Saints Peter and Paul is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
+        "question": "What are the readings for Saints Peter and Paul?",
+        "answer": "Vigil: Acts 3:1–10; Psalm 19; Galatians 1:11–20; John 21:15–19. Day: Acts 12:1–11; Psalm 34; 2 Timothy 4:6–8, 17–18; Matthew 16:13–19."
       },
       {
-        "question": "How do Catholics celebrate Peter & Paul?",
-        "answer": "Special prayers for the Pope's ministry; Italian-American festivals (Sagra) on the weekend of June 29; and Red vestments and martyr imagery in parish bulletins. At Mass, Red vestments; Gloria and Creed. Readings from Acts on Peter and Paul; Gospel Matthew 16:13–19. Solemnity takes precedence over the weekday in Ordinary Time."
+        "question": "Why are Peter and Paul celebrated on the same day?",
+        "answer": "Both were martyred in Rome under Nero and together founded the Church there. The joint feast on June 29 is attested in Rome by the year 354."
       },
       {
-        "question": "Why is Peter & Paul important for Catholic faith?",
-        "answer": "Peter received the keys (Matthew 16); Paul received the mission to the Gentiles (Acts 9). The pope blesses the pallium for new metropolitan archbishops at St. Peter's on this day. Pillars of the Church—Rome's Patron Saints summarizes why the Church keeps returning to this observance in every generation."
+        "question": "What color are the vestments on June 29?",
+        "answer": "Red, the color of martyrs."
       },
       {
-        "question": "What Catholic feast comes before Peter & Paul in the liturgical year?",
-        "answer": "St. John the Baptist (June 24 (fixed)) precedes Peter & Paul in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "What is the pallium?",
+        "answer": "A narrow band of white wool marked with black crosses, worn by the Pope and by metropolitan archbishops as a sign of their communion with the See of Peter. The Pope blesses the new pallia on June 29."
+      },
+      {
+        "question": "What is Peter's Pence?",
+        "answer": "A worldwide collection supporting the Pope's charitable works and the ministry of the Holy See. In the United States it is usually taken up on the weekend closest to June 29."
       }
     ]
   },

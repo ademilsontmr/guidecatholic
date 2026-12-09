@@ -35,6 +35,7 @@ import benedictionOfTheBlessedSacrament from "./benediction-of-the-blessed-sacra
 import litanyOfTheSacredHeart from "./litany-of-the-sacred-heart";
 import fiveFirstSaturdaysDevotion from "./five-first-saturdays-devotion";
 import saintJohnTheBaptist from "./saint-john-the-baptist";
+import tombsOfSaintsPeterAndPaul from "./tombs-of-saints-peter-and-paul";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -76,6 +77,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   litanyOfTheSacredHeart,
   fiveFirstSaturdaysDevotion,
   saintJohnTheBaptist,
+  tombsOfSaintsPeterAndPaul,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];

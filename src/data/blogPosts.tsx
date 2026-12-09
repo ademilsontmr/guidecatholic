@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1712,
+    slug: "tombs-of-saints-peter-and-paul",
+    title: "Where Are Saints Peter and Paul Buried? The Tombs, the Scavi and the Relics",
+    excerpt: "St. Peter's tomb under the Vatican and the 1939–1949 excavations, the bones announced by Paul VI, St. Paul's sarcophagus on the Ostian Way, and how to visit the Scavi.",
+    date: "2026-12-08",
+    readTime: "10 min",
+    category: "Saints & Feast Days",
+    icon: Church,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
     id: 1711,
     slug: "saint-john-the-baptist",
     title: "Saint John the Baptist: Life, Death, Feast Days and Meaning",
