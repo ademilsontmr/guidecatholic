@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { AdSenseLoader } from "@/lib/adsense";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 const Index = lazy(() => import("./pages/Index"));
 const QuizIntro = lazy(() => import("./pages/QuizIntro"));
@@ -1690,6 +1691,7 @@ export function AppRoutes() {
 
             <Route path="*" element={<NotFound />} />
       </Routes>
+      <AdSenseLoader />
     </Suspense>
   );
 }

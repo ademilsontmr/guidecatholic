@@ -53,10 +53,15 @@
 
     <!-- Google AdSense (auto ads). Publisher matches public/ads.txt.
          Not loaded on the quiz pages (/quiz-intro/, /quiz/); keep this path
-         check in sync with src/lib/adsense.ts. -->
+         check in sync with src/lib/adsense.ts.
+         The script loads with the page, but ad requests stay paused until React
+         has hydrated: auto ads insert elements inside the prerendered markup, and
+         doing that mid-hydration makes React discard and redraw the whole page.
+         <AdSenseLoader /> (src/lib/adsense.ts) resumes them. -->
     <script>
       (function () {
         if (/^\/quiz(-intro)?(\/|$)/.test(location.pathname)) return;
+        (window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 1;
         var s = document.createElement("script");
         s.async = true;
         s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7369074864505211";

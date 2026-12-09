@@ -2,7 +2,8 @@ import { useEffect } from "react";
 
 /**
  * AdSense auto ads are loaded by an inline script in index.html, which skips
- * these paths. Keep NO_ADS_PATH in sync with the regex there.
+ * these paths and pauses ad requests until <AdSenseLoader /> resumes them.
+ * Keep NO_ADS_PATH in sync with the regex there.
  */
 const NO_ADS_PATH = /^\/quiz(-intro)?(\/|$)/;
 const ADSENSE_SRC = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
@@ -13,6 +14,7 @@ function adSenseLoaded(): boolean {
 }
 
 function loadAdSense(): void {
+  if (typeof document === "undefined") return;
   if (adSenseLoaded()) return;
   const s = document.createElement("script");
   s.async = true;
@@ -40,4 +42,26 @@ export function useNoAds(): void {
       if (!NO_ADS_PATH.test(window.location.pathname)) loadAdSense();
     };
   }, []);
+}
+
+/**
+ * Resumes AdSense ad requests once the page has hydrated.
+ *
+ * Auto ads insert their own elements (div.google-auto-placed) inside the
+ * React-rendered markup. If that happens before hydration finishes, which is
+ * common on slow phones, React finds nodes it did not render, throws away the
+ * prerendered HTML and redraws the whole page (React errors #418 and #422),
+ * which delays LCP and shifts the layout. index.html loads adsbygoogle.js with
+ * the page but sets pauseAdRequests; rendered inside the route Suspense
+ * boundary, this effect runs right after that boundary has hydrated.
+ */
+export function AdSenseLoader(): null {
+  useEffect(() => {
+    if (NO_ADS_PATH.test(window.location.pathname)) return;
+    const w = window as Window & { adsbygoogle?: unknown[] & { pauseAdRequests?: number } };
+    (w.adsbygoogle = w.adsbygoogle || []).pauseAdRequests = 0;
+    // Pages first rendered without the index.html loader still get ads.
+    loadAdSense();
+  }, []);
+  return null;
 }
