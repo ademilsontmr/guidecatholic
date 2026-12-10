@@ -69,6 +69,8 @@ const ICONS: Record<string, LucideIcon> = {
   "transfiguration-of-jesus": Sun,
   "dogma-of-the-assumption": Star,
   "catholic-novena-calendar": Calendar,
+  "miracle-of-guadalupe-science": Sparkles,
+  "christmas-mass-near-me": Church,
   "st-joseph-novena-selling-house": Users,
   "saint-hedwig-novena": Heart,
   "catholic-feast-days/pentecost-novena": Flame,

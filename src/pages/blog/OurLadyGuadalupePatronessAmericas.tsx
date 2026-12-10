@@ -80,6 +80,11 @@ export default function OurLadyGuadalupePatronessAmericas() {
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium">Our Lady of Guadalupe appeared to St. Juan Diego in Mexico in 1531 — her image on his tilma is venerated as miraculous and she is Patroness of the Americas and Protectress of the Unborn. Catholics celebrate her feast on December 12 with Mass, roses, and pilgrimages to the Basilica in Mexico City.</p>
               </div>
+              <p className="text-text leading-relaxed mb-6">
+                In 2026 the feast falls on <strong>Saturday, December 12</strong>. In the United States it is a feast, not a Holy Day of Obligation. For this year&apos;s date, Mass and customs, see{" "}
+                <Link to="/blog/our-lady-of-guadalupe/" className="text-accent underline underline-offset-2">Our Lady of Guadalupe 2026</Link>; to pray the nine days before it, see the{" "}
+                <Link to="/blog/our-lady-of-guadalupe-novena-guide/" className="text-accent underline underline-offset-2">Guadalupe novena guide</Link>.
+              </p>
               <BlogArticleAd slot="1906776249" />
 
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-guadalupe-patroness-americas">

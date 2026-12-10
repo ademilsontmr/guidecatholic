@@ -133,7 +133,6 @@ const OurLadyUndoerOfKnots = lazy(() => import("./pages/blog/OurLadyUndoerOfKnot
 const SaintDymphnaMentalHealth = lazy(() => import("./pages/blog/SaintDymphnaMentalHealth"));
 const TheProblemOfSuffering = lazy(() => import("./pages/blog/TheProblemOfSuffering"));
 // SEO Articles Lote 8
-const OurLadyOfGuadalupeScience = lazy(() => import("./pages/blog/OurLadyOfGuadalupeScience"));
 const TheCrusadesHistory = lazy(() => import("./pages/blog/TheCrusadesHistory"));
 const CatholicismAndEvolution = lazy(() => import("./pages/blog/CatholicismAndEvolution"));
 // SEO Articles Lote 9
@@ -440,7 +439,6 @@ const AshWednesday2026 = lazy(() => import("./pages/blog/AshWednesday2026"));
 const LentPrayers = lazy(() => import("./pages/blog/LentPrayers"));
 const EasterMassTimes = lazy(() => import("./pages/blog/EasterMassTimes"));
 const AdventPrayers = lazy(() => import("./pages/blog/AdventPrayers"));
-const ChristmasMassNearMe = lazy(() => import("./pages/blog/ChristmasMassNearMe"));
 const GoodFridayPrayers = lazy(() => import("./pages/blog/GoodFridayPrayers"));
 
 // Saints & Intercession Series
@@ -838,7 +836,7 @@ export function AppRoutes() {
             <Route path="/blog/saint-dymphna-mental-health/" element={<SaintDymphnaMentalHealth />} />
             <Route path="/blog/why-does-god-allow-suffering/" element={<TheProblemOfSuffering />} />
             {/* SEO Articles Lote 8 */}
-            <Route path="/blog/miracle-of-guadalupe-science/" element={<OurLadyOfGuadalupeScience />} />
+            <Route path="/blog/miracle-of-guadalupe-science/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/the-crusades-fact-vs-fiction/" element={<TheCrusadesHistory />} />
             <Route path="/blog/catholicism-and-evolution-guide/" element={<CatholicismAndEvolution />} />
             {/* SEO Articles Lote 9 */}
@@ -908,7 +906,7 @@ export function AppRoutes() {
             <Route path="/blog/easter-mass-times/" element={<EasterMassTimes />} />
             <Route path="/blog/easter-mass-times-2026/" element={<Navigate to="/blog/easter-mass-times/" replace />} />
             <Route path="/blog/advent-prayers/" element={<AdventPrayers />} />
-            <Route path="/blog/christmas-mass-near-me/" element={<ChristmasMassNearMe />} />
+            <Route path="/blog/christmas-mass-near-me/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/good-friday-prayers/" element={<GoodFridayPrayers />} />
 
             {/* Saints & Intercession Series */}

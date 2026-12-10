@@ -865,6 +865,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, four candles advent, gaudete rose candle, pink candle advent, why is one advent candle pink, advent candle colors",
     "readTime": "17 min",
     "datePublished": "2026-11-07",
+    "dateModified": "2026-12-10",
     "crumb": "Advent Wreath",
     "category": "Prayers & Devotions",
     "lede": "The Advent wreath is a household candle custom that grew in German-speaking homes and migrated worldwide. It marks the four Sundays of Advent with evergreens and flame, not a sacrament. Blessing it well keeps Christ before commerce.",
@@ -931,6 +932,59 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     ],
     "sections": [
       {
+        "id": "candles-meaning",
+        "heading": "What each Advent candle means",
+        "paragraphs": [
+          "The Advent wreath has four candles, one for each Sunday of Advent. Three are violet (some families use blue) and one is rose, the color most people call pink. You light one more candle each Sunday, so by the fourth week all four are burning. In mid-December 2026 we are in the third week: on Sunday, December 13, Gaudete Sunday, the rose candle joins the first two.",
+          "The Church does not assign an official meaning to each candle. The Book of Blessings, in its Order for the Blessing of an Advent Wreath, explains the whole sign: the circle of the wreath, without beginning or end, recalls God's eternity; the evergreens speak of the life that does not die; and the growing light of the candles marks our waiting for Christ, the Light of the world, as Christmas draws near. The themes and names in the table below are popular devotions that many parishes and families use. They are good aids to prayer, but they are customs, not liturgical law.",
+          "The rose candle is the one fixed point. It belongs to the third Sunday, called Gaudete from the first word of the entrance antiphon, \"Rejoice in the Lord always\" ({{https://catholicbibleonline.com/bible/philippians/4/|Philippians 4:4–5}}). The priest may wear rose vestments that day: the season of watchful penance pauses for a moment of joy because the Lord is near. See our [[/blog/gaudete-sunday-2026/|Gaudete Sunday 2026 guide]] for the day itself."
+        ],
+        "table": {
+          "caption": "The four Advent candles in 2026",
+          "headers": [
+            "Week",
+            "Sunday in 2026",
+            "Candle color",
+            "Common theme (popular)",
+            "Traditional name (popular)"
+          ],
+          "rows": [
+            [
+              "First",
+              "November 29",
+              "Violet (purple)",
+              "Hope",
+              "Prophecy candle"
+            ],
+            [
+              "Second",
+              "December 6",
+              "Violet",
+              "Peace",
+              "Bethlehem candle"
+            ],
+            [
+              "Third (Gaudete)",
+              "December 13",
+              "Rose (pink)",
+              "Joy",
+              "Shepherds' candle"
+            ],
+            [
+              "Fourth",
+              "December 20",
+              "Violet",
+              "Love",
+              "Angels' candle"
+            ]
+          ]
+        },
+        "callout": {
+          "label": "The white candle in the middle",
+          "text": "Many families add a white \"Christ candle\" in the center and light it on Christmas Eve or Christmas Day. It is a popular addition, not part of the Book of Blessings, and it is fine to use: when it is lit, violet gives way to the white of Christmas."
+        }
+      },
+      {
         "id": "history-custom",
         "heading": "History, symbol, and what the Church does not define",
         "paragraphs": [
@@ -976,22 +1030,22 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
             [
               "Nov 29",
               "First (violet)",
-              "{{https://catholicbibleonline.com/bible/matthew/24/|Matthew 24 — watchfulness}}"
+              "{{https://catholicbibleonline.com/bible/mark/13/|Mark 13:33–37 — be watchful}}"
             ],
             [
               "Dec 6",
               "Second (violet)",
-              "{{https://catholicbibleonline.com/bible/luke/3/|Luke 3 — repentance}}"
+              "{{https://catholicbibleonline.com/bible/mark/1/|Mark 1:1–8 — prepare the way}}"
             ],
             [
               "Dec 13",
               "Third (rose)",
-              "{{https://catholicbibleonline.com/bible/luke/3/|Luke 3 — joy amid desert}}"
+              "{{https://catholicbibleonline.com/bible/john/1/|John 1:6–8, 19–28 — witness to the light}}"
             ],
             [
               "Dec 20",
               "Fourth (violet)",
-              "{{https://catholicbibleonline.com/bible/luke/1/|Luke 1 — Annunciation themes}}"
+              "{{https://catholicbibleonline.com/bible/luke/1/|Luke 1:26–38 — the Annunciation}}"
             ]
           ]
         }
@@ -1084,6 +1138,22 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
       {
         "question": "Can a priest bless our wreath?",
         "answer": "Yes. Many parishes bless wreaths after Advent Mass."
+      },
+      {
+        "question": "What do the four Advent candles mean?",
+        "answer": "Together they mark the four weeks of waiting for Christ, the Light of the world, with the light growing each Sunday. Many families give them the popular themes hope, peace, joy and love, or the names Prophecy, Bethlehem, Shepherds and Angels. These are customs; the Church's Book of Blessings explains the wreath as a whole rather than assigning a meaning to each candle."
+      },
+      {
+        "question": "Why is one Advent candle pink?",
+        "answer": "The pink candle is really rose. It is lit on the third Sunday of Advent, Gaudete Sunday, named for the entrance antiphon \"Rejoice in the Lord always\" from Philippians 4:4–5. Rose marks a moment of joy in the middle of a season of watchful preparation, and the priest may wear rose vestments that day."
+      },
+      {
+        "question": "Which candle do you light on the third Sunday of Advent?",
+        "answer": "Light the rose (pink) candle, together with the two violet candles from the first and second Sundays. In 2026 the third Sunday of Advent is December 13."
+      },
+      {
+        "question": "Do Catholics use a white candle in the middle?",
+        "answer": "Some do. A white Christ candle in the center, lit on Christmas Eve or Christmas Day, is a popular addition. It is not part of the Book of Blessings, but there is nothing wrong with it."
       },
       {
         "question": "Is this required by Church law?",

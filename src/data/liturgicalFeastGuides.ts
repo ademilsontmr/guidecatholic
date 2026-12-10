@@ -337,7 +337,8 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     h1: "Our Lady of Guadalupe 2026: Saturday, December 12",
     description: "Our Lady of Guadalupe is Saturday, December 12, 2026, a feast but not a Holy Day of Obligation. Juan Diego, the tilma, the Dec 3–11 novena and Mañanitas.",
     keywords: "our lady of guadalupe 2026, december 12 2026, guadalupe feast day, juan diego, tilma, mañanitas, patroness of the americas, is guadalupe a holy day of obligation",
-    readTime: "9 min",
+    readTime: "10 min",
+    dateModified: "2026-12-10",
     crumb: "Our Lady of Guadalupe",
     category: "Saints & Feast Days",
     lede: "Every December 12, millions of Catholics in Mexico, the United States, and across the Americas sing before the image on Juan Diego's cloak. The feast is beloved and popular. It is not a Holy Day of Obligation.",
@@ -345,7 +346,9 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     facts: [
       { label: "Date", value: "Saturday, December 12, 2026" },
       { label: "Rank in the USA", value: "Feast; white vestments, Gloria (no Creed on a weekday feast)" },
-      { label: "Obligation", value: "No; the Saturday evening Mass that night is for the Third Sunday of Advent" },
+      { label: "Holy Day of Obligation?", value: "No; the Saturday evening Mass that night is for the Third Sunday of Advent" },
+      { label: "Where she appeared", value: "Tepeyac hill, north of Mexico City, December 9–12, 1531" },
+      { label: "Novena", value: "December 3–11; start late and pray the days that remain" },
       { label: "Saint Juan Diego", value: "Feast on December 9; canonized July 31, 2002" },
     ],
     timeline: [
@@ -358,6 +361,18 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
       { when: "1999 and 2002", what: "John Paul II names her patroness of all America in Ecclesia in America, and canonizes Juan Diego in Mexico City." },
     ],
     sections: [
+      {
+        id: "quick-answers",
+        heading: "Quick answers",
+        list: [
+          "When is the feast? Every year on December 12. In 2026 it falls on Saturday, December 12.",
+          "Is it a Holy Day of Obligation? No. In the United States it is a feast, not one of the six Holy Days of Obligation. Go to Mass if you can; it is a gift, not a requirement.",
+          "Where did she appear? On the hill of Tepeyac, at the northern edge of today's Mexico City, to Saint Juan Diego, between December 9 and 12, 1531. Her basilica stands at the foot of that hill.",
+          "Why is she so important? She came to an Indigenous layman a decade after the conquest, spoke his language, and asked for a church where all could find her Son. She is patroness of all America, and her basilica is among the most visited Marian shrines in the world.",
+          "The novena: nine days from December 3 to 11, ending the eve of the feast. If you are starting late, pray the days that remain. Our [[/blog/our-lady-of-guadalupe-novena-guide/|Guadalupe novena guide]] gives the theme and Scripture of each day, and {{https://catholicbibleonline.com/novenas/our-lady-of-guadalupe/|Catholic Bible Online's Guadalupe novena}} has the prayers to pray day by day.",
+          "Prayers to say on the day: see the [[/blog/prayer-to-our-lady-of-guadalupe/|prayers to Our Lady of Guadalupe]], including the prayer of Saint John Paul II.",
+        ],
+      },
       {
         id: "the-account",
         heading: "The account of December 1531",
@@ -430,6 +445,14 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         ],
       },
       {
+        id: "find-a-church",
+        heading: "Finding an Our Lady of Guadalupe church near you",
+        paragraphs: [
+          "Many U.S. parishes are named for Our Lady of Guadalupe, and many more keep December 12 with Mañanitas, a Spanish Mass, or a procession even if they carry another name. Search your diocese's parish directory or a Mass-times finder for \"Guadalupe\", then check the parish's own website or bulletin for the December 12 schedule, which often differs from the usual one.",
+          "If you want a pilgrimage within the United States, the Shrine of Our Lady of Guadalupe in La Crosse, Wisconsin, is one of the best-known places dedicated to her. In Mexico City, the Basilica of Our Lady of Guadalupe at Tepeyac keeps the tilma itself. For what has and has not been established about the cloth, see [[/blog/miracle-of-guadalupe-science/|the tilma and science]].",
+        ],
+      },
+      {
         id: "how-to-keep",
         heading: "How to keep December 12",
         paragraphs: [
@@ -463,6 +486,11 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
       { question: "Why is she called patroness of the Americas?", answer: "Pius X named her patroness of Latin America in 1910, and John Paul II named her patroness of all America in 1999." },
       { question: "What are Las Mañanitas?", answer: "A traditional Mexican birthday song sung to the Virgin before dawn on December 12, often followed by Mass." },
       { question: "Can non-Hispanic Catholics take part?", answer: "Yes. She is mother of the whole continent. Respect the customs of the community you visit." },
+      { question: "Where did Our Lady of Guadalupe appear?", answer: "On the hill of Tepeyac, at the northern edge of today's Mexico City, to Saint Juan Diego in December 1531. The Basilica of Guadalupe stands at the foot of the hill and keeps the tilma." },
+      { question: "Why is Our Lady of Guadalupe so important?", answer: "She appeared to an Indigenous layman a decade after the conquest of Mexico, spoke to him in Nahuatl as a mother, and asked for a church where all could come to her Son. Many Indigenous people sought baptism in the following decades, and the Church has named her patroness of all America." },
+      { question: "Is December 12 Our Lady of Guadalupe's birthday?", answer: "No. December 12 is the day of her last apparition and of the image on the tilma, so it is her feast day. Las Mañanitas, the song sung to her at dawn, is a traditional birthday song, which is why many people speak of her birthday. The Church celebrates the birth of Mary on September 8." },
+      { question: "Is there an Our Lady of Guadalupe novena prayer or PDF?", answer: "The novena is prayed for nine days, December 3 to 11. Our Guadalupe novena guide lays out each day with a theme and a Scripture reading, and you can print the page. Catholic Bible Online also has the full novena prayers for each day." },
+      { question: "How do I find an Our Lady of Guadalupe church near me?", answer: "Search your diocese's parish directory or a Mass-times finder for Guadalupe, then check the parish website or bulletin for the December 12 schedule. Many parishes with other names also hold Mañanitas or a Spanish Mass that day." },
     ],
   },
   {
