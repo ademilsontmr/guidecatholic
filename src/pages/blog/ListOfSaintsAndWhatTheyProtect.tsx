@@ -280,7 +280,7 @@ export default function ListOfSaintsAndWhatTheyProtect() {
                 <Link to="/blog/catholic-saints-list/" className="text-accent underline underline-offset-2">Catholic saints list</Link>,{" "}
                 <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena guide</Link>,{" "}
                 <Link to="/blog/st-jude-novena-prayer-9-days-guide/" className="text-accent underline underline-offset-2">St. Jude 9-day prayer guide</Link>,{" "}
-                <Link to="/blog/st-joseph-novena-buying-house-guide/" className="text-accent underline underline-offset-2">St. Joseph for buying a house</Link>,{" "}
+                <Link to="/blog/st-joseph-novena-for-buying-a-house/" className="text-accent underline underline-offset-2">St. Joseph for buying a house</Link>,{" "}
                 <Link to="/blog/st-rita-novena-impossible-causes/" className="text-accent underline underline-offset-2">St. Rita novena</Link>, and articles on{" "}
                 <Link to="/blog/michaelmas-2026-when-is-it/" className="text-accent underline underline-offset-2">Michaelmas</Link>.
               </p>

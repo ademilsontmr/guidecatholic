@@ -16,14 +16,11 @@ import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 
 const icons = {
   "how-to-read-the-catholic-bible-online": BookOpen,
-  "how-to-pray-st-joseph-novena-buying-house": Home,
   "st-michaels-lent-novena-how-to-pray": Shield,
   "catholic-bible-verse-generator": Sparkles,
-  "st-joseph-house-novena-2026": Home,
   "our-lady-of-the-rosary-october-7-how-to-pray": Sparkles,
   "catholic-prayer-before-surgery": HeartPulse,
   "catholic-prayer-to-buy-a-house": Home,
-  "novena-to-st-joseph-to-buy-a-house": Home,
 } as const;
 
 function RichText({ parts }: { parts: Inline[] }) {

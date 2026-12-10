@@ -145,7 +145,6 @@ const SaintMichaelLent = lazy(() => import("./pages/blog/SaintMichaelLent"));
 const SacredHeartPromises = lazy(() => import("./pages/blog/SacredHeartPromises"));
 
 // New articles added to fulfill site-wide completeness
-const StJosephNovenaHouse = lazy(() => import("./pages/blog/StJosephNovenaHouse"));
 const CatholicInnerHealingGuide = lazy(() => import("./pages/blog/CatholicInnerHealingGuide"));
 const OurLadyOfFatimaGuide = lazy(() => import("./pages/blog/OurLadyOfFatimaGuide"));
 const LiturgicalSeasonsGuide = lazy(() => import("./pages/blog/LiturgicalSeasonsGuide"));
@@ -380,7 +379,6 @@ const CatholicConfirmationPrep = lazy(() => import("./pages/blog/CatholicConfirm
 // Novena Guide 3
 // Novena Guide 4
 // Novena Guide 5
-const StJosephBuyingHouseGuide = lazy(() => import("./pages/blog/StJosephBuyingHouseGuide"));
 const CatholicBaptismPrep = lazy(() => import("./pages/blog/CatholicBaptismPrep"));
 const CatholicRetreatsGuide = lazy(() => import("./pages/blog/CatholicRetreatsGuide"));
 
@@ -493,13 +491,6 @@ const BibleVersesAboutTrustingGod = lazy(() => import("./pages/blog/BibleVersesA
 const BibleVersesAboutGodsPlan = lazy(() => import("./pages/blog/BibleVersesAboutGodsPlan"));
 const BibleVersesAboutHappiness = lazy(() => import("./pages/blog/BibleVersesAboutHappiness"));
 const BibleVersesAboutLife = lazy(() => import("./pages/blog/BibleVersesAboutLife"));
-const StMichaelsLent2026 = lazy(() => import("./pages/blog/StMichaelsLent2026"));
-const StMichaelLent2026 = lazy(() => import("./pages/blog/StMichaelLent2026"));
-const SaintMichaelsLent2026 = lazy(() => import("./pages/blog/SaintMichaelsLent2026"));
-const StDotMichaelsLent2026 = lazy(() => import("./pages/blog/StDotMichaelsLent2026"));
-const StMichaelsLentMeaning2026 = lazy(() => import("./pages/blog/StMichaelsLentMeaning2026"));
-const SaintMichaelsLentPrayers2026 = lazy(() => import("./pages/blog/SaintMichaelsLentPrayers2026"));
-const SaintMichaelLent2026 = lazy(() => import("./pages/blog/SaintMichaelLent2026"));
 const StMichaelsLentNovenaDay1 = lazy(() => import("./pages/blog/StMichaelsLentNovenaDay1"));
 const StMichaelsLentNovenaDay2 = lazy(() => import("./pages/blog/StMichaelsLentNovenaDay2"));
 const StMichaelsLentNovenaDay3 = lazy(() => import("./pages/blog/StMichaelsLentNovenaDay3"));
@@ -686,7 +677,6 @@ const CatholicCremationRulesUsa = lazy(() => import("./pages/blog/CatholicCremat
 const PreceptsOfTheCatholicChurch = lazy(() => import("./pages/blog/PreceptsOfTheCatholicChurch"));
 const PrayerOfStFrancisCatholic = lazy(() => import("./pages/blog/PrayerOfStFrancisCatholic"));
 const LitanyOfHumilityCatholic = lazy(() => import("./pages/blog/LitanyOfHumilityCatholic"));
-const StJosephNovenaSellingHouse = lazy(() => import("./pages/blog/StJosephNovenaSellingHouse"));
 const StRitaNovenaImpossibleCauses = lazy(() => import("./pages/blog/StRitaNovenaImpossibleCauses"));
 const LitanyOfLoretoCatholic = lazy(() => import("./pages/blog/LitanyOfLoretoCatholic"));
 const PrayerOfAbandonmentCatholic = lazy(() => import("./pages/blog/PrayerOfAbandonmentCatholic"));
@@ -698,7 +688,6 @@ const NationalEucharisticRevivalGuide2026 = lazy(() => import("./pages/blog/Nati
 const DoAnimalsGoToHeavenCatholic = lazy(() => import("./pages/blog/DoAnimalsGoToHeavenCatholic"));
 const HolyDaysOfObligation2026Usa = lazy(() => import("./pages/blog/HolyDaysOfObligation2026Usa"));
 const OctoberMonthOfTheHolyRosaryGuide = lazy(() => import("./pages/blog/OctoberMonthOfTheHolyRosaryGuide"));
-const StMichaelsLentNovenaPrayerGuideUs2026 = lazy(() => import("./pages/blog/StMichaelsLentNovenaPrayerGuideUs2026"));
 const Michaelmas2026WhenIsIt = lazy(() => import("./pages/blog/Michaelmas2026WhenIsIt"));
 const SaintWhoAdvisedEmperors = lazy(() => import("./pages/blog/SaintWhoAdvisedEmperors"));
 const HowToFindMyCatholicParish = lazy(() => import("./pages/blog/HowToFindMyCatholicParish"));
@@ -908,7 +897,6 @@ export function AppRoutes() {
             <Route path="/blog/sacred-heart-promises/" element={<SacredHeartPromises />} />
             
             {/* Newly activated articles */}
-            <Route path="/blog/st-joseph-novena-house/" element={<StJosephNovenaHouse />} />
             <Route path="/blog/catholic-inner-healing-guide/" element={<CatholicInnerHealingGuide />} />
             <Route path="/blog/our-lady-of-fatima-guide/" element={<OurLadyOfFatimaGuide />} />
             <Route path="/blog/liturgical-seasons-guide/" element={<LiturgicalSeasonsGuide />} />
@@ -1019,13 +1007,6 @@ export function AppRoutes() {
             <Route path="/blog/bible-verses-about-gods-plan/" element={<BibleVersesAboutGodsPlan />} />
             <Route path="/blog/bible-verses-about-happiness/" element={<BibleVersesAboutHappiness />} />
             <Route path="/blog/bible-verses-about-life/" element={<BibleVersesAboutLife />} />
-            <Route path="/blog/st-michaels-lent-2026/" element={<StMichaelsLent2026 />} />
-            <Route path="/blog/st-michael-lent-2026/" element={<StMichaelLent2026 />} />
-            <Route path="/blog/saint-michaels-lent-2026/" element={<SaintMichaelsLent2026 />} />
-            <Route path="/blog/st-michaels-lent-2026-calendar/" element={<StDotMichaelsLent2026 />} />
-            <Route path="/blog/st-michaels-lent-meaning-2026/" element={<StMichaelsLentMeaning2026 />} />
-            <Route path="/blog/saint-michaels-lent-prayers-2026/" element={<SaintMichaelsLentPrayers2026 />} />
-            <Route path="/blog/saint-michael-lent-2026/" element={<SaintMichaelLent2026 />} />
 <Route path="/blog/st-michaels-lent-novena-day-1-august-15-2026/" element={<StMichaelsLentNovenaDay1 />} />
             <Route path="/blog/st-michaels-lent-novena-day-2-august-16-2026/" element={<StMichaelsLentNovenaDay2 />} />
             <Route path="/blog/st-michaels-lent-novena-day-3-august-17-2026/" element={<StMichaelsLentNovenaDay3 />} />
@@ -1191,7 +1172,7 @@ export function AppRoutes() {
             <Route path="/blog/litany-of-humility-catholic/" element={<LitanyOfHumilityCatholic />} />
             <Route path="/blog/novena-for-clarity-catholic/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/st-joseph-novena-for-employment/" element={<LiturgicalFeastGuidePage />} />
-            <Route path="/blog/st-joseph-novena-selling-house/" element={<StJosephNovenaSellingHouse />} />
+            <Route path="/blog/st-joseph-novena-selling-house/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-for-financial-help-catholic/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/st-rita-novena-impossible-causes/" element={<StRitaNovenaImpossibleCauses />} />
             <Route path="/blog/novena-before-surgery-catholic/" element={<LiturgicalFeastGuidePage />} />
@@ -1221,7 +1202,6 @@ export function AppRoutes() {
             <Route path="/blog/holy-days-of-obligation-2026-usa/" element={<HolyDaysOfObligation2026Usa />} />
             <Route path="/blog/october-month-of-the-holy-rosary-2026/" element={<OctoberMonthOfTheHolyRosaryGuide />} />
             <Route path="/blog/feast-of-the-archangels-september-29-2026/" element={<Navigate to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" replace />} />
-            <Route path="/blog/st-michaels-lent-novena-prayer-guide-us-2026/" element={<StMichaelsLentNovenaPrayerGuideUs2026 />} />
             <Route path="/blog/michaelmas-2026-when-is-it/" element={<Michaelmas2026WhenIsIt />} />
             <Route path="/blog/feast-of-st-michael-the-archangel-2026/" element={<Navigate to="/blog/michaelmas-2026-when-is-it/" replace />} />
             <Route path="/blog/saint-who-advised-emperors/" element={<SaintWhoAdvisedEmperors />} />
@@ -1367,7 +1347,6 @@ export function AppRoutes() {
             <Route path="/blog/prayer-for-the-faithful-departed/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/novena-for-holy-souls/" element={<Navigate to="/blog/holy-souls-novena-all-souls-2026/" replace />} />
             <Route path="/blog/novena-of-abandonment/" element={<LiturgicalFeastGuidePage />} />
-            <Route path="/blog/novena-our-lady-undoer-of-knots/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/st-anthony-trezena/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/novena-for-finding-employment/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-wise-men/" element={<HolySoulsGuidePage />} />
@@ -1378,7 +1357,7 @@ export function AppRoutes() {
             <Route path="/blog/christmas-day/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-hedwig/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/saint-hedwig-prayer/" element={<HolySoulsGuidePage />} />
-            <Route path="/blog/saint-hedwig-novena/" element={<HolySoulsGuidePage />} />
+            <Route path="/blog/saint-hedwig-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-hedwig-financial-help/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/catholic-saint-feast-prayers-nov-dec-jan-feb-guide/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/st-andrew-prayer-catholic-guide/" element={<HolySoulsGuidePage />} />
@@ -1620,7 +1599,6 @@ export function AppRoutes() {
             <Route path="/blog/divine-mercy-novena-guide/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-perpetual-help-novena-guide/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe-novena-guide/" element={<LiturgicalFeastGuidePage />} />
-            <Route path="/blog/st-joseph-novena-buying-house-guide/" element={<StJosephBuyingHouseGuide />} />
 
             {/* New High-Volume Articles May 2026 */}
             <Route path="/blog/catholic-tithing-guide/" element={<CatholicTithingGuide />} />
@@ -1637,21 +1615,19 @@ export function AppRoutes() {
             <Route path="/blog/emojis-for-talking-about-god/" element={<CatholicEmojiGuidePage />} />
             <Route path="/blog/nativity-emojis/" element={<CatholicEmojiGuidePage />} />
             <Route path="/blog/how-to-read-the-catholic-bible-online/" element={<SearchGuidePage />} />
-            <Route path="/blog/how-to-pray-st-joseph-novena-buying-house/" element={<SearchGuidePage />} />
             <Route path="/blog/st-michaels-lent-novena-how-to-pray/" element={<SearchGuidePage />} />
             <Route path="/blog/st-michaels-lent-46-day-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-bible-verse-generator/" element={<SearchGuidePage />} />
             <Route path="/blog/catholic-novena-for-work-and-business/" element={<LiturgicalFeastGuidePage />} />
-            <Route path="/blog/st-joseph-house-novena-2026/" element={<SearchGuidePage />} />
             <Route path="/blog/novena-for-protection-of-children/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-the-rosary-october-7-how-to-pray/" element={<Navigate to="/blog/our-lady-of-the-rosary-october-7-2026-feast-day/" replace />} />
             <Route path="/blog/catholic-prayer-before-surgery/" element={<SearchGuidePage />} />
             <Route path="/blog/catholic-prayer-to-buy-a-house/" element={<SearchGuidePage />} />
-            <Route path="/blog/novena-to-st-joseph-to-buy-a-house/" element={<SearchGuidePage />} />
             <Route path="/blog/spiritual-gifts-guide/" element={<SpiritualGiftsGuide />} />
 
             {/* Catholic Feast Days — liturgical calendar guides */}
             <Route path="/blog/catholic-feast-days/" element={<CatholicFeastDatesHub />} />
+            <Route path="/blog/catholic-feast-days/pentecost-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-feast-days/:feastSlug/" element={<CatholicFeastDateArticlePage />} />
 
             {/* Saint of the Day — dynamic date routes */}

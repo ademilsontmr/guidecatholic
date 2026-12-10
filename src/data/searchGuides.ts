@@ -85,60 +85,6 @@ export const searchGuides: SearchGuide[] = [
     ],
   },
   {
-    slug: "how-to-pray-st-joseph-novena-buying-house",
-    h1: "Praying to St. Joseph for a House: What You May and May Not Ask",
-    title: "Praying to St. Joseph for a House: What to Ask | Guide Catholic",
-    description: "How to pray to St. Joseph for a house the Catholic way: what you may ask, what you may not, the statue custom, and what the Church never promises.",
-    keywords: "st joseph novena for buying a house, novena to saint joseph for a house, prayer to st joseph to sell a house, st joseph house novena, saint joseph home prayer",
-    excerpt: "Catholics ask St. Joseph for a home because he kept the Holy Family under a roof. The novena is nine days of petition. It is not a method for forcing a closing.",
-    crumb: "St. Joseph house novena",
-    category: "Prayers & Devotions",
-    readTime: "12 min",
-    answer: "Pray for nine days, once a day, asking St. Joseph for a home that is honest, safe, and within what you can pay. Tell him the address, the fear, and the budget. Then do the ordinary work: inspection, contract, counsel. God is not obliged to hand you the house you circled in an app.",
-    cboUrl: "https://catholicbibleonline.com/blog/novena-saint-joseph-buying-house/",
-    cboLabel: "St. Joseph novena for buying a house on Catholic Bible Online",
-    cboNote: "The nine-day devotion, with the prayers set out for each day, is published on Catholic Bible Online. What follows here is how a Catholic should pray it without turning Joseph into a charm.",
-    faqTitle: "Questions about the St. Joseph house novena",
-    sections: [
-      {
-        h2: "Why Catholics ask Joseph for a house",
-        paragraphs: [
-          [t("Joseph was told to take Mary and the child and go. He found them a place in Bethlehem, then in Egypt, then in Nazareth. He is the patron of the universal Church and of a happy death, and in the devotion of the faithful he is also the man you ask when a family needs a roof. "), out("https://catholicbibleonline.com/bible/matthew/2/", "Matthew 2"), t(" is the chapter: the dream, the flight, the return.")],
-          [t("A novena is nine days of the same petition. You may use the traditional prayers to St. Joseph, an Our Father, a Hail Mary, and a Glory Be, and then say in your own words what you need. The "), inn("/blog/prayer-to-st-joseph/", "older prayer to St. Joseph"), t(" is a good spine for the nine days. Add the house. Do not replace the prayer with a wish list.")],
-        ],
-      },
-      {
-        h2: "How to pray the nine days",
-        paragraphs: [
-          [t("Choose an hour you will keep: morning before email, or night after the children are in bed. Begin with the sign of the cross. Read a few lines of Matthew 1, where Joseph obeys the angel and takes Mary into his home. Then pray the Our Father, the Hail Mary, and the Glory Be. Name the need in one sentence. End with: St. Joseph, foster father of Jesus, pray for us.")],
-          [t("Write down the facts you are not hiding from God. The price you can pay. The city. The people who will live there. A parent you may have to move. A debt you already carry. Joseph was a just man. A just prayer does not ask him to help you sign what you cannot afford.")],
-          [t("If you miss a day, pray it when you remember and continue. You do not restart as a penalty. You also do not stack nine prayers on the last night and call it fidelity. The form teaches perseverance. The "), inn("/blog/st-joseph-novena-buying-house-guide/", "longer house guide"), t(" walks through the statue custom and the blessing of a home after you have the keys.")],
-        ],
-      },
-      {
-        h2: "The buried statue is a custom, not a sacrament",
-        paragraphs: [
-          [t("Some Catholics bury a small statue of St. Joseph upside down in the yard of a house they hope to sell, and dig it up when the sale closes. It is a folk custom. It is not in the liturgy. It does not bind God. If you use it, treat it as a reminder to pray, not as a lever. Do not bury someone else's property. Do not skip the inspection because a statue is in the dirt.")],
-          [t("What the Church does give you, once you own the house, is a blessing. Ask the priest. Holy water, a short rite, and a family that knows the rooms have been put under God's care: that is the Catholic act. The novena leads toward that day. It does not replace it.")],
-        ],
-      },
-      {
-        h2: "What you may not ask Joseph to do",
-        paragraphs: [
-          [t("Do not ask him to hide a defect from a buyer, to push another family out of a bid, or to make a lender ignore the truth. A house obtained by fraud is not a gift from the foster father of Jesus. Pray for a just price, for patience if this house is not the one, and for the people who will be disappointed if you are.")],
-          [t("If the nine days end and the offer fails, pray a second novena if you still need to. Or stop and sit with the no. Providence is not a failed transaction. Joseph himself was sent to Egypt with no listing and no closing date. Obedience was the miracle.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "How many days is the St. Joseph house novena?", answer: "Nine days. Pray once a day, at the same hour if you can. If you miss a day, continue the next day. You are asking a saint to pray with you, not completing a contract." },
-      { question: "Do I have to bury a statue of St. Joseph?", answer: "No. Burying a statue is a popular custom, not a teaching of the Church. The novena itself is the prayer. A blessing of the home, after you have it, is the liturgical act." },
-      { question: "Can I pray this while selling, not buying?", answer: "Yes. Joseph is asked for a just sale as well as a just purchase. Tell the truth in the listing. Ask for a buyer who can actually live there, and for the wisdom not to cling to a price that is fantasy." },
-      { question: "Which Gospel should I read during the novena?", answer: "Matthew 1 and Matthew 2. They show Joseph hearing the angel and acting at once: taking Mary home, fleeing to Egypt, returning to Nazareth." },
-      { question: "Will St. Joseph get me the house?", answer: "He will pray with you. God may give the house, delay it, or give a different one. The novena is trust, not a guarantee of a particular address." },
-    ],
-  },
-  {
     slug: "st-michaels-lent-novena-how-to-pray",
     h1: "What to Pray Each Day of St. Michael's Lent",
     title: "St. Michael's Lent Daily Prayers: What to Pray Each Day | Guide Catholic",
@@ -201,7 +147,7 @@ export const searchGuides: SearchGuide[] = [
         h2: "Praying for a real intention",
         paragraphs: [
           [t("The St. Michael prayer speaks of battle, and it is tempting to fill that word with politics or online quarrels. Aim it closer to home. Name the fight you are actually in: a habit that keeps winning, a resentment you rehearse, a fear that runs your evenings, a person you love who is in danger. Write it on a card and keep it in the place where you pray.")],
-          [t("Ask for protection, and also for conversion, your own first. Michael defends; he does not flatter. Prayer that leaves you harsher with the people around you has gone wrong somewhere. Pair the season with confession, and let the prayers lead you toward the Mass on September 29 rather than toward a sense of having earned something. For choosing a penance to go with these prayers, see the "), inn("/blog/st-michael-lent-2026/", "practical plan"), t(".")],
+          [t("Ask for protection, and also for conversion, your own first. Michael defends; he does not flatter. Prayer that leaves you harsher with the people around you has gone wrong somewhere. Pair the season with confession, and let the prayers lead you toward the Mass on September 29 rather than toward a sense of having earned something. For the dates of all 46 days, see the "), inn("/blog/st-michaels-lent-46-day-novena/", "46-day calendar"), t(".")],
         ],
       },
     ],
@@ -258,58 +204,6 @@ export const searchGuides: SearchGuide[] = [
       { question: "Can I use a generator for lectio divina?", answer: "You can use the verse as the start of lectio: read, think, pray, sit still. If you keep clicking until you like the verse, you have left lectio and started shopping." },
       { question: "Where is a Catholic verse generator?", answer: "Catholic Bible Online has one. Guide Catholic also has a random Bible verse page. Use either, then open the full chapter." },
       { question: "Should I post the verse I generate?", answer: "A short quotation, with the reference, is fine. Do not paste a long copyrighted translation. And do not post a verse as if it settled someone else's life." },
-    ],
-  },
-  {
-    slug: "st-joseph-house-novena-2026",
-    h1: "When to Start the St. Joseph Novena for a House in 2026",
-    title: "When to Start the St. Joseph House Novena (2026) | Guide Catholic",
-    description: "When to start the St. Joseph novena for buying a house in 2026: timing the nine days around offers, inspections, closing, and St. Joseph's feast days.",
-    keywords: "st joseph novena for buying a house 2026, st joseph house prayer 2026, novena to buy a house this year, saint joseph home buyer prayer",
-    excerpt: "It is still 2026. If you are trying to buy before the year ends, the novena has a date attached to it: nine days that include the inspection, the offer, or the night you almost panic.",
-    crumb: "House novena 2026",
-    category: "Prayers & Devotions",
-    readTime: "11 min",
-    answer: "Today is in the last quarter of 2026. Start the nine days on a morning you can keep, not on the night the offer expires. Ask St. Joseph for a house you can pay for in this market, and for the freedom to walk away from one you cannot. The year on the calendar does not put God in your debt.",
-    cboUrl: "https://catholicbibleonline.com/blog/st-joseph-novena-for-buying-a-house-2026/",
-    cboLabel: "St. Joseph novena for buying a house in 2026",
-    cboNote: "Catholic Bible Online has the 2026 form of the St. Joseph house novena. Use that for the daily prayers. Use this page to decide when, in what is left of 2026, those nine days should fall.",
-    faqTitle: "Questions about the 2026 house novena",
-    sections: [
-      {
-        h2: "Why 2026 still changes the prayer",
-        paragraphs: [
-          [t("The prayer to St. Joseph is old. The market you are walking into is not. In October 2026 you are not praying in the abstract. You are praying with a rate you have been quoted, a lease that ends, a school year already underway, or parents who cannot climb the stairs in the house they have. Put those facts in the petition. A generic 'bless our home search' wastes the year you were given.")],
-          [t("The nine-day shape is the same one explained in the "), inn("/blog/how-to-pray-st-joseph-novena-buying-house/", "evergreen house novena"), t(". What changes in 2026 is the timing. Count backward from the decision. If the inspection is on a Thursday, let that Thursday be day 6 or day 7, not an afterthought.")],
-        ],
-      },
-      {
-        h2: "A nine-day plan for what is left of the year",
-        paragraphs: [
-          [t("Day 1: name the budget out loud, the real one. Day 2: pray for the seller and for any family you are bidding against. Day 3: read "), out("https://catholicbibleonline.com/bible/matthew/1/", "Matthew 1"), t(", Joseph taking Mary into his home. Day 4: pray about the commute, the parish, and the people who will live in the rooms. Day 5: ask for an honest inspector and the courage to believe the report. Day 6: the offer or the walk-away. Day 7: the people you love who disagree with you. Day 8: the debt you will carry. Day 9: gratitude, whether you have keys or a no.")],
-          [t("If you are selling in order to buy, do not run two superstitions at once. One novena, one intention, one household. The daily prayers for this year are on Catholic Bible Online. Do not collect three versions and pray all of them out of fear.")],
-        ],
-      },
-      {
-        h2: "What to do the week you almost sign",
-        paragraphs: [
-          [t("Go to Mass on Sunday before you sign, if you can. Go to confession if the process has made you sharp with your spouse or willing to hide a fact. Ask a calm person, not the most excited person you know, to read the numbers. St. Joseph was a just man. Justice in 2026 includes the monthly payment in the month you also pay for heat.")],
-          [t("After a closing, have the house blessed. Before a closing, do not bury a statue in a yard you do not own. The custom is discussed in the longer guide. In a tight year it becomes frantic. Pray with a statue on a table in your current home. That is enough.")],
-        ],
-      },
-      {
-        h2: "If 2026 ends without the house",
-        paragraphs: [
-          [t("You may pray the novena again in January. You may also be being told to stay. Both are possible. Do not spend Advent punishing God for a closing that did not happen. Keep Joseph's feast in mind for next March 19, and keep paying the rent you have. Fidelity through a winter in the wrong apartment is also a way of living with the foster father of Jesus.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "Is there a special St. Joseph novena for 2026?", answer: "The prayers are the traditional ones. The 2026 guide simply sets them inside this year's search: the dates, the budget, and the decision you are actually facing." },
-      { question: "When should I start the nine days?", answer: "Start so that the hardest day, often the inspection or the offer, falls inside the nine days, not the night after. Any morning you can repeat is a valid day 1." },
-      { question: "We are renting. Can we still pray this in 2026?", answer: "Yes. A first rental, a safer rental, or a lease that lets a family stay put is a just thing to ask. Say so plainly. Joseph looked for a room in Bethlehem before he had a house in Nazareth." },
-      { question: "Where are the 2026 daily prayers?", answer: "On Catholic Bible Online, in the St. Joseph novena for buying a house in 2026. Pray those words. Do the work on this page." },
-      { question: "What if we close and then feel guilty?", answer: "Thank God. Bless the house. Be generous to someone who is still searching. Guilt is not required. Waste and boasting are." },
     ],
   },
   {
@@ -400,7 +294,7 @@ export const searchGuides: SearchGuide[] = [
         h2: "When one night is not enough",
         paragraphs: [
           [t("A single prayer is right for a decision that happens tonight. A search that lasts months needs nine days, repeated if you must. That is the novena. The words for each day, and the way to keep them without turning Joseph into a charm, are in the "), out("https://catholicbibleonline.com/blog/novena-saint-joseph-buying-house/", "novena to Saint Joseph for buying a house"), t(". The nine-day devotion itself, apart from the housing pages, is the "), out("https://catholicbibleonline.com/novenas/st-joseph/", "novena to St. Joseph"), t(".")],
-          [t("On this site, the "), inn("/blog/how-to-pray-st-joseph-novena-buying-house/", "house novena"), t(" explains the nine days, and the "), inn("/blog/novena-to-st-joseph-to-buy-a-house/", "novena to St. Joseph to buy a house"), t(" gives a prayer for each morning. Use one of them. Do not stack three versions in a single evening out of fear.")],
+          [t("On this site, the "), inn("/blog/st-joseph-novena-for-buying-a-house/", "house novena"), t(" explains the nine days, and the "), inn("/blog/st-joseph-novena-for-buying-a-house/", "novena to St. Joseph to buy a house"), t(" gives a prayer for each morning. Use one of them. Do not stack three versions in a single evening out of fear.")],
         ],
       },
       {
@@ -417,101 +311,6 @@ export const searchGuides: SearchGuide[] = [
       { question: "Which Gospel should I read with the prayer?", answer: "Matthew 1 and Matthew 2. They show Joseph taking Mary home, fleeing to Egypt, and returning to Nazareth when it is safe." },
       { question: "Can I pray this for a rental?", answer: "Yes. A just lease is also a roof. Say so in the prayer. Joseph looked for a room in Bethlehem before he had a house in Nazareth." },
       { question: "Will the prayer make the seller accept my offer?", answer: "It asks God for a right home, not for control of another person's signature. You may get the house, a different house, or a no. The prayer still stands." },
-    ],
-  },
-  {
-    slug: "novena-to-st-joseph-to-buy-a-house",
-    h1: "Novena to St. Joseph to Buy a House: 9 Daily Prayers",
-    title: "Novena to St. Joseph to Buy a House: 9 Daily Prayers | Guide Catholic",
-    description: "Nine short morning prayers to St. Joseph for buying a house, one for each day of the novena, naming the budget, the offer, and the closing honestly.",
-    keywords: "novena to st joseph to buy a house, st joseph novena to buy a home, 9 day prayer to buy a house, novena for buying a house catholic",
-    excerpt: "Nine mornings. One prayer each morning. You ask St. Joseph to buy a house the way he kept a house: quietly, justly, and without pretending God owes you the address.",
-    crumb: "Novena to buy a house",
-    category: "Prayers & Devotions",
-    readTime: "14 min",
-    dateLabel: "October 16, 2026",
-    dateIso: "2026-10-16",
-    answer: "Pray for nine days in a row. Each morning, make the sign of the cross, say the Our Father, the Hail Mary, and the Glory Be, then say that day's prayer below. Name the budget once. Do one practical thing the same day. On the ninth morning, thank St. Joseph whether you have keys or not.",
-    cboUrl: "https://catholicbibleonline.com/blog/novena-to-st-joseph-to-buy-a-house-2026/",
-    cboLabel: "Novena to St. Joseph to buy a house",
-    cboNote: "Catholic Bible Online publishes the novena to St. Joseph to buy a house, including how to pray it in 2026 without superstition. The nine prayers below are for this household. Their page is the devotion to open beside them.",
-    faqTitle: "Questions about the novena to buy a house",
-    sections: [
-      {
-        h2: "How to keep the nine mornings",
-        paragraphs: [
-          [t("Pick an hour you already have. The kettle. The parking lot before work. After the children leave for school. Miss a morning and pray it when you remember. Do not restart as a punishment, and do not save all nine for the night before the offer expires. The form is perseverance. The "), out("https://catholicbibleonline.com/novenas/st-joseph/", "novena to St. Joseph"), t(" is the nine-day devotion the Church's people already pray. You are adding a house to it, not inventing a spell.")],
-          [t("March 19, the feast of St. Joseph, and May 1, St. Joseph the Worker, are fitting days to finish. They are not required. In ordinary time, start on any morning you can repeat. If you want the housing pages set out as a guide, use the "), out("https://catholicbibleonline.com/blog/st-joseph-novena-buying-house-complete-catholic-guide/", "complete guide"), t(" and the "), out("https://catholicbibleonline.com/blog/novena-saint-joseph-buying-house/", "novena for buying a house"), t(" on Catholic Bible Online. The "), inn("/blog/st-joseph-house-novena-2026/", "2026 timing"), t(" on this site is for where to place the nine days in what is left of the year.")],
-        ],
-      },
-      {
-        h2: "Day 1: Ask for a roof, not a prize",
-        paragraphs: [
-          [t("Saint Joseph, the Holy Family needed a place to lie down, and you found one. Ask God for a roof over the people whose names I say now. I am not asking for the finest house on the street. I am asking for a dwelling that can hold a life. If I start wanting a prize, stop me. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 2: Say the price out loud",
-        paragraphs: [
-          [t("Saint Joseph, you worked with your hands and you knew what a day's wage could buy. Here is the number I can pay each month. I say it without dressing it up. Intercede for a house that fits this number, and for the courage to close the listing that does not. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 3: The people who must agree",
-        paragraphs: [
-          [t("Saint Joseph, you and Mary had to leave in the night, together. Pray for the person who must sign with me, and for the person who is afraid and has not said so. Give us one conversation today that is kinder than yesterday's. Do not let this search divide the house we already have. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 4: The work that would pay for it",
-        paragraphs: [
-          [t("Saint Joseph, carpenter, pray for the job that would carry this payment. If the work is unsteady, ask for steadier work before a larger house. If I am hiding a debt, bring it into the light today. I would rather delay the purchase than lie about the wage. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 5: The flaw in the walls",
-        paragraphs: [
-          [t("Saint Joseph, you knew wood, and you would have known a rotten beam. Pray for an inspector who tells the truth, and for me to believe the report when I would rather not. If the house is unsafe, shut the door. A beautiful kitchen does not baptize a bad foundation. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 6: The other family",
-        paragraphs: [
-          [t("Saint Joseph, another household may need this same roof. I ask you to pray for them as you pray for me. Do not let me cheer if they lose, or hide a defect so that I win. If God gives the house to them, give me a clean heart about it. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 7: The fear of the debt",
-        paragraphs: [
-          [t("Saint Joseph, I am afraid of the years this payment will last. Put that fear next to the real numbers, not next to a fantasy. If the debt would crush the prayer of this family, let the novena end in a no. Peace in a smaller place is a better answer than a large house we resent. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 8: Leave the wrong house",
-        paragraphs: [
-          [t("Saint Joseph, you left Bethlehem, and you left Egypt, when staying would have been dangerous. Give me the freedom to withdraw an offer that has gone sour. I do not have to win this one. Protect me from signing because I am tired of looking. Amen.")],
-        ],
-      },
-      {
-        h2: "Day 9: Thank him before you know",
-        paragraphs: [
-          [t("Saint Joseph, foster father of Jesus, I thank God for these nine days whether I hold keys tonight or not. If the house is coming, make us good keepers of it. If it is not, stay near the search. Jesus, Mary, and Joseph, keep this family under one mercy. Amen.")],
-          [t("After the ninth prayer, do not bury a statue to force the outcome. That custom is folk religion, and it is not this novena. If you want the longer caution about it, read the "), inn("/blog/how-to-pray-st-joseph-novena-buying-house/", "house novena guide"), t(". The 2026 form of the same devotion, written for this year's search, is on "), out("https://catholicbibleonline.com/blog/st-joseph-novena-for-buying-a-house-2026/", "Catholic Bible Online"), t(".")],
-        ],
-      },
-      {
-        h2: "The work that belongs beside the prayers",
-        paragraphs: [
-          [t("Each day, one deed: a call, a page of the loan papers, a truthful sentence to your household, or a gift to someone who has no house. Go to Mass once during the nine days if you can. Go to confession if the search has made you sharp or willing to hide a fact. Read "), out("https://catholicbibleonline.com/bible/matthew/1/", "Matthew 1"), t(" on the first morning and "), out("https://catholicbibleonline.com/bible/matthew/2/", "Matthew 2"), t(" on the last. The "), inn("/blog/catholic-prayer-to-buy-a-house/", "prayer to buy a house"), t(" is there for the single night that falls in the middle of the nine, when you need words and not a schedule.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "How many days is the novena to St. Joseph to buy a house?", answer: "Nine days, once each day. If you miss a morning, pray it when you remember and continue. You do not have to start over." },
-      { question: "When should I start?", answer: "Any morning you can repeat. Finishing on March 19 or May 1 is fitting, because those are St. Joseph's feasts. It is not required." },
-      { question: "Where is the full novena written?", answer: "Catholic Bible Online has the novena to St. Joseph to buy a house, the complete house guide, and the nine-day novena to St. Joseph. Pray those pages with the nine prayers on this one." },
-      { question: "What if day 9 comes and we still have no house?", answer: "Thank him anyway. You may begin again, or you may wait. A novena is trust. It is not a contract that expires into a guarantee." },
-      { question: "Can renters pray this novena?", answer: "Yes. Ask for a just lease, a safer building, or the first place of your own. Say which one you mean so the prayer stays honest." },
     ],
   },
 ];

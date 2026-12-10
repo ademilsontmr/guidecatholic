@@ -175,8 +175,8 @@ export default function StMichaelsLentNovenaDay36() {
               <ul className="list-disc list-inside text-text space-y-2 mb-6">
                 <li><Link to="/blog/st-michaels-lent-novena-day-35-september-18-2026/" className="text-accent underline underline-offset-2">Day 35</Link></li>
                 <li><Link to="/blog/st-michaels-lent-novena-day-37-september-20-2026/" className="text-accent underline underline-offset-2">Day 37</Link></li>
-                <li><Link to="/blog/st-michaels-lent-2026/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link></li>
-                <li><Link to="/blog/st-michaels-lent-novena-prayer-guide-us-2026/" className="text-accent underline underline-offset-2">Full season overview on Guide Catholic</Link></li>
+                <li><Link to="/blog/st-michael-lent-guide/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link></li>
+                <li><Link to="/blog/st-michaels-lent-46-day-novena/" className="text-accent underline underline-offset-2">Full season overview on Guide Catholic</Link></li>
                 <li><a href="https://catholicbibleonline.com/novenas/st-michaels-lent-novena/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">All 46 days on Catholic Bible Online</a></li>
               </ul>
             </div>

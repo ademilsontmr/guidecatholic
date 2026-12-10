@@ -31,34 +31,9 @@ export const TOPIC_SERIES: TopicSeries[] = [
         hub: true,
       },
       {
-        slug: "novena-to-st-joseph-to-buy-a-house",
-        label: "The nine daily prayers, written out",
-        note: "One short prayer for each morning of the novena.",
-      },
-      {
-        slug: "st-joseph-novena-house",
-        label: "Prayers for your housing situation",
-        note: "First home, renting, relocating, financing, bidding wars.",
-      },
-      {
         slug: "catholic-prayer-to-buy-a-house",
         label: "A short prayer to say tonight",
         note: "When you need the words, not a nine-day program.",
-      },
-      {
-        slug: "st-joseph-house-novena-2026",
-        label: "When to start the novena",
-        note: "Timing the nine days around offers, inspections, and Joseph's feasts.",
-      },
-      {
-        slug: "st-joseph-novena-buying-house-guide",
-        label: "The St. Joseph statue custom",
-        note: "Where it comes from, how families do it, and why it is not a charm.",
-      },
-      {
-        slug: "how-to-pray-st-joseph-novena-buying-house",
-        label: "What you may (and may not) ask St. Joseph",
-        note: "Praying for a house without superstition or bargaining.",
       },
       {
         slug: "st-joseph-novena-selling-house",
@@ -148,10 +123,8 @@ export const TOPIC_SERIES: TopicSeries[] = [
     id: "st-michaels-lent",
     title: "St. Michael’s Lent: the series",
     items: [
-      { slug: "st-michaels-lent-novena-prayer-guide-us-2026", label: "St. Michael’s Lent: the complete guide", note: "The 46-day devotion from August 15 to September 29.", hub: true },
-      { slug: "st-michaels-lent-46-day-novena", label: "How the 46 days are counted", note: "The calendar, the start and end dates, and missed days." },
+      { slug: "st-michaels-lent-46-day-novena", label: "St. Michael’s Lent: the 46-day calendar", note: "The 46 days from August 15 to September 29, how they are counted, and missed days.", hub: true },
       { slug: "st-michaels-lent-novena-how-to-pray", label: "What to pray each day", note: "The daily prayers of St. Michael’s Lent." },
-      { slug: "st-michael-lent-2026", label: "A practical plan and penances", note: "Choosing a penance and keeping going when you miss a day." },
       { slug: "st-michael-lent-guide", label: "The origins: St. Francis at La Verna", note: "Where St. Michael’s Lent comes from, and the nine choirs of angels." },
     ],
   },

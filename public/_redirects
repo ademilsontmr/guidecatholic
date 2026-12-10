@@ -98,4 +98,35 @@
 /robots.txt 200
 /ads.txt 200
 /9a827ff362bd4399108a66b41d1d6c1f.txt 200
+
+# Consolidated duplicate novena pages (Dec 2026)
+/blog/st-michaels-lent-2026-calendar    /blog/st-michaels-lent-46-day-novena/    301
+/blog/st-michaels-lent-2026-calendar/   /blog/st-michaels-lent-46-day-novena/    301
+/blog/st-michaels-lent-novena-prayer-guide-us-2026    /blog/st-michaels-lent-46-day-novena/    301
+/blog/st-michaels-lent-novena-prayer-guide-us-2026/   /blog/st-michaels-lent-46-day-novena/    301
+/blog/saint-michaels-lent-prayers-2026    /blog/st-michaels-lent-novena-how-to-pray/    301
+/blog/saint-michaels-lent-prayers-2026/   /blog/st-michaels-lent-novena-how-to-pray/    301
+/blog/st-michael-lent-2026    /blog/st-michaels-lent-novena-how-to-pray/    301
+/blog/st-michael-lent-2026/   /blog/st-michaels-lent-novena-how-to-pray/    301
+/blog/st-michaels-lent-meaning-2026    /blog/st-michael-lent-guide/    301
+/blog/st-michaels-lent-meaning-2026/   /blog/st-michael-lent-guide/    301
+/blog/saint-michaels-lent-2026    /blog/st-michael-lent-guide/    301
+/blog/saint-michaels-lent-2026/   /blog/st-michael-lent-guide/    301
+/blog/st-michaels-lent-2026    /blog/st-michael-lent-guide/    301
+/blog/st-michaels-lent-2026/   /blog/st-michael-lent-guide/    301
+/blog/saint-michael-lent-2026    /blog/st-michael-lent-guide/    301
+/blog/saint-michael-lent-2026/   /blog/st-michael-lent-guide/    301
+/blog/novena-to-st-joseph-to-buy-a-house    /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/novena-to-st-joseph-to-buy-a-house/   /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-novena-house    /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-novena-house/   /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-house-novena-2026    /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-house-novena-2026/   /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-novena-buying-house-guide    /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/st-joseph-novena-buying-house-guide/   /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/how-to-pray-st-joseph-novena-buying-house    /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/how-to-pray-st-joseph-novena-buying-house/   /blog/st-joseph-novena-for-buying-a-house/    301
+/blog/novena-our-lady-undoer-of-knots    /blog/undoer-of-knots-novena-guide/    301
+/blog/novena-our-lady-undoer-of-knots/   /blog/undoer-of-knots-novena-guide/    301
+
 /*    /index.html   200

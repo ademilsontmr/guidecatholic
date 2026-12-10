@@ -92,7 +92,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "When to pray it",
       paragraphs: [
         "Unlike most novenas, this one is not tied to a feast, and there is no universal liturgical feast of Mary, Undoer of Knots. Pray it whenever a knot appears. Some people like to end it on a Marian feast: for example August 6–14, before the Assumption on August 15, or November 29 – December 7, before the Immaculate Conception. Others repeat it as long as the situation lasts.",
-        "For novenas that do follow the calendar, see the [[/blog/catholic-novena-calendar/|Catholic novena calendar]]. Our page on [[/blog/our-lady-undoer-of-knots/|Our Lady Undoer of Knots]] tells more of the image's history, and [[/blog/novena-our-lady-undoer-of-knots/|this shorter introduction]] gives the novena at a glance.",
+        "For novenas that do follow the calendar, see the [[/blog/catholic-novena-calendar/|Catholic novena calendar]]. Our page on [[/blog/our-lady-undoer-of-knots/|Our Lady Undoer of Knots]] tells more of the image's history.",
       ],
     },
     {
@@ -124,7 +124,6 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Holy Mary, you said yes to God and untied the knot Eve had tied. I bring you this knot in my life: (name it). I have pulled at it for a long time and only made it tighter. Take it into your hands, which are patient and gentle, and bring it to your Son. Show me what I must do and give me the courage to do it. Where it cannot be untied yet, teach me to wait with peace. Mary, Undoer of Knots, pray for me. Amen.",
   related: [
     { href: "/blog/our-lady-undoer-of-knots/", label: "Our Lady Undoer of Knots: the image and its story" },
-    { href: "/blog/novena-our-lady-undoer-of-knots/", label: "Undoer of Knots novena at a glance" },
     { href: "/blog/novena-for-marriage-catholic/", label: "Novena for marriage" },
     { href: "/blog/complete-rosary-guide/", label: "How to pray the Rosary" },
     { href: "/blog/novena-of-abandonment/", label: "The Surrender Novena" },

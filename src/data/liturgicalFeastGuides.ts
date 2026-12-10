@@ -962,7 +962,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "Saint Joseph's Table and other customs",
         paragraphs: [
           "Sicilian Catholics keep a Saint Joseph's Table, an altar of bread, fava beans, citrus, and sweets, often shared with the poor, in thanks for relief from a medieval famine. The custom is strong in New Orleans, Buffalo, and other Italian-American communities. Zeppole and sfinge are traditional pastries.",
-          "These are customs of devotion, not liturgical requirements. Burying a statue of Saint Joseph to sell a house, by contrast, treats a saint like a charm. Pray to him if you are moving, and do the honest work of the sale; see the [[/blog/novena-to-st-joseph-to-buy-a-house/|Saint Joseph house novena]] for a prayer that does not pretend to control the market.",
+          "These are customs of devotion, not liturgical requirements. Burying a statue of Saint Joseph to sell a house, by contrast, treats a saint like a charm. Pray to him if you are moving, and do the honest work of the sale; see the [[/blog/st-joseph-novena-for-buying-a-house/|Saint Joseph house novena]] for a prayer that does not pretend to control the market.",
         ],
       },
       {

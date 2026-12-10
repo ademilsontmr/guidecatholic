@@ -39,6 +39,9 @@ import tombsOfSaintsPeterAndPaul from "./tombs-of-saints-peter-and-paul";
 import transfigurationOfJesus from "./transfiguration-of-jesus";
 import dogmaOfTheAssumption from "./dogma-of-the-assumption";
 import catholicNovenaCalendar from "./catholic-novena-calendar";
+import stJosephNovenaSellingHouse from "./st-joseph-novena-selling-house";
+import saintHedwigNovena from "./saint-hedwig-novena";
+import catholicFeastDaysPentecostNovena from "./catholic-feast-days-pentecost-novena";
 import novenasExplained from "./novenas-explained";
 import novenaForProtectionOfChildren from "./novena-for-protection-of-children";
 import catholicNovenaForWorkAndBusiness from "./catholic-novena-for-work-and-business";
@@ -118,6 +121,9 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   transfigurationOfJesus,
   dogmaOfTheAssumption,
   catholicNovenaCalendar,
+  stJosephNovenaSellingHouse,
+  saintHedwigNovena,
+  catholicFeastDaysPentecostNovena,
   novenasExplained,
   novenaForProtectionOfChildren,
   catholicNovenaForWorkAndBusiness,

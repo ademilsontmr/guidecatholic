@@ -185,8 +185,8 @@ export default function StJosephNovenaBuyingHouse2026() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Prayer resources</h2>
               <p className="text-text leading-relaxed mb-6">
                 Use our{" "}
-                <Link to="/blog/prayer-to-st-joseph/" className="text-accent underline underline-offset-2">prayer to St. Joseph</Link>,{" "}
-                <Link to="/blog/st-joseph-novena-buying-house-guide/" className="text-accent underline underline-offset-2">St. Joseph novena buying house guide</Link>, and{" "}
+                <Link to="/blog/prayer-to-st-joseph/" className="text-accent underline underline-offset-2">prayer to St. Joseph</Link>, the{" "}
+                <Link to="/blog/catholic-prayer-to-buy-a-house/" className="text-accent underline underline-offset-2">short prayer to buy a house</Link>, and{" "}
                 <Link to="/blog/st-joseph-novena-selling-house/" className="text-accent underline underline-offset-2">selling house novena</Link>. Browse{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className="text-accent underline underline-offset-2">patron saints for the home</Link>.
               </p>

@@ -196,7 +196,7 @@ export default function PatronSaintOfImpossibleCauses() {
                 Learn about{" "}
                 <Link to="/blog/our-lady-undoer-of-knots/" className={linkClass}>Our Lady, Undoer of Knots</Link>
                 {" or begin the "}
-                <Link to="/blog/novena-our-lady-undoer-of-knots/" className={linkClass}>Undoer of Knots novena</Link>.
+                <Link to="/blog/undoer-of-knots-novena-guide/" className={linkClass}>Undoer of Knots novena</Link>.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Which Patron for Which Situation</h2>

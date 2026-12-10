@@ -133,7 +133,7 @@ export default function Michaelmas2026WhenIsIt() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Michaelmas 2026 and St. Michael&apos;s Lent</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
                 For many U.S. Catholics, Michaelmas 2026 is the finish line of St. Michael&apos;s Lent (August 15–September 29). If you have been praying the seasonal novena, plan Mass on September 29 and thank God for grace received. New to the season? Start with our{" "}
-                <Link to="/blog/st-michaels-lent-2026/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link>
+                <Link to="/blog/st-michael-lent-guide/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link>
                 {" "}and the daily prayer pages on <StMichaelCboLink />.
               </LinkedText>
 
