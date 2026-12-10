@@ -39,6 +39,13 @@ import tombsOfSaintsPeterAndPaul from "./tombs-of-saints-peter-and-paul";
 import transfigurationOfJesus from "./transfiguration-of-jesus";
 import dogmaOfTheAssumption from "./dogma-of-the-assumption";
 import catholicNovenaCalendar from "./catholic-novena-calendar";
+import novenaForFinancialHelpCatholic from "./novena-for-financial-help-catholic";
+import novenaForFamilyPeaceCatholic from "./novena-for-family-peace-catholic";
+import novenaForLegalCasesCatholic from "./novena-for-legal-cases-catholic";
+import novenaForBrokenHeartCatholic from "./novena-for-broken-heart-catholic";
+import novenaForFertilityCatholic from "./novena-for-fertility-catholic";
+import novenaBeforeSurgeryCatholic from "./novena-before-surgery-catholic";
+import saintPeregrineNovena from "./saint-peregrine-novena";
 import stPadrePioNovenaHealing from "./st-padre-pio-novena-healing";
 import stGerardNovenaPregnancy from "./st-gerard-novena-pregnancy";
 import stMonicaNovenaForChildren from "./st-monica-novena-for-children";
@@ -97,6 +104,13 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   transfigurationOfJesus,
   dogmaOfTheAssumption,
   catholicNovenaCalendar,
+  novenaForFinancialHelpCatholic,
+  novenaForFamilyPeaceCatholic,
+  novenaForLegalCasesCatholic,
+  novenaForBrokenHeartCatholic,
+  novenaForFertilityCatholic,
+  novenaBeforeSurgeryCatholic,
+  saintPeregrineNovena,
   stPadrePioNovenaHealing,
   stGerardNovenaPregnancy,
   stMonicaNovenaForChildren,
