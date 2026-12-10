@@ -294,6 +294,14 @@ body {
 .ad-slot {
   min-height: 280px;
 }
+
+/* When a full-width responsive unit comes back unfilled, AdSense collapses it by writing an inline
+   "height: 0px" on the <ins> and on several of its ancestors, not just .ad-slot. The in-article unit
+   sits inside a content <section>, so the whole section got height 0 and its text was painted over the
+   next section. Our own containers never set a height: keep every ancestor of an ad sized by content. */
+:has(.ad-slot):not(.ad-slot *) {
+  height: auto !important;
+}
 @media (max-width: 767px) {
   .ad-slot {
     min-height: min(100vw, 480px);
