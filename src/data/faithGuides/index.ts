@@ -39,6 +39,14 @@ import tombsOfSaintsPeterAndPaul from "./tombs-of-saints-peter-and-paul";
 import transfigurationOfJesus from "./transfiguration-of-jesus";
 import dogmaOfTheAssumption from "./dogma-of-the-assumption";
 import catholicNovenaCalendar from "./catholic-novena-calendar";
+import novenaForExamsCatholic from "./novena-for-exams-catholic";
+import novenaForAddictionCatholic from "./novena-for-addiction-catholic";
+import novenaForMarriageCatholic from "./novena-for-marriage-catholic";
+import stJosephNovenaForEmployment from "./st-joseph-novena-for-employment";
+import novenaForTheDeadCatholic from "./novena-for-the-dead-catholic";
+import novenaForClarityCatholic from "./novena-for-clarity-catholic";
+import novenaForAnxietyCatholic from "./novena-for-anxiety-catholic";
+import stExpediteNovenaGuide from "./st-expedite-novena-guide";
 import novenaForFinancialHelpCatholic from "./novena-for-financial-help-catholic";
 import novenaForFamilyPeaceCatholic from "./novena-for-family-peace-catholic";
 import novenaForLegalCasesCatholic from "./novena-for-legal-cases-catholic";
@@ -104,6 +112,14 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   transfigurationOfJesus,
   dogmaOfTheAssumption,
   catholicNovenaCalendar,
+  novenaForExamsCatholic,
+  novenaForAddictionCatholic,
+  novenaForMarriageCatholic,
+  stJosephNovenaForEmployment,
+  novenaForTheDeadCatholic,
+  novenaForClarityCatholic,
+  novenaForAnxietyCatholic,
+  stExpediteNovenaGuide,
   novenaForFinancialHelpCatholic,
   novenaForFamilyPeaceCatholic,
   novenaForLegalCasesCatholic,
