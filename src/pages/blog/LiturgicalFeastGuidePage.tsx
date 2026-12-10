@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -145,7 +145,7 @@ export default function LiturgicalFeastGuidePage() {
   if (!guide) return null;
 
   const pageUrl = `https://guidecatholic.com/blog/${guide.slug}/`;
-  const Icon = ICONS[guide.slug] ?? (rosaryGuide ? CircleDot : Church);
+  const Icon = ICONS[guide.slug] ?? (guide.slug.startsWith("st-michaels-lent-novena-day-") ? Shield : rosaryGuide ? CircleDot : Church);
   const timelineHeading = guide.timelineHeading ?? "Key dates";
   const published = guide.datePublished ?? "2026-10-31";
   const modified = guide.dateModified ?? published;
