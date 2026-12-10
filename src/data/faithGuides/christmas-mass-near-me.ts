@@ -143,6 +143,7 @@ const guide: LiturgicalFeastGuide = {
   prayer:
     "Lord Jesus, Word made flesh, on this holy night you came to us as a child. As I go to your altar, clear my heart of hurry and distraction. Let me hear the angels' song with the shepherds and kneel with Mary and Joseph before you. Bless everyone who will fill the church tonight, the faithful, the weary and those who have been away for a long time, and let each of us find a welcome there. Be born in our homes and in our lives. Amen.",
   related: [
+      { href: "/blog/pope-christmas-mass/", label: "Pope Leo XIV's Christmas Mass: time and how to watch" },
     { href: "/blog/catholic-feast-days/christmas-midnight-mass/", label: "Christmas Midnight Mass: time, readings and meaning" },
     { href: "/blog/christmas-day/", label: "Christmas Day: what Catholics celebrate on December 25" },
     { href: "/blog/can-catholics-eat-meat-on-christmas-2026/", label: "Can Catholics eat meat on Christmas 2026?" },

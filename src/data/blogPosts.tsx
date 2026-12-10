@@ -32,6 +32,42 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1718,
+    slug: "difference-between-catholic-and-christian",
+    title: "What Is the Difference Between Catholic and Christian? A Clear, Fair Answer",
+    excerpt: "Catholics are Christians. Why people ask the question, how Catholic, Orthodox and Protestant Christians differ, and what all Christians share.",
+    date: "2026-12-10",
+    readTime: "12 min",
+    category: "Catholic Doctrine",
+    icon: BookOpen,
+    bgColor: "bg-violet-50",
+    iconColor: "text-violet-600"
+  },
+  {
+    id: 1717,
+    slug: "nine-month-novena-our-lady-of-guadalupe",
+    title: "Nine-Month Novena to Our Lady of Guadalupe: What It Is, When to Start in 2027 and How to Keep It",
+    excerpt: "The nine-month novena to Our Lady of Guadalupe: why nine months, start dates for 2027 (March 12 to December 12), how to pray each day, and praying it for a pregnancy or the unborn.",
+    date: "2026-12-10",
+    readTime: "11 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-rose-50",
+    iconColor: "text-rose-500"
+  },
+  {
+    id: 1716,
+    slug: "pope-christmas-mass",
+    title: "Pope Leo XIV Christmas Mass 2026: Time, How to Watch, and the Urbi et Orbi Blessing",
+    excerpt: "Pope Leo XIV's second Christmas: when the Vatican Christmas Masses and the Urbi et Orbi blessing take place, how to watch from the U.S., time zones, tickets and the indulgence.",
+    date: "2026-12-10",
+    readTime: "10 min",
+    category: "Liturgy & Worship",
+    icon: Church,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1715,
     slug: "catholic-novena-calendar",
     title: "Catholic Novena Calendar 2027: When to Start Every Major Novena (and What to Pray Now)",

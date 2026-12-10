@@ -132,6 +132,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer to begin the Guadalupe novena",
   prayer: "Holy Mary of Guadalupe, Mother of the true God, you called Juan Diego by name and sent him with roses in winter. For these nine days I come to you with this intention: (name it). Teach me to bring it to your Son with the trust of a child in his mother's arms. Heal the sick in my family, protect the children not yet born, and gather under your mantle all who are far from home. Help me to do whatever Jesus tells me, and to accept his answer with peace. Amen.",
   related: [
+      { href: "/blog/nine-month-novena-our-lady-of-guadalupe/", label: "The nine-month Guadalupe novena" },
     { href: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe: the full story" },
     { href: "/blog/prayer-to-our-lady-of-guadalupe/", label: "Prayers to Our Lady of Guadalupe" },
     { href: "/blog/saint-juan-diego/", label: "St. Juan Diego" },

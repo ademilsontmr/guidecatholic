@@ -471,6 +471,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
     ],
     prayer: "Holy Mary of Guadalupe, you came to Juan Diego as a mother and asked for a house where your Son would be loved. Pray for the peoples of the Americas, for migrants and the poor, and for every parish that sings to you on December 12. Lead us to Jesus. Amen.",
     related: [
+      { href: "/blog/nine-month-novena-our-lady-of-guadalupe/", label: "Nine-month novena to Our Lady of Guadalupe" },
       { href: "/blog/our-lady-of-guadalupe-patroness-americas/", label: "Our Lady of Guadalupe, Patroness of the Americas" },
       { href: "/blog/our-lady-of-guadalupe-novena-guide/", label: "The Guadalupe novena, December 3–11" },
       { href: "/blog/miracle-of-guadalupe-science/", label: "The tilma: what has been studied" },

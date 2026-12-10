@@ -7,6 +7,9 @@
  */
 
 export const INTERLINK_MAP: Record<string, string> = {
+  "difference between Catholic and Christian": "/blog/difference-between-catholic-and-christian/",
+  "Urbi et Orbi": "/blog/pope-christmas-mass/",
+  "nine-month novena": "/blog/nine-month-novena-our-lady-of-guadalupe/",
   "Winter Feast Prayers": "/blog/catholic-saint-feast-prayers-nov-dec-jan-feb-guide/",
   "St. Andrew": "/blog/st-andrew-prayer-catholic-guide/",
   "O Antiphons": "/blog/o-antiphons-advent-prayer-guide/",
