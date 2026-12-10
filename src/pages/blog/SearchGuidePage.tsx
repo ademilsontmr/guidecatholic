@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Briefcase, Calendar, Clock, Heart, HeartPulse, Home, Shield, Sparkles } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Clock, HeartPulse, Home, Shield, Sparkles } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
@@ -18,11 +18,8 @@ const icons = {
   "how-to-read-the-catholic-bible-online": BookOpen,
   "how-to-pray-st-joseph-novena-buying-house": Home,
   "st-michaels-lent-novena-how-to-pray": Shield,
-  "st-michaels-lent-46-day-novena": Shield,
   "catholic-bible-verse-generator": Sparkles,
-  "catholic-novena-for-work-and-business": Briefcase,
   "st-joseph-house-novena-2026": Home,
-  "novena-for-protection-of-children": Heart,
   "our-lady-of-the-rosary-october-7-how-to-pray": Sparkles,
   "catholic-prayer-before-surgery": HeartPulse,
   "catholic-prayer-to-buy-a-house": Home,

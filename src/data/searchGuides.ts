@@ -215,75 +215,6 @@ export const searchGuides: SearchGuide[] = [
     ],
   },
   {
-    slug: "st-michaels-lent-46-day-novena",
-    h1: "How the 46 Days of St. Michael's Lent Are Counted",
-    title: "St. Michael's Lent Calendar: How the 46 Days Count | Guide Catholic",
-    description: "Why St. Michael's Lent has 46 days yet is called a forty-day Lent, the 2027 calendar from August 15 to September 29, and how to number missed days.",
-    keywords: "st michael's lent 46 days, st michaels lent calendar 2027, st michael lent day 1, why is st michael's lent 46 days, st michael's lent missed day, 46 day novena st michael",
-    excerpt: "Start on the Assumption, stop on Michaelmas, count both days, and you get forty-six. Here is how that count works, what to call each day, and what to do when the count goes wrong.",
-    crumb: "46-day calendar",
-    category: "Prayers & Devotions",
-    readTime: "10 min",
-    answer: "St. Michael's Lent runs from August 15 through September 29, counting both feasts, which makes 46 days: Day 1 is August 15 and Day 46 is September 29. In 2027 it begins on Sunday, August 15, and ends on Wednesday, September 29. To find the day number, subtract 14 from the date in August, or add 17 to the date in September. If you miss a day, continue with the day the calendar says.",
-    cboUrl: "https://catholicbibleonline.com/novenas/st-michaels-lent-novena/",
-    cboLabel: "All 46 days of the St. Michael's Lent novena",
-    cboNote: "Catholic Bible Online numbers its St. Michael's Lent novena the same way, with a page for each of the 46 days. Use this page to find your day; open that index for the prayer.",
-    faqTitle: "Questions about counting the 46 days",
-    sections: [
-      {
-        h2: "The arithmetic, from feast to feast",
-        paragraphs: [
-          [t("The season is defined by two fixed feasts: the Assumption of the Blessed Virgin Mary on August 15 and the feast of Saints Michael, Gabriel, and Raphael on September 29. Both days belong to the season. August contributes its last seventeen days, the 15th through the 31st. September contributes twenty-nine, the 1st through the 29th. Seventeen and twenty-nine make forty-six.")],
-          [t("Because both endpoints are fixed calendar dates, the length never changes from year to year. What changes is the day of the week. In 2026 the season began on a Saturday and ended on a Tuesday. In 2027 it begins on a Sunday and ends on a Wednesday.")],
-        ],
-      },
-      {
-        h2: "Why a 46-day season is still called a Lent",
-        paragraphs: [
-          [t("The English word Lent translates the Latin quadragesima, \"the fortieth,\" and forty is the biblical number of testing and preparation: the flood, Moses on the mountain, Elijah's journey, Israel in the desert, and Jesus' fast. When St. Bonaventure described St. Francis's fast before the feast of St. Michael, he called it a forty-day fast. The number names the kind of season, not an exact tally.")],
-          [t("The Lent before Easter works the same way. From Ash Wednesday to Holy Saturday there are 46 days, but the six Sundays are not counted as fast days, which leaves forty. Some people keep St. Michael's Lent in the same spirit, praying every day but easing a food penance on Sundays. That choice changes how many days they fast, not how the days are numbered. The novena still has 46 pages.")],
-        ],
-      },
-      {
-        h2: "Finding today's number in two seconds",
-        paragraphs: [
-          [t("In August, subtract 14 from the date: August 15 is Day 1, August 20 is Day 6, August 31 is Day 17. In September, add 17 to the date: September 1 is Day 18, September 14 is Day 31, September 29 is Day 46. That rule works every year, because the season always starts on the same date.")],
-          [t("The midpoint is Day 23, which is September 6. In 2027 that falls on Labor Day, Monday, September 6, a convenient moment to look back over the first half and adjust what is not working.")],
-        ],
-      },
-      {
-        h2: "The 2027 calendar, week by week",
-        paragraphs: [
-          [t("Week one runs from Sunday, August 15 (Day 1), the Assumption, to Saturday, August 21 (Day 7). Because the Assumption falls on a Sunday in 2027, one Mass that day honors both the solemnity and the Lord's Day. Week two runs from Sunday, August 22 (Day 8) to Saturday, August 28 (Day 14). Week three runs from Sunday, August 29 (Day 15) to Saturday, September 4 (Day 21).")],
-          [t("Week four runs from Sunday, September 5 (Day 22) to Saturday, September 11 (Day 28), and includes the Nativity of Mary on Wednesday, September 8 (Day 25). Week five runs from Sunday, September 12 (Day 29) to Saturday, September 18 (Day 35), with the Exaltation of the Holy Cross on Tuesday, September 14 (Day 31), and Our Lady of Sorrows on Wednesday, September 15 (Day 32). Franciscans keep the feast of the Stigmata of St. Francis on September 17 (Day 34).")],
-          [t("Week six runs from Sunday, September 19 (Day 36) to Saturday, September 25 (Day 42). The last stretch is four days: Sunday, September 26 (Day 43) through Wednesday, September 29 (Day 46), the feast of the archangels. Mark that Wednesday now; it is a feast, not a Holy Day of Obligation, but many parishes add a Mass or a blessing that evening.")],
-        ],
-      },
-      {
-        h2: "If you miss a day",
-        paragraphs: [
-          [t("The numbering follows the calendar, not your attendance. If you pray Day 9 and then nothing until August 27, the next prayer you pray is Day 13. You do not need to go back and pray Days 10 through 12, and you have not broken the novena. A private devotion has no rule that cancels it after a gap.")],
-          [t("Some people like to pray a missed day's prayer alongside the current one, especially if a particular page has a theme they wanted. That is fine, and it is optional. What tends to go badly is restarting at Day 1 after every lapse, which turns a calendar devotion into an endless loop that never reaches the feast. For habits that make missed days rarer, see the "), inn("/blog/st-michael-lent-2026/", "practical plan for St. Michael's Lent"), t(".")],
-        ],
-      },
-      {
-        h2: "Starting late, and the 2026 season",
-        paragraphs: [
-          [t("If you first hear about the devotion on, say, September 3, begin with Day 20 and finish on September 29 with everyone else. Alternatively, you may start at Day 1 and pray all 46 pages, finishing after the feast. Both are acceptable. Ending on the feast keeps the season tied to Michaelmas; praying all 46 keeps the full sequence. Decide once and stick with it.")],
-          [t("The 2026 season ran from Saturday, August 15 to Tuesday, September 29, and the daily pages for those dates remain available on this site for reference. The next Day 1 is Sunday, August 15, 2027. For what to say on each day, see the "), inn("/blog/st-michaels-lent-novena-how-to-pray/", "daily prayers of St. Michael's Lent"), t(".")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "Why does St. Michael's Lent have 46 days?", answer: "It runs from August 15 to September 29 and counts both feasts: 17 days in August and 29 in September." },
-      { question: "Why is it called a Lent if it lasts 46 days?", answer: "Lent comes from the Latin for \"fortieth.\" Forty names the kind of season, as in the Lent before Easter, which also spans 46 calendar days." },
-      { question: "How do I work out which day it is?", answer: "In August, subtract 14 from the date. In September, add 17. September 10, for example, is Day 27." },
-      { question: "Are Sundays counted?", answer: "Yes, for the novena: every calendar day has a number. Some people ease a food penance on Sundays, but the prayers continue." },
-      { question: "If I miss a day, do I go back and pray it?", answer: "No. Pray the day the calendar shows. Making up a missed page is optional." },
-      { question: "What are the 2027 dates?", answer: "Day 1 is Sunday, August 15, 2027. Day 46 is Wednesday, September 29, 2027." },
-    ],
-  },
-  {
     slug: "catholic-bible-verse-generator",
     h1: "Catholic Bible Verse Generator",
     title: "Catholic Bible Verse Generator | Guide Catholic",
@@ -327,58 +258,6 @@ export const searchGuides: SearchGuide[] = [
       { question: "Can I use a generator for lectio divina?", answer: "You can use the verse as the start of lectio: read, think, pray, sit still. If you keep clicking until you like the verse, you have left lectio and started shopping." },
       { question: "Where is a Catholic verse generator?", answer: "Catholic Bible Online has one. Guide Catholic also has a random Bible verse page. Use either, then open the full chapter." },
       { question: "Should I post the verse I generate?", answer: "A short quotation, with the reference, is fine. Do not paste a long copyrighted translation. And do not post a verse as if it settled someone else's life." },
-    ],
-  },
-  {
-    slug: "catholic-novena-for-work-and-business",
-    h1: "Catholic Novena for Work and Business",
-    title: "Catholic Novena for Business and Work | Guide Catholic",
-    description: "A Catholic novena for work, a business, or a job: what to ask St. Joseph, what honest success means, and what prayer will not fix.",
-    keywords: "novena for business success, catholic prayer for business, novena for work, prayer for a job catholic, st joseph worker novena",
-    excerpt: "Catholics may ask God for work that feeds a household. The novena is for honest labor, just pay, and the wisdom not to lie. It is not a spell for revenue.",
-    crumb: "Novena for work",
-    category: "Prayers & Devotions",
-    readTime: "11 min",
-    answer: "Pray nine days for the work in front of you: a job you need, a shop you are trying to keep open, payroll you are afraid of missing. Ask for bread, for justice, and for a clean conscience. Do not ask God to make a dishonest deal succeed.",
-    cboUrl: "https://catholicbibleonline.com/novenas/business-success/",
-    cboLabel: "Novena for business success on Catholic Bible Online",
-    cboNote: "The business novena, prayed as a Catholic devotion and not as a prosperity technique, is on Catholic Bible Online. Here is how to pray it without confusing profit with blessing.",
-    faqTitle: "Questions about a novena for work",
-    sections: [
-      {
-        h2: "What a Catholic means by success",
-        paragraphs: [
-          [t("Success, in the Gospel, is not a balance sheet. It is a life that can stand in front of Christ. Still, households need wages. St. Joseph worked with his hands. The Church has always prayed for daily bread, which includes the work that buys it. A novena for a business is allowed. A novena that treats God as an investor is not.")],
-          [t("Pray for customers who are told the truth, for employees who are paid on time, for the humility to close what should close, and for a job if you do not have one. "), out("https://catholicbibleonline.com/bible/matthew/6/", "Matthew 6"), t(" is the chapter to read on the first day: you cannot serve God and money, and your Father knows what you need.")],
-        ],
-      },
-      {
-        h2: "How to pray the nine days",
-        paragraphs: [
-          [t("Morning is better than the anxious hour after midnight. Sign of the cross. Our Father, Hail Mary, Glory Be. A short prayer to St. Joseph the Worker. Then one sentence that states the real problem: the invoice, the interview, the partner, the rent. Stop. Go do the next competent thing. Prayer is not a substitute for a bid, a résumé, or a hard conversation.")],
-          [t("On day 3, pray for the people you employ or the person who employs you. On day 6, pray for the customer you are tempted to cheat. On day 9, pray for the grace to hear a no. If you only pray for increase, you are not yet praying as a Christian. The nine days are written out in the "), out("https://catholicbibleonline.com/novenas/business-success/", "novena for business success"), t(".")],
-        ],
-      },
-      {
-        h2: "What you still have to do",
-        paragraphs: [
-          [t("Keep books that a stranger could audit. Pay what you owe. Do not ask St. Joseph to bless a wage you know is unjust, or a product you would not sell to your own mother. If the business is failing because of your laziness, the novena should make that obvious, not hide it. Confession is part of the devotion when the failure is moral.")],
-          [t("If you need work, apply. Tell one person the truth about your situation. Show up. The "), inn("/blog/how-to-pray-st-joseph-novena-buying-house/", "house novena"), t(" is a different petition. Do not fold the mortgage, the job, and the miracle you want into one vague demand. Name the work.")],
-        ],
-      },
-      {
-        h2: "When the novena ends in a loss",
-        paragraphs: [
-          [t("Some shops close. Some interviews end in silence. That is not proof that you prayed badly. It is a fact you bring back to prayer the next morning. Ask for the next piece of bread, and for the strength not to become bitter toward people whose businesses survived. Joseph took the child to Egypt. The workshop in Nazareth was not a promise that every workshop stands.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "Is a novena for business success Catholic?", answer: "Yes, if you are asking for honest work, daily bread, and justice. It is not Catholic if you are trying to purchase a profit from God." },
-      { question: "Whom should I ask to pray with me?", answer: "St. Joseph the Worker is the ordinary patron. You may also ask your guardian angel and the saint whose name you carry. The petition is still addressed to God." },
-      { question: "How long is the novena?", answer: "Nine days, once a day. The prayers are published on Catholic Bible Online under the business success novena." },
-      { question: "Can I pray this if I am unemployed?", answer: "Yes. Ask for work you can do, for the humility to take a smaller job, and for the people who depend on your wage. Then apply for the job." },
-      { question: "Does God want my business to grow?", answer: "God wants you to be faithful. Growth that is honest can be a blessing. Growth that costs your soul, your family, or someone else's wage is not the success the novena is for." },
     ],
   },
   {
@@ -431,59 +310,6 @@ export const searchGuides: SearchGuide[] = [
       { question: "We are renting. Can we still pray this in 2026?", answer: "Yes. A first rental, a safer rental, or a lease that lets a family stay put is a just thing to ask. Say so plainly. Joseph looked for a room in Bethlehem before he had a house in Nazareth." },
       { question: "Where are the 2026 daily prayers?", answer: "On Catholic Bible Online, in the St. Joseph novena for buying a house in 2026. Pray those words. Do the work on this page." },
       { question: "What if we close and then feel guilty?", answer: "Thank God. Bless the house. Be generous to someone who is still searching. Guilt is not required. Waste and boasting are." },
-    ],
-  },
-  {
-    slug: "novena-for-protection-of-children",
-    h1: "Novena for the Protection of Children",
-    title: "Catholic Novena for the Protection of Children | Guide Catholic",
-    description: "A traditional Catholic novena for the protection of children: guardian angel, Our Lady, what to pray at night, and what prayer does not replace.",
-    keywords: "novena for protection of children, prayer to protect children, catholic prayer for my child, guardian angel prayer for kids, traditional novena children",
-    excerpt: "Parents have always asked God to keep a child through the night, the school day, and the years they cannot supervise. The novena is that ask, made nine times, without panic.",
-    crumb: "Protection of children",
-    category: "Prayers & Devotions",
-    readTime: "11 min",
-    answer: "For nine days, ask God to guard your children in body and soul. Pray to their guardian angels. Ask Our Lady. Then do the ordinary things that actually keep a child safe. A novena is not a lock on the door, and it is not a reason to live afraid.",
-    cboUrl: "https://catholicbibleonline.com/blog/traditional-novena-children-protection/",
-    cboLabel: "Traditional novena for the protection of children",
-    cboNote: "The traditional novena for the protection of children is published on Catholic Bible Online. What follows is how a parent prays it in a Catholic house: angels, Mary, bedtime, and the duties prayer does not cancel.",
-    faqTitle: "Questions about a novena for children",
-    sections: [
-      {
-        h2: "Whom the Church tells you to ask",
-        paragraphs: [
-          [t("Every person has a guardian angel. That is Catholic doctrine, not a decoration for a nursery wall. You may speak to your child's angel and ask him to watch, to prompt, and to pray. You ask God, who gave the angel. You ask Mary, because the Holy Family had a child to carry out of danger. "), out("https://catholicbibleonline.com/bible/matthew/18/", "Matthew 18"), t(" is the word of Jesus: their angels always behold the face of the Father.")],
-          [t("A traditional novena gathers those asks into nine days. It is old because the fear is old. You are not inventing a new anxiety. You are putting an ancient one in front of God. The words of that novena are on Catholic Bible Online. Use them instead of a paragraph you wrote at 1 a.m.")],
-        ],
-      },
-      {
-        h2: "How to pray it in a real house",
-        paragraphs: [
-          [t("Night is the natural hour: after the last story, before you pick up your own screen. Sign of the cross on the child's forehead if the child welcomes it. Our Father, Hail Mary, Glory Be. The guardian angel prayer: Angel of God, my guardian dear, to whom God's love commits me here, ever this day be at my side, to light and guard, to rule and guide. Then the child's name, and one specific fear you refuse to rehearse ten times.")],
-          [t("If the child is old enough, pray it with them once, not as a speech about the world's dangers. Children learn courage from a parent who prays and then turns the light out calmly. They learn fear from a parent who prays and then checks the lock four times while explaining why.")],
-        ],
-      },
-      {
-        h2: "What you are asking God to guard",
-        paragraphs: [
-          [t("Body: illness, accident, cruelty, anyone who would harm them. Soul: the slow training of a conscience, the friends they keep, the things they see, the faith you hope they still have at twenty. Both belong in the novena. A prayer that only asks for physical safety and never for holiness is too small for a baptized child.")],
-          [t("Include children who are not yours. A parish, a classroom, a foster child, the unborn, the child you lost. The traditional novena is not a private fence around one family. Matthew 18 is about the little ones, plural. If your fear has made other children invisible, widen the prayer on day 5.")],
-        ],
-      },
-      {
-        h2: "What the novena does not replace",
-        paragraphs: [
-          [t("Car seats, medicine, a school that tells you the truth, a phone you are willing to take out of a bedroom, a report you make when a child is in danger. God works through those duties. Skipping them because you 'covered it in prayer' is not faith. If a child is being harmed now, call the people who can stop it today, and pray on the way.")],
-          [t("If anxiety is running the novena, pray it once a day and then stop researching. Nine days of trust are healthier than ninety nights of searching for new threats. When the nine days end, keep the short angel prayer at bedtime. That is the lifelong form. The novena is the concentrated one.")],
-        ],
-      },
-    ],
-    faqs: [
-      { question: "How do I pray a novena for my child's protection?", answer: "Once a day for nine days. Use the traditional prayers, the guardian angel prayer, and your child's name. Pray at bedtime if that is when you are actually with them." },
-      { question: "Do Catholics believe in guardian angels?", answer: "Yes. The Church teaches that the angels are real and that each person has a guardian. You may pray to your child's angel. You still lock the door." },
-      { question: "Which Gospel should I read?", answer: "Matthew 18, where Jesus speaks of the little ones and their angels. Read the chapter, not only the verse that fits a card." },
-      { question: "Can I pray this for a child who is not mine?", answer: "Yes. Godparents, teachers, grandparents, and neighbors should. The novena is for the protection of children, not for one household's exclusive claim." },
-      { question: "Where is the traditional novena written out?", answer: "Catholic Bible Online has the traditional novena for the protection of children. Pray those words. Keep the duties this page names." },
     ],
   },
   {

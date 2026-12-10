@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Briefcase, Calendar, Church, Clock, Coins, Cross, Crown, Flame, HandHeart, Heart, Home, Link2, Moon, Star } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Church, Clock, Coins, Cross, Crown, Flame, Heart, Home, Link2, Moon, Star } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -25,10 +25,8 @@ const ICONS: Record<string, LucideIcon> = {
   "rosary-for-the-dead": Moon,
   "prayer-for-the-faithful-departed": Flame,
   "novena-for-holy-souls": Flame,
-  "novena-of-abandonment": HandHeart,
   "novena-our-lady-undoer-of-knots": Link2,
   "st-anthony-trezena": Heart,
-  "novena-for-finding-employment": Briefcase,
   "three-wise-men": Star,
   "saint-hedwig": Crown,
   "saint-hedwig-prayer": Heart,

@@ -1930,7 +1930,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1557,
     slug: "novena-of-abandonment",
-    title: "Novena of Abandonment: 9 Days of Trust in Providence",
+    title: "Novena of Abandonment: How to Pray Nine Days of Surrender to God (Fr. Dolindo and St. Charles de Foucauld)",
     excerpt: "A Catholic novena of abandonment: what holy trust is, how it differs from passivity, and how to pray nine days without treating surrender as magic.",
     date: "2026-11-03",
     readTime: "11 min",
@@ -1966,7 +1966,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1554,
     slug: "novena-for-finding-employment",
-    title: "Novena for Finding Employment: A Catholic Job-Search Prayer",
+    title: "Novena for Finding Employment: A 9-Day Catholic Prayer for the Whole Job Search, From Résumé to Offer",
     excerpt: "A Catholic novena for finding employment: providence, St. Joseph the Worker, nine days of prayer, and why looking for work is part of the prayer.",
     date: "2026-11-03",
     readTime: "11 min",
@@ -2518,10 +2518,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1504,
     slug: "st-michaels-lent-46-day-novena",
-    title: "How the 46 Days of St. Michael's Lent Are Counted",
+    title: "St. Michael's Lent Calendar 2027: All 46 Days, How They Are Counted and What to Do if You Miss One",
     excerpt: "How August 15 through September 29 becomes 46 days, and what to do if you miss one.",
     date: "2026-10-12",
-    readTime: "10 min",
+    readTime: "11 min",
     category: "Prayers & Devotions",
     icon: Shield,
     bgColor: "bg-sky-50",
@@ -2542,7 +2542,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1506,
     slug: "catholic-novena-for-work-and-business",
-    title: "Catholic Novena for Work and Business",
+    title: "Catholic Novena for Work and Business: 9 Days of Prayer for Your Job, Your Company and an Honest Living",
     excerpt: "Nine days for a job or a shop: honest labor, just pay, and why profit is not the same as a blessing.",
     date: "2026-10-12",
     readTime: "11 min",
@@ -2566,7 +2566,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1508,
     slug: "novena-for-protection-of-children",
-    title: "Novena for the Protection of Children",
+    title: "Novena for the Protection of Children: A 9-Day Catholic Prayer for Your Kids' Safety, Health and Faith",
     excerpt: "Nine days with the guardian angel and Our Lady, and the ordinary duties prayer does not replace.",
     date: "2026-10-12",
     readTime: "11 min",
@@ -7235,11 +7235,11 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1106,
     slug: "novenas-explained",
-    title: "Novenas Explained: The Power of Nine Days of Prayer",
+    title: "Novenas Explained: The Kinds of Catholic Novenas and Where Each One Comes From",
     excerpt: "Discover the tradition of Catholic novenas. Learn how to pray a novena, the most powerful novenas, and why nine days of prayer brings extraordinary graces.",
     date: "2026-04-16",
-    readTime: "12 min",
-    category: "Novena & Prayer",
+    readTime: "11 min",
+    category: "Prayers & Devotions",
     icon: BookOpen,
     bgColor: "bg-violet-100",
     iconColor: "text-violet-600"

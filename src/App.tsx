@@ -161,7 +161,6 @@ const HealingThroughFaith = lazy(() => import("./pages/blog/HealingThroughFaith"
 const DignityOfWork = lazy(() => import("./pages/blog/DignityOfWork"));
 const SaintPadrePioMiracles = lazy(() => import("./pages/blog/SaintPadrePioMiracles"));
 const PropheciesOfFatima = lazy(() => import("./pages/blog/PropheciesOfFatima"));
-const NovenasExplained = lazy(() => import("./pages/blog/NovenasExplained"));
 const DivineOfficeLaity = lazy(() => import("./pages/blog/DivineOfficeLaity"));
 const FaithAndAnxiety = lazy(() => import("./pages/blog/FaithAndAnxiety"));
 const ManagingDepression = lazy(() => import("./pages/blog/ManagingDepression"));
@@ -925,7 +924,7 @@ export function AppRoutes() {
             <Route path="/blog/dignity-of-work/" element={<DignityOfWork />} />
             <Route path="/blog/saint-padre-pio-miracles/" element={<SaintPadrePioMiracles />} />
             <Route path="/blog/prophecies-of-fatima/" element={<PropheciesOfFatima />} />
-            <Route path="/blog/novenas-explained/" element={<NovenasExplained />} />
+            <Route path="/blog/novenas-explained/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/divine-office-laity/" element={<DivineOfficeLaity />} />
             <Route path="/blog/faith-and-anxiety/" element={<FaithAndAnxiety />} />
             <Route path="/blog/managing-depression/" element={<ManagingDepression />} />
@@ -1367,10 +1366,10 @@ export function AppRoutes() {
             <Route path="/blog/rosary-for-the-dead/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/prayer-for-the-faithful-departed/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/novena-for-holy-souls/" element={<Navigate to="/blog/holy-souls-novena-all-souls-2026/" replace />} />
-            <Route path="/blog/novena-of-abandonment/" element={<HolySoulsGuidePage />} />
+            <Route path="/blog/novena-of-abandonment/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-our-lady-undoer-of-knots/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/st-anthony-trezena/" element={<HolySoulsGuidePage />} />
-            <Route path="/blog/novena-for-finding-employment/" element={<HolySoulsGuidePage />} />
+            <Route path="/blog/novena-for-finding-employment/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-wise-men/" element={<HolySoulsGuidePage />} />
             <Route path="/blog/christmas-tree/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/christmas-lights/" element={<LiturgicalFeastGuidePage />} />
@@ -1640,11 +1639,11 @@ export function AppRoutes() {
             <Route path="/blog/how-to-read-the-catholic-bible-online/" element={<SearchGuidePage />} />
             <Route path="/blog/how-to-pray-st-joseph-novena-buying-house/" element={<SearchGuidePage />} />
             <Route path="/blog/st-michaels-lent-novena-how-to-pray/" element={<SearchGuidePage />} />
-            <Route path="/blog/st-michaels-lent-46-day-novena/" element={<SearchGuidePage />} />
+            <Route path="/blog/st-michaels-lent-46-day-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-bible-verse-generator/" element={<SearchGuidePage />} />
-            <Route path="/blog/catholic-novena-for-work-and-business/" element={<SearchGuidePage />} />
+            <Route path="/blog/catholic-novena-for-work-and-business/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/st-joseph-house-novena-2026/" element={<SearchGuidePage />} />
-            <Route path="/blog/novena-for-protection-of-children/" element={<SearchGuidePage />} />
+            <Route path="/blog/novena-for-protection-of-children/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-the-rosary-october-7-how-to-pray/" element={<Navigate to="/blog/our-lady-of-the-rosary-october-7-2026-feast-day/" replace />} />
             <Route path="/blog/catholic-prayer-before-surgery/" element={<SearchGuidePage />} />
             <Route path="/blog/catholic-prayer-to-buy-a-house/" element={<SearchGuidePage />} />
