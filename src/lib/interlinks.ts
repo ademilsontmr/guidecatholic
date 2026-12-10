@@ -53,6 +53,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Mount Tabor": "/blog/transfiguration-of-jesus/",
   "Munificentissimus Deus": "/blog/dogma-of-the-assumption/",
   "dogma of the Assumption": "/blog/dogma-of-the-assumption/",
+  "novena calendar": "/blog/catholic-novena-calendar/",
+  "when to start a novena": "/blog/catholic-novena-calendar/",
   "St. John Neumann": "/blog/st-john-neumann-prayer-catholic-guide/",
   "St. Anthony Abbot": "/blog/st-anthony-abbot-prayer-catholic-guide/",
   "St. Agnes": "/blog/st-agnes-prayer-catholic-guide/",

@@ -378,17 +378,10 @@ const CatholicConversionGuide = lazy(() => import("./pages/blog/CatholicConversi
 // US Market Gap Articles Batch 2
 const CatholicConfirmationPrep = lazy(() => import("./pages/blog/CatholicConfirmationPrep"));
 // Novena Guide
-const StJudeNovenaGuide = lazy(() => import("./pages/blog/StJudeNovenaGuide"));
 // Novena Guide 2
-const GuardianAngelNovenaGuide = lazy(() => import("./pages/blog/GuardianAngelNovenaGuide"));
 // Novena Guide 3
-const SacredHeartNovenaGuide = lazy(() => import("./pages/blog/SacredHeartNovenaGuide"));
 // Novena Guide 4
-const OurLadyFatimaNovenaGuide = lazy(() => import("./pages/blog/OurLadyFatimaNovenaGuide"));
-const DivineMercyNovenaGuide = lazy(() => import("./pages/blog/DivineMercyNovenaGuide"));
 // Novena Guide 5
-const OurLadyPerpetualHelpNovena = lazy(() => import("./pages/blog/OurLadyPerpetualHelpNovena"));
-const OurLadyGuadalupeNovena = lazy(() => import("./pages/blog/OurLadyGuadalupeNovena"));
 const StJosephBuyingHouseGuide = lazy(() => import("./pages/blog/StJosephBuyingHouseGuide"));
 const CatholicBaptismPrep = lazy(() => import("./pages/blog/CatholicBaptismPrep"));
 const CatholicRetreatsGuide = lazy(() => import("./pages/blog/CatholicRetreatsGuide"));
@@ -701,17 +694,11 @@ const StJosephNovenaSellingHouse = lazy(() => import("./pages/blog/StJosephNoven
 const NovenaForFinancialHelpCatholic = lazy(() => import("./pages/blog/NovenaForFinancialHelpCatholic"));
 const StRitaNovenaImpossibleCauses = lazy(() => import("./pages/blog/StRitaNovenaImpossibleCauses"));
 const NovenaBeforeSurgeryCatholic = lazy(() => import("./pages/blog/NovenaBeforeSurgeryCatholic"));
-const StMonicaNovenaForChildren = lazy(() => import("./pages/blog/StMonicaNovenaForChildren"));
 const NovenaForMarriageCatholic = lazy(() => import("./pages/blog/NovenaForMarriageCatholic"));
-const StPadrePioNovenaHealing = lazy(() => import("./pages/blog/StPadrePioNovenaHealing"));
-const UndoerOfKnotsNovenaGuide = lazy(() => import("./pages/blog/UndoerOfKnotsNovenaGuide"));
 const NovenaForAnxietyCatholic = lazy(() => import("./pages/blog/NovenaForAnxietyCatholic"));
-const StAnthonyNovenaLostThings = lazy(() => import("./pages/blog/StAnthonyNovenaLostThings"));
-const StGerardNovenaPregnancy = lazy(() => import("./pages/blog/StGerardNovenaPregnancy"));
 const NovenaForAddictionCatholic = lazy(() => import("./pages/blog/NovenaForAddictionCatholic"));
 const NovenaForExamsCatholic = lazy(() => import("./pages/blog/NovenaForExamsCatholic"));
 const NovenaForLegalCasesCatholic = lazy(() => import("./pages/blog/NovenaForLegalCasesCatholic"));
-const StMichaelNovenaProtection = lazy(() => import("./pages/blog/StMichaelNovenaProtection"));
 const NovenaForBrokenHeartCatholic = lazy(() => import("./pages/blog/NovenaForBrokenHeartCatholic"));
 const NovenaForFamilyPeaceCatholic = lazy(() => import("./pages/blog/NovenaForFamilyPeaceCatholic"));
 const NovenaForFertilityCatholic = lazy(() => import("./pages/blog/NovenaForFertilityCatholic"));
@@ -1224,17 +1211,17 @@ export function AppRoutes() {
             <Route path="/blog/novena-for-financial-help-catholic/" element={<NovenaForFinancialHelpCatholic />} />
             <Route path="/blog/st-rita-novena-impossible-causes/" element={<StRitaNovenaImpossibleCauses />} />
             <Route path="/blog/novena-before-surgery-catholic/" element={<NovenaBeforeSurgeryCatholic />} />
-            <Route path="/blog/st-monica-novena-for-children/" element={<StMonicaNovenaForChildren />} />
+            <Route path="/blog/st-monica-novena-for-children/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-for-marriage-catholic/" element={<NovenaForMarriageCatholic />} />
-            <Route path="/blog/st-padre-pio-novena-healing/" element={<StPadrePioNovenaHealing />} />
-            <Route path="/blog/undoer-of-knots-novena-guide/" element={<UndoerOfKnotsNovenaGuide />} />
+            <Route path="/blog/st-padre-pio-novena-healing/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/undoer-of-knots-novena-guide/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-for-anxiety-catholic/" element={<NovenaForAnxietyCatholic />} />
-            <Route path="/blog/st-anthony-novena-lost-things/" element={<StAnthonyNovenaLostThings />} />
-            <Route path="/blog/st-gerard-novena-pregnancy/" element={<StGerardNovenaPregnancy />} />
+            <Route path="/blog/st-anthony-novena-lost-things/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/st-gerard-novena-pregnancy/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-for-addiction-catholic/" element={<NovenaForAddictionCatholic />} />
             <Route path="/blog/novena-for-exams-catholic/" element={<NovenaForExamsCatholic />} />
             <Route path="/blog/novena-for-legal-cases-catholic/" element={<NovenaForLegalCasesCatholic />} />
-            <Route path="/blog/st-michael-novena-protection/" element={<StMichaelNovenaProtection />} />
+            <Route path="/blog/st-michael-novena-protection/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/novena-for-broken-heart-catholic/" element={<NovenaForBrokenHeartCatholic />} />
             <Route path="/blog/novena-for-family-peace-catholic/" element={<NovenaForFamilyPeaceCatholic />} />
             <Route path="/blog/novena-for-fertility-catholic/" element={<NovenaForFertilityCatholic />} />
@@ -1345,6 +1332,7 @@ export function AppRoutes() {
             <Route path="/blog/tombs-of-saints-peter-and-paul/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/transfiguration-of-jesus/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/dogma-of-the-assumption/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/catholic-novena-calendar/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/saint-juan-diego/" element={<LiturgicalFeastGuidePage />} />
@@ -1641,13 +1629,13 @@ export function AppRoutes() {
             <Route path="/blog/catholic-baptism-preparation-guide/" element={<CatholicBaptismPrep />} />
             <Route path="/blog/catholic-retreats-guide/" element={<CatholicRetreatsGuide />} />
 
-            <Route path="/blog/st-jude-novena-guide/" element={<StJudeNovenaGuide />} />
-            <Route path="/blog/guardian-angel-novena-guide/" element={<GuardianAngelNovenaGuide />} />
-            <Route path="/blog/sacred-heart-novena-guide/" element={<SacredHeartNovenaGuide />} />
-            <Route path="/blog/our-lady-of-fatima-novena-guide/" element={<OurLadyFatimaNovenaGuide />} />
-            <Route path="/blog/divine-mercy-novena-guide/" element={<DivineMercyNovenaGuide />} />
-            <Route path="/blog/our-lady-of-perpetual-help-novena-guide/" element={<OurLadyPerpetualHelpNovena />} />
-            <Route path="/blog/our-lady-of-guadalupe-novena-guide/" element={<OurLadyGuadalupeNovena />} />
+            <Route path="/blog/st-jude-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/guardian-angel-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/sacred-heart-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/our-lady-of-fatima-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/divine-mercy-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/our-lady-of-perpetual-help-novena-guide/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/our-lady-of-guadalupe-novena-guide/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/st-joseph-novena-buying-house-guide/" element={<StJosephBuyingHouseGuide />} />
 
             {/* New High-Volume Articles May 2026 */}

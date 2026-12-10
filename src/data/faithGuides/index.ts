@@ -38,6 +38,20 @@ import saintJohnTheBaptist from "./saint-john-the-baptist";
 import tombsOfSaintsPeterAndPaul from "./tombs-of-saints-peter-and-paul";
 import transfigurationOfJesus from "./transfiguration-of-jesus";
 import dogmaOfTheAssumption from "./dogma-of-the-assumption";
+import catholicNovenaCalendar from "./catholic-novena-calendar";
+import stPadrePioNovenaHealing from "./st-padre-pio-novena-healing";
+import stGerardNovenaPregnancy from "./st-gerard-novena-pregnancy";
+import stMonicaNovenaForChildren from "./st-monica-novena-for-children";
+import stMichaelNovenaProtection from "./st-michael-novena-protection";
+import stJudeNovenaGuide from "./st-jude-novena-guide";
+import undoerOfKnotsNovenaGuide from "./undoer-of-knots-novena-guide";
+import ourLadyOfFatimaNovenaGuide from "./our-lady-of-fatima-novena-guide";
+import stAnthonyNovenaLostThings from "./st-anthony-novena-lost-things";
+import divineMercyNovenaGuide from "./divine-mercy-novena-guide";
+import sacredHeartNovenaGuide from "./sacred-heart-novena-guide";
+import guardianAngelNovenaGuide from "./guardian-angel-novena-guide";
+import ourLadyOfPerpetualHelpNovenaGuide from "./our-lady-of-perpetual-help-novena-guide";
+import ourLadyOfGuadalupeNovenaGuide from "./our-lady-of-guadalupe-novena-guide";
 import prayerToOurLadyOfGuadalupe from "./prayer-to-our-lady-of-guadalupe";
 import saintJuanDiego from "./saint-juan-diego";
 
@@ -82,6 +96,20 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   tombsOfSaintsPeterAndPaul,
   transfigurationOfJesus,
   dogmaOfTheAssumption,
+  catholicNovenaCalendar,
+  stPadrePioNovenaHealing,
+  stGerardNovenaPregnancy,
+  stMonicaNovenaForChildren,
+  stMichaelNovenaProtection,
+  stJudeNovenaGuide,
+  undoerOfKnotsNovenaGuide,
+  ourLadyOfFatimaNovenaGuide,
+  stAnthonyNovenaLostThings,
+  divineMercyNovenaGuide,
+  sacredHeartNovenaGuide,
+  guardianAngelNovenaGuide,
+  ourLadyOfPerpetualHelpNovenaGuide,
+  ourLadyOfGuadalupeNovenaGuide,
   prayerToOurLadyOfGuadalupe,
   saintJuanDiego,
 ];
