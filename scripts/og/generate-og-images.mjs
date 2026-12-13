@@ -1,0 +1,143 @@
+#!/usr/bin/env node
+/**
+ * Share images (og:image, 1200x630 JPEG) for every prerendered page, from the page's own title.
+ *
+ *   npm run build              (the generator reads the titles from dist/)
+ *   npm run generate:og        (writes public/og/**.jpg; only new or changed titles are rendered)
+ *   npm run build              (the prerender step points each page's og:image at its image)
+ *
+ * Pages with their own photo keep it; the home page keeps the brand image; the Mass readings use
+ * their own shared image. Uses the puppeteer dev dependency, so it runs locally, not on Cloudflare.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import puppeteer from "puppeteer";
+import { ogHtml, splitTitle } from "./template.mjs";
+import { ROOT, OG_DIR, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } from "./paths.mjs";
+
+const DIST = path.join(ROOT, "dist");
+const MANIFEST = path.join(OG_DIR, "manifest.json");
+const CONCURRENCY = 4;
+const DESIGN_VERSION = "1"; // bump to re-render every image after a template change
+
+const SKIP = [
+  /^\/$/,
+  /^\/blog\/page\//,
+  /^\/(quiz|quiz-intro|checkout|result|get-result|lockscreen)\//,
+  /^\/daily-mass-readings\//, // one shared Mass readings image
+  /^\/daily-verses\/$/, // title changes every day
+];
+
+if (!fs.existsSync(path.join(DIST, "index.html"))) {
+  console.error("Run npm run build first: the titles are read from dist/.");
+  process.exit(1);
+}
+
+const decode = (s) =>
+  s
+    .replace(/&amp;/g, "&")
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+
+/** slug → category, from every blog post list in src/data. */
+function readCategories() {
+  const aliases = {};
+  const catSrc = fs.readFileSync(path.join(ROOT, "src/lib/blogCategories.ts"), "utf8");
+  for (const m of catSrc.matchAll(/^\s*(?:"([^"]+)"|(\w+)):\s*"([^"]+)",?$/gm)) aliases[m[1] ?? m[2]] = m[3];
+  const map = {};
+  const dataDir = path.join(ROOT, "src/data");
+  for (const f of fs.readdirSync(dataDir)) {
+    if (!/\.(ts|tsx)$/.test(f)) continue;
+    const src = fs.readFileSync(path.join(dataDir, f), "utf8");
+    // Each slug owns the text up to the next slug; its category is the first one in that stretch.
+    const slugs = [...src.matchAll(/"?slug"?:\s*"([^"]+)"/g)];
+    slugs.forEach((m, i) => {
+      const chunk = src.slice(m.index, slugs[i + 1]?.index ?? src.length);
+      const cat = chunk.match(/"?category"?:\s*"([^"]+)"/)?.[1];
+      if (cat) map[m[1]] ??= aliases[cat] ?? cat;
+    });
+  }
+  return map;
+}
+
+function kickerFor(route, title, categories) {
+  const verse = title.match(/^(.+?) — Verse of the Day \(([^)]+)\)$/);
+  if (verse) return { kicker: `Verse of the Day · ${verse[2]}`, title: verse[1] };
+  if (route.startsWith("/blog/catholic-feast-days/")) return { kicker: "Catholic Feast Days", title };
+  if (route === "/rosary/") return { kicker: "Rosary", title };
+  const slug = route.match(/^\/blog\/([^/]+)\/$/)?.[1];
+  return { kicker: (slug && categories[slug]) || "", title };
+}
+
+function collectPages(categories) {
+  const pages = [];
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.isDirectory()) walk(path.join(dir, entry.name));
+    }
+    const file = path.join(dir, "index.html");
+    if (!fs.existsSync(file)) return;
+    const route = `/${path.relative(DIST, dir).split(path.sep).join("/")}/`.replace(/^\/\/$/, "/");
+    if (SKIP.some((re) => re.test(route))) return;
+    const html = fs.readFileSync(file, "utf8");
+    if (/name="robots" content="noindex/.test(html)) return;
+    const og = html.match(/property="og:image" content="([^"]+)"/g)?.pop()?.match(/content="([^"]+)"/)?.[1] ?? GENERIC_IMAGE;
+    if (!isReplaceableImage(og)) return; // keeps its own photo
+    const rawTitle = html.match(/<title[^>]*>([^<]*)<\/title>/)?.[1];
+    if (!rawTitle) return;
+    const clean = decode(rawTitle)
+      .replace(/\s*\|\s*Guide Catholic\s*$/, "")
+      .replace(/\s+\|\s+/g, ": ")
+      .trim();
+    const saint = splitTitle(clean, null);
+    const parts = saint.kicker ? saint : kickerFor(route, clean, categories);
+    pages.push({ route, ...parts });
+  };
+  walk(DIST);
+  return pages;
+}
+
+const categories = readCategories();
+const pages = collectPages(categories);
+const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
+const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}`).digest("hex").slice(0, 12);
+const todo = pages.filter((p) => manifest[ogKey(p.route)] !== hash(p) || !fs.existsSync(ogFile(p.route)));
+
+console.log(`${pages.length} pages need a share image; ${todo.length} new or changed.`);
+
+if (todo.length > 0) {
+  const browser = await puppeteer.launch({ headless: "new" });
+  let done = 0;
+  const worker = async () => {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
+    while (todo.length > 0) {
+      const p = todo.shift();
+      await page.setContent(ogHtml({ kicker: p.kicker, title: p.title }), { waitUntil: "load" });
+      const out = ogFile(p.route);
+      fs.mkdirSync(path.dirname(out), { recursive: true });
+      await page.screenshot({ path: out, type: "jpeg", quality: 80, clip: { x: 0, y: 0, width: 1200, height: 630 } });
+      manifest[ogKey(p.route)] = hash(p);
+      if (++done % 100 === 0) console.log(`  ...${done}`);
+    }
+    await page.close();
+  };
+  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+  await browser.close();
+  console.log(`Rendered ${done} images.`);
+}
+
+// Drop images of pages that no longer exist.
+const live = new Set(pages.map((p) => ogKey(p.route)));
+for (const key of Object.keys(manifest)) {
+  if (live.has(key)) continue;
+  delete manifest[key];
+  fs.rmSync(path.join(OG_DIR, `${key}.jpg`), { force: true });
+}
+fs.writeFileSync(MANIFEST, `${JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 0)}\n`);
+
+const noKicker = pages.filter((p) => !p.kicker).map((p) => p.route);
+console.log(`Pages without a category label: ${noKicker.length}${noKicker.length ? ` (e.g. ${noKicker.slice(0, 5).join(", ")})` : ""}`);

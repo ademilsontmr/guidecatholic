@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { blogPosts } from "@/data/blogPosts";
 import { getCanonicalCategory } from "@/lib/blogCategories";
+import { ShareButtons } from "@/components/blog/ShareButtons";
 
 function getRelatedPosts(currentSlug: string, count = 3) {
   const current = blogPosts.find(p => p.slug === currentSlug);
@@ -36,9 +37,12 @@ function getRelatedPosts(currentSlug: string, count = 3) {
 export function RelatedArticles({ currentSlug }: { currentSlug: string }) {
   const selectedPosts = getRelatedPosts(currentSlug);
 
-  if (selectedPosts.length === 0) return null;
+  const share = <ShareButtons variant="block" />;
+  if (selectedPosts.length === 0) return share;
 
   return (
+    <>
+    {share}
     <section className="mt-16 pt-16 border-t border-border">
       <h3 className="font-display text-2xl font-bold text-text mb-8">
         Continue Reading
@@ -71,5 +75,6 @@ export function RelatedArticles({ currentSlug }: { currentSlug: string }) {
         ))}
       </div>
     </section>
+    </>
   );
 }

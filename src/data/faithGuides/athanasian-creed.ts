@@ -74,6 +74,22 @@ const guide: LiturgicalFeastGuide = {
   ],
   sections: [
     {
+      id: "in-brief",
+      heading: "The creed in brief: what its 40 verses say",
+      paragraphs: [
+        "Before reading the full text, it helps to see its shape. The creed is built like a careful argument: it states a rule, applies it to each divine Person, and then draws the conclusion, so that nothing said of one Person can be twisted into three gods or one Person wearing three masks.",
+      ],
+      list: [
+        "Verses 1–2: the faith matters for salvation and must be kept whole.",
+        "Verses 3–4: the rule for everything that follows: one God in Trinity and Trinity in unity, the Persons not confused and the substance not divided.",
+        "Verses 5–19: whatever the Father is as God, the Son and the Spirit are too: uncreated, infinite, eternal, almighty, God and Lord. Yet there are not three of any of these, but one.",
+        "Verses 20–26: the Persons differ only by origin: the Father from none, the Son begotten of the Father, the Spirit proceeding from the Father and the Son. None is earlier or greater; all three are co-eternal and co-equal, and this is how the Trinity is to be confessed.",
+        "Verses 27–31: salvation also requires right faith about Christ, who is perfect God, equal to the Father, and perfect man, with a human soul and body.",
+        "Verses 32–35: he is one Christ, not two: the Godhead was not turned into flesh, nor were the natures mixed; humanity was taken up into God in the one Person of the Son.",
+        "Verses 36–40: the saving events: the Passion, the descent to the dead, the Resurrection, the Ascension, the Last Judgment and the resurrection of all people with their bodies.",
+      ],
+    },
+    {
       id: "text",
       heading: "The full text in Latin and English",
       paragraphs: [

@@ -146,6 +146,9 @@ export default function ApostlesCreedPrayer() {
               <p className="text-text leading-relaxed mb-6">
                 The Apostles' Creed is older in form and simpler in expression. The Nicene Creed is more detailed, especially about the divinity of Christ and the Holy Spirit, because it responded to early heresies. Catholics use both, but the Nicene Creed is the normal profession at Sunday Mass.
               </p>
+              <p className="text-text leading-relaxed mb-6">
+                The Church counts a third ancient creed alongside these two: the <Link to="/blog/athanasian-creed/" className="text-accent hover:underline">Athanasian Creed</Link>, or Quicumque vult. It is the longest of the three and was never sung at Mass; it was recited in the Divine Office, and from the 1950s only on Trinity Sunday. Where the Apostles&apos; Creed names the Father, Son and Holy Spirit, the Athanasian Creed explains how they are one God, and how Christ is both God and man.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How to Pray the Creed Well</h2>
               <p className="text-text leading-relaxed mb-6">

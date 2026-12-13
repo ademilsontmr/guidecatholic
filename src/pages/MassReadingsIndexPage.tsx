@@ -5,6 +5,7 @@ import { ArrowRight, CalendarDays } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { BlogFAQ } from "@/components/blog/BlogFAQ";
+import { ShareButtons } from "@/components/blog/ShareButtons";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import {
   COLOR_DOT,
@@ -133,6 +134,7 @@ export default function MassReadingsIndexPage() {
                 {mediumDate(LAST_DAY.date)}: the full text of each reading, the liturgical color, and a reflection and prayer
                 written for that day.
               </p>
+              <ShareButtons className="justify-center mt-4" />
             </header>
 
             <section
@@ -219,6 +221,8 @@ export default function MassReadingsIndexPage() {
             </section>
 
             <BlogFAQ faqs={faqs} htmlAnswers title="Questions about the daily Mass readings" />
+
+            <ShareButtons variant="block" prompt="Share the daily Mass readings with someone who wants to pray with the Church." />
           </div>
         </main>
 

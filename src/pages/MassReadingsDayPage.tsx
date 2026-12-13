@@ -5,6 +5,7 @@ import { BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { BlogFAQ, type FAQItem } from "@/components/blog/BlogFAQ";
+import { ShareButtons } from "@/components/blog/ShareButtons";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import NotFound from "@/pages/NotFound";
 import { toSchemaDateTime } from "@/lib/schemaDate";
@@ -294,6 +295,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
                 Daily Mass Readings for <time dateTime={day.date}>{date}</time>
               </h1>
               <p className="text-xl text-text mt-3">{day.title}</p>
+              <ShareButtons className="-ml-1.5 mt-3" />
 
               <dl className="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
                 <div className="bg-surface rounded-xl border border-border p-4">
@@ -414,6 +416,8 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
             </p>
 
             <BlogFAQ faqs={faqs} htmlAnswers title={`Questions about the readings for ${medium}`} />
+
+            <ShareButtons variant="block" prompt="Share these readings with your family, friends or parish group." />
 
             <section className="mt-4 bg-surface border border-border rounded-2xl p-6" aria-labelledby="this-week">
               <h2 id="this-week" className="font-display text-xl font-bold text-text">This week's Mass readings</h2>

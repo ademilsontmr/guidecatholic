@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "generate:sitemap": "node scripts/generate-sitemap.mjs",
     "generate:article-dates": "node scripts/generate-article-dates.mjs",
+    "generate:og": "node scripts/og/generate-og-images.mjs",
     "indexnow": "node scripts/indexnow-submit.mjs",
     "preview": "vite preview"
   },

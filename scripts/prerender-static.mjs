@@ -11,6 +11,7 @@ import {
   routeToOutputFile,
   injectPrerenderedHtml,
 } from "./prerender-utils.mjs";
+import { applyOgImage } from "./og/paths.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
@@ -50,7 +51,8 @@ async function main() {
         throw new Error(`Empty or tiny HTML (${html?.length ?? 0} bytes)`);
       }
       // React SSR occasionally emits a stray NUL inside multi-byte characters (seen in the footer heart).
-      const pageHtml = injectPrerenderedHtml(template, html.replace(/\u0000/g, ""), helmet);
+      // Each page's share image (public/og/, from npm run generate:og) replaces the site-wide default.
+      const pageHtml = applyOgImage(injectPrerenderedHtml(template, html.replace(/\u0000/g, ""), helmet), route);
       const outFile = routeToOutputFile(route);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, pageHtml);

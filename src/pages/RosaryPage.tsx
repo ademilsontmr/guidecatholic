@@ -6,6 +6,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { ArticleBottomCTA } from "@/components/blog/ArticleBottomCTA";
+import { ShareButtons } from "@/components/blog/ShareButtons";
 import {
   MYSTERY_SETS,
   PRAYERS,
@@ -292,6 +293,7 @@ export default function RosaryPage() {
                 A guided Rosary you can pray bead by bead, today's mysteries, all twenty mysteries with their Scripture, and every
                 prayer in full. Five decades take about twenty minutes.
               </p>
+              <ShareButtons className="justify-center mt-4" />
 
               <div className="mt-8 grid sm:grid-cols-[1fr_auto] gap-4 items-center text-left rounded-2xl border border-accent/30 bg-surface p-5 md:p-6 shadow-sm max-w-3xl mx-auto">
                 <div>
@@ -668,6 +670,7 @@ export default function RosaryPage() {
           </section>
 
           <div className="container mx-auto px-4 max-w-4xl py-8">
+            <ShareButtons variant="block" prompt="Invite someone to pray the Rosary with you. Share this page." />
             <ArticleBottomCTA
               title="Pray the Rosary every day"
               description="Build a steady prayer life with the Catholic life assessment: personal next steps for prayer, Mass and the sacraments."
