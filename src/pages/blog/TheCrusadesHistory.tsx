@@ -51,6 +51,7 @@ export default function TheCrusadesHistory() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -198,6 +199,7 @@ export default function TheCrusadesHistory() {
             <ArticleBottomCTA title="Be an Informed Catholic" description="A shallow knowledge of history is the root of many attacks on the Church. Take our quiz to deepen your understanding." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

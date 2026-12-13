@@ -53,6 +53,7 @@ export default function AshWednesdayGuide() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -249,6 +250,7 @@ export default function AshWednesdayGuide() {
             <ArticleBottomCTA title="Walk the Journey of Faith" description="If you want to deepen your relationship with God this Lent, start by understanding where you are right now." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

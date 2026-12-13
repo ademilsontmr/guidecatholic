@@ -32,6 +32,7 @@
     
     /* Accent colors */
     --accent: 43 82% 46%;
+    --accent-text: 38 85% 31%;
     --accent-muted: 43 60% 60%;
     --accent-foreground: 212 84% 15%;
     
@@ -102,6 +103,7 @@
     
     /* Accent colors */
     --accent: 43 82% 55%;
+    --accent-text: 43 82% 55%;
     --accent-muted: 43 60% 45%;
     --accent-foreground: 43 82% 10%;
     
@@ -306,4 +308,12 @@ body {
   .ad-slot {
     min-height: min(100vw, 480px);
   }
+}
+
+/* Accent text uses a darker gold for contrast on light backgrounds (--accent-text). On the dark
+   navy sections it would disappear, so text inside them keeps the bright brand gold. */
+:is(.bg-primary, .bg-primary\/90, .bg-primary\/80, .from-primary, .bg-button, .bg-gray-900, .bg-slate-900)
+  :is(.text-accent, .hover\:text-accent:hover, .group:hover .group-hover\:text-accent),
+:is(.bg-primary, .bg-primary\/90, .bg-primary\/80, .from-primary, .bg-button, .bg-gray-900, .bg-slate-900).text-accent {
+  color: hsl(var(--accent));
 }

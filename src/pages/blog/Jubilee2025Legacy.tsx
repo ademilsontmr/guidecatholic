@@ -50,6 +50,7 @@ export default function Jubilee2025Legacy() {
                     </div>
                 </div>
 
+                <main>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -191,6 +192,7 @@ export default function Jubilee2025Legacy() {
                         <ArticleBottomCTA title="How is your journey of hope?" description="Take our quiz and discover how you can strengthen your faith and continue living the fruits of the Jubilee in your daily life." />
                     </div>
                 </article>
+                </main>
 
                 <Footer />
             </div>

@@ -53,6 +53,7 @@ export default function WhatIsPurgatory() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -206,6 +207,7 @@ export default function WhatIsPurgatory() {
             <ArticleBottomCTA title="Prepare Your Soul" description="Don't wait for the next life to start your transformation. Take our assessment and discover how to live a life of holiness today." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

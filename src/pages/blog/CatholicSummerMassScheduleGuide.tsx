@@ -43,6 +43,7 @@ export default function CatholicSummerMassScheduleGuide() {
             </nav>
           </div>
         </div>
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8"><ArrowLeft className="w-4 h-4" />Back to Blog</Link>
@@ -128,6 +129,7 @@ export default function CatholicSummerMassScheduleGuide() {
             <ArticleBottomCTA title="Live your Catholic faith daily" description="Get a personalized guide for Mass, prayer, and family life." />
           </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

@@ -51,6 +51,7 @@ export default function CatholicTeachingOnDivorce() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -278,6 +279,7 @@ export default function CatholicTeachingOnDivorce() {
             <ArticleBottomCTA title="Where Are You on Your Faith Journey?" description="Whatever your situation, God's love remains constant. Take our free Catholic quiz and receive guidance for the next step on your path." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

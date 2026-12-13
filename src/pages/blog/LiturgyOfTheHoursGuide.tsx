@@ -52,6 +52,7 @@ export default function LiturgyOfTheHoursGuide() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -327,6 +328,7 @@ export default function LiturgyOfTheHoursGuide() {
             <ArticleBottomCTA title="Sanctify Your Day with Ancient Prayer" description="Take our assessment to create your personalized Liturgy of the Hours schedule." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

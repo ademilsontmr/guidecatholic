@@ -50,6 +50,7 @@ export default function MeaningOfCrucifix() {
                     </div>
                 </div>
 
+                <main>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -197,6 +198,7 @@ export default function MeaningOfCrucifix() {
                         <ArticleBottomCTA title="Do you live the mystery of the Cross?" description="Take our quiz and reflect on how you have been carrying your own cross in following Jesus and how to strengthen your faith in times of trial." />
                     </div>
                 </article>
+                </main>
 
                 <Footer />
             </div>

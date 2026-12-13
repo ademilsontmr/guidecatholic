@@ -51,6 +51,7 @@ export default function TheProblemOfSuffering() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -203,6 +204,7 @@ export default function TheProblemOfSuffering() {
             <ArticleBottomCTA title="Walk Toward the Light" description="God is in the tears as much as in the laughter. Take our quiz to deepen your relationship with the Man of Sorrows." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

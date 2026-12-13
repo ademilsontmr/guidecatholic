@@ -50,6 +50,7 @@ export default function FaithMentalHealth() {
                     </div>
                 </div>
 
+                <main>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -207,6 +208,7 @@ export default function FaithMentalHealth() {
                         <ArticleBottomCTA title="How is your inner peace today?" description="Take our quiz and discover how your spiritual life may be influencing your emotional well-being and receive personalized tips." />
                     </div>
                 </article>
+                </main>
 
                 <Footer />
             </div>

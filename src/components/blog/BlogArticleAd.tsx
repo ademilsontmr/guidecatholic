@@ -30,7 +30,7 @@ export function BlogArticleAd({ slot = TOP_SLOT, onlyOnBlog = true }: { slot?: s
   return (
     // Reserve the height the responsive unit actually takes so the page does not jump when it fills:
     // on phones AdSense serves a full-width square (as tall as the screen is wide), elsewhere 280px.
-    <div className="ad-slot mb-6" aria-label="Advertisement">
+    <div className="ad-slot mb-6" role="complementary" aria-label="Advertisement">
       <ins
         className="adsbygoogle"
         style={{ display: "block" }}

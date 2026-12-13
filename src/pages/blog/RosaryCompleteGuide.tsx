@@ -53,6 +53,7 @@ export default function RosaryCompleteGuide() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -246,6 +247,7 @@ export default function RosaryCompleteGuide() {
             <ArticleBottomCTA title="Arm Yourself for the Day" description="The Rosary is the perfect discipline for a busy world. Take our quiz to start your journey toward a consistent prayer life." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

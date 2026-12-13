@@ -51,6 +51,7 @@ export default function WhyPrayToSaints() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -271,6 +272,7 @@ export default function WhyPrayToSaints() {
             <ArticleBottomCTA title="Strengthen Your Heavenly Connection" description="You don't have to walk the spiritual path alone. Take our quiz to discover the saints who are waiting to intercede for you." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

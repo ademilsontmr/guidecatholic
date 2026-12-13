@@ -112,6 +112,7 @@ export default function BlogPage() {
       <div className="min-h-screen bg-background">
         <Navbar />
 
+        <main>
         <div className="bg-background-muted/50 py-3 mt-16">
           <div className="container mx-auto px-4">
             <nav className="flex items-center gap-2 text-sm text-text-muted">
@@ -270,6 +271,7 @@ export default function BlogPage() {
             )}
           </div>
         </div>
+        </main>
 
         <Footer />
       </div>

@@ -51,6 +51,7 @@ export default function WhatIsTheNiceneCreed() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -196,6 +197,7 @@ export default function WhatIsTheNiceneCreed() {
             <ArticleBottomCTA title="Strengthen Your Doctrimal Foundation" description="Don't just recite—believe. Take our quiz to receive a personalized guide to growing in your knowledge of Catholic theology." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

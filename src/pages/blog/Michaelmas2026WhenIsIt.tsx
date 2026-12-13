@@ -57,6 +57,7 @@ export default function Michaelmas2026WhenIsIt() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -171,6 +172,7 @@ export default function Michaelmas2026WhenIsIt() {
             <ArticleBottomCTA title="Live the Church calendar in 2026" description="Take our free quiz for a personalized plan to grow in prayer, Mass, and Catholic devotion." />
           </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

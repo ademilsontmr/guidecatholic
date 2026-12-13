@@ -51,6 +51,7 @@ export default function MeaningOfMass() {
                     </div>
                 </div>
 
+                <main>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -244,6 +245,7 @@ export default function MeaningOfMass() {
                         <ArticleBottomCTA title="Experience the Wedding Feast" description="Every Mass is a preview of Heaven. Take our quiz to receive a custom guide to the hidden meanings of the Liturgy." />
                     </div>
                 </article>
+                </main>
 
                 <Footer />
             </div>

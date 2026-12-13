@@ -53,6 +53,7 @@ export default function CatholicFuneralRites() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -251,6 +252,7 @@ export default function CatholicFuneralRites() {
             <ArticleBottomCTA title="Grow in Your Catholic Faith" description="Understanding the Church's rites and teachings transforms how we live — and how we face death. Take our quiz to discover your faith profile." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

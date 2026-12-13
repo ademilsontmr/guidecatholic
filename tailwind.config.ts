@@ -18,6 +18,13 @@ export default {
         display: ["Playfair Display", "serif"],
         sans: ["Source Sans 3", "sans-serif"],
       },
+      /* Text in the accent color uses a darker gold that keeps 4.5:1 contrast on the cream
+         background; buttons, borders and fills keep the brand gold (--accent). */
+      textColor: {
+        accent: {
+          DEFAULT: "hsl(var(--accent-text))",
+        },
+      },
       colors: {
         /* Semantic background tokens */
         background: {

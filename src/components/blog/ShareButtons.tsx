@@ -144,7 +144,7 @@ export function ShareButtons({ variant = "inline", prompt, className = "" }: Sha
 
   if (!block) {
     return (
-      <div className={`flex items-center gap-1 ${className || "-ml-1.5 sm:ml-0"}`} aria-label="Share this article">
+      <div className={`flex items-center gap-1 ${className || "-ml-1.5 sm:ml-0"}`} role="group" aria-label="Share this article">
         {canShare && (
           <button type="button" onClick={nativeShare} aria-label="Share" title="Share" className={iconClass}>
             <Share2 className="w-4 h-4" aria-hidden="true" />

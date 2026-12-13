@@ -51,6 +51,7 @@ export default function ApparitionsOfOurLady() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -310,6 +311,7 @@ export default function ApparitionsOfOurLady() {
             <ArticleBottomCTA title="Deepen Your Relationship with Our Lady" description="Take our faith quiz and discover practical steps to grow in your Catholic life under Mary's intercession." />
           </div>
         </article>
+        </main>
 
         <Footer />
       </div>

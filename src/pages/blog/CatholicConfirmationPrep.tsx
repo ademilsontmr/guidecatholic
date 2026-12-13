@@ -48,6 +48,7 @@ export default function CatholicConfirmationPrep() {
             </nav>
           </div>
         </div>
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -265,6 +266,7 @@ export default function CatholicConfirmationPrep() {
             <ArticleBottomCTA title="How Deep Is Your Catholic Faith?" description="Take our assessment and receive a personalized guide to growing in your sacramental life and relationship with God." />
           </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

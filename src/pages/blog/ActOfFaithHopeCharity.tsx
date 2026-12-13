@@ -50,6 +50,7 @@ export default function ActOfFaithHopeCharity() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -169,6 +170,7 @@ export default function ActOfFaithHopeCharity() {
             <ArticleBottomCTA title="Deepen your Catholic life" description="Receive a personalized spiritual growth plan." />
           </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

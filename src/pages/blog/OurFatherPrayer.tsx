@@ -51,6 +51,7 @@ export default function OurFatherPrayer() {
           </div>
         </div>
 
+        <main>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -181,6 +182,7 @@ export default function OurFatherPrayer() {
             <ArticleBottomCTA title="Build a Life of Prayer" description="Get a personalized plan for growing in Catholic prayer and discipleship." />
           </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>
