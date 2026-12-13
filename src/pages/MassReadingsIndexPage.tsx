@@ -155,7 +155,7 @@ export default function MassReadingsIndexPage() {
                   <p className="text-text-muted mt-2">{today.refs.join(" · ")}</p>
                   <Link
                     to={dayPath(today.slug)}
-                    className="mt-5 inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-semibold text-white hover:opacity-90"
+                    className="mt-5 inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-semibold text-accent-foreground hover:opacity-90"
                   >
                     Read today's readings <ArrowRight className="w-4 h-4" />
                   </Link>

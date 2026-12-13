@@ -98,7 +98,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
                   href="https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-feast-day-guide-2026/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-button-text transition-colors hover:bg-accent/90"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
                 >
                   Open on Catholic Bible Online
                   <ExternalLink className="w-4 h-4" />

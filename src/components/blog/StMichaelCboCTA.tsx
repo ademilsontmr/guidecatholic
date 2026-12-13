@@ -30,7 +30,7 @@ export function StMichaelCboCTA({ compact }: StMichaelCboCTAProps) {
         href={CBO_ST_MICHAELS_LENT_GUIDE}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-button-text transition-colors hover:bg-accent/90"
+        className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
       >
         Open St. Michael&apos;s Lent Novena on Catholic Bible Online
         <ExternalLink className="w-4 h-4" />

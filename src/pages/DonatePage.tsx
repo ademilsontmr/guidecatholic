@@ -131,7 +131,7 @@ export default function DonatePage() {
                         href={PAYPAL_DONATE_URL}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-full items-center justify-center rounded-lg bg-sky-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2"
+                        className="inline-flex w-full items-center justify-center rounded-lg bg-sky-700 px-6 py-3 font-semibold text-white transition-colors hover:bg-sky-800 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2"
                       >
                         Donate with PayPal
                         <span aria-hidden="true" className="ml-2">
@@ -145,7 +145,7 @@ export default function DonatePage() {
                     You choose the amount. Every gift is appreciated, and sharing this site is also a
                     meaningful way to help.
                   </p>
-                  <p className="text-center text-xs text-text-muted/80 mt-3">
+                  <p className="text-center text-xs text-text-muted mt-3">
                     Donations are securely processed by SmartX Digital to support the Guide Catholic
                     project.
                   </p>

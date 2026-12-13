@@ -12,7 +12,7 @@ export function RosaryHubCTA() {
       </div>
       <Link
         to="/rosary/"
-        className="inline-flex items-center justify-center rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-button-text hover:opacity-90 transition-opacity whitespace-nowrap"
+        className="inline-flex items-center justify-center rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-accent-foreground hover:opacity-90 transition-opacity whitespace-nowrap"
       >
         Open the guided Rosary
       </Link>

@@ -163,9 +163,9 @@ export default function BlogPage() {
                           {post.readTime}
                         </span>
                       </div>
-                      <h3 className="font-display text-base font-bold text-text mb-2 group-hover:text-accent transition-colors leading-snug line-clamp-2">
+                      <h2 className="font-display text-base font-bold text-text mb-2 group-hover:text-accent transition-colors leading-snug line-clamp-2">
                         {post.title}
-                      </h3>
+                      </h2>
                       <p className="text-text-muted text-sm leading-relaxed line-clamp-2">
                         {post.excerpt}
                       </p>
@@ -184,7 +184,7 @@ export default function BlogPage() {
                       to={getBlogPagePath(currentPage - 1)}
                       rel="prev"
                       aria-label="Previous page"
-                      className="p-2 rounded-lg border border-border text-text transition-colors hover:bg-accent hover:text-button-text hover:border-accent"
+                      className="p-2 rounded-lg border border-border text-text transition-colors hover:bg-accent hover:text-accent-foreground hover:border-accent"
                     >
                       <ChevronLeft className="w-5 h-5" />
                     </Link>
@@ -219,7 +219,7 @@ export default function BlogPage() {
                           aria-current={currentPage === p ? "page" : undefined}
                           className={`w-9 h-9 flex items-center justify-center rounded-lg border text-sm font-medium transition-colors ${
                             currentPage === p
-                              ? "bg-accent text-button-text border-accent"
+                              ? "bg-accent text-accent-foreground border-accent"
                               : "border-border text-text hover:bg-accent/10 hover:border-accent"
                           }`}
                         >
@@ -234,7 +234,7 @@ export default function BlogPage() {
                       to={getBlogPagePath(currentPage + 1)}
                       rel="next"
                       aria-label="Next page"
-                      className="p-2 rounded-lg border border-border text-text transition-colors hover:bg-accent hover:text-button-text hover:border-accent"
+                      className="p-2 rounded-lg border border-border text-text transition-colors hover:bg-accent hover:text-accent-foreground hover:border-accent"
                     >
                       <ChevronRight className="w-5 h-5" />
                     </Link>
@@ -257,7 +257,7 @@ export default function BlogPage() {
                           aria-current={currentPage === p ? "page" : undefined}
                           className={`min-w-8 h-8 px-2 flex items-center justify-center rounded-md border text-xs transition-colors ${
                             currentPage === p
-                              ? "bg-accent text-button-text border-accent"
+                              ? "bg-accent text-accent-foreground border-accent"
                               : "border-border text-text-muted hover:border-accent hover:text-text"
                           }`}
                         >

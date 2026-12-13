@@ -132,7 +132,7 @@ export default function Contact() {
                                             placeholder="How can we help?"
                                         ></textarea>
                                     </div>
-                                    <Button className="w-full bg-accent hover:bg-accent/90 text-button-text font-semibold gap-2 py-6">
+                                    <Button className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold gap-2 py-6">
                                         <Send className="w-4 h-4" />
                                         Send Message
                                     </Button>

@@ -100,7 +100,7 @@ export default function ListOfSaintsAndWhatTheyProtect() {
                   href="https://catholicbibleonline.com/novenas/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-button-text transition-colors hover:bg-accent/90"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
                 >
                   Open novena library
                   <ExternalLink className="w-4 h-4" />

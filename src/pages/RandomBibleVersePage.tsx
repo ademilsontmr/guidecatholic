@@ -232,7 +232,7 @@ export default function RandomBibleVersePage() {
                 <button
                   type="button"
                   onClick={() => setTheme("All themes")}
-                  className={`text-xs font-semibold px-3 py-1 rounded-full border ${theme === "All themes" ? "bg-accent text-white border-accent" : "bg-surface border-border text-text"}`}
+                  className={`text-xs font-semibold px-3 py-1 rounded-full border ${theme === "All themes" ? "bg-accent text-accent-foreground border-accent" : "bg-surface border-border text-text"}`}
                 >
                   All themes
                 </button>
@@ -241,7 +241,7 @@ export default function RandomBibleVersePage() {
                     key={item}
                     type="button"
                     onClick={() => setTheme(item)}
-                    className={`text-xs font-semibold px-3 py-1 rounded-full border ${theme === item ? "bg-accent text-white border-accent" : "bg-surface border-border text-text"}`}
+                    className={`text-xs font-semibold px-3 py-1 rounded-full border ${theme === item ? "bg-accent text-accent-foreground border-accent" : "bg-surface border-border text-text"}`}
                   >
                     {item}
                   </button>

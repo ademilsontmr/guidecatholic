@@ -26,7 +26,7 @@ export function ArticleBottomCTA({
           </div>
 
           <div className="flex-1 text-center md:text-left min-w-0">
-            <p className="inline-flex items-center gap-2 bg-accent/15 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3">
+            <p className="inline-flex items-center gap-2 bg-surface border border-accent/30 text-accent px-3 py-1 rounded-full text-xs font-semibold mb-3">
               Free Catholic Life Assessment
             </p>
             <h3 className="font-display text-2xl md:text-[1.65rem] font-bold text-text mb-2 leading-tight">

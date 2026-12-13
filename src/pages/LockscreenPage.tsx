@@ -643,7 +643,7 @@ export default function LockscreenPage() {
                     onClick={handleDownload}
                     disabled={busy}
                     size="lg"
-                    className="w-full bg-gradient-accent hover:opacity-90 text-button-text font-bold gap-2 text-base"
+                    className="w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold gap-2 text-base"
                   >
                     {busy ? <><RefreshCw className="w-5 h-5 animate-spin" />Creating…</> : <><Download className="w-5 h-5" />Download wallpaper</>}
                   </Button>

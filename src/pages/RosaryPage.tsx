@@ -317,7 +317,7 @@ export default function RosaryPage() {
                 </div>
                 <a
                   href="#pray"
-                  className="inline-flex items-center justify-center rounded-xl bg-gradient-accent px-6 py-3 font-semibold text-button-text hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center justify-center rounded-xl bg-gradient-accent px-6 py-3 font-semibold text-accent-foreground hover:opacity-90 transition-opacity"
                 >
                   Start praying
                 </a>
@@ -434,7 +434,7 @@ export default function RosaryPage() {
                       <button
                         type="button"
                         onClick={() => go(1)}
-                        className="flex-1 inline-flex items-center justify-center gap-1 rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-button-text hover:opacity-90 transition-opacity"
+                        className="flex-1 inline-flex items-center justify-center gap-1 rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-accent-foreground hover:opacity-90 transition-opacity"
                       >
                         Next prayer <ChevronRight className="w-4 h-4" />
                       </button>
@@ -442,7 +442,7 @@ export default function RosaryPage() {
                       <button
                         type="button"
                         onClick={() => setStep(0)}
-                        className="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-button-text hover:opacity-90 transition-opacity"
+                        className="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-accent px-5 py-3 font-semibold text-accent-foreground hover:opacity-90 transition-opacity"
                       >
                         <RotateCcw className="w-4 h-4" /> Pray again
                       </button>
@@ -581,7 +581,7 @@ export default function RosaryPage() {
               <ol className="space-y-4">
                 {HOW_TO.map((s, i) => (
                   <li key={s.name} className="flex gap-4">
-                    <span className="shrink-0 w-9 h-9 rounded-full bg-gradient-accent text-button-text font-bold flex items-center justify-center">{i + 1}</span>
+                    <span className="shrink-0 w-9 h-9 rounded-full bg-gradient-accent text-accent-foreground font-bold flex items-center justify-center">{i + 1}</span>
                     <div>
                       <h3 className="font-semibold text-text">{s.name}</h3>
                       <p className="text-text-muted">{s.text}</p>

@@ -41,7 +41,7 @@ export function TestimonialsSection() {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-accent font-semibold text-sm uppercase tracking-wider">
+          <span className="text-[hsl(43_90%_78%)] font-semibold text-sm uppercase tracking-wider">
             Testimonials
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold mt-3 mb-4">
@@ -72,9 +72,9 @@ export function TestimonialsSection() {
               <div className="flex items-center justify-between">
                 <div>
                   <p className="font-semibold">{testimonial.name}</p>
-                  <p className="text-sm text-button-text/60">{testimonial.location}</p>
+                  <p className="text-sm text-button-text/85">{testimonial.location}</p>
                 </div>
-                <span className="text-xs bg-accent/20 text-accent px-3 py-1 rounded-full">
+                <span className="text-xs bg-accent/10 text-[hsl(43_90%_78%)] px-3 py-1 rounded-full">
                   {testimonial.level.split(" ").slice(-1)}
                 </span>
               </div>

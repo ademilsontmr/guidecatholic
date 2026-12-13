@@ -286,7 +286,7 @@ export default function GetResultPage() {
                         <span className="text-text-muted text-lg">USD</span>
                       </div>
                     </div>
-                    <div className="bg-accent text-button-text text-xs font-bold px-3 py-1 rounded-full">
+                    <div className="bg-accent text-accent-foreground text-xs font-bold px-3 py-1 rounded-full">
                       45% OFF
                     </div>
                   </div>

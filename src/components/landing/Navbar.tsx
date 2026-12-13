@@ -59,7 +59,7 @@ export function Navbar() {
               Donate
             </Link>
             <Link to="/quiz-intro/">
-              <Button className="bg-gradient-accent hover:opacity-90 text-button-text font-semibold">
+              <Button className="bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
                 Take the Quiz
               </Button>
             </Link>
@@ -105,7 +105,7 @@ export function Navbar() {
                   </SheetClose>
                   <SheetClose asChild>
                     <Link to="/quiz-intro/" className="mt-6">
-                      <Button className="w-full bg-gradient-accent hover:opacity-90 text-button-text font-semibold">
+                      <Button className="w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
                         Take the Quiz
                       </Button>
                     </Link>

@@ -399,7 +399,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
               </section>
             )}
 
-            <p className="mt-8 mb-10 text-[11px] leading-snug text-text-muted/60">
+            <p className="mt-8 mb-10 text-[11px] leading-snug text-text-muted">
               U.S. Lectionary citations; Douay-Rheims text (public domain), so wording differs from Mass. Official text:{" "}
               <a
                 href="https://bible.usccb.org/daily-bible-reading"

@@ -100,7 +100,7 @@ export default function StJudeNovenaPrayer9DaysGuide() {
                   href="https://catholicbibleonline.com/novenas/st-jude-novena/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-button-text transition-colors hover:bg-accent/90"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
                 >
                   Start the novena online
                   <ExternalLink className="w-4 h-4" />

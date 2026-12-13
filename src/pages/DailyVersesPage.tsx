@@ -328,7 +328,7 @@ export default function DailyVersesPage() {
             </div>
 
             <article className="bg-surface border border-border rounded-3xl p-8 md:p-12 mb-8 text-center shadow-sm">
-              <div className="inline-flex rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-white mb-3">
+              <div className="inline-flex rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-accent-foreground mb-3">
                 <time dateTime={isoDate}>{today}</time>
               </div>
               <div className="mb-8">
@@ -542,7 +542,7 @@ export default function DailyVersesPage() {
                     key={theme}
                     type="button"
                     onClick={() => setThemeFilter(themeFilter === theme ? null : theme)}
-                    className={`text-xs font-semibold px-3 py-1 rounded-full border ${themeFilter === theme ? "bg-accent text-white border-accent" : "bg-surface border-border text-text"}`}
+                    className={`text-xs font-semibold px-3 py-1 rounded-full border ${themeFilter === theme ? "bg-accent text-accent-foreground border-accent" : "bg-surface border-border text-text"}`}
                   >
                     {theme}
                   </button>

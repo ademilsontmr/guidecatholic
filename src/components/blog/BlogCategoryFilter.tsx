@@ -38,14 +38,14 @@ function CategoryChip({ label, count, isActive, onClick, className }: CategoryCh
         "inline-flex shrink-0 snap-start items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2",
         isActive
-          ? "border-accent bg-accent text-button-text shadow-sm"
+          ? "border-accent bg-accent text-accent-foreground shadow-sm"
           : "border-border/70 bg-surface text-text-muted hover:border-accent/50 hover:text-text",
         className
       )}
     >
       <span className="whitespace-nowrap">{label}</span>
       {count !== undefined && (
-        <span className={cn("text-xs tabular-nums", isActive ? "text-button-text/80" : "text-text-muted/70")}>
+        <span className={cn("text-xs tabular-nums", isActive ? "text-accent-foreground" : "text-text-muted")}>
           {count}
         </span>
       )}
