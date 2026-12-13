@@ -104,7 +104,7 @@ export function Footer() {
               </span>
               <span className="font-display text-2xl font-bold">Guide Catholic</span>
             </Link>
-            <p className="text-button-text/75 text-sm leading-relaxed">
+            <p className="text-button-text/85 text-sm leading-relaxed">
               Catholic prayers, the Rosary, saints and the Church year, explained clearly and faithfully, with free tools for your
               daily prayer.
             </p>
@@ -112,7 +112,7 @@ export function Footer() {
           <div className="flex flex-wrap gap-3">
             <Link
               to="/rosary/"
-              className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-button-text hover:opacity-90 transition-opacity"
+              className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground hover:opacity-90 transition-opacity"
             >
               <CircleDot className="w-4 h-4" /> Pray the Rosary
             </Link>
@@ -136,7 +136,7 @@ export function Footer() {
           {COLUMNS.map((col) => (
             <nav key={col.title} aria-label={col.title}>
               <h2 className="font-semibold mb-4">{col.title}</h2>
-              <ul className="space-y-2 text-sm text-button-text/70">
+              <ul className="space-y-2 text-sm text-button-text/85">
                 {col.links.map((link) => (
                   <li key={link.to}>
                     {link.to.startsWith("https://") ? (
@@ -156,7 +156,7 @@ export function Footer() {
         </div>
 
         {/* Legal bar */}
-        <div className="border-t border-button-text/20 pt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-button-text/60">
+        <div className="border-t border-button-text/20 pt-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-button-text/85">
           <nav aria-label="Site information">
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               {LEGAL.map((link) => (
