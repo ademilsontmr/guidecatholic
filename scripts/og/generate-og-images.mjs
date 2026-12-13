@@ -14,7 +14,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import puppeteer from "puppeteer";
 import { ogHtml, splitTitle } from "./template.mjs";
-import { ROOT, OG_DIR, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } from "./paths.mjs";
+import { ROOT, OG_DIR, SITE, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } from "./paths.mjs";
 
 const DIST = path.join(ROOT, "dist");
 const MANIFEST = path.join(OG_DIR, "manifest.json");
@@ -85,7 +85,9 @@ function collectPages(categories) {
     const html = fs.readFileSync(file, "utf8");
     if (/name="robots" content="noindex/.test(html)) return;
     const og = html.match(/property="og:image" content="([^"]+)"/g)?.pop()?.match(/content="([^"]+)"/)?.[1] ?? GENERIC_IMAGE;
-    if (!isReplaceableImage(og)) return; // keeps its own photo
+    // A page already pointing at its own generated image (an earlier prerender applied it) still
+    // needs it: only a real photo of its own means it has no share image to generate.
+    if (!isReplaceableImage(og) && !og.startsWith(`${SITE}/og/`)) return; // keeps its own photo
     const rawTitle = html.match(/<title[^>]*>([^<]*)<\/title>/)?.[1];
     if (!rawTitle) return;
     const clean = decode(rawTitle)
@@ -130,9 +132,15 @@ if (todo.length > 0) {
   console.log(`Rendered ${done} images.`);
 }
 
-// Drop images of pages that no longer exist.
+// Drop images of pages that no longer exist. Refuse to delete most of them at once: that means
+// the dist/ that was read is incomplete or the page scan is broken, not that the pages are gone.
 const live = new Set(pages.map((p) => ogKey(p.route)));
-for (const key of Object.keys(manifest)) {
+const stale = Object.keys(manifest).filter((key) => !live.has(key));
+if (stale.length > 20 && stale.length > Object.keys(manifest).length / 10) {
+  console.error(`Refusing to delete ${stale.length} of ${Object.keys(manifest).length} share images; check dist/ and the page scan.`);
+  process.exit(1);
+}
+for (const key of stale) {
   if (live.has(key)) continue;
   delete manifest[key];
   fs.rmSync(path.join(OG_DIR, `${key}.jpg`), { force: true });

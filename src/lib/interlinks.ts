@@ -45,6 +45,8 @@ export const INTERLINK_MAP: Record<string, string> = {
   "Veni Creator Spiritus": "/blog/veni-creator-spiritus/",
   "Veni Creator": "/blog/veni-creator-spiritus/",
   "Athanasian Creed": "/blog/athanasian-creed/",
+  "canonization process": "/blog/canonization-process-how-to-become-a-saint/",
+  "process of canonization": "/blog/canonization-process-how-to-become-a-saint/",
   "Benediction of the Blessed Sacrament": "/blog/benediction-of-the-blessed-sacrament/",
   "Litany of the Sacred Heart": "/blog/litany-of-the-sacred-heart/",
   "Five First Saturdays": "/blog/five-first-saturdays-devotion/",

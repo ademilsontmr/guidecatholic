@@ -44,6 +44,7 @@ import easterPrayers from "./easter-prayers";
 import ascensionOfJesus from "./ascension-of-jesus";
 import veniCreatorSpiritus from "./veni-creator-spiritus";
 import athanasianCreed from "./athanasian-creed";
+import canonizationProcess from "./canonization-process";
 import benedictionOfTheBlessedSacrament from "./benediction-of-the-blessed-sacrament";
 import litanyOfTheSacredHeart from "./litany-of-the-sacred-heart";
 import fiveFirstSaturdaysDevotion from "./five-first-saturdays-devotion";
@@ -145,6 +146,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   ascensionOfJesus,
   veniCreatorSpiritus,
   athanasianCreed,
+  canonizationProcess,
   benedictionOfTheBlessedSacrament,
   litanyOfTheSacredHeart,
   fiveFirstSaturdaysDevotion,

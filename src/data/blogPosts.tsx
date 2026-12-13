@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1732,
+    slug: "canonization-process-how-to-become-a-saint",
+    title: "How Does Someone Become a Saint? The Catholic Canonization Process, Step by Step",
+    excerpt: "The four steps from Servant of God to Venerable, Blessed and Saint, how many miracles are needed, how miracles are investigated, the exception for martyrs, how long it takes, and the American saints.",
+    date: "2026-12-13",
+    readTime: "9 min",
+    category: "Saints & Intercession",
+    icon: Star,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1731,
     slug: "fat-tuesday",
     title: "Fat Tuesday 2027 (Feb 9): Is Mardi Gras Catholic?",

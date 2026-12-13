@@ -1254,6 +1254,7 @@ export function AppRoutes() {
             <Route path="/blog/ascension-of-jesus/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/veni-creator-spiritus/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/athanasian-creed/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/canonization-process-how-to-become-a-saint/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/benediction-of-the-blessed-sacrament/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/litany-of-the-sacred-heart/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/five-first-saturdays-devotion/" element={<LiturgicalFeastGuidePage />} />

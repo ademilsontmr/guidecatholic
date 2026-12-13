@@ -102,11 +102,14 @@ export default function CompleteSaintsGuide() {
                 <li><strong>Servant of God.</strong> The diocesan investigation begins. The person's life, writings, and reputation for holiness are examined. This stage can begin no earlier than five years after death (though the Pope can waive this requirement).</li>
                 <li><strong>Venerable.</strong> The Pope declares that the person lived a life of heroic virtue. This is a significant declaration but does not permit public veneration.</li>
                 <li><strong>Blessed (Beatification).</strong> A verified miracle attributed to the candidate's intercession (after death) is required, except for martyrs. Beatification permits limited public veneration, usually in a specific region or religious order.</li>
-                <li><strong>Saint (Canonization).</strong> A second verified miracle (after beatification) is required, except for martyrs. Canonization is an infallible declaration that the person is in heaven and may be venerated by the universal Church. The Pope celebrates a canonization Mass in St. Peter's Square.</li>
+                <li><strong>Saint (Canonization).</strong> A second verified miracle (after beatification) is ordinarily required, for martyrs too, though the Pope can dispense from it. Canonization is an infallible declaration that the person is in heaven and may be venerated by the universal Church. The Pope celebrates a canonization Mass in St. Peter's Square.</li>
               </ul>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="complete-guide-to-catholic-saints">
                 The verification of miracles is a rigorous scientific and theological process. Medical experts — including non-Catholics — examine the alleged miracle. Only cases that cannot be explained by natural causes are accepted. The Church is deliberately cautious: it is better to miss a saint than to canonize someone who is not in heaven.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                For each step in detail, how miracles are investigated, the exceptions and how long a cause takes, see <Link to="/blog/canonization-process-how-to-become-a-saint/" className="text-accent hover:underline">how someone becomes a saint: the canonization process</Link>.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How to Find Your Patron Saint</h2>
 
