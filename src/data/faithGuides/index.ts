@@ -18,6 +18,19 @@ import hourOfGrace from "./hour-of-grace";
 import psalm51 from "./psalm-51";
 import lent2027 from "./lent-2027";
 import gaudeteSunday2026 from "./gaudete-sunday-2026";
+import fourthSundayOfAdvent from "./fourth-sunday-of-advent";
+import secondSundayOfAdvent from "./second-sunday-of-advent";
+import adventCandlesColorsMeaning from "./advent-candles-colors-meaning";
+import fatTuesday from "./fat-tuesday";
+import canYouEatChickenDuringLent from "./can-you-eat-chicken-during-lent";
+import lentCalendar from "./lent-calendar";
+import isLentOnlyCatholic from "./is-lent-only-catholic";
+import stJosephNovena from "./st-joseph-novena";
+import ourLadyOfLourdesNovena from "./our-lady-of-lourdes-novena";
+import whatHappensIfYouBreakLent from "./what-happens-if-you-break-lent";
+import catholicLiturgicalCalendar from "./catholic-liturgical-calendar";
+import catholicSchoolsWeek from "./catholic-schools-week";
+import almsgivingCatholicMeaning from "./almsgiving-catholic-meaning";
 import christmasNovena from "./christmas-novena";
 import twelveDaysOfChristmas from "./12-days-of-christmas";
 import epiphany from "./epiphany";
@@ -106,6 +119,19 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   psalm51,
   lent2027,
   gaudeteSunday2026,
+  fourthSundayOfAdvent,
+  secondSundayOfAdvent,
+  adventCandlesColorsMeaning,
+  fatTuesday,
+  canYouEatChickenDuringLent,
+  lentCalendar,
+  isLentOnlyCatholic,
+  stJosephNovena,
+  ourLadyOfLourdesNovena,
+  whatHappensIfYouBreakLent,
+  catholicLiturgicalCalendar,
+  catholicSchoolsWeek,
+  almsgivingCatholicMeaning,
   christmasNovena,
   twelveDaysOfChristmas,
   epiphany,

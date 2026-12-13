@@ -13,6 +13,7 @@ import { faqsForDate } from "@/data/dailyVerseFaqs";
 import { catholicVerses as verses, chapterUrl } from "@/data/catholicVerses";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
 import { toast } from "sonner";
+import { toSchemaDateTime } from "@/lib/schemaDate";
 
 const DATED_PAGES_PUBLISHED = "2026-09-29";
 const DATED_PAGES_MODIFIED = "2026-11-20";
@@ -236,8 +237,8 @@ export default function DailyVersesPage() {
               "@type": "Article",
               "headline": pageTitle.replace(" | Guide Catholic", ""),
               "description": description,
-              "datePublished": publishedIso,
-              "dateModified": modifiedIso,
+              "datePublished": toSchemaDateTime(publishedIso),
+              "dateModified": toSchemaDateTime(modifiedIso),
               "inLanguage": "en",
               "url": pageUrl,
               "author": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },

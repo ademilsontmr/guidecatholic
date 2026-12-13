@@ -630,6 +630,7 @@ export const CBO_COMPANION_FEBRUARY_LENT: LiturgicalFeastGuide[] = [
     prayerHeading: "Shrove Tuesday prayer",
     related: [
       { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
+      { href: "/blog/fat-tuesday/", label: "Fat Tuesday 2027: is Mardi Gras Catholic?" },
       { href: "/blog/ash-wednesday-prayer-catholic-guide/", label: "Ash Wednesday prayers" },
       { href: "/blog/lent-preparation-prayer-guide/", label: "Lent preparation" },
       { href: "/blog/catholic-fasting-prayer-lent-guide/", label: "Fasting in Lent" },

@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { ARTICLE_DATES, ARTICLE_UPDATED } from "@/data/articleDates";
+import { toSchemaDateTime } from "@/lib/schemaDate";
 
 const MAX_HEADLINE = 110;
 
@@ -45,8 +46,8 @@ export function ArticleSchema({
     headline: articleHeadline(title),
     description,
     url,
-    ...(datePublished ? { datePublished } : {}),
-    ...(dateModified ? { dateModified } : {}),
+    ...(datePublished ? { datePublished: toSchemaDateTime(datePublished) } : {}),
+    ...(dateModified ? { dateModified: toSchemaDateTime(dateModified) } : {}),
     image,
     author: {
       "@type": "Organization",

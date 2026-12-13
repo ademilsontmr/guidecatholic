@@ -166,6 +166,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/how-to-live-lent/", label: "How to live Lent" },
     { href: "/blog/stations-of-the-cross/", label: "The Stations of the Cross" },
     { href: "/blog/lent-prayers/", label: "Prayers for Lent" },
+    { href: "/blog/what-happens-if-you-break-lent/", label: "What happens if you break Lent?" },
+    { href: "/blog/almsgiving-catholic-meaning/", label: "Almsgiving ideas for Lent" },
   ],
   faqs: [
     { question: "What are good things to give up for Lent?", answer: "Something you will miss and that pulls you away from God or other people: sweets, snacking, coffee or alcohol; social media or streaming; comforts like the snooze button or music in the car; or a habit like gossip or complaining. Choose one, make it specific, and add prayer or almsgiving with the time or money it frees up." },

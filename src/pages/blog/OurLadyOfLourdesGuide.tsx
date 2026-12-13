@@ -326,6 +326,9 @@ export default function OurLadyOfLourdesGuide() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-lourdes-guide">
                 On this day, Catholics around the world are encouraged to pray for the sick, reflect on the meaning of suffering, and seek Mary's intercession for those who are ill.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                Many prepare with a novena from February 2 to 10. See the <Link to="/blog/our-lady-of-lourdes-novena/" className="text-accent underline underline-offset-2 hover:text-accent/80">Our Lady of Lourdes novena 2027</Link> for the dates of all nine days, and pray each day's prayers in the <a href="https://catholicbibleonline.com/novenas/our-lady-of-lourdes/" target="_blank" rel="noopener" className="text-accent underline underline-offset-2 hover:text-accent/80">Our Lady of Lourdes novena on Catholic Bible Online</a>.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
                 Common Lourdes Devotions

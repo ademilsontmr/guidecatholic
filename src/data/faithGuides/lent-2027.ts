@@ -154,6 +154,11 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/catholic-fasting-rules/", label: "Catholic fasting rules" },
     { href: "/blog/lent-prayers/", label: "Prayers for Lent" },
     { href: "/blog/catholic-easter/", label: "Catholic Easter 2027" },
+    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
+    { href: "/blog/fat-tuesday/", label: "Fat Tuesday 2027 (February 9)" },
+    { href: "/blog/can-you-eat-chicken-during-lent/", label: "Can you eat chicken during Lent?" },
+    { href: "/blog/is-lent-only-catholic/", label: "Is Lent only Catholic?" },
+    { href: "/blog/almsgiving-catholic-meaning/", label: "Almsgiving: meaning and ideas" },
   ],
   faqs: [
     { question: "When does Lent start in 2027?", answer: "On Ash Wednesday, February 10, 2027." },

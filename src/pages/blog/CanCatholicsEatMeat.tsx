@@ -125,6 +125,9 @@ export default function CanCatholicsEatMeat() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="can-catholics-eat-meat-on-fridays">
                 This is why Catholic school cafeterias serve fish sticks every Friday in March, and why fast food chains roll out their Filet-O-Fish promotions during Lent. The practice is deeply embedded in American Catholic culture.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                Wondering about poultry, eggs or broth? See <Link to="/blog/can-you-eat-chicken-during-lent/" className="text-accent underline underline-offset-2 hover:text-accent/80">can you eat chicken during Lent?</Link> and the <Link to="/blog/lent-calendar/" className="text-accent underline underline-offset-2 hover:text-accent/80">Lent 2027 calendar</Link> with every Friday marked.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
                 Fridays Outside of Lent: The U.S. Bishops' Permission

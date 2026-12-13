@@ -7,6 +7,7 @@ import { Footer } from "@/components/landing/Footer";
 import { BlogFAQ, type FAQItem } from "@/components/blog/BlogFAQ";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import NotFound from "@/pages/NotFound";
+import { toSchemaDateTime } from "@/lib/schemaDate";
 import {
   COLOR_DOT,
   COLOR_MEANING,
@@ -243,8 +244,8 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
                 "@type": "Article",
                 headline: `Daily Mass Readings for ${date}`,
                 description,
-                datePublished: PUBLISHED,
-                dateModified: PUBLISHED,
+                datePublished: toSchemaDateTime(PUBLISHED),
+                dateModified: toSchemaDateTime(PUBLISHED),
                 inLanguage: "en",
                 url,
                 mainEntityOfPage: url,

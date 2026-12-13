@@ -68,9 +68,9 @@ const guide: LiturgicalFeastGuide = {
         caption: "Major Catholic novenas in 2027",
         headers: ["Novena", "Pray it", "Feast", "Guides"],
         rows: [
-          ["Our Lady of Lourdes", "February 2–10", "Thursday, February 11 (World Day of the Sick)", novena("our-lady-of-lourdes") + " · " + "[[/blog/our-lady-of-lourdes-guide/|Our Lady of Lourdes]]"],
+          ["Our Lady of Lourdes", "February 2–10", "Thursday, February 11 (World Day of the Sick)", novena("our-lady-of-lourdes") + " · " + "[[/blog/our-lady-of-lourdes-novena/|Lourdes novena 2027]] · [[/blog/our-lady-of-lourdes-guide/|Our Lady of Lourdes]]"],
           ["Novena of Grace (St. Francis Xavier)", "March 4–12", "Anniversary of his canonization, March 12", "[[/blog/saint-francis-xavier/|St. Francis Xavier]]"],
-          ["St. Joseph", "Wednesday, March 10 – Thursday, March 18", "Friday, March 19", novena("st-joseph") + " · " + "{{" + CBO_ST_JOSEPH + "|St. Joseph novena 2027 (CBO)}} · [[/blog/solemnity-of-saint-joseph/|Solemnity of St. Joseph]] · [[/blog/st-joseph-novena-for-employment/|for work]]"],
+          ["St. Joseph", "Wednesday, March 10 – Thursday, March 18", "Friday, March 19", novena("st-joseph") + " · " + "{{" + CBO_ST_JOSEPH + "|St. Joseph novena 2027 (CBO)}} · [[/blog/st-joseph-novena/|dates and Holy Cloak]] · [[/blog/solemnity-of-saint-joseph/|Solemnity of St. Joseph]] · [[/blog/st-joseph-novena-for-employment/|for work]]"],
           ["Divine Mercy", "Good Friday, March 26 – Saturday, April 3", "Divine Mercy Sunday, April 4", novena("divine-mercy") + " · " + "[[/blog/divine-mercy-novena-guide/|Divine Mercy novena]] · [[/blog/catholic-feast-days/divine-mercy-sunday/|Divine Mercy Sunday]]"],
           ["Our Lady of Fatima", "May 4–12", "Thursday, May 13", novena("our-lady-of-fatima") + " · " + "[[/blog/our-lady-of-fatima-novena-guide/|Fatima novena]]"],
           ["Holy Spirit (Pentecost)", "Friday, May 7 – Saturday, May 15", "Pentecost, Sunday, May 16", novena("holy-spirit") + " · " + "[[/blog/catholic-feast-days/pentecost-novena/|Pentecost novena]] · [[/blog/veni-creator-spiritus/|Veni Creator Spiritus]]"],

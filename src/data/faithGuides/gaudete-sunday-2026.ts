@@ -24,12 +24,12 @@ const guide: LiturgicalFeastGuide = {
   timelineHeading: "Advent 2026 around Gaudete Sunday",
   timeline: [
     { when: "Sunday, November 29", what: "First Sunday of Advent. The new liturgical year (Year B) begins." },
-    { when: "Sunday, December 6", what: "Second Sunday of Advent." },
+    { when: "Sunday, December 6", what: "[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]." },
     { when: "Tuesday, December 8", what: "Solemnity of the Immaculate Conception." },
     { when: "Saturday, December 12", what: "Our Lady of Guadalupe. Evening Masses that day are the Sunday Masses of Gaudete." },
     { when: "Sunday, December 13", what: "Gaudete Sunday, the Third Sunday of Advent. The pink candle is lit." },
     { when: "Thursday, December 17", what: "The O Antiphons begin and Advent turns to the final preparation for Christmas." },
-    { when: "Sunday, December 20", what: "Fourth Sunday of Advent." },
+    { when: "Sunday, December 20", what: "[[/blog/fourth-sunday-of-advent/|Fourth Sunday of Advent]]. All four candles are lit." },
     { when: "Thursday, December 24", what: "Christmas Eve; the Vigil Mass of Christmas in the evening." },
   ],
   sections: [
@@ -39,14 +39,14 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "The Advent wreath has three violet (or blue) candles and one pink candle. The pink one is lit on the Third Sunday of Advent because it matches the color the priest may wear that day. Strictly speaking the liturgical color is rose, a muted pink, not bright pink, but the meaning is the same: the penitential violet of Advent lightens because the Lord is near.",
         "Rose is used only twice a year: on Gaudete Sunday in Advent and on Laetare Sunday, the Fourth Sunday of Lent. The General Instruction of the Roman Missal (no. 346) allows it on those two days \"where it is the practice.\" Many parishes have rose vestments; where they do not, violet is used and nothing is lost.",
-        "The custom of rose comes from Rome. Popes blessed a golden rose on Laetare Sunday, and the color of joy in the middle of a penitential season passed to the vestments of both mid-season Sundays. For the wreath itself, see the [[/blog/advent-wreath-prayers-blessing-catholic-guide/|Advent wreath blessing and prayers]].",
+        "The custom of rose comes from Rome. Popes blessed a golden rose on Laetare Sunday, and the color of joy in the middle of a penitential season passed to the vestments of both mid-season Sundays. For the wreath itself, see the [[/blog/advent-wreath-prayers-blessing-catholic-guide/|Advent wreath blessing and prayers]], and for all four colors, [[/blog/advent-candles-colors-meaning/|the Advent candles and their meaning]].",
       ],
       table: {
         caption: "The Advent wreath candles in 2026",
         headers: ["Sunday", "Date", "Candle", "Popular name"],
         rows: [
           ["First Sunday of Advent", "November 29", "Violet", "Hope (the Prophets' candle)"],
-          ["Second Sunday of Advent", "December 6", "Violet", "Peace (the Bethlehem candle)"],
+          ["[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]", "December 6", "Violet", "Peace (the Bethlehem candle)"],
           ["Third Sunday of Advent (Gaudete)", "December 13", "Pink (rose)", "Joy (the Shepherds' candle)"],
           ["Fourth Sunday of Advent", "December 20", "Violet", "Love (the Angels' candle)"],
         ],
@@ -107,10 +107,12 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Lord Jesus, you are near. As we light the candle of joy, fill our hearts with the gladness that no one can take from us. Like John the Baptist, let us point not to ourselves but to you. Make straight the way of our hearts, so that when you come at Christmas you find us watching and rejoicing. Mary, cause of our joy, pray for us. Amen.",
   related: [
     { href: "/blog/advent/", label: "Advent 2026: calendar and how to prepare" },
+    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent 2026 (December 6)" },
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath blessing and prayers" },
     { href: READINGS, label: "Mass readings for December 13, 2026" },
     { href: "/blog/saint-lucy/", label: "Saint Lucy" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
+    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent 2026 (December 20)" },
   ],
   faqs: [
     { question: "When is Gaudete Sunday 2026?", answer: "Sunday, December 13, 2026, the Third Sunday of Advent." },

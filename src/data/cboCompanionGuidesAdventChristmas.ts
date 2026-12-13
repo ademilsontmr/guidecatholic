@@ -862,7 +862,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     "title": "Advent Wreath: Blessing, Prayers & Catholic Custom",
     "h1": "Advent Wreath Blessing and Prayers for Catholic Homes",
     "description": "Bless an Advent wreath at home: four candles, rose Sunday, sample prayers, what is Church law versus family custom, and Advent 2026 start November 29.",
-    "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, four candles advent, gaudete rose candle, pink candle advent, why is one advent candle pink, advent candle colors",
+    "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, how to bless an advent wreath, advent wreath prayer each sunday, catholic advent wreath, advent wreath meaning",
     "readTime": "17 min",
     "datePublished": "2026-11-07",
     "dateModified": "2026-12-10",
@@ -911,15 +911,15 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
       },
       {
         "when": "December 6, 2026",
-        "what": "Second Sunday of Advent; second candle."
+        "what": "[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]; second candle."
       },
       {
         "when": "December 13, 2026",
-        "what": "Third Sunday (Gaudete); rose candle."
+        "what": "Third Sunday ([[/blog/gaudete-sunday-2026/|Gaudete]]); rose candle."
       },
       {
         "when": "December 20, 2026",
-        "what": "Fourth Sunday; final violet candle before Vigil."
+        "what": "[[/blog/fourth-sunday-of-advent/|Fourth Sunday]]; final violet candle before Vigil."
       },
       {
         "when": "December 24, 2026",
@@ -936,7 +936,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
         "heading": "What each Advent candle means",
         "paragraphs": [
           "The Advent wreath has four candles, one for each Sunday of Advent. Three are violet (some families use blue) and one is rose, the color most people call pink. You light one more candle each Sunday, so by the fourth week all four are burning. In mid-December 2026 we are in the third week: on Sunday, December 13, Gaudete Sunday, the rose candle joins the first two.",
-          "The Church does not assign an official meaning to each candle. The Book of Blessings, in its Order for the Blessing of an Advent Wreath, explains the whole sign: the circle of the wreath, without beginning or end, recalls God's eternity; the evergreens speak of the life that does not die; and the growing light of the candles marks our waiting for Christ, the Light of the world, as Christmas draws near. The themes and names in the table below are popular devotions that many parishes and families use. They are good aids to prayer, but they are customs, not liturgical law.",
+          "The Church does not assign an official meaning to each candle. The Book of Blessings, in its Order for the Blessing of an Advent Wreath, explains the whole sign: the circle of the wreath, without beginning or end, recalls God's eternity; the evergreens speak of the life that does not die; and the growing light of the candles marks our waiting for Christ, the Light of the world, as Christmas draws near. The themes and names in the table below are popular devotions that many parishes and families use. They are good aids to prayer, but they are customs, not liturgical law. For the colors in detail, blue and white candles, and the order to light them, see [[/blog/advent-candles-colors-meaning/|the four Advent candles and their colors]].",
           "The rose candle is the one fixed point. It belongs to the third Sunday, called Gaudete from the first word of the entrance antiphon, \"Rejoice in the Lord always\" ({{https://catholicbibleonline.com/bible/philippians/4/|Philippians 4:4–5}}). The priest may wear rose vestments that day: the season of watchful penance pauses for a moment of joy because the Lord is near. See our [[/blog/gaudete-sunday-2026/|Gaudete Sunday 2026 guide]] for the day itself."
         ],
         "table": {
@@ -1089,6 +1089,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
           "The winter feast hub lists holy days across months. Keep one bookmark folder for the whole series."
         ],
         "list": [
+          "[[/blog/advent-candles-colors-meaning/|Advent candles: colors and meaning]]",
           "[[/blog/st-andrew-prayer-catholic-guide/|St. Andrew]]",
           "[[/blog/advent-bible-verses-catholic-scripture-guide/|Advent Scripture]]",
           "[[/blog/catholic-christmas-prayers-complete-guide/|Christmas prayers]]"

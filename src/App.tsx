@@ -1228,6 +1228,19 @@ export function AppRoutes() {
             <Route path="/blog/psalm-51/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/lent-2027/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/gaudete-sunday-2026/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/fourth-sunday-of-advent/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/second-sunday-of-advent/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/advent-candles-colors-meaning/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/fat-tuesday/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/can-you-eat-chicken-during-lent/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/lent-calendar/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/is-lent-only-catholic/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/st-joseph-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/our-lady-of-lourdes-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/what-happens-if-you-break-lent/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/catholic-liturgical-calendar/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/catholic-schools-week/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/almsgiving-catholic-meaning/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/christmas-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
