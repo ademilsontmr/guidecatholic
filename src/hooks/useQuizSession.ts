@@ -6,10 +6,13 @@ const SCORE_KEY = "quiz_score";
 
 interface QuizSession {
   id: string;
-  answers: Record<number, string>;
+  /** Points chosen for each question, in question order. */
+  answers: number[];
   score: number | null;
   paid: boolean;
   created_at: string;
+  /** Not set anywhere yet: QuizPage starts a new session when it is. */
+  completed_at?: string;
 }
 
 export const useQuizSession = () => {
@@ -30,7 +33,9 @@ export const useQuizSession = () => {
   const loadSession = useCallback(async (id: string) => {
     try {
       setLoading(true);
-      const answers = JSON.parse(localStorage.getItem(ANSWERS_KEY) || "{}");
+      const stored: unknown = JSON.parse(localStorage.getItem(ANSWERS_KEY) || "[]");
+      // Sessions saved before answers were typed as an array hold "{}": treat that as no answers.
+      const answers = Array.isArray(stored) ? (stored as number[]) : [];
       const score = localStorage.getItem(SCORE_KEY);
       
       const sessionData: QuizSession = {
@@ -57,7 +62,7 @@ export const useQuizSession = () => {
       const newSessionId = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
       
       localStorage.setItem(SESSION_KEY, newSessionId);
-      localStorage.setItem(ANSWERS_KEY, "{}");
+      localStorage.setItem(ANSWERS_KEY, "[]");
       localStorage.removeItem(SCORE_KEY);
       
       setSessionId(newSessionId);
@@ -73,7 +78,7 @@ export const useQuizSession = () => {
     }
   }, [loadSession]);
 
-  const updateAnswers = useCallback(async (answers: Record<number, string>) => {
+  const updateAnswers = useCallback(async (answers: number[]) => {
     if (!sessionId) return;
 
     try {

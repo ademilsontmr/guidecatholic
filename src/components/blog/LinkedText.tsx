@@ -1,3 +1,4 @@
+import { Children, Fragment, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { INTERLINK_MAP } from "@/lib/interlinks";
 import { POPE_INTERLINK_MAP } from "@/data/popeInterlinks";
@@ -6,7 +7,8 @@ import { CATHOLIC_FEAST_DATE_INTERLINK_MAP } from "@/data/catholicFeastDateInter
 import { splitScriptureRefs } from "@/lib/scriptureLinks";
 
 interface LinkedTextProps {
-  children: string;
+  /** Plain text, or text mixed with inline elements (<strong>, <Link>…): only the text parts get links. */
+  children: ReactNode;
   className?: string;
   /** Slug of the current article — prevents linking to itself */
   currentSlug?: string;
@@ -38,15 +40,21 @@ function findWholePhrase(text: string, phrase: string): number {
  * Each phrase is only linked ONCE per paragraph to avoid over-optimization.
  */
 export function LinkedText({ children, className, currentSlug, scripture = false }: LinkedTextProps) {
-  const text = children;
 
   // Sort phrases by length descending so longer phrases match first
   const phrases = Object.keys(COMBINED_MAP).sort((a, b) => b.length - a.length);
 
   // Build segments: array of { text: string, url?: string }
-  // `href` marks an outbound Scripture link; those segments are left alone by the interlink pass.
-  type Segment = { text: string; url?: string; href?: string };
-  let segments: Segment[] = scripture ? splitScriptureRefs(text) : [{ text }];
+  // `href` marks an outbound Scripture link and `node` an inline element passed in as a child
+  // (<strong>, <Link>…); both are left alone by the interlink pass.
+  type Segment = { text: string; url?: string; href?: string; node?: ReactNode };
+  let segments: Segment[] = Children.toArray(children).flatMap((child): Segment[] => {
+    if (typeof child === "string" || typeof child === "number") {
+      const text = String(child);
+      return scripture ? splitScriptureRefs(text) : [{ text }];
+    }
+    return [{ text: "", node: child }];
+  });
   const usedUrls = new Set<string>();
 
   for (const phrase of phrases) {
@@ -60,7 +68,7 @@ export function LinkedText({ children, className, currentSlug, scripture = false
     let matched = false;
 
     for (const seg of segments) {
-      if (seg.url || seg.href || matched) {
+      if (seg.url || seg.href || seg.node !== undefined || matched) {
         // Already a link or phrase already matched — don't re-process
         newSegments.push(seg);
         continue;
@@ -89,7 +97,9 @@ export function LinkedText({ children, className, currentSlug, scripture = false
   return (
     <p className={className}>
       {segments.map((seg, i) =>
-        seg.href ? (
+        seg.node !== undefined ? (
+          <Fragment key={i}>{seg.node}</Fragment>
+        ) : seg.href ? (
           <a
             key={i}
             href={seg.href}
