@@ -14,6 +14,7 @@ import { catholicVerses as verses, chapterUrl } from "@/data/catholicVerses";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
 import { toast } from "sonner";
 import { toSchemaDateTime } from "@/lib/schemaDate";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const DATED_PAGES_PUBLISHED = "2026-09-29";
 const DATED_PAGES_MODIFIED = "2026-11-20";
@@ -282,7 +283,7 @@ export default function DailyVersesPage() {
           </div>
         </div>
 
-        <main className="py-12">
+        <BlogMain className="py-12">
           <div className="container mx-auto px-4 max-w-3xl">
 
             {/* Page title */}
@@ -575,7 +576,7 @@ export default function DailyVersesPage() {
             )}
 
           </div>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

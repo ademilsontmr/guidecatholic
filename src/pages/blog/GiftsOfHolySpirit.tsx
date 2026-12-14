@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function GiftsOfHolySpirit() {
     return (
@@ -50,7 +51,7 @@ export default function GiftsOfHolySpirit() {
                     </div>
                 </div>
 
-                <main>
+                <BlogMain>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -211,7 +212,7 @@ export default function GiftsOfHolySpirit() {
                         <ArticleBottomCTA title="Do you know the fruits of the Spirit in your life?" description="Take our quiz and discover how the gifts of the Holy Spirit are working in your faith journey and how you can open yourself more to His grace." />
                     </div>
                 </article>
-                </main>
+                </BlogMain>
 
                 <Footer />
             </div>

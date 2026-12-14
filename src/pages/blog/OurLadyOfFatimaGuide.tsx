@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function OurLadyOfFatimaGuide() {
   return (
@@ -53,7 +54,7 @@ export default function OurLadyOfFatimaGuide() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -358,7 +359,7 @@ export default function OurLadyOfFatimaGuide() {
             <ArticleBottomCTA title="Answer Our Lady's Call to Prayer" description="Take our quiz to discover how Fatima's messages apply to your spiritual life today." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

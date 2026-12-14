@@ -14,6 +14,7 @@ import NotFound from "@/pages/NotFound";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { popeProfileComponent } from "@/components/blog/PopeProfileBody";
 import { Suspense } from "react";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function PopeArticlePage() {
   const { articleSlug } = useParams<{ articleSlug: string }>();
@@ -66,7 +67,7 @@ export default function PopeArticlePage() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/list-of-all-popes-catholic-complete-guide/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -141,7 +142,7 @@ export default function PopeArticlePage() {
             <ArticleBottomCTA />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

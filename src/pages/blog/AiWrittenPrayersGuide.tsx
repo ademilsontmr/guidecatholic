@@ -12,6 +12,7 @@ import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { CopyPrayerButton, DailyPrayersHubLink } from "@/components/blog/DailyPrayerExtras";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const SLUG = "ai-written-prayers";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
@@ -253,7 +254,7 @@ export default function AiWrittenPrayersGuide() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -372,7 +373,7 @@ export default function AiWrittenPrayersGuide() {
             <ArticleBottomCTA />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

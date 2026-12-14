@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function WhyYoungCatholicsLeave() {
   return (
@@ -48,7 +49,7 @@ export default function WhyYoungCatholicsLeave() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -279,7 +280,7 @@ export default function WhyYoungCatholicsLeave() {
             <ArticleBottomCTA title="How Deep Is Your Catholic Faith?" description="Take our assessment and receive a personalized guide to understanding and living the Catholic faith." />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

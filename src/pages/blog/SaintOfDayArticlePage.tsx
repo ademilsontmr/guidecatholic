@@ -15,6 +15,7 @@ import { parseDateSlug, saintOfDayArticlePath } from "@/lib/saintOfDaySlugs";
 import NotFound from "@/pages/NotFound";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function SaintOfDayArticlePage() {
   const { dateSlug } = useParams<{ dateSlug: string }>();
@@ -67,7 +68,7 @@ export default function SaintOfDayArticlePage() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/saint-of-the-day/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -182,7 +183,7 @@ export default function SaintOfDayArticlePage() {
             <ArticleBottomCTA />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

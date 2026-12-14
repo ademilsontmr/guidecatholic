@@ -15,6 +15,7 @@ import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { DailyPrayersHubLink } from "@/components/blog/DailyPrayerExtras";
 import { cboLinkClass, CBO_BIBLE } from "@/lib/catholicBibleOnlineLinks";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function DivineOfficeLaity() {
   return (
@@ -56,7 +57,7 @@ export default function DivineOfficeLaity() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -245,7 +246,7 @@ export default function DivineOfficeLaity() {
             <ArticleBottomCTA title="Begin Your Prayer Journey Today" description="Take our assessment and receive a personalized prayer plan." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

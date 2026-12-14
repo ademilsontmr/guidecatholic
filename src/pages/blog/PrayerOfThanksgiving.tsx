@@ -12,6 +12,7 @@ import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { CopyPrayerButton, DailyPrayersHubLink, SharePage } from "@/components/blog/DailyPrayerExtras";
 import { cboLinkClass, CBO_BIBLE } from "@/lib/catholicBibleOnlineLinks";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const PAGE = "https://guidecatholic.com/blog/prayer-of-thanksgiving/";
 const TITLE = "Catholic Prayer of Thanksgiving: How to Thank God Each Day";
@@ -59,7 +60,7 @@ export default function PrayerOfThanksgiving() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -166,7 +167,7 @@ export default function PrayerOfThanksgiving() {
             <ArticleBottomCTA />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

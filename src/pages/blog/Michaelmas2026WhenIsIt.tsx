@@ -12,6 +12,7 @@ import { LinkedText } from "@/components/blog/LinkedText";
 import { StMichaelCboCTA, StMichaelCboLink } from "@/components/blog/StMichaelCboCTA";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function Michaelmas2026WhenIsIt() {
   return (
@@ -57,7 +58,7 @@ export default function Michaelmas2026WhenIsIt() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -172,7 +173,7 @@ export default function Michaelmas2026WhenIsIt() {
             <ArticleBottomCTA title="Live the Church calendar in 2026" description="Take our free quiz for a personalized plan to grow in prayer, Mass, and Catholic devotion." />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

@@ -11,6 +11,7 @@ import { ArticleSchema, BreadcrumbSchema, HowToSchema } from "@/components/blog/
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const SLUG = "how-to-request-a-mass-for-someone";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
@@ -95,7 +96,7 @@ export default function HowToRequestAMassForSomeone() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -327,7 +328,7 @@ export default function HowToRequestAMassForSomeone() {
             />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

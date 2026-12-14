@@ -6,6 +6,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { CollectionPageSchema } from "@/components/blog/CollectionPageSchema";
 import { SAINT_OF_DAY_ARTICLES } from "@/data/saintOfDayArticles";
 import { getTodayDateSlug, saintOfDayArticlePath } from "@/lib/saintOfDaySlugs";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const MONTHS = [
   { name: "January", slug: "january", days: 31 },
@@ -72,7 +73,7 @@ export default function SaintOfDayHub() {
           </div>
         </div>
 
-        <main className="py-12">
+        <BlogMain className="py-12">
           <div className="container mx-auto px-4 max-w-5xl">
             <header className="text-center mb-12">
               <div className="inline-flex items-center gap-2 bg-rose-100 text-rose-700 px-4 py-2 rounded-full text-sm font-medium mb-4">
@@ -136,7 +137,7 @@ export default function SaintOfDayHub() {
               ))}
             </div>
           </div>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

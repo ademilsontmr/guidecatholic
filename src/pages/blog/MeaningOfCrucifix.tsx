@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function MeaningOfCrucifix() {
     return (
@@ -50,7 +51,7 @@ export default function MeaningOfCrucifix() {
                     </div>
                 </div>
 
-                <main>
+                <BlogMain>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -198,7 +199,7 @@ export default function MeaningOfCrucifix() {
                         <ArticleBottomCTA title="Do you live the mystery of the Cross?" description="Take our quiz and reflect on how you have been carrying your own cross in following Jesus and how to strengthen your faith in times of trial." />
                     </div>
                 </article>
-                </main>
+                </BlogMain>
 
                 <Footer />
             </div>

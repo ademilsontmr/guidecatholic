@@ -14,6 +14,7 @@ import { CATHOLIC_FEAST_DATE_BY_SLUG } from "@/data/catholicFeastDateArticles";
 import { catholicFeastDateBlogSlug, catholicFeastDatePath, FEAST_DATE_REDIRECTS } from "@/lib/catholicFeastDateSlugs";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function CatholicFeastDateArticlePage() {
   const { feastSlug } = useParams<{ feastSlug: string }>();
@@ -65,7 +66,7 @@ export default function CatholicFeastDateArticlePage() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/catholic-feast-days/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -174,7 +175,7 @@ export default function CatholicFeastDateArticlePage() {
             <ArticleBottomCTA />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

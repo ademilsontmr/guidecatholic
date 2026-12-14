@@ -23,6 +23,7 @@ import {
   slugForIso,
   type MassReadingsIndexEntry,
 } from "@/lib/massReadings";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const GUIDE_PATH = "/blog/daily-mass-readings-catholic/";
 const PAGE_URL = `${SITE}${MASS_READINGS_PATH}`;
@@ -125,7 +126,7 @@ export default function MassReadingsIndexPage() {
           </div>
         </div>
 
-        <main className="py-10">
+        <BlogMain className="py-10">
           <div className="container mx-auto px-4 max-w-4xl">
             <header className="text-center max-w-2xl mx-auto">
               <h1 className="font-display text-4xl md:text-5xl font-bold text-accent">Daily Mass Readings</h1>
@@ -224,7 +225,7 @@ export default function MassReadingsIndexPage() {
 
             <ShareButtons variant="block" prompt="Share the daily Mass readings with someone who wants to pray with the Church." />
           </div>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function CatholicTeachingOnSalvation() {
   return (
@@ -53,7 +54,7 @@ export default function CatholicTeachingOnSalvation() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -235,7 +236,7 @@ export default function CatholicTeachingOnSalvation() {
             <ArticleBottomCTA title="Know What You Believe" description="The Catholic faith is rich, deep, and beautiful. Take our quiz to discover your spiritual strengths and receive a personalized guide to growing in your Catholic life." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

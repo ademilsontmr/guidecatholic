@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function PrayersOfHope2026() {
     return (
@@ -50,7 +51,7 @@ export default function PrayersOfHope2026() {
                     </div>
                 </div>
 
-                <main>
+                <BlogMain>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -195,7 +196,7 @@ export default function PrayersOfHope2026() {
                         <ArticleBottomCTA title="How is your dialogue with God?" description="Take our quiz and discover which prayer method best suits your current life moment and how to strengthen your intimacy with the Father." />
                     </div>
                 </article>
-                </main>
+                </BlogMain>
 
                 <Footer />
             </div>

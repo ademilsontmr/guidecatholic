@@ -13,6 +13,7 @@ import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
 import { searchGuideBySlug, type Inline } from "@/data/searchGuides";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const icons = {
   "how-to-read-the-catholic-bible-online": BookOpen,
@@ -80,7 +81,7 @@ export default function SearchGuidePage() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -131,7 +132,7 @@ export default function SearchGuidePage() {
             />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

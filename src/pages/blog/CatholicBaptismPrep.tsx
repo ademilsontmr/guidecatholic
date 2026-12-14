@@ -13,6 +13,7 @@ import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function CatholicBaptismPrep() {
   return (
@@ -49,7 +50,7 @@ export default function CatholicBaptismPrep() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -232,7 +233,7 @@ export default function CatholicBaptismPrep() {
             <ArticleBottomCTA title="How Deep Is Your Catholic Faith?" description="Take our assessment and receive a personalized guide to growing in your sacramental life and relationship with God." />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

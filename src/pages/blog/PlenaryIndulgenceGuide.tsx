@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function PlenaryIndulgenceGuide() {
     return (
@@ -50,7 +51,7 @@ export default function PlenaryIndulgenceGuide() {
                     </div>
                 </div>
 
-                <main>
+                <BlogMain>
                 <article className="py-12">
                     <div className="container mx-auto px-4 max-w-4xl">
                         <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -207,7 +208,7 @@ export default function PlenaryIndulgenceGuide() {
                         <ArticleBottomCTA title="Are you in a state of grace?" description="Take our conscience quiz and prepare your heart to receive the graces that God has reserved for you at the end of this Holy Year." />
                     </div>
                 </article>
-                </main>
+                </BlogMain>
 
                 <Footer />
             </div>

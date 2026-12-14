@@ -6,6 +6,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { CollectionPageSchema } from "@/components/blog/CollectionPageSchema";
 import { CATHOLIC_FEAST_DATE_ARTICLES } from "@/data/catholicFeastDateArticles";
 import { catholicFeastDatePath } from "@/lib/catholicFeastDateSlugs";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const SEASON_ORDER = ["Advent", "Christmas", "Ordinary Time", "Lent", "Holy Week", "Easter", "Pentecost", "Triduum", "Eastertide"];
 
@@ -71,7 +72,7 @@ export default function CatholicFeastDatesHub() {
           </div>
         </div>
 
-        <main className="py-12">
+        <BlogMain className="py-12">
           <div className="container mx-auto px-4 max-w-5xl">
             <header className="text-center mb-12">
               <div className="inline-flex items-center gap-2 bg-violet-100 text-violet-700 px-4 py-2 rounded-full text-sm font-medium mb-4">
@@ -141,7 +142,7 @@ export default function CatholicFeastDatesHub() {
               </Link>
             </section>
           </div>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

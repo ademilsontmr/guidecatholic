@@ -12,6 +12,7 @@ import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { CBO_BIBLE, CBO_DAILY_VERSES, cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const PAGE_URL = "https://guidecatholic.com/blog/why-did-god-make-me-catholic/";
 
@@ -50,7 +51,7 @@ export default function WhyDidGodMakeMeCatholic() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -206,7 +207,7 @@ export default function WhyDidGodMakeMeCatholic() {
             />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

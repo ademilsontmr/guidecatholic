@@ -26,6 +26,7 @@ import {
   type MassReflection,
   type Reading,
 } from "@/lib/massReadings";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const GUIDE_PATH = "/blog/daily-mass-readings-catholic/";
 const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg`;
@@ -284,7 +285,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
           </div>
         </div>
 
-        <main className="py-10">
+        <BlogMain className="py-10">
           <div className="container mx-auto px-4 max-w-3xl">
             <BlogArticleAd slot="7499507569" onlyOnBlog={false} />
             <header>
@@ -444,7 +445,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
               </p>
             </section>
           </div>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

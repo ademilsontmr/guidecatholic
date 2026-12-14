@@ -11,6 +11,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const PAGE = "https://guidecatholic.com/blog/saint-frances-xavier-cabrini/";
 
@@ -49,7 +50,7 @@ export default function SaintFrancesXavierCabrini() {
             </nav>
           </div>
         </div>
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -177,7 +178,7 @@ export default function SaintFrancesXavierCabrini() {
             />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

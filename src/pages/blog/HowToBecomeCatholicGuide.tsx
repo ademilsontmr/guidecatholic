@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema, HowToSchema } from "@/components/blog/
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function HowToBecomeCatholicGuide() {
   return (
@@ -65,7 +66,7 @@ export default function HowToBecomeCatholicGuide() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -273,7 +274,7 @@ export default function HowToBecomeCatholicGuide() {
             <ArticleBottomCTA title="Where Are You on Your Catholic Journey?" description="Take our faith assessment and receive a personalized guide to help you on your path to the Catholic Church." />
           </div>
         </article>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

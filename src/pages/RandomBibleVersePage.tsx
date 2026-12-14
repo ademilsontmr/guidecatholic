@@ -9,6 +9,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { catholicVerses, chapterUrl, type CatholicVerse } from "@/data/catholicVerses";
 import { toast } from "sonner";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 const PAGE_URL = "https://guidecatholic.com/random-bible-verse/";
 const TITLE = "Random Bible Verse Generator | Guide Catholic";
@@ -138,7 +139,7 @@ export default function RandomBibleVersePage() {
           </div>
         </div>
 
-        <main className="py-12">
+        <BlogMain className="py-12">
           <div className="container mx-auto px-4 max-w-3xl">
             <div className="text-center mb-8">
               <p className="text-xs font-semibold tracking-[0.18em] uppercase text-accent mb-3">Catholic Scripture generator</p>
@@ -252,7 +253,7 @@ export default function RandomBibleVersePage() {
             <BlogArticleAd slot="2451370028" onlyOnBlog={false} />
             <BlogFAQ title="Questions about the random Bible verse generator" faqs={faqs} showAd={false} />
           </div>
-        </main>
+        </BlogMain>
         <Footer />
       </div>
     </>

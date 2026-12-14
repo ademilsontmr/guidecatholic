@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function CatholicAnnulment() {
   return (
@@ -51,7 +52,7 @@ export default function CatholicAnnulment() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -297,7 +298,7 @@ export default function CatholicAnnulment() {
             <ArticleBottomCTA title="Discover How Your Faith Life Is" description="Take our quiz and receive a personalized assessment of your Catholic journey." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function StationsOfTheCross() {
   return (
@@ -51,7 +52,7 @@ export default function StationsOfTheCross() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -228,7 +229,7 @@ export default function StationsOfTheCross() {
             <ArticleBottomCTA title="Walk the Sorrowful Way to Joy" description="The Cross is the only ladder that reaches Heaven. Take our quiz to receive a custom meditation guide for your next visit to the Stations." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>

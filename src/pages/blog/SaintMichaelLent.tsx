@@ -14,6 +14,7 @@ import { StMichaelCboCTA } from "@/components/blog/StMichaelCboCTA";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
+import { BlogMain } from "@/components/blog/BlogMain";
 
 export default function SaintMichaelLent() {
   return (
@@ -53,7 +54,7 @@ export default function SaintMichaelLent() {
           </div>
         </div>
 
-        <main>
+        <BlogMain>
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/blog/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
@@ -246,7 +247,7 @@ export default function SaintMichaelLent() {
             <ArticleBottomCTA title="Enlist the General of the Heavenly Host" description="Take our quiz to receive a custom plan for prayer and penance in honor of St. Michael." />
           </div>
         </article>
-        </main>
+        </BlogMain>
 
         <Footer />
       </div>
