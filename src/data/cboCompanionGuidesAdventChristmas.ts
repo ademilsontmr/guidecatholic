@@ -865,7 +865,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, how to bless an advent wreath, advent wreath prayer each sunday, catholic advent wreath, advent wreath meaning",
     "readTime": "17 min",
     "datePublished": "2026-11-07",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-16",
     "crumb": "Advent Wreath",
     "category": "Prayers & Devotions",
     "lede": "The Advent wreath is a household candle custom that grew in German-speaking homes and migrated worldwide. It marks the four Sundays of Advent with evergreens and flame, not a sacrament. Blessing it well keeps Christ before commerce.",
@@ -1064,6 +1064,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
         "heading": "Pairing the wreath with O Antiphons",
         "paragraphs": [
           "Catholics approaching wreath and antiphons need clarity before sentiment. After December 17, sing the evening antiphon when lighting. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. See the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons guide]].",
+          "The wreath also makes a natural place for the Christmas Novena, prayed from December 16 to 24. Light the candles, read the antiphon of the day and pray the novena prayer: the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}} has the prayers for each of the nine days, and our guide to [[/blog/how-to-pray-the-christmas-novena/|how to pray the Christmas Novena]] gives a five-minute form for families.",
           "Magnificat can follow candle. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Teens learn that hymns and antiphons belong to one week.",
           "Busy households can still keep wreath and antiphons without fifteen apps or guilt spirals. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when wreath and antiphons surfaces sin you have avoided naming."
         ]

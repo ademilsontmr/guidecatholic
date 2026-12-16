@@ -97,6 +97,9 @@ const guide: LiturgicalFeastGuide = {
     {
       id: "how-to-keep",
       heading: "How to keep the 12 Days of Christmas",
+      paragraphs: [
+        "The Twelve Days are the second half of a longer stretch of prayer. Many families prepare for them with the Christmas Novena, nine evenings from December 16 to Christmas Eve; the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}} has the prayers for each day, and [[/blog/how-to-pray-the-christmas-novena/|how to pray the Christmas Novena]] explains a short form. Then, from December 25, the feast itself begins.",
+      ],
       list: [
         "Keep the decorations up and the music on. The world takes Christmas down on December 26; the Church is only beginning.",
         "Go to Mass on the two Holy Days: December 25 and January 1, 2027.",

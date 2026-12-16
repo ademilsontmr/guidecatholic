@@ -127,6 +127,12 @@ export default function CanCatholicsEatMeatOnChristmas2026() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>
                 Thursday, December 24 has no abstinence rule at all in the current law. The tradition of a meatless Christmas Eve comes from older discipline, when the vigil of Christmas was a day of fast and abstinence. That rule ended with the reforms of 1966, but the customs it produced survived, which is why so many families still eat fish that night. Saturday, December 26, the feast of St. Stephen, carries no food rule either.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                The days before Christmas are a time of prayer rather than food rules. Many families keep the Christmas Novena, nine evenings from Wednesday, December 16, to Christmas Eve, and finish it at the Christmas table. Pray it day by day with the{" "}
+                <a href="https://catholicbibleonline.com/novenas/christmas-advent/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Christmas Novena on Catholic Bible Online</a>
+                {", or see "}
+                <Link to="/blog/how-to-pray-the-christmas-novena/" className={linkClass}>how to pray the Christmas Novena</Link>.
+              </p>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>
                 The exemption also does not stretch across the whole Christmas season. The days of the Octave after December 25 are feasts and weekdays, not solemnities, and the season continues until the Baptism of the Lord on Sunday, January 10, 2027. The one Friday that falls in that stretch after New Year’s Day, January 8, 2027, is an ordinary Christmas weekday. The normal U.S. Friday practice applies: abstain from meat or choose another penance.
               </LinkedText>

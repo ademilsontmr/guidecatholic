@@ -10,6 +10,7 @@ const guide: LiturgicalFeastGuide = {
   keywords: "christmas novena, christmas novena 2026, christmas novena prayer, novena for christmas, 9 days before christmas, christmas novena december 16, novena de aguinaldos, novena de navidad, christmas novena day 1, o antiphons novena, novena to the infant jesus",
   readTime: "10 min",
   datePublished: "2026-12-08",
+  dateModified: "2026-12-16",
   crumb: "Christmas Novena",
   category: "Prayers & Devotions",
   lede: "The nine days before Christmas are the Church's final, most intense preparation for the birth of Christ. From December 16 to Christmas Eve, Catholics around the world pray a novena: at home, in parish Masses at dawn, or from house to house. Here is a novena for all nine days, built on the O Antiphons the Church sings in those same days.",
@@ -35,6 +36,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "How to pray the Christmas Novena",
       paragraphs: [
         "Choose a fixed moment each day: the evening meal, the lighting of the Advent wreath, or bedtime prayers with the children. Ten minutes is enough. Pray in front of the crib if you have already set it up; leave the manger empty until Christmas Eve.",
+        "If you prefer to pray from your phone, the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}} has a separate page for each of the nine days, with a Scripture reading, a short reflection, a daily prayer and a simple action for the family, so everyone can follow along. For a five-minute version built on the O Antiphons, see [[/blog/how-to-pray-the-christmas-novena/|how to pray the Christmas Novena]].",
       ],
       list: [
         "Begin with the Sign of the Cross and this opening prayer: \"Lord Jesus, Son of the Father, you chose to be born of the Virgin Mary to save us. In these nine days, prepare our hearts to receive you. Come, Lord Jesus, and do not delay.\"",
@@ -95,6 +97,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for every day of the novena",
   prayer: "Lord Jesus, eternal Word of the Father, you made yourself small and were born in Bethlehem for love of us. In these days before Christmas, make room in our hearts and in our home. Give us Mary's faith, Joseph's quiet strength and the shepherds' joy. Bring back to you those who are far away, comfort those who will be alone or grieving this Christmas, and let us welcome you when you come. Come, Lord Jesus, and do not delay. Amen.",
   related: [
+    { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena, starting December 16" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/st-andrew-christmas-novena-2026/", label: "The St. Andrew Christmas prayer" },
     { href: "/blog/simbang-gabi-2026/", label: "Simbang Gabi (December 16–24)" },

@@ -32,6 +32,7 @@ import catholicLiturgicalCalendar from "./catholic-liturgical-calendar";
 import catholicSchoolsWeek from "./catholic-schools-week";
 import almsgivingCatholicMeaning from "./almsgiving-catholic-meaning";
 import christmasNovena from "./christmas-novena";
+import howToPrayTheChristmasNovena from "./how-to-pray-the-christmas-novena";
 import twelveDaysOfChristmas from "./12-days-of-christmas";
 import epiphany from "./epiphany";
 import threeKingsDay from "./three-kings-day";
@@ -134,6 +135,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   catholicSchoolsWeek,
   almsgivingCatholicMeaning,
   christmasNovena,
+  howToPrayTheChristmasNovena,
   twelveDaysOfChristmas,
   epiphany,
   threeKingsDay,

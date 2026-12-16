@@ -12,7 +12,7 @@ const guide: LiturgicalFeastGuide = {
     "christmas mass near me, christmas mass times near me, christmas eve mass times near me, christmas eve mass, midnight mass, catholic christmas mass, christmas mass schedule 2026, mass times",
   readTime: "11 min",
   datePublished: "2026-04-24",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-16",
   crumb: "Christmas Mass Near Me",
   category: "Liturgy & Worship",
   lede:
@@ -94,7 +94,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Before you go: confession and preparation",
       paragraphs: [
         "Many parishes add confession times in the week before Christmas, and some hold a penance service with several priests. Lines are long on the last weekend of Advent, so go earlier in the week if you can. Use [[/blog/confession-times-near-me/|confession times near me]] to find a schedule, and [[/blog/how-to-go-to-confession/|how to go to confession]] if it has been a long time.",
-        "The weeks before Christmas also have their own prayers. The [[/blog/christmas-novena/|Christmas novena]] runs from December 16 to 24, and the [[/blog/catholic-christmas-prayers-complete-guide/|Catholic Christmas prayers]] guide has a blessing for the manger and grace for Christmas dinner.",
+        "The weeks before Christmas also have their own prayers. The [[/blog/christmas-novena/|Christmas novena]] runs from December 16 to 24 (pray each day with the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}}, or see [[/blog/how-to-pray-the-christmas-novena/|how to pray it]]), and the [[/blog/catholic-christmas-prayers-complete-guide/|Catholic Christmas prayers]] guide has a blessing for the manger and grace for Christmas dinner.",
         `If you want to read ahead, the Gospel of the Mass during the Night is {{${CBO}luke/2/|Luke 2}}, and the first reading is {{${CBO}isaiah/9/|Isaiah 9}}, "The people who walked in darkness have seen a great light."`,
       ],
     },

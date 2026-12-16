@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1733,
+    slug: "how-to-pray-the-christmas-novena",
+    title: "How to Pray the Christmas Novena: It Begins December 16, 2026",
+    excerpt: "The Christmas Novena begins tonight, Wednesday, December 16. A five-minute form for each evening, the seven O Antiphons in Latin and English, a meditation and family action for each day, and what the Church says about it.",
+    date: "2026-12-16",
+    readTime: "14 min",
+    category: "Prayers & Devotions",
+    icon: Flame,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1732,
     slug: "canonization-process-how-to-become-a-saint",
     title: "How Does Someone Become a Saint? The Catholic Canonization Process, Step by Step",
