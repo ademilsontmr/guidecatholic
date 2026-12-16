@@ -1245,6 +1245,11 @@ export function AppRoutes() {
             <Route path="/blog/how-to-pray-the-christmas-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/o-sapientia-o-wisdom-antiphon/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/o-adonai-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-radix-iesse-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-clavis-david-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-oriens-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-rex-gentium-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-emmanuel-antiphon/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-kings-day/" element={<LiturgicalFeastGuidePage />} />

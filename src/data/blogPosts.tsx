@@ -32,6 +32,66 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1740,
+    slug: "o-emmanuel-antiphon",
+    title: "O Emmanuel: The Last O Antiphon, December 23, 2026, and \"Ero Cras\"",
+    excerpt: "The seventh and last O Antiphon: what Emmanuel means, Isaiah 7:14, the hidden answer \"Ero cras,\" and the story of \"O Come, O Come, Emmanuel.\"",
+    date: "2026-12-16",
+    readTime: "10 min",
+    category: "Prayers & Devotions",
+    icon: Star,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
+    id: 1739,
+    slug: "o-rex-gentium-antiphon",
+    title: "O Rex Gentium (O King of the Nations): The Sixth O Antiphon, December 22, 2026",
+    excerpt: "The sixth O Antiphon, sung on December 22: the King every people desires, the cornerstone that makes two into one, and the human race formed from the dust.",
+    date: "2026-12-16",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Crown,
+    bgColor: "bg-purple-50",
+    iconColor: "text-purple-600"
+  },
+  {
+    id: 1738,
+    slug: "o-oriens-antiphon",
+    title: "O Oriens (O Rising Sun): The Fifth O Antiphon, December 21, 2026",
+    excerpt: "The fifth O Antiphon, sung on the longest night of the year: what Oriens means, the Sun of Justice, why Christians face east, and how to pray it in the dark.",
+    date: "2026-12-16",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Sun,
+    bgColor: "bg-yellow-50",
+    iconColor: "text-yellow-600"
+  },
+  {
+    id: 1737,
+    slug: "o-clavis-david-antiphon",
+    title: "O Clavis David (O Key of David): The Fourth O Antiphon, December 20, 2026",
+    excerpt: "The fourth O Antiphon, sung on the Fourth Sunday of Advent: the key of Isaiah 22, the prisoner in darkness, the power of the keys, and how the Annunciation opens the door.",
+    date: "2026-12-16",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: KeyRound,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-700"
+  },
+  {
+    id: 1736,
+    slug: "o-radix-iesse-antiphon",
+    title: "O Radix Iesse (O Root of Jesse): The Third O Antiphon, December 19, 2026",
+    excerpt: "The third O Antiphon, sung on December 19: the Latin text, who Jesse was, the shoot from the stump in Isaiah 11, why kings fall silent, and the prayer \"delay no longer.\"",
+    date: "2026-12-16",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Sprout,
+    bgColor: "bg-green-50",
+    iconColor: "text-green-600"
+  },
+  {
     id: 1735,
     slug: "o-adonai-antiphon",
     title: "O Adonai (O Lord): The Second O Antiphon, December 18, 2026",

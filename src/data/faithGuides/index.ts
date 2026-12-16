@@ -35,6 +35,11 @@ import christmasNovena from "./christmas-novena";
 import howToPrayTheChristmasNovena from "./how-to-pray-the-christmas-novena";
 import oSapientiaOWisdomAntiphon from "./o-sapientia-o-wisdom-antiphon";
 import oAdonaiAntiphon from "./o-adonai-antiphon";
+import oRadixIesseAntiphon from "./o-radix-iesse-antiphon";
+import oClavisDavidAntiphon from "./o-clavis-david-antiphon";
+import oOriensAntiphon from "./o-oriens-antiphon";
+import oRexGentiumAntiphon from "./o-rex-gentium-antiphon";
+import oEmmanuelAntiphon from "./o-emmanuel-antiphon";
 import twelveDaysOfChristmas from "./12-days-of-christmas";
 import epiphany from "./epiphany";
 import threeKingsDay from "./three-kings-day";
@@ -140,6 +145,11 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   howToPrayTheChristmasNovena,
   oSapientiaOWisdomAntiphon,
   oAdonaiAntiphon,
+  oRadixIesseAntiphon,
+  oClavisDavidAntiphon,
+  oOriensAntiphon,
+  oRexGentiumAntiphon,
+  oEmmanuelAntiphon,
   twelveDaysOfChristmas,
   epiphany,
   threeKingsDay,

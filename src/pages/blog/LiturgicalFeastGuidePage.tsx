@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users } from "lucide-react";
+import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users, Sprout, KeyRound, Crown } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -66,6 +66,11 @@ const ICONS: Record<string, LucideIcon> = {
   "how-to-pray-the-christmas-novena": Flame,
   "o-sapientia-o-wisdom-antiphon": BookOpen,
   "o-adonai-antiphon": Flame,
+  "o-radix-iesse-antiphon": Sprout,
+  "o-clavis-david-antiphon": KeyRound,
+  "o-oriens-antiphon": Sun,
+  "o-rex-gentium-antiphon": Crown,
+  "o-emmanuel-antiphon": Star,
   "12-days-of-christmas": Gift,
   "epiphany": Star,
   "three-kings-day": Gift,

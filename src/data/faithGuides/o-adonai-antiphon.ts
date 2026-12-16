@@ -32,7 +32,7 @@ const guide: LiturgicalFeastGuide = {
     { when: "At Mass", what: "The verse before the Gospel is taken from O Adonai." },
     { when: "Evening", what: "Evening Prayer: O Adonai is sung before the Magnificat and repeated after it." },
     { when: "At home", what: "Day 3 of the Christmas Novena, prayed with the same antiphon." },
-    { when: "Dec 19", what: "The next antiphon, O Radix Iesse." },
+    { when: "Dec 19", what: "The next antiphon, [[/blog/o-radix-iesse-antiphon/|O Radix Iesse]]." },
   ],
   sections: [
     {
@@ -128,11 +128,11 @@ const guide: LiturgicalFeastGuide = {
       list: [
         "December 17: [[/blog/o-sapientia-o-wisdom-antiphon/|O Sapientia, O Wisdom]]",
         "December 18: O Adonai, O Lord",
-        "December 19: O Radix Iesse, O Root of Jesse",
-        "December 20: O Clavis David, O Key of David",
-        "December 21: O Oriens, O Rising Sun",
-        "December 22: O Rex Gentium, O King of the Nations",
-        "December 23: O Emmanuel",
+        "December 19: [[/blog/o-radix-iesse-antiphon/|O Radix Iesse, O Root of Jesse]]",
+        "December 20: [[/blog/o-clavis-david-antiphon/|O Clavis David, O Key of David]]",
+        "December 21: [[/blog/o-oriens-antiphon/|O Oriens, O Rising Sun]]",
+        "December 22: [[/blog/o-rex-gentium-antiphon/|O Rex Gentium, O King of the Nations]]",
+        "December 23: [[/blog/o-emmanuel-antiphon/|O Emmanuel]]",
       ],
     },
   ],
@@ -140,11 +140,11 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Lord Jesus Christ, Adonai, leader of your people, you spoke to Moses from the burning bush and gave your Law on Sinai. You see what holds me captive and you hear my cry. Come down again, as you came at Bethlehem, and set me free with your outstretched arm. Write your Law on my heart, so that I may walk in freedom and love. Come, Lord Jesus. Amen.",
   related: [
     { href: "/blog/o-sapientia-o-wisdom-antiphon/", label: "O Sapientia: the first O Antiphon (December 17)" },
+    { href: "/blog/o-radix-iesse-antiphon/", label: "O Radix Iesse: the third O Antiphon (December 19)" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
     { href: "/blog/ten-commandments-catholic/", label: "The Ten Commandments" },
     { href: "/blog/how-to-go-to-confession/", label: "How to go to confession" },
-    { href: "/blog/christmas-novena/", label: "The Christmas Novena: a prayer for each day" },
   ],
   faqs: [
     { question: "What is O Adonai?", answer: "The second of the seven O Antiphons, sung on December 18 at Evening Prayer before the Magnificat. It calls Christ \"O Adonai,\" Lord, who appeared to Moses in the burning bush and gave the Law on Sinai, and asks him to come and redeem us with outstretched arm." },
