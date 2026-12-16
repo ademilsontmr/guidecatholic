@@ -337,11 +337,11 @@ export default function LockscreenPage() {
         <meta property="og:title" content="Free Catholic Wallpaper & Lockscreen Maker" />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:url" content={PAGE_URL} />
-        <meta property="og:image" content="https://guidecatholic.com/og-image.png" />
+        <meta property="og:image" content="https://guidecatholic.com/og-image.png?v=3" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free Catholic Lockscreen Wallpaper Maker" />
         <meta name="twitter:description" content={DESCRIPTION} />
-        <meta name="twitter:image" content="https://guidecatholic.com/og-image.png" />
+        <meta name="twitter:image" content="https://guidecatholic.com/og-image.png?v=3" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>

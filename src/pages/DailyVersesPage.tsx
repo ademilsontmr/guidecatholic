@@ -244,7 +244,7 @@ export default function DailyVersesPage() {
               "url": pageUrl,
               "author": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },
               "publisher": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },
-              "image": "https://guidecatholic.com/og-image.png",
+              "image": "https://guidecatholic.com/og-image.png?v=3",
               "mainEntityOfPage": pageUrl
             },
             {

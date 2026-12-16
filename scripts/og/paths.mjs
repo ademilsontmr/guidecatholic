@@ -22,15 +22,15 @@ export function ogFile(route) {
 }
 
 /** Bump with a new image design, so social apps that cache by URL fetch the new images. */
-export const OG_IMAGE_VERSION = "2";
+export const OG_IMAGE_VERSION = "3";
 
 export function ogUrl(route) {
   return `${SITE}/og/${ogKey(route)}.jpg?v=${OG_IMAGE_VERSION}`;
 }
 
-/** Image URLs a generated image may replace: the site-wide default and SVGs, which social apps do not show. */
+/** Image URLs a generated image may replace: the site-wide default (with or without ?v=) and SVGs, which social apps do not show. */
 export function isReplaceableImage(url) {
-  return url === GENERIC_IMAGE || /\.svg(\?|$)/i.test(url);
+  return url.split("?")[0] === GENERIC_IMAGE || /\.svg(\?|$)/i.test(url);
 }
 
 /**

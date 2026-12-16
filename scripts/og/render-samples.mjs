@@ -6,7 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import puppeteer from "puppeteer";
-import { ogHtml, splitTitle } from "./template.mjs";
+import { renderOg, splitTitle } from "./template.mjs";
 
 const outDir = process.argv[2];
 if (!outDir) throw new Error("Usage: node scripts/og/render-samples.mjs <outDir>");
@@ -23,10 +23,9 @@ const browser = await puppeteer.launch({ headless: "new" });
 const page = await browser.newPage();
 await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
 for (const [name, raw, category] of SAMPLES) {
-  await page.setContent(ogHtml(splitTitle(raw, category)), { waitUntil: "load" });
-  const size = await page.evaluate(() => document.getElementById("t").style.fontSize);
+  const size = `${await renderOg(page, splitTitle(raw, category))}px`;
   const out = path.join(outDir, `${name}.jpg`);
   await page.screenshot({ path: out, type: "jpeg", quality: 82, clip: { x: 0, y: 0, width: 1200, height: 630 } });
-  console.log(`${out} ${Math.round(fs.statSync(out).size / 1024)} KB title ${size || "72px"}`);
+  console.log(`${out} ${Math.round(fs.statSync(out).size / 1024)} KB title ${size}`);
 }
 await browser.close();

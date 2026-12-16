@@ -1,14 +1,12 @@
 #!/usr/bin/env node
 /**
- * Images for /rosary/:
- *   public/images/rosary/rosary-og.jpg              (1200x630 share image)
- *   public/images/rosary/parts-of-the-rosary.svg        (labeled diagram shown on the page)
- * Run: node scripts/generate-rosary-images.mjs   (uses the puppeteer dev dependency for the JPEG)
+ * Labeled diagram shown on /rosary/: public/images/rosary/parts-of-the-rosary.svg
+ * Run: node scripts/generate-rosary-images.mjs
+ * (The page's share image, rosary-og.jpg, comes from scripts/og/generate-fixed-images.mjs.)
  */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import puppeteer from "puppeteer";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = path.join(root, "public/images/rosary");
@@ -17,7 +15,6 @@ fs.mkdirSync(outDir, { recursive: true });
 const NAVY = "#0f263d";
 const BLUE = "#0d4b92";
 const GOLD = "#d5a015";
-const GOLD_LIGHT = "#f1d27a";
 const CREAM = "#faf8f2";
 const SERIF = "Georgia, 'Times New Roman', serif";
 const SANS = "'Helvetica Neue', Arial, sans-serif";
@@ -54,26 +51,6 @@ function rosary({ cx, cy, r, small, large, color, stroke, crossColor, gap }) {
   );
   return { svg: els.join("\n  "), medalY, pendantY, crossTop, crossMid: crossTop + ch * 0.5, pts };
 }
-
-/* ---------- Share image ---------- */
-const og = rosary({ cx: 930, cy: 235, r: 150, small: 6.5, large: 10, color: GOLD, stroke: "rgba(241,210,122,0.35)", crossColor: GOLD_LIGHT });
-const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${NAVY}"/><stop offset="1" stop-color="${BLUE}"/></linearGradient>
-    <radialGradient id="glow" cx="930" cy="235" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${GOLD}" stop-opacity="0.28"/><stop offset="1" stop-color="${GOLD}" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="930" cy="235" r="260" fill="url(#glow)"/>
-  ${og.svg}
-  <text x="80" y="150" fill="${GOLD_LIGHT}" font-family="${SANS}" font-size="26" font-weight="600" letter-spacing="4">GUIDE CATHOLIC</text>
-  <text x="80" y="250" fill="${CREAM}" font-family="${SERIF}" font-size="76" font-weight="700">Pray the</text>
-  <text x="80" y="340" fill="${CREAM}" font-family="${SERIF}" font-size="76" font-weight="700">Holy Rosary</text>
-  <rect x="80" y="372" width="90" height="5" rx="2" fill="${GOLD}"/>
-  <text x="80" y="430" fill="${CREAM}" fill-opacity="0.88" font-family="${SANS}" font-size="30">Guided, bead by bead</text>
-  <text x="80" y="474" fill="${CREAM}" fill-opacity="0.88" font-family="${SANS}" font-size="30">Today's mysteries · All 20 mysteries</text>
-  <text x="80" y="560" fill="${GOLD_LIGHT}" font-family="${SANS}" font-size="26" font-weight="600">guidecatholic.com/rosary</text>
-</svg>
-`;
 
 /* ---------- Labeled diagram ---------- */
 const W = 900;
@@ -120,11 +97,4 @@ const diagramSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height=
 `;
 fs.writeFileSync(path.join(outDir, "parts-of-the-rosary.svg"), diagramSvg);
 
-/* ---------- Share image: JPEG, small enough for social crawlers ---------- */
-const browser = await puppeteer.launch({ headless: "new" });
-const page = await browser.newPage();
-await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
-await page.setContent(`<html><body style="margin:0">${ogSvg}</body></html>`);
-await page.screenshot({ path: path.join(outDir, "rosary-og.jpg"), type: "jpeg", quality: 72, clip: { x: 0, y: 0, width: 1200, height: 630 } });
-await browser.close();
-console.log("Wrote public/images/rosary/rosary-og.jpg and parts-of-the-rosary.svg");
+console.log("Wrote public/images/rosary/parts-of-the-rosary.svg");

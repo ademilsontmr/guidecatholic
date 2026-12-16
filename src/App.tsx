@@ -1636,9 +1636,9 @@ export function AppProviders({
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Guide Catholic" />
-        <meta property="og:image" content="https://guidecatholic.com/og-image.png" />
+        <meta property="og:image" content="https://guidecatholic.com/og-image.png?v=3" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content="https://guidecatholic.com/og-image.png" />
+        <meta name="twitter:image" content="https://guidecatholic.com/og-image.png?v=3" />
       </Helmet>
       <QueryClientProvider client={queryClient}>
         <TooltipProvider>

@@ -24,7 +24,7 @@ const PAGE_URL = "https://guidecatholic.com/rosary/";
 const TITLE = "Pray the Rosary Online: Today's Mysteries";
 const DESCRIPTION =
   "Pray the Holy Rosary online, bead by bead, with today's mysteries, all 20 mysteries with Scripture, every Rosary prayer in full, and the weekday schedule.";
-const OG_IMAGE = "https://guidecatholic.com/images/rosary/rosary-og.jpg";
+const OG_IMAGE = "https://guidecatholic.com/images/rosary/rosary-og.jpg?v=3";
 const DIAGRAM = "/images/rosary/parts-of-the-rosary.svg";
 const linkClass = "text-accent underline underline-offset-2 hover:text-accent/80";
 const ORDINALS = ["First", "Second", "Third", "Fourth", "Fifth"];

@@ -29,7 +29,7 @@ import {
 import { BlogMain } from "@/components/blog/BlogMain";
 
 const GUIDE_PATH = "/blog/daily-mass-readings-catholic/";
-const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg`;
+const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg?v=3`;
 /** When these pages went live. The liturgical date is in the headline; using it here would date most pages in the future. */
 const PUBLISHED = "2026-11-30";
 const linkClass = "text-accent font-semibold underline underline-offset-2 hover:text-accent/80";

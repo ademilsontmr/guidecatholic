@@ -31,7 +31,7 @@ export function ArticleSchema({
   datePublished,
   dateModified,
   author = "Guide Catholic",
-  image = "https://guidecatholic.com/og-image.png",
+  image = "https://guidecatholic.com/og-image.png?v=3",
 }: ArticleSchemaProps) {
   // Fall back to the blog listing date so every Article has datePublished and dateModified.
   const slug = url.match(/\/blog\/([^/]+)\/?$/)?.[1];

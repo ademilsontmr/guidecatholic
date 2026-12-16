@@ -16,13 +16,13 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import puppeteer from "puppeteer";
-import { ogHtml, splitTitle } from "./template.mjs";
+import { renderOg, splitTitle } from "./template.mjs";
 import { ROOT, OG_DIR, SITE, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } from "./paths.mjs";
 
 const DIST = path.join(ROOT, "dist");
 const MANIFEST = path.join(OG_DIR, "manifest.json");
 const CONCURRENCY = 4;
-const DESIGN_VERSION = "2"; // bump to re-render every image after a template change
+const DESIGN_VERSION = "3"; // bump to re-render every image after a template change
 
 const SKIP = [
   /^\/$/,
@@ -84,6 +84,13 @@ function kickerFor(route, title, categories) {
   return { kicker: (slug && categories[slug]) || "", title };
 }
 
+/** The label in the footer button, by kind of page. */
+function pillFor(kicker) {
+  if (kicker.startsWith("Saint of the Day")) return "Saint of the day";
+  if (kicker.startsWith("Verse of the Day")) return "Verse of the day";
+  return "Free Catholic guide";
+}
+
 function collectPages(categories) {
   const pages = [];
   const walk = (dir) => {
@@ -109,7 +116,7 @@ function collectPages(categories) {
     const saint = splitTitle(clean, null);
     const parts = saint.kicker ? saint : kickerFor(route, clean, categories);
     const desc = decode(html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/)?.[1] ?? "").trim();
-    pages.push({ route, ...parts, desc });
+    pages.push({ route, ...parts, desc, pill: pillFor(parts.kicker) });
   };
   walk(DIST);
   return pages;
@@ -118,7 +125,7 @@ function collectPages(categories) {
 const categories = readCategories();
 const pages = collectPages(categories);
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
-const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}|${p.desc}`).digest("hex").slice(0, 12);
+const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}|${p.desc}|${p.pill}`).digest("hex").slice(0, 12);
 
 const render = async (list, outFor) => {
   const browser = await puppeteer.launch({ headless: "new" });
@@ -128,7 +135,7 @@ const render = async (list, outFor) => {
     await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
     while (list.length > 0) {
       const p = list.shift();
-      await page.setContent(ogHtml({ kicker: p.kicker, title: p.title, desc: p.desc }), { waitUntil: "load" });
+      await renderOg(page, p);
       const out = outFor(p);
       fs.mkdirSync(path.dirname(out), { recursive: true });
       await page.screenshot({ path: out, type: "jpeg", quality: 80, clip: { x: 0, y: 0, width: 1200, height: 630 } });

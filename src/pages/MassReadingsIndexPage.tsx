@@ -27,7 +27,7 @@ import { BlogMain } from "@/components/blog/BlogMain";
 
 const GUIDE_PATH = "/blog/daily-mass-readings-catholic/";
 const PAGE_URL = `${SITE}${MASS_READINGS_PATH}`;
-const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg`;
+const OG_IMAGE = `${SITE}/images/mass-readings/daily-mass-readings-og.jpg?v=3`;
 
 const months = MASS_READINGS_INDEX.reduce((map, d) => {
   const key = d.date.slice(0, 7);

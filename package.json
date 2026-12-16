@@ -12,6 +12,7 @@
     "generate:sitemap": "node scripts/generate-sitemap.mjs",
     "generate:article-dates": "node scripts/generate-article-dates.mjs",
     "generate:og": "node scripts/og/generate-og-images.mjs",
+    "generate:og:fixed": "node scripts/og/generate-fixed-images.mjs",
     "indexnow": "node scripts/indexnow-submit.mjs",
     "preview": "vite preview"
   },
