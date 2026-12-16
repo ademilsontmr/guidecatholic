@@ -32,7 +32,7 @@ const guide: LiturgicalFeastGuide = {
     { when: "At Mass", what: "The verse before the Gospel is taken from O Sapientia." },
     { when: "Evening", what: "Evening Prayer: O Sapientia is sung before the Magnificat and repeated after it." },
     { when: "At home", what: "Day 2 of the Christmas Novena, prayed with the same antiphon." },
-    { when: "Dec 18", what: "The next antiphon, O Adonai." },
+    { when: "Dec 18", what: "The next antiphon, [[/blog/o-adonai-antiphon/|O Adonai]]." },
   ],
   sections: [
     {
@@ -118,7 +118,7 @@ const guide: LiturgicalFeastGuide = {
       ],
       list: [
         "December 17: O Sapientia, O Wisdom",
-        "December 18: O Adonai, O Lord",
+        "December 18: [[/blog/o-adonai-antiphon/|O Adonai, O Lord]]",
         "December 19: O Radix Iesse, O Root of Jesse",
         "December 20: O Clavis David, O Key of David",
         "December 21: O Oriens, O Rising Sun",
@@ -130,6 +130,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer with O Sapientia",
   prayer: "Lord Jesus Christ, eternal Wisdom of the Father, you came forth from the mouth of the Most High and order all things with strength and gentleness. Come into the confusion of my days and teach me the way of prudence: to see what is truly good, to choose it, and to do it with love. As Christmas draws near, make my heart a place where you are glad to dwell. Come, Lord Jesus. Amen.",
   related: [
+    { href: "/blog/o-adonai-antiphon/", label: "O Adonai: the second O Antiphon (December 18)" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
     { href: "/blog/christmas-novena/", label: "The Christmas Novena: a prayer for each day" },

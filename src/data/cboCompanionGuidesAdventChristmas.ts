@@ -648,6 +648,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
         "paragraphs": [
           "December 17 addresses Wisdom ordering creation. December 18 calls the Lord who gave the Law on Sinai. December 19 pleads with the Root of Jesse standing as a sign. Each title is Christ read through the prophets.",
           "The first antiphon has its own guide: [[/blog/o-sapientia-o-wisdom-antiphon/|O Sapientia, O Wisdom]], with the Latin text phrase by phrase, its sources in Sirach, Wisdom and Proverbs, and what \"the way of prudence\" means. On the same evening, pray Day 2 of the {{https://catholicbibleonline.com/novenas/christmas-advent/day-2/|Christmas Novena on Catholic Bible Online}}.",
+          "The second antiphon is explained in [[/blog/o-adonai-antiphon/|O Adonai, O Lord]]: the burning bush, the Law on Sinai, the outstretched arm and the meaning of the name Adonai. On December 18, pray it with Day 3 of the {{https://catholicbibleonline.com/novenas/christmas-advent/day-3/|Christmas Novena on Catholic Bible Online}}.",
           "December 20 names the Key of David. December 21 begs the Rising Sun for those seated in shadow and death. December 22 acclaims the King of Nations who rebuilds peace. December 23 whispers Emmanuel before the Vigil. Missing one night does not void the week; resume the calendar without superstition.",
           "Bilingual households may alternate Latin and English from a hymnal. The Church does not require Latin for laity. Substance matters more than accent."
         ],

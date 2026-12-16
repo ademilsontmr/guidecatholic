@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1735,
+    slug: "o-adonai-antiphon",
+    title: "O Adonai (O Lord): The Second O Antiphon, December 18, 2026",
+    excerpt: "The second O Antiphon, sung on December 18: the Latin text and translation, the burning bush and Sinai behind it, what the name Adonai means, and how to pray it tonight.",
+    date: "2026-12-16",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: Flame,
+    bgColor: "bg-orange-50",
+    iconColor: "text-orange-600"
+  },
+  {
     id: 1734,
     slug: "o-sapientia-o-wisdom-antiphon",
     title: "O Sapientia (O Wisdom): The First O Antiphon, December 17, 2026",
