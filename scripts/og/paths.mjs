@@ -21,8 +21,11 @@ export function ogFile(route) {
   return key ? path.join(OG_DIR, `${key}.jpg`) : null;
 }
 
+/** Bump with a new image design, so social apps that cache by URL fetch the new images. */
+export const OG_IMAGE_VERSION = "2";
+
 export function ogUrl(route) {
-  return `${SITE}/og/${ogKey(route)}.jpg`;
+  return `${SITE}/og/${ogKey(route)}.jpg?v=${OG_IMAGE_VERSION}`;
 }
 
 /** Image URLs a generated image may replace: the site-wide default and SVGs, which social apps do not show. */

@@ -6,6 +6,9 @@
  *   npm run generate:og        (writes public/og/**.jpg; only new or changed titles are rendered)
  *   npm run build              (the prerender step points each page's og:image at its image)
  *
+ *   node scripts/og/generate-og-images.mjs --preview <outDir> <route> [<route>…]
+ *                              (renders only those routes into outDir; public/og/ is left alone)
+ *
  * Pages with their own photo keep it; the home page keeps the brand image; the Mass readings use
  * their own shared image. Uses the puppeteer dev dependency, so it runs locally, not on Cloudflare.
  */
@@ -19,7 +22,7 @@ import { ROOT, OG_DIR, SITE, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } 
 const DIST = path.join(ROOT, "dist");
 const MANIFEST = path.join(OG_DIR, "manifest.json");
 const CONCURRENCY = 4;
-const DESIGN_VERSION = "1"; // bump to re-render every image after a template change
+const DESIGN_VERSION = "2"; // bump to re-render every image after a template change
 
 const SKIP = [
   /^\/$/,
@@ -28,6 +31,15 @@ const SKIP = [
   /^\/daily-mass-readings\//, // one shared Mass readings image
   /^\/daily-verses\/$/, // title changes every day
 ];
+
+const argv = process.argv.slice(2);
+const previewIdx = argv.indexOf("--preview");
+const previewDir = previewIdx >= 0 ? path.resolve(argv[previewIdx + 1] ?? "") : null;
+const previewRoutes = previewDir ? argv.filter((a, i) => i !== previewIdx + 1 && a.startsWith("/")) : [];
+if (previewDir && !previewRoutes.length) {
+  console.error("Usage: --preview <outDir> <route> [<route>…]");
+  process.exit(1);
+}
 
 if (!fs.existsSync(path.join(DIST, "index.html"))) {
   console.error("Run npm run build first: the titles are read from dist/.");
@@ -96,7 +108,8 @@ function collectPages(categories) {
       .trim();
     const saint = splitTitle(clean, null);
     const parts = saint.kicker ? saint : kickerFor(route, clean, categories);
-    pages.push({ route, ...parts });
+    const desc = decode(html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/)?.[1] ?? "").trim();
+    pages.push({ route, ...parts, desc });
   };
   walk(DIST);
   return pages;
@@ -105,30 +118,48 @@ function collectPages(categories) {
 const categories = readCategories();
 const pages = collectPages(categories);
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
-const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}`).digest("hex").slice(0, 12);
-const todo = pages.filter((p) => manifest[ogKey(p.route)] !== hash(p) || !fs.existsSync(ogFile(p.route)));
+const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}|${p.desc}`).digest("hex").slice(0, 12);
 
-console.log(`${pages.length} pages need a share image; ${todo.length} new or changed.`);
-
-if (todo.length > 0) {
+const render = async (list, outFor) => {
   const browser = await puppeteer.launch({ headless: "new" });
   let done = 0;
   const worker = async () => {
     const page = await browser.newPage();
     await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
-    while (todo.length > 0) {
-      const p = todo.shift();
-      await page.setContent(ogHtml({ kicker: p.kicker, title: p.title }), { waitUntil: "load" });
-      const out = ogFile(p.route);
+    while (list.length > 0) {
+      const p = list.shift();
+      await page.setContent(ogHtml({ kicker: p.kicker, title: p.title, desc: p.desc }), { waitUntil: "load" });
+      const out = outFor(p);
       fs.mkdirSync(path.dirname(out), { recursive: true });
       await page.screenshot({ path: out, type: "jpeg", quality: 80, clip: { x: 0, y: 0, width: 1200, height: 630 } });
-      manifest[ogKey(p.route)] = hash(p);
+      if (!previewDir) manifest[ogKey(p.route)] = hash(p);
       if (++done % 100 === 0) console.log(`  ...${done}`);
     }
     await page.close();
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
   await browser.close();
+  return done;
+};
+
+if (previewDir) {
+  const chosen = pages.filter((p) => previewRoutes.includes(p.route));
+  const missing = previewRoutes.filter((r) => !chosen.some((p) => p.route === r));
+  if (missing.length) console.warn(`Not found or skipped: ${missing.join(", ")}`);
+  await render([...chosen], (p) => path.join(previewDir, `${ogKey(p.route).replace(/\//g, "__")}.jpg`));
+  for (const p of chosen) {
+    const f = path.join(previewDir, `${ogKey(p.route).replace(/\//g, "__")}.jpg`);
+    console.log(`${path.relative(ROOT, f)}  ${Math.round(fs.statSync(f).size / 1024)} KB`);
+  }
+  process.exit(0);
+}
+
+const todo = pages.filter((p) => manifest[ogKey(p.route)] !== hash(p) || !fs.existsSync(ogFile(p.route)));
+
+console.log(`${pages.length} pages need a share image; ${todo.length} new or changed.`);
+
+if (todo.length > 0) {
+  const done = await render(todo, (p) => ogFile(p.route));
   console.log(`Rendered ${done} images.`);
 }
 
