@@ -1243,6 +1243,7 @@ export function AppRoutes() {
             <Route path="/blog/almsgiving-catholic-meaning/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/christmas-novena/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/how-to-pray-the-christmas-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/o-sapientia-o-wisdom-antiphon/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-kings-day/" element={<LiturgicalFeastGuidePage />} />

@@ -64,6 +64,7 @@ const ICONS: Record<string, LucideIcon> = {
   "almsgiving-catholic-meaning": Gift,
   "christmas-novena": Star,
   "how-to-pray-the-christmas-novena": Flame,
+  "o-sapientia-o-wisdom-antiphon": BookOpen,
   "12-days-of-christmas": Gift,
   "epiphany": Star,
   "three-kings-day": Gift,

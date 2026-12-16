@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1734,
+    slug: "o-sapientia-o-wisdom-antiphon",
+    title: "O Sapientia (O Wisdom): The First O Antiphon, December 17, 2026",
+    excerpt: "The first O Antiphon, sung on December 17: the Latin text and translation, its roots in Sirach, Wisdom and John 1, what \"the way of prudence\" means, and how to pray it tonight.",
+    date: "2026-12-16",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: BookOpen,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
     id: 1733,
     slug: "how-to-pray-the-christmas-novena",
     title: "How to Pray the Christmas Novena: It Begins December 16, 2026",

@@ -53,7 +53,7 @@ const guide: LiturgicalFeastGuide = {
       ],
       list: [
         `Day 1, Wednesday, December 16: Waiting with Mary. Read {{${CBO}luke/1/|Luke 1:26–38}}. Prayer: \"Mary, you said yes to God and carried his Son in silence. Teach me to wait as you waited, with faith and without fear.\"`,
-        `Day 2, Thursday, December 17: O Wisdom. Read {{${CBO}wisdom/8/|Wisdom 8:1}}. Prayer: \"O Wisdom from the mouth of the Most High, come and teach me the way of prudence. Order my days and my desires toward you.\"`,
+        `Day 2, Thursday, December 17: O Wisdom. Read {{${CBO}wisdom/8/|Wisdom 8:1}}. Prayer: \"O Wisdom from the mouth of the Most High, come and teach me the way of prudence. Order my days and my desires toward you.\" See the full text and meaning of [[/blog/o-sapientia-o-wisdom-antiphon/|O Sapientia]].`,
         `Day 3, Friday, December 18: O Adonai, Lord of Israel. Read {{${CBO}exodus/3/|Exodus 3:1–6}}. Prayer: \"O Lord who spoke to Moses in the burning bush, come with your outstretched arm and free me from what holds me captive.\"`,
         `Day 4, Saturday, December 19: O Root of Jesse. Read {{${CBO}isaiah/11/|Isaiah 11:1–10}}. Prayer: \"O Root of Jesse, sign for the nations, come and save us. Bring life from what seems dead in my family and in my heart.\"`,
         `Day 5, Sunday, December 20: O Key of David. Read {{${CBO}isaiah/22/|Isaiah 22:22}}. Prayer: \"O Key of David, you open and no one shuts. Come and lead out of darkness all who sit in the shadow of sin and death.\" Today is the Fourth Sunday of Advent: go to Mass.`,

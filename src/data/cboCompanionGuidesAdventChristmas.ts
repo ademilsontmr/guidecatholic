@@ -559,6 +559,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
     "keywords": "o antiphons advent, o antiphons prayer, december 17 23 antiphons, advent vespers antiphons catholic, o come o come emmanuel antiphons",
     "readTime": "17 min",
     "datePublished": "2026-11-07",
+    "dateModified": "2026-12-16",
     "crumb": "O Antiphons",
     "category": "Prayers & Devotions",
     "lede": "For seven days before Christmas Eve, the Church sings seven ancient titles of Christ at Evening Prayer. Each antiphon begins with O and ends on a cry for the Messiah to come. Singing or reading them at home extends the liturgy; it does not replace Mass or the parish schedule.",
@@ -646,6 +647,7 @@ export const CBO_COMPANION_ADVENT_CHRISTMAS: LiturgicalFeastGuide[] = [
         "heading": "The seven titles day by day",
         "paragraphs": [
           "December 17 addresses Wisdom ordering creation. December 18 calls the Lord who gave the Law on Sinai. December 19 pleads with the Root of Jesse standing as a sign. Each title is Christ read through the prophets.",
+          "The first antiphon has its own guide: [[/blog/o-sapientia-o-wisdom-antiphon/|O Sapientia, O Wisdom]], with the Latin text phrase by phrase, its sources in Sirach, Wisdom and Proverbs, and what \"the way of prudence\" means. On the same evening, pray Day 2 of the {{https://catholicbibleonline.com/novenas/christmas-advent/day-2/|Christmas Novena on Catholic Bible Online}}.",
           "December 20 names the Key of David. December 21 begs the Rising Sun for those seated in shadow and death. December 22 acclaims the King of Nations who rebuilds peace. December 23 whispers Emmanuel before the Vigil. Missing one night does not void the week; resume the calendar without superstition.",
           "Bilingual households may alternate Latin and English from a hymnal. The Church does not require Latin for laity. Substance matters more than accent."
         ],
