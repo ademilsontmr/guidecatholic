@@ -3,8 +3,9 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 const CBO = "https://catholicbibleonline.com/bible/";
 const CBO_DIVINE_INFANT = "https://catholicbibleonline.com/novenas/divine-infant-jesus/";
 const CBO_CHRISTMAS_NOVENA = "https://catholicbibleonline.com/novenas/christmas-advent/";
+const CBO_AGUINALDOS = "https://catholicbibleonline.com/novenas/novena-de-aguinaldos/";
 
-const day = (n: number, label: string) => `{{${CBO_DIVINE_INFANT}day-${n}/|${label}}}`;
+const day = (n: number, label: string) => `{{${CBO_AGUINALDOS}day-${n}/|${label}}}`;
 
 const guide: LiturgicalFeastGuide = {
   slug: "novena-de-aguinaldos",
@@ -20,7 +21,7 @@ const guide: LiturgicalFeastGuide = {
   category: "Prayers & Devotions",
   lede:
     "Every year from December 16 to 24, Colombian families gather in living rooms, parish halls and offices to pray the Novena de Aguinaldos, sing villancicos and share buñuelos and natilla. Families in Ecuador, Venezuela and the Colombian communities of the United States keep it too. Many children and grandchildren now pray more easily in English than in Spanish, which is why so many people search for \"the novena de navidad in English.\" Here is what the novena is, where it comes from, what each part of the night means, and how to pray it in English without losing its spirit.",
-  answer: `The Novena de Aguinaldos (also called the Novena de Navidad or Novena al Niño Dios) is a nine-night Christmas novena from Colombia, prayed from December 16 to December 24; in 2026 it runs from Wednesday, December 16, to Thursday, December 24. Each night follows the same order: the prayer for every day, the consideration of the day, prayers to the Virgin Mary and to St. Joseph, the sung gozos ("Come to our souls, come, do not delay so long"), and the prayer to the Child Jesus, followed by villancicos. It was written in the eighteenth century by Fray Fernando de Jesús Larrea, a Franciscan from Quito, and revised in the late nineteenth century by Mother María Ignacia (Bertilda Samper Acosta) in Bogotá. Its gozos echo the {{${CBO}isaiah/11/|messianic titles of Isaiah}} sung in the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons]].`,
+  answer: `The Novena de Aguinaldos (also called the Novena de Navidad or Novena al Niño Dios) is a nine-night Christmas novena from Colombia, prayed from December 16 to December 24; in 2026 it runs from Wednesday, December 16, to Thursday, December 24. Each night follows the same order: the prayer for every day, the consideration of the day, prayers to the Virgin Mary and to St. Joseph, the sung gozos ("Come to our souls, come, do not delay so long"), and the prayer to the Child Jesus, followed by villancicos. It was written in the eighteenth century by Fray Fernando de Jesús Larrea, a Franciscan from Quito, and revised in the late nineteenth century by Mother María Ignacia (Bertilda Samper Acosta) in Bogotá. Its gozos echo the {{${CBO}isaiah/11/|messianic titles of Isaiah}} sung in the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons]]. You can pray every night with the full text in Spanish and English on the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}}.`,
   facts: [
     { label: "2026 dates", value: "Wednesday, December 16 – Thursday, December 24" },
     { label: "Other names", value: "Novena de Navidad, Novena al Niño Dios, Christmas novena" },
@@ -105,22 +106,22 @@ const guide: LiturgicalFeastGuide = {
       ],
       table: {
         caption: "Novena de Aguinaldos 2026: the nine nights",
-        headers: ["Night", "Date (2026)", "Pray alongside (Catholic Bible Online)"],
+        headers: ["Night", "Date (2026)", "Consideration (full text on Catholic Bible Online)"],
         rows: [
-          ["Day 1", "Wednesday, December 16", day(1, "A Child Is Born to Us")],
-          ["Day 2", "Thursday, December 17", day(2, "You Shall Call His Name Jesus")],
-          ["Day 3", "Friday, December 18", day(3, "The Road to Bethlehem")],
-          ["Day 4", "Saturday, December 19", day(4, "No Room at the Inn")],
-          ["Day 5", "Sunday, December 20", day(5, "Good News for the Shepherds")],
-          ["Day 6", "Monday, December 21", day(6, "The Wise Men Adore the Child")],
-          ["Day 7", "Tuesday, December 22", day(7, "A Light for All Nations")],
-          ["Day 8", "Wednesday, December 23", day(8, "The Child of Nazareth")],
-          ["Day 9", "Thursday, December 24", day(9, "Become Like Little Children")],
+          ["Day 1", "Wednesday, December 16", day(1, "The Eternal Word in the Bosom of the Father")],
+          ["Day 2", "Thursday, December 17", day(2, "The Annunciation: The Word Becomes Flesh")],
+          ["Day 3", "Friday, December 18", day(3, "The Soul and Body of the Child Jesus")],
+          ["Day 4", "Saturday, December 19", day(4, "The Child’s Prayer in His Mother’s Womb")],
+          ["Day 5", "Sunday, December 20", day(5, "Mary’s Expectation")],
+          ["Day 6", "Monday, December 21", day(6, "The Emperor’s Decree")],
+          ["Day 7", "Tuesday, December 22", day(7, "The Journey to Bethlehem")],
+          ["Day 8", "Wednesday, December 23", day(8, "No Room in Bethlehem")],
+          ["Day 9", "Thursday, December 24", day(9, "The Holy Night")],
         ],
       },
       callout: {
-        label: "About the right-hand column",
-        text: "The days linked in the table are from the Divine Infant Jesus Novena on Catholic Bible Online, a related Colombian devotion to the Child Jesus prayed on the same nine days. It is not the text of the Novena de Aguinaldos, but each day gives a short Scripture reading and meditation on the childhood of Jesus that pairs well with the night's consideration, especially for families praying in English.",
+        label: "Pray each night in Spanish and English",
+        text: `Each night of the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} gives the whole traditional text side by side in Spanish and English: the prayer for every day, the night's consideration, the prayers to Mary and St. Joseph, the gozos and the prayer to the Child Jesus, with a Scripture passage. For a shorter prayer on the same nine days, families also pray the {{${CBO_DIVINE_INFANT}|Divine Infant Jesus Novena}} (see our [[/blog/divine-infant-jesus-novena/|guide]]).`,
       },
     },
     {
@@ -144,7 +145,7 @@ const guide: LiturgicalFeastGuide = {
         "Keep the order. Use the same sequence every night (prayer for every day, consideration, Mary, Joseph, gozos, Child Jesus), so that children learn its rhythm.",
         "Read the fixed prayers in English, using the renderings above or an English booklet from your parish.",
         "Sing the gozos in Spanish. Even non-Spanish speakers pick up \"Ven a nuestras almas\" after a night or two, and the refrain is the heart of the novena. Explain its meaning once, then sing.",
-        `Add Scripture. Read the day's passage from the {{${CBO_DIVINE_INFANT}|Divine Infant Jesus Novena}} or the {{${CBO_CHRISTMAS_NOVENA}|Christmas Novena}} on Catholic Bible Online alongside the consideration.`,
+        `Pray from a bilingual text. The {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} sets the Spanish and English side by side, so one person can read in English while another follows in Spanish, and each night adds a Scripture passage.`,
         "Let the young lead. Ask the children or grandchildren who are more comfortable in English to read, and the grandparents to lead the gozos in Spanish.",
         "End with the carols and the food. The celebration is part of the novena, not an extra.",
       ],
@@ -183,7 +184,7 @@ const guide: LiturgicalFeastGuide = {
     {
       question: "Can I pray the Novena de Aguinaldos in English?",
       answer:
-        "Yes. A novena can be prayed in any language. Many families read the prayers in English and sing the gozos in Spanish. This guide explains each prayer in English, and you can add the daily Scripture from the Divine Infant Jesus Novena on Catholic Bible Online.",
+        "Yes. A novena can be prayed in any language. Many families read the prayers in English and sing the gozos in Spanish. This guide explains each prayer in English, and the Novena de Aguinaldos on Catholic Bible Online gives the full text of every night in Spanish and English.",
     },
     {
       question: "Who wrote the Novena de Aguinaldos?",
