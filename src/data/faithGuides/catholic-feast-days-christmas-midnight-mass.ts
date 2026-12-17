@@ -163,7 +163,7 @@ const guide: LiturgicalFeastGuide = {
       id: "watch",
       heading: "If you cannot go: watching Midnight Mass",
       paragraphs: [
-        "Illness, caring for a sick person or a newborn, dangerous weather and impossible travel excuse from the obligation. If you are home, you can join the Pope's night Mass from St. Peter's on Vatican Media or EWTN, or a broadcast from your own cathedral, read the readings of the night, and make a [[/blog/act-of-spiritual-communion-catholic/|spiritual communion]]. Watching is a way to pray with the Church, but it does not replace going to Mass when you are able. See [[/blog/pope-christmas-mass/|the Pope's Christmas Mass]] for times and how to watch.",
+        "Illness, caring for a sick person or a newborn, dangerous weather and impossible travel excuse from the obligation. If you are home, you can join the Pope's night Mass from St. Peter's on Vatican Media or EWTN, or a broadcast of your bishop's Mass from the cathedral of your diocese (see how the [[/blog/catholic-church-hierarchy/|Catholic Church hierarchy]] is organized), read the readings of the night, and make a [[/blog/act-of-spiritual-communion-catholic/|spiritual communion]]. Watching is a way to pray with the Church, but it does not replace going to Mass when you are able. See [[/blog/pope-christmas-mass/|the Pope's Christmas Mass]] for times and how to watch.",
       ],
     },
   ],

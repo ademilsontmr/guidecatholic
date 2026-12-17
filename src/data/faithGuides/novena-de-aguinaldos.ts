@@ -21,7 +21,7 @@ const guide: LiturgicalFeastGuide = {
   category: "Prayers & Devotions",
   lede:
     "Every year from December 16 to 24, Colombian families gather in living rooms, parish halls and offices to pray the Novena de Aguinaldos, sing villancicos and share buñuelos and natilla. Families in Ecuador, Venezuela and the Colombian communities of the United States keep it too. Many children and grandchildren now pray more easily in English than in Spanish, which is why so many people search for \"the novena de navidad in English.\" Here is what the novena is, where it comes from, what each part of the night means, and how to pray it in English without losing its spirit.",
-  answer: `The Novena de Aguinaldos (also called the Novena de Navidad or Novena al Niño Dios) is a nine-night Christmas novena from Colombia, prayed from December 16 to December 24; in 2026 it runs from Wednesday, December 16, to Thursday, December 24. Each night follows the same order: the prayer for every day, the consideration of the day, prayers to the Virgin Mary and to St. Joseph, the sung gozos ("Come to our souls, come, do not delay so long"), and the prayer to the Child Jesus, followed by villancicos. It was written in the eighteenth century by Fray Fernando de Jesús Larrea, a Franciscan from Quito, and revised in the late nineteenth century by Mother María Ignacia (Bertilda Samper Acosta) in Bogotá. Its gozos echo the {{${CBO}isaiah/11/|messianic titles of Isaiah}} sung in the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons]]. You can pray every night with the full text in Spanish and English on the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}}.`,
+  answer: `The Novena de Aguinaldos (also called the Novena de Navidad or Novena al Niño Dios) is a nine-night Christmas novena from Colombia, prayed from December 16 to December 24; in 2026 it runs from Wednesday, December 16, to Thursday, December 24. Each night follows the same order: the prayer for every day, the consideration of the day, prayers to the Virgin Mary and to St. Joseph, the sung gozos ("Come to our souls, come, do not delay so long"), and the prayer to the Child Jesus, followed by villancicos. It was written in the eighteenth century by Fray Fernando de Jesús Larrea, a Franciscan from Quito, and revised in the late nineteenth century by Mother María Ignacia (Bertilda Samper Acosta) in Bogotá. Its gozos echo the {{${CBO}isaiah/11/|messianic titles of Isaiah}} sung in the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons]]. You can pray every night with the full text in English on the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}}.`,
   facts: [
     { label: "2026 dates", value: "Wednesday, December 16 – Thursday, December 24" },
     { label: "Other names", value: "Novena de Navidad, Novena al Niño Dios, Christmas novena" },
@@ -61,15 +61,15 @@ const guide: LiturgicalFeastGuide = {
       ],
       table: {
         caption: "The parts of the Novena de Aguinaldos, in order",
-        headers: ["Part", "Spanish name", "What it does"],
+        headers: ["Part", "What it does"],
         rows: [
-          ["1. Prayer for every day", "Oración para todos los días", "Thanks God the Father for giving his Son, and offers the nine days in preparation for his birth."],
-          ["2. Consideration of the day", "Consideración del día", "A short meditation read aloud; it changes each night."],
-          ["3. Prayer to the Virgin Mary", "Oración a la Santísima Virgen", "Asks Mary to prepare our souls for the birth of her Son."],
-          ["4. Prayer to St. Joseph", "Oración a San José", "Thanks God for Joseph and asks his help to welcome the Child."],
-          ["5. The gozos", "Gozos o aspiraciones", "Short sung stanzas calling Christ to come, with the refrain \"Ven a nuestras almas.\""],
-          ["6. Prayer to the Child Jesus", "Oración al Niño Jesús", "Presents our petitions through the merits of his childhood."],
-          ["7. Villancicos", "Villancicos", "Christmas carols, often with instruments, and then food and celebration."],
+          ["1. Prayer for every day", "Thanks God the Father for giving his Son, and offers the nine days in preparation for his birth."],
+          ["2. Consideration of the day", "A short meditation read aloud; it changes each night."],
+          ["3. Prayer to the Virgin Mary", "Asks Mary to prepare our souls for the birth of her Son."],
+          ["4. Prayer to St. Joseph", "Thanks God for Joseph and asks his help to welcome the Child."],
+          ["5. The gozos", "Short sung stanzas calling Christ to come, with the refrain \"Come to our souls.\""],
+          ["6. Prayer to the Child Jesus", "Presents our petitions through the merits of his childhood."],
+          ["7. Villancicos", "Christmas carols, often with instruments, and then food and celebration."],
         ],
       },
       callout: {
@@ -92,7 +92,7 @@ const guide: LiturgicalFeastGuide = {
       id: "gozos",
       heading: "The gozos: the O Antiphons in song",
       paragraphs: [
-        "The gozos, added by Mother María Ignacia, are the most joyful part of the night: short stanzas sung by everyone, often with maracas, tambourines and guitars. Their refrain is a plea: \"Ven a nuestras almas, ven, no tardes tanto,\" \"Come to our souls, come, do not delay so long.\" Many families sing it as \"Ven, ven, ven...\"",
+        "The gozos, added by Mother María Ignacia, are the most joyful part of the night: short stanzas sung by everyone, often with maracas, tambourines and guitars. Their refrain is a plea: \"Come to our souls, come, do not delay so long.\" Many families sing it as \"Come, come, come...\"",
         `Look closely and you will find the O Antiphons inside them. The stanzas call on Christ as Adonai who gave the Law to Moses, as the radiant light of the East, as King of the nations and as Emmanuel: the same titles the Church sings at Evening Prayer from December 17 to 23 in the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons]], from [[/blog/o-sapientia-o-wisdom-antiphon/|O Sapientia]] to [[/blog/o-emmanuel-antiphon/|O Emmanuel]]. They come from the prophets, above all {{${CBO}isaiah/11/|Isaiah 11}}, {{${CBO}isaiah/7/|Isaiah 7:14}} and {{${CBO}isaiah/9/|Isaiah 9}}.`,
         "That makes the gozos a bridge between the family novena and the prayer of the whole Church: the same longing, sung in a Colombian living room and in a monastery choir.",
       ],
@@ -120,8 +120,8 @@ const guide: LiturgicalFeastGuide = {
         ],
       },
       callout: {
-        label: "Pray each night in Spanish and English",
-        text: `Each night of the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} gives the whole traditional text side by side in Spanish and English: the prayer for every day, the night's consideration, the prayers to Mary and St. Joseph, the gozos and the prayer to the Child Jesus, with a Scripture passage. For a shorter prayer on the same nine days, families also pray the {{${CBO_DIVINE_INFANT}|Divine Infant Jesus Novena}} (see our [[/blog/divine-infant-jesus-novena/|guide]]).`,
+        label: "Pray each night in English",
+        text: `Each night of the {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} gives the whole traditional text in English: the prayer for every day, the night's consideration, the prayers to Mary and St. Joseph, the gozos and the prayer to the Child Jesus, with a Scripture passage. For a shorter prayer on the same nine days, families also pray the {{${CBO_DIVINE_INFANT}|Divine Infant Jesus Novena}} (see our [[/blog/divine-infant-jesus-novena/|guide]]).`,
       },
     },
     {
@@ -131,7 +131,7 @@ const guide: LiturgicalFeastGuide = {
         "A different home each night. Relatives, neighbors or friends take turns hosting, so that over nine nights the family visits many houses, like Mary and Joseph looking for a place to stay. Schools, parishes and offices hold their own novenas too.",
         "Around the pesebre. The novena is prayed in front of the nativity scene. The manger stays empty until Christmas Eve, when the figure of the Child is placed in it, often at midnight.",
         "Children in front. Children read the considerations and lead the gozos, and they bring the instruments: maracas, tambourines, sticks and bottle caps on a wire.",
-        "Villancicos. After the prayers come Christmas carols in Spanish, sung for as long as the hosts allow.",
+        "Villancicos. After the prayers come Christmas carols, sung for as long as the hosts allow.",
         "Food. Buñuelos (fried cheese dough balls) and natilla (a spiced custard) are the classic pair, with hojuelas, hot chocolate and, for adults, sabajón, an eggnog-like drink.",
       ],
     },
@@ -144,9 +144,9 @@ const guide: LiturgicalFeastGuide = {
       list: [
         "Keep the order. Use the same sequence every night (prayer for every day, consideration, Mary, Joseph, gozos, Child Jesus), so that children learn its rhythm.",
         "Read the fixed prayers in English, using the renderings above or an English booklet from your parish.",
-        "Sing the gozos in Spanish. Even non-Spanish speakers pick up \"Ven a nuestras almas\" after a night or two, and the refrain is the heart of the novena. Explain its meaning once, then sing.",
-        `Pray from a bilingual text. The {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} sets the Spanish and English side by side, so one person can read in English while another follows in Spanish, and each night adds a Scripture passage.`,
-        "Let the young lead. Ask the children or grandchildren who are more comfortable in English to read, and the grandparents to lead the gozos in Spanish.",
+        "Sing the gozos. Everyone picks up the refrain, \"Come to our souls, come, do not delay so long,\" after a night or two, and it is the heart of the novena. One voice takes each stanza and the whole family answers.",
+        `Pray from the full text. The {{${CBO_AGUINALDOS}|Novena de Aguinaldos on Catholic Bible Online}} gives every prayer, consideration and stanza of the gozos in English, and each night adds a Scripture passage.`,
+        "Let the young lead. Ask the children or grandchildren to read the prayers and the consideration, and the grandparents to lead the gozos.",
         "End with the carols and the food. The celebration is part of the novena, not an extra.",
       ],
     },
@@ -184,7 +184,7 @@ const guide: LiturgicalFeastGuide = {
     {
       question: "Can I pray the Novena de Aguinaldos in English?",
       answer:
-        "Yes. A novena can be prayed in any language. Many families read the prayers in English and sing the gozos in Spanish. This guide explains each prayer in English, and the Novena de Aguinaldos on Catholic Bible Online gives the full text of every night in Spanish and English.",
+        "Yes. A novena can be prayed in any language. This guide explains each prayer in English, and the Novena de Aguinaldos on Catholic Bible Online gives the full text of every night in English.",
     },
     {
       question: "Who wrote the Novena de Aguinaldos?",
@@ -194,7 +194,7 @@ const guide: LiturgicalFeastGuide = {
     {
       question: "What are the gozos?",
       answer:
-        "Short sung stanzas that call on Christ to come, with the refrain \"Ven a nuestras almas, ven, no tardes tanto\" (\"Come to our souls, come, do not delay so long\"). Several stanzas take up the titles of Christ from the O Antiphons, such as Adonai, light of the East, King of the nations and Emmanuel.",
+        "Short sung stanzas that call on Christ to come, with the refrain \"Come to our souls, come, do not delay so long\". Several stanzas take up the titles of Christ from the O Antiphons, such as Adonai, light of the East, King of the nations and Emmanuel.",
     },
     {
       question: "What does \"aguinaldo\" mean?",
