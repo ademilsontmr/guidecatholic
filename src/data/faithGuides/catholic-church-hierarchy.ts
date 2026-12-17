@@ -154,6 +154,8 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/what-is-holy-orders-catholic/", label: "What is Holy Orders? The sacrament of bishops, priests and deacons" },
     { href: "/blog/what-is-the-popes-role-catholic-church/", label: "What is the Pope's role in the Catholic Church?" },
+    { href: "/blog/how-cardinals-are-chosen/", label: "How cardinals are chosen, and what a consistory is" },
+    { href: "/blog/catholic-clergy-hats/", label: "Catholic clergy hats: biretta, zucchetto, mitre" },
     { href: "/blog/who-is-pope-leo-xiv/", label: "Who is Pope Leo XIV?" },
     { href: "/blog/list-of-all-popes-catholic-complete-guide/", label: "Complete list of all popes" },
     { href: "/blog/what-does-catholic-mean/", label: "What does \"Catholic\" mean?" },

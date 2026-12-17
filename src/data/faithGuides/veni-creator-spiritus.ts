@@ -146,6 +146,7 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/pentecost-sunday/", label: "Pentecost 2027 (May 16)" },
     { href: "/blog/come-holy-spirit-prayer/", label: "The Come, Holy Spirit prayer" },
+    { href: "/blog/new-year-novena/", label: "New Year Novena (December 23–31)" },
     { href: "/blog/catholic-feast-days/pentecost-novena/", label: "Novena to the Holy Spirit" },
     { href: "/blog/gifts-holy-spirit/", label: "The seven gifts of the Holy Spirit" },
     { href: "/blog/what-is-pentecost-catholic/", label: "What is Pentecost?" },

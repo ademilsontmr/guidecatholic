@@ -1250,6 +1250,13 @@ export function AppRoutes() {
             <Route path="/blog/o-oriens-antiphon/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/o-rex-gentium-antiphon/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/o-emmanuel-antiphon/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/novena-de-aguinaldos/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/divine-infant-jesus-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/holy-family-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/new-year-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/how-cardinals-are-chosen/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/catholic-clergy-hats/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/blood-of-saint-januarius/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-kings-day/" element={<LiturgicalFeastGuidePage />} />
@@ -1605,6 +1612,7 @@ export function AppRoutes() {
             {/* Catholic Feast Days — liturgical calendar guides */}
             <Route path="/blog/catholic-feast-days/" element={<CatholicFeastDatesHub />} />
             <Route path="/blog/catholic-feast-days/pentecost-novena/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/catholic-feast-days/christmas-midnight-mass/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-feast-days/:feastSlug/" element={<CatholicFeastDateArticlePage />} />
 
             {/* Saint of the Day — dynamic date routes */}

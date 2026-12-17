@@ -148,6 +148,8 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Lord Jesus, Son of the Father, you chose to be born of the Virgin Mary and to come to us as a child. In these nine days, make room for you in our hearts and in our home. Give us Mary's faith, Joseph's quiet strength and the shepherds' joy. Remember those who will be alone or grieving this Christmas, and bring back to you those who are far away. Wisdom of God, Key of David, Rising Sun, Emmanuel: come, Lord Jesus, and do not delay. Amen.",
   related: [
     { href: "/blog/christmas-novena/", label: "The Christmas Novena: a prayer for each day" },
+    { href: "/blog/divine-infant-jesus-novena/", label: "Divine Infant Jesus Novena (December 16–24)" },
+    { href: "/blog/novena-de-aguinaldos/", label: "Novena de Aguinaldos in English" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath prayers" },
     { href: "/blog/catholic-christmas/", label: "Catholic Christmas 2026" },

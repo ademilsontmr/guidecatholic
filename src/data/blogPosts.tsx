@@ -32,6 +32,90 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1747,
+    slug: "novena-de-aguinaldos",
+    title: "Novena de Aguinaldos in English (December 16–24, 2026): The Colombian Christmas Novena, Explained",
+    excerpt: "Colombia's Christmas novena, Dec 16–24: where it comes from, the order of each night, the prayers explained in English, the gozos and the customs, and how to pray it in English.",
+    date: "2026-12-17",
+    readTime: "10 min",
+    category: "Prayers & Devotions",
+    icon: Star,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
+    id: 1746,
+    slug: "divine-infant-jesus-novena",
+    title: "Divine Infant Jesus Novena 2026 (December 16–24): The Novena of Trust, Day by Day",
+    excerpt: "The Novena of Trust to the Child Jesus, Dec 16–24: how to pray it, the nine days and their Scripture, \"Divine Infant Jesus, bless us\" seven times, and the Divino Niño of Bogotá.",
+    date: "2026-12-17",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-rose-50",
+    iconColor: "text-rose-600"
+  },
+  {
+    id: 1745,
+    slug: "holy-family-novena",
+    title: "Holy Family Novena 2026 (December 17–25): Day-by-Day Guide and How to Pray It",
+    excerpt: "Nine days with Jesus, Mary and Joseph, December 17 to Christmas Day, before the Feast of the Holy Family on Sunday, December 27, 2026. Day-by-day themes and how to pray as a family.",
+    date: "2026-12-17",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Users,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
+    id: 1744,
+    slug: "new-year-novena",
+    title: "New Year Novena 2026 (December 23–31): Nine Days with Mary, Mother of God",
+    excerpt: "Nine days from December 23 to 31, ending before Mary, Mother of God, on Friday, January 1, 2027. The day-by-day plan, the Te Deum and Veni Creator, and the January 1 obligation.",
+    date: "2026-12-17",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Sparkles,
+    bgColor: "bg-indigo-50",
+    iconColor: "text-indigo-600"
+  },
+  {
+    id: 1743,
+    slug: "how-cardinals-are-chosen",
+    title: "How Cardinals Are Chosen: The Consistory, the Red Hat, and Pope Leo XIV's New Cardinals (2027)",
+    excerpt: "How the Pope chooses cardinals, what a consistory is, why cardinals wear red, the 120-elector rule, and the seven new cardinals Pope Leo XIV will create on February 22, 2027.",
+    date: "2026-12-17",
+    readTime: "10 min",
+    category: "Catholic Doctrine",
+    icon: Crown,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
+    id: 1742,
+    slug: "catholic-clergy-hats",
+    title: "Catholic Clergy Hats: The Three-Pointed Biretta, Zucchetto, Mitre and Galero Explained",
+    excerpt: "The three-pointed hat is the biretta. A guide to every Catholic clergy hat (biretta, zucchetto, mitre, galero, saturno, camauro, tiara) with the colors for priests, bishops, cardinals and the Pope.",
+    date: "2026-12-17",
+    readTime: "9 min",
+    category: "Liturgy & Worship",
+    icon: Crown,
+    bgColor: "bg-violet-50",
+    iconColor: "text-violet-600"
+  },
+  {
+    id: 1741,
+    slug: "blood-of-saint-januarius",
+    title: "The Blood of Saint Januarius (San Gennaro): The Liquefaction, Its Dates, and What the Church Says",
+    excerpt: "Three times a year in Naples, the blood of Saint Januarius is expected to liquefy. The dates, the history since 1389, what happened on December 16, 2026, and what science and the Church say.",
+    date: "2026-12-17",
+    readTime: "9 min",
+    category: "Saints & Feast Days",
+    icon: Droplets,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
     id: 1740,
     slug: "o-emmanuel-antiphon",
     title: "O Emmanuel: The Last O Antiphon, December 23, 2026, and \"Ero Cras\"",

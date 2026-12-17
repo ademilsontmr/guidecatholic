@@ -158,6 +158,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/catholic-feast-days/christmas-midnight-mass/", label: "Christmas Midnight Mass: meaning and readings" },
     { href: "/blog/christmas-day/", label: "Christmas Day: what Catholics celebrate" },
     { href: "/blog/who-is-pope-leo-xiv/", label: "Who is Pope Leo XIV?" },
+    { href: "/blog/how-cardinals-are-chosen/", label: "Pope Leo XIV's new cardinals and how cardinals are chosen" },
     { href: "/blog/plenary-indulgence-guide/", label: "Plenary indulgences: how they work" },
   ],
   faqs: [

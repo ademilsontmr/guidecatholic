@@ -144,7 +144,7 @@ const guide: LiturgicalFeastGuide = {
       id: "after",
       heading: "After the last antiphon: Christmas Eve",
       paragraphs: [
-        "There is no O Antiphon on December 24. The waiting is over: at the morning Mass the Church sings, \"Today you will know that the Lord will come, and in the morning you will see his glory,\" and in the evening the Christmas Vigil begins. The novena reaches its ninth day. See [[/blog/christmas-eve-prayer-vigil-creche-guide/|Christmas Eve prayer and the crib]], [[/blog/christmas-mass-near-me/|Christmas Mass times]] and the [[/blog/catholic-christmas/|Catholic Christmas 2026 guide]].",
+        "There is no O Antiphon on December 24. The waiting is over: at the morning Mass the Church sings, \"Today you will know that the Lord will come, and in the morning you will see his glory,\" and in the evening the Christmas Vigil begins, followed in the night by [[/blog/catholic-feast-days/christmas-midnight-mass/|Midnight Mass]]. The novena reaches its ninth day. See [[/blog/christmas-eve-prayer-vigil-creche-guide/|Christmas Eve prayer and the crib]], [[/blog/christmas-mass-near-me/|Christmas Mass times]] and the [[/blog/catholic-christmas/|Catholic Christmas 2026 guide]].",
       ],
     },
     {

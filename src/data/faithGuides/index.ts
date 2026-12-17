@@ -40,6 +40,13 @@ import oClavisDavidAntiphon from "./o-clavis-david-antiphon";
 import oOriensAntiphon from "./o-oriens-antiphon";
 import oRexGentiumAntiphon from "./o-rex-gentium-antiphon";
 import oEmmanuelAntiphon from "./o-emmanuel-antiphon";
+import novenaDeAguinaldos from "./novena-de-aguinaldos";
+import divineInfantJesusNovena from "./divine-infant-jesus-novena";
+import holyFamilyNovena from "./holy-family-novena";
+import newYearNovena from "./new-year-novena";
+import howCardinalsAreChosen from "./how-cardinals-are-chosen";
+import catholicClergyHats from "./catholic-clergy-hats";
+import bloodOfSaintJanuarius from "./blood-of-saint-januarius";
 import twelveDaysOfChristmas from "./12-days-of-christmas";
 import epiphany from "./epiphany";
 import threeKingsDay from "./three-kings-day";
@@ -70,6 +77,7 @@ import { ST_MICHAELS_LENT_DAY_GUIDES } from "../stMichaelsLentDays";
 import stJosephNovenaSellingHouse from "./st-joseph-novena-selling-house";
 import saintHedwigNovena from "./saint-hedwig-novena";
 import catholicFeastDaysPentecostNovena from "./catholic-feast-days-pentecost-novena";
+import catholicFeastDaysChristmasMidnightMass from "./catholic-feast-days-christmas-midnight-mass";
 import novenasExplained from "./novenas-explained";
 import novenaForProtectionOfChildren from "./novena-for-protection-of-children";
 import catholicNovenaForWorkAndBusiness from "./catholic-novena-for-work-and-business";
@@ -150,6 +158,13 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   oOriensAntiphon,
   oRexGentiumAntiphon,
   oEmmanuelAntiphon,
+  novenaDeAguinaldos,
+  divineInfantJesusNovena,
+  holyFamilyNovena,
+  newYearNovena,
+  howCardinalsAreChosen,
+  catholicClergyHats,
+  bloodOfSaintJanuarius,
   twelveDaysOfChristmas,
   epiphany,
   threeKingsDay,
@@ -180,6 +195,7 @@ export const FAITH_GUIDES: LiturgicalFeastGuide[] = [
   stJosephNovenaSellingHouse,
   saintHedwigNovena,
   catholicFeastDaysPentecostNovena,
+  catholicFeastDaysChristmasMidnightMass,
   novenasExplained,
   novenaForProtectionOfChildren,
   catholicNovenaForWorkAndBusiness,
