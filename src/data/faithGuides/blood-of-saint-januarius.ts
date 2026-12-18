@@ -12,6 +12,7 @@ const guide: LiturgicalFeastGuide = {
     "blood of saint januarius, saint januarius blood, san gennaro blood, miracle of san gennaro, san gennaro liquefaction, saint januarius, san gennaro december 16, blood did not liquefy, naples miracle, feast of san gennaro, san gennaro little italy",
   readTime: "9 min",
   datePublished: "2026-12-17",
+  dateModified: "2026-12-18",
   crumb: "Blood of St. Januarius",
   category: "Saints & Feast Days",
   lede:
@@ -34,7 +35,7 @@ const guide: LiturgicalFeastGuide = {
     { when: "1389", what: "The first certain record that the blood was found to have melted." },
     { when: "1631", what: "Vesuvius erupts. Neapolitans credit the saint's intercession for sparing the city; December 16 becomes the third day of exposition." },
     { when: "2015", what: "Pope Francis kisses the reliquary in Naples Cathedral; the archbishop announces the blood has half liquefied." },
-    { when: "Dec 16, 2026", what: "The blood stays solid all day and is returned to its safe in the evening. It had liquefied on September 19, 2026." },
+    { when: "Dec 16, 2026", what: "The blood stays solid all day and is returned to its safe in the evening. It had last liquefied on September 26, 2026." },
   ],
   sections: [
     {
@@ -70,7 +71,7 @@ const guide: LiturgicalFeastGuide = {
       id: "december-2026",
       heading: "December 16, 2026: the blood did not liquefy",
       paragraphs: [
-        "On Wednesday, December 16, 2026, the blood remained solid throughout the day of exposition and was returned to its safe in the evening, after Mass at the high altar of the cathedral. The last time it had failed on this date was December 16, 2020, during the pandemic. It had liquefied on September 19, 2026.",
+        "On Wednesday, December 16, 2026, the blood remained solid throughout the day of exposition and was returned to its safe in the evening, after Mass at the high altar of the cathedral. The last time it had failed on this date was December 16, 2020, during the pandemic. It had last liquefied on September 26, 2026.",
         "The abbot of the Chapel of the Treasure, Vincenzo De Gregorio, told the congregation that there was no sign of liquefaction and that the only thing to do was pray, and he urged people not to treat the result as an ominous sign. The next expositions are expected on Saturday, May 1, and Sunday, September 19, 2027.",
       ],
       callout: {
@@ -147,7 +148,7 @@ const guide: LiturgicalFeastGuide = {
     },
     {
       question: "Did the blood of San Gennaro liquefy on December 16, 2026?",
-      answer: "No. It stayed solid all day and was returned to its safe in the evening. The last failure on December 16 had been in 2020. It did liquefy on September 19, 2026.",
+      answer: "No. It stayed solid all day and was returned to its safe in the evening. The last failure on December 16 had been in 2020. Its last liquefaction had been on September 26, 2026.",
     },
     {
       question: "Is it a bad sign if the blood does not liquefy?",

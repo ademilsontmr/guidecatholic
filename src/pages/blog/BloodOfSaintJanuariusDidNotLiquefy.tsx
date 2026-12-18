@@ -110,7 +110,7 @@ export default function BloodOfSaintJanuariusDidNotLiquefy() {
                 As on every such day, the reliquary was turned and held up again and again so that the people could see whether the dark, dried mass inside had begun to move. Members of the Deputation of San Gennaro, the lay body that has guarded the relics and the Treasure for centuries, were present. So were the women known as the “relatives of San Gennaro,” who lead the traditional prayers and litanies asking for the sign, and who kept praying for hours.
               </p>
               <p className="text-text leading-relaxed mb-6">
-                Nothing changed. The blood was still solid at the morning check, in the afternoon, and at the evening Mass at 6:30 p.m., after which the relic went back to its safe. As of December 18, no liquefaction had been reported. The blood had last liquefied in September 2026, around the saint’s feast day.
+                Nothing changed. The blood was still solid at the morning check, in the afternoon, and at the evening Mass at 6:30 p.m., after which the relic went back to its safe. As of December 18, no liquefaction had been reported. The blood had last liquefied on September 26, 2026, a week after the saint’s feast day.
               </p>
 
               <div className="not-prose mb-8 p-6 rounded-xl border border-accent/30 bg-accent/5">
