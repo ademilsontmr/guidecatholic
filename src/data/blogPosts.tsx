@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1749,
+    slug: "catholic-stewardship-financial-responsibility",
+    title: "Catholic Stewardship and Financial Responsibility: A Practical Guide for Families in America",
+    excerpt: "What Catholic stewardship means for family money: a household budget, emergency savings, credit cards and debt, and balancing giving with saving, with Catechism and US government sources.",
+    date: "2026-12-18",
+    readTime: "9 min",
+    category: "Catholic Living",
+    icon: Coins,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1748,
     slug: "blood-of-saint-januarius-did-not-liquefy",
     title: "The Blood of St. Januarius Did Not Liquefy on December 16, 2026: What Happened and What It Means",
