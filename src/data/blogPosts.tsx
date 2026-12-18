@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1748,
+    slug: "blood-of-saint-januarius-did-not-liquefy",
+    title: "The Blood of St. Januarius Did Not Liquefy on December 16, 2026: What Happened and What It Means",
+    excerpt: "The blood of San Gennaro stayed solid all day in Naples on December 16, 2026, the first December failure since 2020. What happened, what the abbot said, past failures, and whether it is a bad omen.",
+    date: "2026-12-18",
+    readTime: "7 min",
+    category: "Saints & Feast Days",
+    icon: Droplets,
+    bgColor: "bg-red-50",
+    iconColor: "text-red-600"
+  },
+  {
     id: 1747,
     slug: "novena-de-aguinaldos",
     title: "Novena de Aguinaldos in English (December 16–24, 2026): The Colombian Christmas Novena, Explained",

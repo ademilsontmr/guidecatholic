@@ -216,6 +216,7 @@ const MortalVsVenialSinCatholic = lazy(() => import("./pages/blog/MortalVsVenial
 const WhatToWearToCatholicMass = lazy(() => import("./pages/blog/WhatToWearToCatholicMass"));
 const HowToRequestAMassForSomeone = lazy(() => import("./pages/blog/HowToRequestAMassForSomeone"));
 const CanCatholicsDoYoga = lazy(() => import("./pages/blog/CanCatholicsDoYoga"));
+const BloodOfSaintJanuariusDidNotLiquefy = lazy(() => import("./pages/blog/BloodOfSaintJanuariusDidNotLiquefy"));
 const SpiritualDrynessCatholic = lazy(() => import("./pages/blog/SpiritualDrynessCatholic"));
 const DidJesusHaveBrothersCatholic = lazy(() => import("./pages/blog/DidJesusHaveBrothersCatholic"));
 const PatronSaintOfNurses = lazy(() => import("./pages/blog/PatronSaintOfNurses"));
@@ -1257,6 +1258,7 @@ export function AppRoutes() {
             <Route path="/blog/how-cardinals-are-chosen/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/catholic-clergy-hats/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/blood-of-saint-januarius/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/blood-of-saint-januarius-did-not-liquefy/" element={<BloodOfSaintJanuariusDidNotLiquefy />} />
             <Route path="/blog/12-days-of-christmas/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/epiphany/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/three-kings-day/" element={<LiturgicalFeastGuidePage />} />

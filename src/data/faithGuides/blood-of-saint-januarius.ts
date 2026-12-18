@@ -73,6 +73,10 @@ const guide: LiturgicalFeastGuide = {
         "On Wednesday, December 16, 2026, the blood remained solid throughout the day of exposition and was returned to its safe in the evening, after Mass at the high altar of the cathedral. The last time it had failed on this date was December 16, 2020, during the pandemic. It had liquefied on September 19, 2026.",
         "The abbot of the Chapel of the Treasure, Vincenzo De Gregorio, told the congregation that there was no sign of liquefaction and that the only thing to do was pray, and he urged people not to treat the result as an ominous sign. The next expositions are expected on Saturday, May 1, and Sunday, September 19, 2027.",
       ],
+      callout: {
+        label: "The full story",
+        text: "For what happened in the cathedral that day and what the abbot told the faithful, read [[/blog/blood-of-saint-januarius-did-not-liquefy/|The Blood of St. Januarius Did Not Liquefy on December 16, 2026]].",
+      },
     },
     {
       id: "omen",
@@ -125,6 +129,7 @@ const guide: LiturgicalFeastGuide = {
   prayer:
     "O God, who give us joy each year in the memory of Saint Januarius, bishop and martyr, grant that we who honor his witness may imitate his courage. Through his intercession protect the city of Naples and all who live in danger, comfort Christians persecuted for your name, and keep us faithful to you in every trial, whether or not we see signs. Through Christ our Lord. Amen.",
   related: [
+    { href: "/blog/blood-of-saint-januarius-did-not-liquefy/", label: "The blood did not liquefy on December 16, 2026" },
     { href: "/blog/saint-of-the-day/september-19/", label: "Saint of the Day, September 19: St. Januarius" },
     { href: "/blog/incorruptible-saints-miracle/", label: "Incorruptible saints" },
     { href: "/blog/eucharistic-miracles-science/", label: "Eucharistic miracles and science" },
