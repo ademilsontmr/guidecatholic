@@ -18,7 +18,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3001,
     "slug": "pope-st-peter",
-    "title": "Pope St. Peter (1º): Life, Martyrdom & Why He Is the First Pope",
+    "title": "Pope St. Peter (1st): Life, Martyrdom & Why He Is the First Pope",
     "excerpt": "St. Peter — c. 30 – c. 64. Born Simon, son of Jonah.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -30,7 +30,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3002,
     "slug": "pope-st-linus",
-    "title": "Pope St. Linus (2º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Linus (2nd): Biography, Pontificate & Legacy",
     "excerpt": "St. Linus — c. 64 – c. 76. Roman citizen, born in Italia, the homeland of the ancient Romans.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -42,7 +42,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3003,
     "slug": "pope-st-cletus",
-    "title": "Pope St. Cletus (3º): First Greek pope — Complete Guide",
+    "title": "Pope St. Cletus (3rd): First Greek pope — Complete Guide",
     "excerpt": "St. Cletus — c. 76 – c. 88. A peregrinus, free provincial subject of the Roman Empire who was not a Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -54,7 +54,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3004,
     "slug": "pope-st-clement-i",
-    "title": "Pope St. Clement I (4º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Clement I (4th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Clement I — c. 88 – c. 97. Roman citizen, born in the capital of the Roman Empire.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -66,7 +66,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3005,
     "slug": "pope-st-evaristus",
-    "title": "Pope St. Evaristus (5º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Evaristus (5th): Biography, Pontificate & Legacy",
     "excerpt": "St. Evaristus — c. 97 – c. 105. A peregrinus, free provincial subject of the Roman Empire who was not a Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -78,7 +78,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3006,
     "slug": "pope-st-alexander-i",
-    "title": "Pope St. Alexander I (6º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Alexander I (6th): Biography, Pontificate & Legacy",
     "excerpt": "St. Alexander I — c. 105 – c. 115. Roman citizen, born in the capital of the Roman Empire.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -90,7 +90,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3007,
     "slug": "pope-st-sixtus-i",
-    "title": "Pope St. Sixtus I (7º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Sixtus I (7th): Biography, Pontificate & Legacy",
     "excerpt": "St. Sixtus I — c. 115 – c. 125. A Roman of Greek descent, born in Italia, the homeland of the ancient Romans.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -102,7 +102,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3008,
     "slug": "pope-st-telesphorus",
-    "title": "Pope St. Telesphorus (8º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Telesphorus (8th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Telesphorus — c. 125 – c. 136. A Roman of Greek descent, born in Italia, the homeland of the ancient Romans.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -114,7 +114,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3009,
     "slug": "pope-st-hyginus",
-    "title": "Pope St. Hyginus (9º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Hyginus (9th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Hyginus — c. 136 – c. 140. A peregrinus, free provincial subject of the Roman Empire who was not a Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -126,7 +126,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3010,
     "slug": "pope-st-pius-i",
-    "title": "Pope St. Pius I (10º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Pius I (10th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Pius I — c. 140 – c. 155. Roman citizen, born in Italia, the homeland of the ancient Romans.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -138,7 +138,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3011,
     "slug": "pope-st-anicetus",
-    "title": "Pope St. Anicetus (11º): First Syrian pope & Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Anicetus (11th): First Syrian pope & Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Anicetus — c. 155 – 166/7. Hellenized Syrian; first Syrian pope.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -150,7 +150,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3012,
     "slug": "pope-st-soter",
-    "title": "Pope St. Soter (12º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Soter (12th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Soter — 166/7 – 174/5. Roman citizen, born in Italia, the homeland of the ancient Romans.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -162,7 +162,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3013,
     "slug": "pope-st-eleutherius",
-    "title": "Pope St. Eleutherius (13º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Eleutherius (13th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Eleutherius — 174/5 – 189. A peregrinus, free provincial subject of the Roman Empire who was not a Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -174,7 +174,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3014,
     "slug": "pope-st-victor-i",
-    "title": "Pope St. Victor I (14º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Victor I (14th): Biography, Pontificate & Legacy",
     "excerpt": "St. Victor I — 189 – 198/9. Roman Berber; first pope to have been born on the continent of Africa.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -186,7 +186,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3015,
     "slug": "pope-st-zephyrinus",
-    "title": "Pope St. Zephyrinus (15º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Zephyrinus (15th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Zephyrinus — 198/9 –20 December 217. Roman citizen, born in the capital of the Roman Empire.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -198,7 +198,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3016,
     "slug": "pope-st-callixtus-i",
-    "title": "Pope St. Callixtus I (16º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Callixtus I (16th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Callixtus I — 218 –14 October 222. Roman citizen of Greek descent (Constitutio Antoniniana).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -210,7 +210,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3017,
     "slug": "pope-st-urban-i",
-    "title": "Pope St. Urban I (17º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Urban I (17th): Biography, Pontificate & Legacy",
     "excerpt": "St. Urban I — 222 –19 May 230. Also revered as a saint in Eastern Christianity, with the same feast day.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -222,7 +222,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3018,
     "slug": "pope-st-pontian",
-    "title": "Pope St. Pontian (18º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Pontian (18th): Biography, Pontificate & Legacy",
     "excerpt": "St. Pontian — 21 July 230 –28 September 235. First to abdicate due to his exile to Sardinia by Emperor Maximinus Thrax.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -234,7 +234,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3019,
     "slug": "pope-st-anterus",
-    "title": "Pope St. Anterus (19º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Anterus (19th): Biography, Pontificate & Legacy",
     "excerpt": "St. Anterus — 21 November 235 –3 January 236. Roman citizen of Greek descent (Constitutio Antoniniana).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -246,7 +246,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3020,
     "slug": "pope-st-fabian",
-    "title": "Pope St. Fabian (20º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Fabian (20th): Biography, Pontificate & Legacy",
     "excerpt": "St. Fabian — 10 January 236 –20 January 250. Feast day 20 January.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -258,7 +258,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3021,
     "slug": "pope-st-cornelius",
-    "title": "Pope St. Cornelius (21º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Cornelius (21st): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Cornelius — March 251 – June 253. Died as a martyr through extreme hardship; feast day 16 September.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -270,7 +270,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3022,
     "slug": "pope-st-lucius-i",
-    "title": "Pope St. Lucius I (22º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Lucius I (22nd): Biography, Pontificate & Legacy",
     "excerpt": "St. Lucius I — 25 June 253 –5 March 254. The 22nd pope of the Catholic Church.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -282,7 +282,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3023,
     "slug": "pope-st-stephen-i",
-    "title": "Pope St. Stephen I (23º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Stephen I (23rd): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Stephen I — 12 March 254 –2 August 257. Roman citizen of Greek descent (Constitutio Antoniniana).",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -294,7 +294,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3024,
     "slug": "pope-st-sixtus-ii",
-    "title": "Pope St. Sixtus II (24º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Sixtus II (24th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Sixtus II — 31 August 257 –6 August 258. Roman citizen of Greek descent (Constitutio Antoniniana).",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -306,7 +306,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3025,
     "slug": "pope-st-dionysius",
-    "title": "Pope St. Dionysius (25º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Dionysius (25th): Biography, Pontificate & Legacy",
     "excerpt": "St. Dionysius — 22 July 259 –27 December 268. Roman citizen of Greek descent (Constitutio Antoniniana).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -318,7 +318,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3026,
     "slug": "pope-st-felix-i",
-    "title": "Pope St. Felix I (26º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Felix I (26th): Biography, Pontificate & Legacy",
     "excerpt": "St. Felix I — 5 January 269 –30 December 274. Feast day 30 December.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -330,7 +330,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3027,
     "slug": "pope-st-eutychian",
-    "title": "Pope St. Eutychian (27º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Eutychian (27th): Biography, Pontificate & Legacy",
     "excerpt": "St. Eutychian — 4 January 275 –7 December 283. Feast day 8 December.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -342,7 +342,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3028,
     "slug": "pope-st-caius",
-    "title": "Pope St. Caius (28º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Caius (28th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Caius — 17 December 283 –22 April 296. Martyred by beheading (according to legend); feast day 22 April.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -354,7 +354,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3029,
     "slug": "pope-st-marcellinus",
-    "title": "Pope St. Marcellinus (29º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Marcellinus (29th): Biography, Pontificate & Legacy",
     "excerpt": "St. Marcellinus — 30 June 296 –25 October 304. Also revered as a saint in Eastern Christianity, with a feast day of 7 June.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -366,7 +366,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3030,
     "slug": "pope-st-marcellus-i",
-    "title": "Pope St. Marcellus I (30º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Marcellus I (30th): Biography, Pontificate & Legacy",
     "excerpt": "St. Marcellus I — 27 May 308 –16 January 309. Banished from Rome by Emperor Maxentius(309) and died in exile; feast day 16 January.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -378,7 +378,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3031,
     "slug": "pope-st-eusebius",
-    "title": "Pope St. Eusebius (31º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Eusebius (31st): Biography, Pontificate & Legacy",
     "excerpt": "St. Eusebius — 18 April 309 –17 August 310. Roman citizen of Greek descent.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -390,7 +390,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3032,
     "slug": "pope-st-miltiades-melchiades",
-    "title": "Pope St. Miltiades (Melchiades) (32º): Lateran Council — Complete Guide",
+    "title": "Pope St. Miltiades (Melchiades) (32nd): Lateran Council — Complete Guide",
     "excerpt": "St. Miltiades (Melchiades) — 2 July 311 –10 January 314. Roman citizen of Berber descent.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -402,7 +402,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3033,
     "slug": "pope-st-sylvester-i",
-    "title": "Pope St. Sylvester I (33º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Sylvester I (33rd): Biography, Pontificate & Legacy",
     "excerpt": "St. Sylvester I — 31 January 314 –31 December 335. Feast day 31 December.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -414,7 +414,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3034,
     "slug": "pope-st-mark",
-    "title": "Pope St. Mark (34º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Mark (34th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Mark — 18 January 336 –7 October 336. Compiled stories of martyrs and bishops before his time.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -426,7 +426,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3035,
     "slug": "pope-st-julius-i",
-    "title": "Pope St. Julius I (35º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Julius I (35th): Biography, Pontificate & Legacy",
     "excerpt": "St. Julius I — 6 February 337 –12 April 352. He was involved in the Arian controversy, supporting Athanasius of Alexandria.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -438,7 +438,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3036,
     "slug": "pope-liberius",
-    "title": "Pope Liberius (36º): Biography, Pontificate & Legacy",
+    "title": "Pope Liberius (36th): Biography, Pontificate & Legacy",
     "excerpt": "Liberius — 17 May 352 –24 September 366. Banished by the Arian-leaning Emperor Constantius II and later yielding to him.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -450,7 +450,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3037,
     "slug": "pope-st-damasus-i",
-    "title": "Pope St. Damasus I (37º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Damasus I (37th): Biography, Pontificate & Legacy",
     "excerpt": "St. Damasus I — 1 October 366 –11 December 384. First pope from modern-day Portugal.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -462,7 +462,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3038,
     "slug": "pope-st-siricius",
-    "title": "Pope St. Siricius (38º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Siricius (38th): Biography, Pontificate & Legacy",
     "excerpt": "St. Siricius — 17 December 384 –26 November 399. Feast day 26 November.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -474,7 +474,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3039,
     "slug": "pope-st-anastasius-i",
-    "title": "Pope St. Anastasius I (39º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Anastasius I (39th): Biography, Pontificate & Legacy",
     "excerpt": "St. Anastasius I — 27 November 399 –19 December 401. Feast day 19 December.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -486,7 +486,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3040,
     "slug": "pope-st-innocent-i",
-    "title": "Pope St. Innocent I (40º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Innocent I (40th): Biography, Pontificate & Legacy",
     "excerpt": "St. Innocent I — 21 December 401 –12 March 417. Rome was sacked by the Visigoths under King Alaric I(410).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -498,7 +498,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3041,
     "slug": "pope-st-zosimus",
-    "title": "Pope St. Zosimus (41º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Zosimus (41st): Biography, Pontificate & Legacy",
     "excerpt": "St. Zosimus — 18 March 417 –26 December 418. Roman citizen of Greek descent.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -510,7 +510,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3042,
     "slug": "pope-st-boniface-i",
-    "title": "Pope St. Boniface I (42º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Boniface I (42nd): Biography, Pontificate & Legacy",
     "excerpt": "St. Boniface I — 28 December 418 –4 September 422. Feast day 25 October.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -522,7 +522,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3043,
     "slug": "pope-st-celestine-i",
-    "title": "Pope St. Celestine I (43º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Celestine I (43rd): Biography, Pontificate & Legacy",
     "excerpt": "St. Celestine I — 10 September 422 –27 July 432. Also revered as a saint in Eastern Christianity, with a feast day of 8 April.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -534,7 +534,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3044,
     "slug": "pope-st-sixtus-iii",
-    "title": "Pope St. Sixtus III (44º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Sixtus III (44th): Biography, Pontificate & Legacy",
     "excerpt": "St. Sixtus III — 31 July 432 –18 August 440. The 44th pope of the Catholic Church.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -546,7 +546,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3045,
     "slug": "pope-st-leo-i-the-great",
-    "title": "Pope St. Leo I the Great (45º): Attila, Chalcedon & Papal Authority",
+    "title": "Pope St. Leo I the Great (45th): Attila, Chalcedon & Papal Authority",
     "excerpt": "St. Leo I the Great — 29 September 440 –10 November 461. Feast day 10 November.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -558,7 +558,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3046,
     "slug": "pope-st-hilarius",
-    "title": "Pope St. Hilarius (46º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Hilarius (46th): Biography, Pontificate & Legacy",
     "excerpt": "St. Hilarius — 19 November 461 –29 February 468. Feast day 28 February.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -570,7 +570,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3047,
     "slug": "pope-st-simplicius",
-    "title": "Pope St. Simplicius (47º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Simplicius (47th): Biography, Pontificate & Legacy",
     "excerpt": "St. Simplicius — 3 March 468 –10 March 483. Roman citizen, later a subject of the Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -582,7 +582,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3048,
     "slug": "pope-st-felix-iii",
-    "title": "Pope St. Felix III (48º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Felix III (48th): Biography, Pontificate & Legacy",
     "excerpt": "St. Felix III — 13 March 483 –1 March 492. Roman citizen, later a subject of the Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -594,7 +594,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3049,
     "slug": "pope-st-gelasius-i",
-    "title": "Pope St. Gelasius I (49º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Gelasius I (49th): Biography, Pontificate & Legacy",
     "excerpt": "St. Gelasius I — 1 March 492 –21 November 496. Roman citizen of Berber descent, later a subject of the(Ostrogothic) Kingdom of Italy; last pope to have...",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -606,7 +606,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3050,
     "slug": "pope-anastasius-ii",
-    "title": "Pope Anastasius II (50º): Biography, Pontificate & Legacy",
+    "title": "Pope Anastasius II (50th): Biography, Pontificate & Legacy",
     "excerpt": "Anastasius II — 24 November 496 –19 November 498. Roman citizen of Greek descent, later a subject of the(Ostrogothic) Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -618,7 +618,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3051,
     "slug": "pope-st-symmachus",
-    "title": "Pope St. Symmachus (51º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Symmachus (51st): Biography, Pontificate & Legacy",
     "excerpt": "St. Symmachus — 22 November 498 –19 July 514. Roman citizen, later a subject of the(Ostrogothic) Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -630,7 +630,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3052,
     "slug": "pope-st-hormisdas",
-    "title": "Pope St. Hormisdas (52º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Hormisdas (52nd): Biography, Pontificate & Legacy",
     "excerpt": "St. Hormisdas — 20 July 514 –6 August 523. Roman citizen, later a subject of the(Ostrogothic) Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -642,7 +642,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3053,
     "slug": "pope-st-john-i",
-    "title": "Pope St. John I (53º): Biography, Pontificate & Legacy",
+    "title": "Pope St. John I (53rd): Biography, Pontificate & Legacy",
     "excerpt": "St. John I — 13 August 523 –18 May 526. Roman citizen, later a subject of the(Ostrogothic) Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -654,7 +654,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3054,
     "slug": "pope-st-felix-iv",
-    "title": "Pope St. Felix IV (54º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Felix IV (54th): Biography, Pontificate & Legacy",
     "excerpt": "St. Felix IV — 12 July 526 –22 September 530. Subject of the(Ostrogothic) Kingdom of Italy of Roman descent.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -666,7 +666,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3055,
     "slug": "pope-boniface-ii",
-    "title": "Pope Boniface II (55º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope Boniface II (55th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "Boniface II — 22 September 530 –17 October 532. Ostrogoth; first Germanic pope.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -678,7 +678,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3056,
     "slug": "pope-john-ii",
-    "title": "Pope John II (56º): Biography, Pontificate & Legacy",
+    "title": "Pope John II (56th): Biography, Pontificate & Legacy",
     "excerpt": "John II — 2 January 533 –8 May 535. Roman citizen, later a subject of the(Ostrogothic) Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -690,7 +690,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3057,
     "slug": "pope-st-agapetus-i",
-    "title": "Pope St. Agapetus I (57º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Agapetus I (57th): Biography, Pontificate & Legacy",
     "excerpt": "St. Agapetus I — 13 May 535 –22 April 536. Subject of the(Ostrogothic) Kingdom of Italy of Roman descent.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -702,7 +702,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3058,
     "slug": "pope-st-silverius",
-    "title": "Pope St. Silverius (58º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Silverius (58th): Biography, Pontificate & Legacy",
     "excerpt": "St. Silverius — 8 June 536 –11 March 537. Subject of the(Ostrogothic) Kingdom of Italy of Roman descent.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -714,7 +714,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3059,
     "slug": "pope-vigilius",
-    "title": "Pope Vigilius (59º): Biography, Pontificate & Legacy",
+    "title": "Pope Vigilius (59th): Biography, Pontificate & Legacy",
     "excerpt": "Vigilius — 29 March 537 –7 June 555. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -726,7 +726,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3060,
     "slug": "pope-pelagius-i",
-    "title": "Pope Pelagius I (60º): Biography, Pontificate & Legacy",
+    "title": "Pope Pelagius I (60th): Biography, Pontificate & Legacy",
     "excerpt": "Pelagius I — 16 April 556 –4 March 561. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -738,7 +738,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3061,
     "slug": "pope-john-iii",
-    "title": "Pope John III (61º): Biography, Pontificate & Legacy",
+    "title": "Pope John III (61st): Biography, Pontificate & Legacy",
     "excerpt": "John III — 17 July 561 –13 July 574. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -750,7 +750,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3062,
     "slug": "pope-benedict-i",
-    "title": "Pope Benedict I (62º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict I (62nd): Biography, Pontificate & Legacy",
     "excerpt": "Benedict I — 2 June 575 –30 July 579. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -762,7 +762,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3063,
     "slug": "pope-pelagius-ii",
-    "title": "Pope Pelagius II (63º): Biography, Pontificate & Legacy",
+    "title": "Pope Pelagius II (63rd): Biography, Pontificate & Legacy",
     "excerpt": "Pelagius II — 26 November 579 –7 February 590. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -774,7 +774,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3064,
     "slug": "pope-st-gregory-i-the-great",
-    "title": "Pope St. Gregory I the Great (64º): Biography, Legacy & Medieval Church",
+    "title": "Pope St. Gregory I the Great (64th): Biography, Legacy & Medieval Church",
     "excerpt": "St. Gregory I the Great — 3 September 590 –12 March 604. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -786,7 +786,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3065,
     "slug": "pope-sabinian",
-    "title": "Pope Sabinian (65º): Biography, Pontificate & Legacy",
+    "title": "Pope Sabinian (65th): Biography, Pontificate & Legacy",
     "excerpt": "Sabinian — 13 September 604 –22 February 606. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -798,7 +798,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3066,
     "slug": "pope-boniface-iii",
-    "title": "Pope Boniface III (66º): Biography, Pontificate & Legacy",
+    "title": "Pope Boniface III (66th): Biography, Pontificate & Legacy",
     "excerpt": "Boniface III — 19 February 607 –12 November 607. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -810,7 +810,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3067,
     "slug": "pope-st-boniface-iv",
-    "title": "Pope St. Boniface IV (67º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Boniface IV (67th): Biography, Pontificate & Legacy",
     "excerpt": "St. Boniface IV — 15 September 608 –8 May 615. Subject of the(Ostrogothic) Kingdom of Italy, later a(Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -822,7 +822,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3068,
     "slug": "pope-st-adeodatus-i",
-    "title": "Pope St. Adeodatus I (68º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Adeodatus I (68th): Biography, Pontificate & Legacy",
     "excerpt": "St. Adeodatus I — 13 November 615 –8 November 618. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -834,7 +834,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3069,
     "slug": "pope-boniface-v",
-    "title": "Pope Boniface V (69º): Biography, Pontificate & Legacy",
+    "title": "Pope Boniface V (69th): Biography, Pontificate & Legacy",
     "excerpt": "Boniface V — 23 December 619 –25 October 625. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -846,7 +846,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3070,
     "slug": "pope-honorius-i",
-    "title": "Pope Honorius I (70º): Biography, Pontificate & Legacy",
+    "title": "Pope Honorius I (70th): Biography, Pontificate & Legacy",
     "excerpt": "Honorius I — 27 October 625 –12 October 638. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -858,7 +858,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3071,
     "slug": "pope-severinus",
-    "title": "Pope Severinus (71º): Biography, Pontificate & Legacy",
+    "title": "Pope Severinus (71st): Biography, Pontificate & Legacy",
     "excerpt": "Severinus — 28 May 640 –2 August 640. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -870,7 +870,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3072,
     "slug": "pope-john-iv",
-    "title": "Pope John IV (72º): Biography, Pontificate & Legacy",
+    "title": "Pope John IV (72nd): Biography, Pontificate & Legacy",
     "excerpt": "John IV — 24 December 640 –12 October 642. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -882,7 +882,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3073,
     "slug": "pope-theodore-i",
-    "title": "Pope Theodore I (73º): Lateran Council — Complete Guide",
+    "title": "Pope Theodore I (73rd): Lateran Council — Complete Guide",
     "excerpt": "Theodore I — 24 November 642 –14 May 649. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -894,7 +894,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3074,
     "slug": "pope-st-martin-i",
-    "title": "Pope St. Martin I (74º): Martyrdom & Sainthood — Complete Guide",
+    "title": "Pope St. Martin I (74th): Martyrdom & Sainthood — Complete Guide",
     "excerpt": "St. Martin I — 5 July 649 –653 or 654 at most. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -906,7 +906,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3075,
     "slug": "pope-st-eugene-i",
-    "title": "Pope St. Eugene I (75º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Eugene I (75th): Biography, Pontificate & Legacy",
     "excerpt": "St. Eugene I — 10 August 654 –2 June 657. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -918,7 +918,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3076,
     "slug": "pope-st-vitalian",
-    "title": "Pope St. Vitalian (76º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Vitalian (76th): Biography, Pontificate & Legacy",
     "excerpt": "St. Vitalian — 30 July 657 –27 January 672. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -930,7 +930,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3077,
     "slug": "pope-adeodatus-ii",
-    "title": "Pope Adeodatus II (77º): Biography, Pontificate & Legacy",
+    "title": "Pope Adeodatus II (77th): Biography, Pontificate & Legacy",
     "excerpt": "Adeodatus II — 11 April 672 –17 June 676. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -942,7 +942,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3078,
     "slug": "pope-donus",
-    "title": "Pope Donus (78º): Biography, Pontificate & Legacy",
+    "title": "Pope Donus (78th): Biography, Pontificate & Legacy",
     "excerpt": "Donus — 2 November 676 –11 April 678. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -954,7 +954,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3079,
     "slug": "pope-st-agatho",
-    "title": "Pope St. Agatho (79º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Agatho (79th): Biography, Pontificate & Legacy",
     "excerpt": "St. Agatho — 27 June 678 –10 January 681. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -966,8 +966,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3080,
     "slug": "pope-st-leo-ii-leo-secundus",
-    "title": "Pope St. Leo II LEO Secundus (80º): Biography, Pontificate & Legacy",
-    "excerpt": "St. Leo II LEO Secundus — 17 August 682 –3 July 683. (Eastern) Roman citizen.",
+    "title": "Pope St. Leo II (80th): Biography, Pontificate & Legacy",
+    "excerpt": "St. Leo II — 17 August 682 –3 July 683. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -978,7 +978,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3081,
     "slug": "pope-st-benedict-ii",
-    "title": "Pope St. Benedict II (81º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Benedict II (81st): Biography, Pontificate & Legacy",
     "excerpt": "St. Benedict II — 26 June 684 –8 May 685. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -990,7 +990,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3082,
     "slug": "pope-john-v",
-    "title": "Pope John V (82º): Biography, Pontificate & Legacy",
+    "title": "Pope John V (82nd): Biography, Pontificate & Legacy",
     "excerpt": "John V — 23 July 685 –2 August 686. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1002,7 +1002,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3083,
     "slug": "pope-conon",
-    "title": "Pope Conon (83º): Biography, Pontificate & Legacy",
+    "title": "Pope Conon (83rd): Biography, Pontificate & Legacy",
     "excerpt": "Conon — 21 October 686 –21 September 687. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1014,7 +1014,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3084,
     "slug": "pope-st-sergius-i",
-    "title": "Pope St. Sergius I (84º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Sergius I (84th): Biography, Pontificate & Legacy",
     "excerpt": "St. Sergius I — 15 December 687 –8 September 701. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1026,7 +1026,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3085,
     "slug": "pope-john-vi",
-    "title": "Pope John VI (85º): Biography, Pontificate & Legacy",
+    "title": "Pope John VI (85th): Biography, Pontificate & Legacy",
     "excerpt": "John VI — 30 October 701 –11 January 705. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1038,7 +1038,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3086,
     "slug": "pope-john-vii",
-    "title": "Pope John VII (86º): Biography, Pontificate & Legacy",
+    "title": "Pope John VII (86th): Biography, Pontificate & Legacy",
     "excerpt": "John VII — 1 March 705 –18 October 707. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1050,7 +1050,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3087,
     "slug": "pope-sisinnius",
-    "title": "Pope Sisinnius (87º): Biography, Pontificate & Legacy",
+    "title": "Pope Sisinnius (87th): Biography, Pontificate & Legacy",
     "excerpt": "Sisinnius — 15 January 708 –4 February 708. Subject of the Rashidun Caliphate.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1062,7 +1062,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3088,
     "slug": "pope-constantine",
-    "title": "Pope Constantine (88º): Biography, Pontificate & Legacy",
+    "title": "Pope Constantine (88th): Biography, Pontificate & Legacy",
     "excerpt": "Constantine — 25 March 708 –9 April 715. Subject of the Umayyad Caliphate.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1074,7 +1074,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3089,
     "slug": "pope-st-gregory-ii",
-    "title": "Pope St. Gregory II (89º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Gregory II (89th): Biography, Pontificate & Legacy",
     "excerpt": "St. Gregory II — 19 May 715 –11 February 731. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1086,7 +1086,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3090,
     "slug": "pope-st-gregory-iii",
-    "title": "Pope St. Gregory III (90º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Gregory III (90th): Biography, Pontificate & Legacy",
     "excerpt": "St. Gregory III — 18 March 731 –28 November 741. Subject of the Umayyad Caliphate; last pope from Syria.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -1098,7 +1098,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3091,
     "slug": "pope-st-zachary",
-    "title": "Pope St. Zachary (91º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Zachary (91st): Biography, Pontificate & Legacy",
     "excerpt": "St. Zachary — 3 December 741 –15 March 752. (Eastern) Roman citizen.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1110,7 +1110,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3092,
     "slug": "pope-stephen-ii",
-    "title": "Pope Stephen II (92º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen II (92nd): Biography, Pontificate & Legacy",
     "excerpt": "Stephen II — 26 March 752 –26 April 757. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1122,7 +1122,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3093,
     "slug": "pope-st-paul-i",
-    "title": "Pope St. Paul I (93º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Paul I (93rd): Biography, Pontificate & Legacy",
     "excerpt": "St. Paul I — 29 May 757 –28 June 767. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1134,7 +1134,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3094,
     "slug": "pope-stephen-iii",
-    "title": "Pope Stephen III (94º): Lateran Council — Complete Guide",
+    "title": "Pope Stephen III (94th): Lateran Council — Complete Guide",
     "excerpt": "Stephen III — 7 August 768 –24 January 772. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1146,7 +1146,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3095,
     "slug": "pope-adrian-i",
-    "title": "Pope Adrian I (95º): Biography, Pontificate & Legacy",
+    "title": "Pope Adrian I (95th): Biography, Pontificate & Legacy",
     "excerpt": "Adrian I — 1 February 772 –26 December 795. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -1158,8 +1158,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3096,
     "slug": "pope-st-leo-iii-leo-tertius",
-    "title": "Pope St. Leo III LEO Tertius (96º): Biography, Pontificate & Legacy",
-    "excerpt": "St. Leo III LEO Tertius — 26 December 795 –12 June 816. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
+    "title": "Pope St. Leo III (96th): Biography, Pontificate & Legacy",
+    "excerpt": "St. Leo III — 26 December 795 –12 June 816. (Eastern) Roman citizen, later the sovereign of the independent Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
     "category": "Popes",
@@ -1170,7 +1170,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3097,
     "slug": "pope-stephen-iv",
-    "title": "Pope Stephen IV (97º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen IV (97th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen IV — 22 June 816 –24 January 817. First pope born in Rome after breaking away from the (Eastern) Roman Empire.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1182,7 +1182,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3098,
     "slug": "pope-st-paschal-i",
-    "title": "Pope St. Paschal I (98º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Paschal I (98th): Biography, Pontificate & Legacy",
     "excerpt": "St. Paschal I — 25 January 817 –11 February 824. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -1194,7 +1194,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3099,
     "slug": "pope-eugene-ii",
-    "title": "Pope Eugene II (99º): Biography, Pontificate & Legacy",
+    "title": "Pope Eugene II (99th): Biography, Pontificate & Legacy",
     "excerpt": "Eugene II — 6 June 824 –27 August 827. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1206,7 +1206,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3100,
     "slug": "pope-valentine",
-    "title": "Pope Valentine (100º): Biography, Pontificate & Legacy",
+    "title": "Pope Valentine (100th): Biography, Pontificate & Legacy",
     "excerpt": "Valentine — 31 August 827 –10 October 827. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1218,7 +1218,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3101,
     "slug": "pope-gregory-iv",
-    "title": "Pope Gregory IV (101º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory IV (101st): Biography, Pontificate & Legacy",
     "excerpt": "Gregory IV — 20 December 827 –25 January 844. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1230,7 +1230,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3102,
     "slug": "pope-sergius-ii",
-    "title": "Pope Sergius II (102º): Biography, Pontificate & Legacy",
+    "title": "Pope Sergius II (102nd): Biography, Pontificate & Legacy",
     "excerpt": "Sergius II — 25 January 844 –27 January 847. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1242,8 +1242,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3103,
     "slug": "pope-st-leo-iv-leo-quartus",
-    "title": "Pope St. Leo IV LEO Quartus (103º): Biography, Pontificate & Legacy",
-    "excerpt": "St. Leo IV LEO Quartus — 10 April 847 –17 July 855. Subject and later the sovereign of the Papal States.",
+    "title": "Pope St. Leo IV (103rd): Biography, Pontificate & Legacy",
+    "excerpt": "St. Leo IV — 10 April 847 –17 July 855. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
     "category": "Popes",
@@ -1254,7 +1254,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3104,
     "slug": "pope-benedict-iii",
-    "title": "Pope Benedict III (104º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict III (104th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict III — 29 September 855 –17 April 858. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1266,7 +1266,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3105,
     "slug": "pope-st-nicholas-i-the-great",
-    "title": "Pope St. Nicholas I the Great (105º): the Great — Complete Guide",
+    "title": "Pope St. Nicholas I the Great (105th): the Great — Complete Guide",
     "excerpt": "St. Nicholas I the Great — 24 April 858 –13 November 867. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -1278,7 +1278,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3106,
     "slug": "pope-adrian-ii",
-    "title": "Pope Adrian II (106º): Biography, Pontificate & Legacy",
+    "title": "Pope Adrian II (106th): Biography, Pontificate & Legacy",
     "excerpt": "Adrian II — 14 December 867 –14 December 872. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1290,7 +1290,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3107,
     "slug": "pope-john-viii",
-    "title": "Pope John VIII (107º): Biography, Pontificate & Legacy",
+    "title": "Pope John VIII (107th): Biography, Pontificate & Legacy",
     "excerpt": "John VIII — 14 December 872 –16 December 882. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1302,7 +1302,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3108,
     "slug": "pope-marinus-i",
-    "title": "Pope Marinus I (108º): Biography, Pontificate & Legacy",
+    "title": "Pope Marinus I (108th): Biography, Pontificate & Legacy",
     "excerpt": "Marinus I — 16 December 882 –15 May 884. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1314,7 +1314,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3109,
     "slug": "pope-st-adrian-iii",
-    "title": "Pope St. Adrian III (109º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Adrian III (109th): Biography, Pontificate & Legacy",
     "excerpt": "St. Adrian III — 17 May 884 –8 July 885. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1326,7 +1326,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3110,
     "slug": "pope-stephen-v",
-    "title": "Pope Stephen V (110º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen V (110th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen V — September 885 –14 September 891. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1338,7 +1338,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3111,
     "slug": "pope-formosus",
-    "title": "Pope Formosus (111º): Biography, Pontificate & Legacy",
+    "title": "Pope Formosus and the Cadaver Synod: The Trial of a Dead Pope",
     "excerpt": "Formosus — 6 October 891 –4 April 896. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1350,7 +1350,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3112,
     "slug": "pope-boniface-vi",
-    "title": "Pope Boniface VI (112º): Biography, Pontificate & Legacy",
+    "title": "Pope Boniface VI (112th): Biography, Pontificate & Legacy",
     "excerpt": "Boniface VI — 11 April 896 –26 April 896. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1362,7 +1362,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3113,
     "slug": "pope-stephen-vi",
-    "title": "Pope Stephen VI (113º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen VI (113th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen VI — 22 May 896 –14 August 897. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1374,7 +1374,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3114,
     "slug": "pope-romanus",
-    "title": "Pope Romanus (114º): Biography, Pontificate & Legacy",
+    "title": "Pope Romanus (114th): Biography, Pontificate & Legacy",
     "excerpt": "Romanus — 14 August 897 –November 897. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1386,7 +1386,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3115,
     "slug": "pope-theodore-ii",
-    "title": "Pope Theodore II (115º): Biography, Pontificate & Legacy",
+    "title": "Pope Theodore II (115th): Biography, Pontificate & Legacy",
     "excerpt": "Theodore II — December 897 –20 December 897. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1398,7 +1398,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3116,
     "slug": "pope-john-ix",
-    "title": "Pope John IX (116º): Biography, Pontificate & Legacy",
+    "title": "Pope John IX (116th): Biography, Pontificate & Legacy",
     "excerpt": "John IX — 18 January 898 –5 January 900. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1410,7 +1410,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3117,
     "slug": "pope-benedict-iv",
-    "title": "Pope Benedict IV (117º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict IV (117th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict IV — 1 February 900 –30 July 903. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1422,8 +1422,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3118,
     "slug": "pope-leo-v-leo-quintus",
-    "title": "Pope Leo V LEO Quintus (118º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo V LEO Quintus — 30 July 903 –December 903. Subject and later the sovereign of the Papal States.",
+    "title": "Pope Leo V (118th): Biography, Pontificate & Legacy",
+    "excerpt": "Leo V — 30 July 903 –December 903. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -1434,7 +1434,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3119,
     "slug": "pope-sergius-iii",
-    "title": "Pope Sergius III (119º): Biography, Pontificate & Legacy",
+    "title": "Pope Sergius III (119th): Biography, Pontificate & Legacy",
     "excerpt": "Sergius III — 29 January 904 –14 April 911. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1446,7 +1446,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3120,
     "slug": "pope-anastasius-iii",
-    "title": "Pope Anastasius III (120º): Biography, Pontificate & Legacy",
+    "title": "Pope Anastasius III (120th): Biography, Pontificate & Legacy",
     "excerpt": "Anastasius III — 14 April 911 –June 913. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1458,7 +1458,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3121,
     "slug": "pope-lando",
-    "title": "Pope Lando (121º): Biography, Pontificate & Legacy",
+    "title": "Pope Lando (121st): Biography, Pontificate & Legacy",
     "excerpt": "Lando — 7 July 913 –5 February 914. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1470,7 +1470,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3122,
     "slug": "pope-john-x",
-    "title": "Pope John X (122º): Biography, Pontificate & Legacy",
+    "title": "Pope John X (122nd): Biography, Pontificate & Legacy",
     "excerpt": "John X — March 914 –28 May 928. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1482,8 +1482,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3123,
     "slug": "pope-leo-vi-leo-sextus",
-    "title": "Pope Leo VI LEO Sextus (123º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo VI LEO Sextus — 28 May 928 –February 929. Subject and later the sovereign of the Papal States.",
+    "title": "Pope Leo VI (123rd): Biography, Pontificate & Legacy",
+    "excerpt": "Leo VI — 28 May 928 –February 929. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -1494,7 +1494,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3124,
     "slug": "pope-stephen-vii",
-    "title": "Pope Stephen VII (124º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen VII (124th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen VII — 3 February 929 –13 February 931. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1506,7 +1506,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3125,
     "slug": "pope-john-xi",
-    "title": "Pope John XI (125º): Biography, Pontificate & Legacy",
+    "title": "Pope John XI (125th): Biography, Pontificate & Legacy",
     "excerpt": "John XI — 15 March 931 –December 935. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1518,8 +1518,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3126,
     "slug": "pope-leo-vii-leo-septimus",
-    "title": "Pope Leo VII LEO Septimus (126º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo VII LEO Septimus — 3 January 936 –13 July 939. Subject and later the sovereign of the Papal States.",
+    "title": "Pope Leo VII (126th): Biography, Pontificate & Legacy",
+    "excerpt": "Leo VII — 3 January 936 –13 July 939. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -1530,7 +1530,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3127,
     "slug": "pope-stephen-viii",
-    "title": "Pope Stephen VIII (127º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen VIII (127th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen VIII — 14 July 939 –30 October 942. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1542,7 +1542,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3128,
     "slug": "pope-marinus-ii",
-    "title": "Pope Marinus II (128º): Biography, Pontificate & Legacy",
+    "title": "Pope Marinus II (128th): Biography, Pontificate & Legacy",
     "excerpt": "Marinus II — 30 October 942 –1 May 946. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1554,7 +1554,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3129,
     "slug": "pope-agapetus-ii",
-    "title": "Pope Agapetus II (129º): Biography, Pontificate & Legacy",
+    "title": "Pope Agapetus II (129th): Biography, Pontificate & Legacy",
     "excerpt": "Agapetus II — 10 May 946 –8 November 955. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1566,7 +1566,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3130,
     "slug": "pope-john-xii",
-    "title": "Pope John XII (130º): Biography, Pontificate & Legacy",
+    "title": "Pope John XII (130th): Biography, Pontificate & Legacy",
     "excerpt": "John XII — 16 December 955 –6 December 963. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1578,7 +1578,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3131,
     "slug": "pope-benedict-v",
-    "title": "Pope Benedict V (131º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict V (131st): Biography, Pontificate & Legacy",
     "excerpt": "Benedict V — 22 May 964 –23 June 964. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1590,8 +1590,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3132,
     "slug": "pope-leo-viii-leo-octavus",
-    "title": "Pope Leo VIII LEO Octavus (132º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo VIII LEO Octavus — 23 June 964 –1 March 965. Subject and later the sovereign of the Papal States.",
+    "title": "Pope Leo VIII (132nd): Biography, Pontificate & Legacy",
+    "excerpt": "Leo VIII — 23 June 964 –1 March 965. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -1602,7 +1602,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3133,
     "slug": "pope-john-xiii",
-    "title": "Pope John XIII (133º): Biography, Pontificate & Legacy",
+    "title": "Pope John XIII (133rd): Biography, Pontificate & Legacy",
     "excerpt": "John XIII — 1 October 965 –6 September 972. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1614,7 +1614,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3134,
     "slug": "pope-benedict-vi",
-    "title": "Pope Benedict VI (134º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict VI (134th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict VI — 19 January 973 –8 June 974. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1626,7 +1626,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3135,
     "slug": "pope-benedict-vii",
-    "title": "Pope Benedict VII (135º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict VII (135th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict VII — October 974 –10 July 983. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "9 min",
@@ -1638,7 +1638,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3136,
     "slug": "pope-john-xiv",
-    "title": "Pope John XIV (136º): Biography, Pontificate & Legacy",
+    "title": "Pope John XIV (136th): Biography, Pontificate & Legacy",
     "excerpt": "John XIV — December 983 –20 August 984. Subject of the Kingdom of Italy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1650,7 +1650,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3137,
     "slug": "pope-john-xv",
-    "title": "Pope John XV (137º): Biography, Pontificate & Legacy",
+    "title": "Pope John XV (137th): Biography, Pontificate & Legacy",
     "excerpt": "John XV — 20 August 985 –1 April 996. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1662,7 +1662,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3138,
     "slug": "pope-gregory-v",
-    "title": "Pope Gregory V (138º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory V (138th): Biography, Pontificate & Legacy",
     "excerpt": "Gregory V — 3 May 996 –18 February 999. Subject of the Duchy of Carinthia.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1674,7 +1674,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3139,
     "slug": "pope-sylvester-ii",
-    "title": "Pope Sylvester II (139º): Biography, Pontificate & Legacy",
+    "title": "Pope Sylvester II (139th): Biography, Pontificate & Legacy",
     "excerpt": "Sylvester II — 2 April 999 –12 May 1003. Subject of the Kingdom of the West Franks(later renamed Kingdom of France).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1686,7 +1686,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3140,
     "slug": "pope-john-xvii",
-    "title": "Pope John XVII (140º): Biography, Pontificate & Legacy",
+    "title": "Pope John XVII (140th): Biography, Pontificate & Legacy",
     "excerpt": "John XVII — 16 May 1003 –6 November 1003. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1698,7 +1698,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3141,
     "slug": "pope-john",
-    "title": "Pope John (141º): Biography, Pontificate & Legacy",
+    "title": "Pope John (141st): Biography, Pontificate & Legacy",
     "excerpt": "John — 25 December 1003 –18 July 1009. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1710,7 +1710,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3142,
     "slug": "pope-sergius-iv",
-    "title": "Pope Sergius IV (142º): Biography, Pontificate & Legacy",
+    "title": "Pope Sergius IV (142nd): Biography, Pontificate & Legacy",
     "excerpt": "Sergius IV — 31 July 1009 –12 May 1012. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1722,7 +1722,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3143,
     "slug": "pope-benedict-viii",
-    "title": "Pope Benedict VIII (143º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict VIII (143rd): Biography, Pontificate & Legacy",
     "excerpt": "Benedict VIII — 18 May 1012 –9 April 1024. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1734,7 +1734,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3144,
     "slug": "pope-john-xix",
-    "title": "Pope John XIX (144º): Biography, Pontificate & Legacy",
+    "title": "Pope John XIX (144th): Biography, Pontificate & Legacy",
     "excerpt": "John XIX — 14 May 1024 –6 October 1032. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1746,7 +1746,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3145,
     "slug": "pope-benedict-ix",
-    "title": "Pope Benedict IX (145º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict IX (145th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict IX — 21 October 1032 –31 December 1044. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1758,7 +1758,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3146,
     "slug": "pope-sylvester-iii",
-    "title": "Pope Sylvester III (146º): Biography, Pontificate & Legacy",
+    "title": "Pope Sylvester III (146th): Biography, Pontificate & Legacy",
     "excerpt": "Sylvester III — 13 January 1045 –10 March 1045. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1770,7 +1770,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3147,
     "slug": "pope-benedict-ix-147",
-    "title": "Pope Benedict IX (147º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict IX (147th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict IX — 10 March 1045 –1 May 1045. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1782,7 +1782,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3148,
     "slug": "pope-gregory-vi",
-    "title": "Pope Gregory VI (148º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory VI (148th): Biography, Pontificate & Legacy",
     "excerpt": "Gregory VI — 1 May 1045 –20 December 1046. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1794,7 +1794,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3149,
     "slug": "pope-clement-ii",
-    "title": "Pope Clement II (149º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement II (149th): Biography, Pontificate & Legacy",
     "excerpt": "Clement II — 24 December 1046 –9 October 1047. Subject of the Duchy of Saxony.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1806,7 +1806,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3150,
     "slug": "pope-benedict-ix-150",
-    "title": "Pope Benedict IX (150º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict IX (150th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict IX — 8 November 1047 –17 July 1048. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1818,7 +1818,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3151,
     "slug": "pope-damasus-ii",
-    "title": "Pope Damasus II (151º): Biography, Pontificate & Legacy",
+    "title": "Pope Damasus II (151st): Biography, Pontificate & Legacy",
     "excerpt": "Damasus II — 17 July 1048 –9 August 1048. Subject of the Duchy of Bavaria.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1830,8 +1830,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3152,
     "slug": "pope-st-leo-ix-leo-nonus",
-    "title": "Pope St. Leo IX LEO Nonus (152º): Biography, Pontificate & Legacy",
-    "excerpt": "St. Leo IX LEO Nonus — 12 February 1049 –19 April 1054. Subject of the Duchy of Swabia.",
+    "title": "Pope St. Leo IX (152nd): Biography, Pontificate & Legacy",
+    "excerpt": "St. Leo IX — 12 February 1049 –19 April 1054. Subject of the Duchy of Swabia.",
     "date": "2026-05-30",
     "readTime": "12 min",
     "category": "Popes",
@@ -1842,7 +1842,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3153,
     "slug": "pope-victor-ii",
-    "title": "Pope Victor II (153º): Biography, Pontificate & Legacy",
+    "title": "Pope Victor II (153rd): Biography, Pontificate & Legacy",
     "excerpt": "Victor II — 13 April 1055 –28 July 1057. Subject of the Duchy of Swabia.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1854,7 +1854,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3154,
     "slug": "pope-stephen-ix",
-    "title": "Pope Stephen IX (154º): Biography, Pontificate & Legacy",
+    "title": "Pope Stephen IX (154th): Biography, Pontificate & Legacy",
     "excerpt": "Stephen IX — 2 August 1057 –29 March 1058. Subject of the Duchy of Lorraine.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1866,7 +1866,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3155,
     "slug": "pope-nicholas-ii",
-    "title": "Pope Nicholas II (155º): Biography, Pontificate & Legacy",
+    "title": "Pope Nicholas II (155th): Biography, Pontificate & Legacy",
     "excerpt": "Nicholas II — 6 December 1058 –27 July 1061. Subject of the County of Savoy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1878,7 +1878,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3156,
     "slug": "pope-alexander-ii",
-    "title": "Pope Alexander II (156º): Biography, Pontificate & Legacy",
+    "title": "Pope Alexander II (156th): Biography, Pontificate & Legacy",
     "excerpt": "Alexander II — 30 September 1061–21 April 1073. Citizen of the Free Commune of Milan.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1890,7 +1890,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3157,
     "slug": "pope-st-gregory-vii",
-    "title": "Pope St. Gregory VII (157º): Canossa, Reform & Church vs. State",
+    "title": "Pope St. Gregory VII (157th): Canossa, Reform & Church vs. State",
     "excerpt": "St. Gregory VII — 22 April 1073–25 May 1085. Subject of the March of Tuscany.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -1902,7 +1902,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3158,
     "slug": "pope-bl-victor-iii",
-    "title": "Pope Bl. Victor III (158º): Biography, Pontificate & Legacy",
+    "title": "Pope Bl. Victor III (158th): Biography, Pontificate & Legacy",
     "excerpt": "Bl. Victor III — 24 May 1086–16 September 1087. Subject of the Duchy of Benevento.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1914,7 +1914,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3159,
     "slug": "pope-bl-urban-ii",
-    "title": "Pope Bl. Urban II (159º): Crusades — Complete Guide",
+    "title": "Pope Bl. Urban II (159th): Crusades — Complete Guide",
     "excerpt": "Bl. Urban II — 12 March 1088–29 July 1099. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1926,7 +1926,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3160,
     "slug": "pope-paschal-ii",
-    "title": "Pope Paschal II (160º): Biography, Pontificate & Legacy",
+    "title": "Pope Paschal II (160th): Biography, Pontificate & Legacy",
     "excerpt": "Paschal II — 13 August 1099–21 January 1118. Subject of the March of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1938,7 +1938,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3161,
     "slug": "pope-gelasius-ii",
-    "title": "Pope Gelasius II (161º): Biography, Pontificate & Legacy",
+    "title": "Pope Gelasius II (161st): Biography, Pontificate & Legacy",
     "excerpt": "Gelasius II — 24 January 1118–29 January 1119. Subject of the Duchy of Gaeta.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1950,7 +1950,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3162,
     "slug": "pope-callixtus-ii",
-    "title": "Pope Callixtus II (162º): Biography, Pontificate & Legacy",
+    "title": "Pope Callixtus II (162nd): Biography, Pontificate & Legacy",
     "excerpt": "Callixtus II — 2 February 1119–13 December 1124. Subject of the County of Burgundy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1962,7 +1962,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3163,
     "slug": "pope-honorius-ii",
-    "title": "Pope Honorius II (163º): Biography, Pontificate & Legacy",
+    "title": "Pope Honorius II (163rd): Biography, Pontificate & Legacy",
     "excerpt": "Honorius II — 21 December 1124–13 February 1130. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1974,7 +1974,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3164,
     "slug": "pope-innocent-ii",
-    "title": "Pope Innocent II (164º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent II (164th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent II — 14 February 1130–24 September 1143. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1986,7 +1986,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3165,
     "slug": "pope-celestine-ii",
-    "title": "Pope Celestine II (165º): Biography, Pontificate & Legacy",
+    "title": "Pope Celestine II (165th): Biography, Pontificate & Legacy",
     "excerpt": "Celestine II — 26 September 1143–8 March 1144. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -1998,7 +1998,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3166,
     "slug": "pope-lucius-ii",
-    "title": "Pope Lucius II (166º): Biography, Pontificate & Legacy",
+    "title": "Pope Lucius II (166th): Biography, Pontificate & Legacy",
     "excerpt": "Lucius II — 12 March 1144–15 February 1145. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2010,7 +2010,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3167,
     "slug": "pope-bl-eugene-iii",
-    "title": "Pope Bl. Eugene III (167º): Crusades — Complete Guide",
+    "title": "Pope Bl. Eugene III (167th): Crusades — Complete Guide",
     "excerpt": "Bl. Eugene III — 15 February 1145–8 July 1153. Citizen of the Republic of Pisa.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2022,7 +2022,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3168,
     "slug": "pope-anastasius-iv",
-    "title": "Pope Anastasius IV (168º): Biography, Pontificate & Legacy",
+    "title": "Pope Anastasius IV (168th): Biography, Pontificate & Legacy",
     "excerpt": "Anastasius IV — 12 July 1153–3 December 1154. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2034,7 +2034,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3169,
     "slug": "pope-adrian-iv",
-    "title": "Pope Adrian IV (169º): Biography, Pontificate & Legacy",
+    "title": "Pope Adrian IV (169th): Biography, Pontificate & Legacy",
     "excerpt": "Adrian IV — 4 December 1154–1 September 1159. Subject of the Kingdom of England.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2046,7 +2046,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3170,
     "slug": "pope-alexander-iii",
-    "title": "Pope Alexander III (170º): Biography, Pontificate & Legacy",
+    "title": "Pope Alexander III (170th): Biography, Pontificate & Legacy",
     "excerpt": "Alexander III — 7 September 1159–30 August 1181. Subject of the March of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2058,7 +2058,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3171,
     "slug": "pope-lucius-iii",
-    "title": "Pope Lucius III (171º): Biography, Pontificate & Legacy",
+    "title": "Pope Lucius III (171st): Biography, Pontificate & Legacy",
     "excerpt": "Lucius III — 1 September 1181–25 November 1185. Subject of the March of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2070,7 +2070,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3172,
     "slug": "pope-urban-iii",
-    "title": "Pope Urban III (172º): Biography, Pontificate & Legacy",
+    "title": "Pope Urban III (172nd): Biography, Pontificate & Legacy",
     "excerpt": "Urban III — 25 November 1185–20 October 1187. Was of Italian ethnicity.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2082,7 +2082,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3173,
     "slug": "pope-gregory-viii",
-    "title": "Pope Gregory VIII (173º): Crusades — Complete Guide",
+    "title": "Pope Gregory VIII (173rd): Crusades — Complete Guide",
     "excerpt": "Gregory VIII — 21 October 1187–17 December 1187. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2094,7 +2094,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3174,
     "slug": "pope-clement-iii",
-    "title": "Pope Clement III (174º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement III (174th): Biography, Pontificate & Legacy",
     "excerpt": "Clement III — 19 December 1187–20 March 1191. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2106,7 +2106,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3175,
     "slug": "pope-celestine-iii",
-    "title": "Pope Celestine III (175º): Biography, Pontificate & Legacy",
+    "title": "Pope Celestine III (175th): Biography, Pontificate & Legacy",
     "excerpt": "Celestine III — 30 March 1191–8 January 1198. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2118,7 +2118,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3176,
     "slug": "pope-innocent-iii",
-    "title": "Pope Innocent III (176º): Lateran IV, Power & Medieval Papacy",
+    "title": "Pope Innocent III (176th): Lateran IV, Power & Medieval Papacy",
     "excerpt": "Innocent III — 8 January 1198–16 July 1216. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2130,7 +2130,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3177,
     "slug": "pope-honorius-iii",
-    "title": "Pope Honorius III (177º): Crusades — Complete Guide",
+    "title": "Pope Honorius III (177th): Crusades — Complete Guide",
     "excerpt": "Honorius III — 18 July 1216–18 March 1227. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2142,7 +2142,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3178,
     "slug": "pope-gregory-ix",
-    "title": "Pope Gregory IX (178º): Crusades — Complete Guide",
+    "title": "Pope Gregory IX (178th): Crusades — Complete Guide",
     "excerpt": "Gregory IX — 19 March 1227–22 August 1241. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2154,7 +2154,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3179,
     "slug": "pope-celestine-iv",
-    "title": "Pope Celestine IV (179º): Biography, Pontificate & Legacy",
+    "title": "Pope Celestine IV (179th): Biography, Pontificate & Legacy",
     "excerpt": "Celestine IV — 25 October 1241–10 November 1241. Citizen of the Free Commune of Milan.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2166,7 +2166,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3180,
     "slug": "pope-innocent-iv",
-    "title": "Pope Innocent IV (180º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent IV (180th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent IV — 25 June 1243–7 December 1254. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2178,7 +2178,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3181,
     "slug": "pope-alexander-iv",
-    "title": "Pope Alexander IV (181º): Biography, Pontificate & Legacy",
+    "title": "Pope Alexander IV (181st): Biography, Pontificate & Legacy",
     "excerpt": "Alexander IV — 12 December 1254–25 May 1261. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2190,7 +2190,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3182,
     "slug": "pope-urban-iv",
-    "title": "Pope Urban IV (182º): Biography, Pontificate & Legacy",
+    "title": "Pope Urban IV (182nd): Biography, Pontificate & Legacy",
     "excerpt": "Urban IV — 29 August 1261–2 October 1264. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2202,7 +2202,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3183,
     "slug": "pope-clement-iv",
-    "title": "Pope Clement IV (183º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement IV (183rd): Biography, Pontificate & Legacy",
     "excerpt": "Clement IV — 5 February 1265–29 November 1268. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2214,7 +2214,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3184,
     "slug": "pope-bl-gregory-x",
-    "title": "Pope Bl. Gregory X (184º): Biography, Pontificate & Legacy",
+    "title": "Pope Bl. Gregory X (184th): Biography, Pontificate & Legacy",
     "excerpt": "Bl. Gregory X — 1 September 1271–10 January 1276. Citizen of the Free Commune of Piacenza.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2226,7 +2226,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3185,
     "slug": "pope-bl-innocent-v",
-    "title": "Pope Bl. Innocent V (185º): Biography, Pontificate & Legacy",
+    "title": "Pope Bl. Innocent V (185th): Biography, Pontificate & Legacy",
     "excerpt": "Bl. Innocent V — 21 January 1276–22 June 1276. Subject of the County of Savoy.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2238,7 +2238,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3186,
     "slug": "pope-adrian-v",
-    "title": "Pope Adrian V (186º): Biography, Pontificate & Legacy",
+    "title": "Pope Adrian V (186th): Biography, Pontificate & Legacy",
     "excerpt": "Adrian V — 11 July 1276–18 August 1276. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2250,7 +2250,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3187,
     "slug": "pope-john-xxi",
-    "title": "Pope John XXI (187º): Biography, Pontificate & Legacy",
+    "title": "Pope John XXI (187th): Biography, Pontificate & Legacy",
     "excerpt": "John XXI — 8 September 1276–20 May 1277. Subject of the Kingdom of Portugal.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2262,7 +2262,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3188,
     "slug": "pope-nicholas-iii",
-    "title": "Pope Nicholas III (188º): Biography, Pontificate & Legacy",
+    "title": "Pope Nicholas III (188th): Biography, Pontificate & Legacy",
     "excerpt": "Nicholas III — 25 November 1277–22 August 1280. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2274,7 +2274,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3189,
     "slug": "pope-martin-iv",
-    "title": "Pope Martin IV (189º): Crusades — Complete Guide",
+    "title": "Pope Martin IV (189th): Crusades — Complete Guide",
     "excerpt": "Martin IV — 22 February 1281–28 March 1285. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2286,7 +2286,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3190,
     "slug": "pope-honorius-iv",
-    "title": "Pope Honorius IV (190º): Biography, Pontificate & Legacy",
+    "title": "Pope Honorius IV (190th): Biography, Pontificate & Legacy",
     "excerpt": "Honorius IV — 2 April 1285–3 April 1287. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2298,7 +2298,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3191,
     "slug": "pope-nicholas-iv",
-    "title": "Pope Nicholas IV (191º): Biography, Pontificate & Legacy",
+    "title": "Pope Nicholas IV (191st): Biography, Pontificate & Legacy",
     "excerpt": "Nicholas IV — 22 February 1288–4 April 1292. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2310,7 +2310,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3192,
     "slug": "pope-st-celestine-v",
-    "title": "Pope St. Celestine V (192º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Celestine V (192nd): Biography, Pontificate & Legacy",
     "excerpt": "St. Celestine V — 5 July 1294–13 December 1294. Subject of the Kingdom of Sicily.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2322,7 +2322,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3193,
     "slug": "pope-boniface-viii",
-    "title": "Pope Boniface VIII (193º): Biography, Pontificate & Legacy",
+    "title": "Pope Boniface VIII (193rd): Biography, Pontificate & Legacy",
     "excerpt": "Boniface VIII — 24 December 1294–11 October 1303. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2334,7 +2334,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3194,
     "slug": "pope-bl-benedict-xi",
-    "title": "Pope Bl. Benedict XI (194º): Biography, Pontificate & Legacy",
+    "title": "Pope Bl. Benedict XI (194th): Biography, Pontificate & Legacy",
     "excerpt": "Bl. Benedict XI — 22 October 1303–7 July 1304. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2346,7 +2346,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3195,
     "slug": "pope-clement-v",
-    "title": "Pope Clement V (195º): Avignon Papacy — Complete Guide",
+    "title": "Pope Clement V (195th): Avignon Papacy — Complete Guide",
     "excerpt": "Clement V — 5 June 1305–20 April 1314. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2358,7 +2358,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3196,
     "slug": "pope-john-xxii",
-    "title": "Pope John XXII (196º): Avignon Papacy — Complete Guide",
+    "title": "Pope John XXII (196th): Avignon Papacy — Complete Guide",
     "excerpt": "John XXII — 7 August 1316–4 December 1334. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2370,7 +2370,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3197,
     "slug": "pope-benedict-xii",
-    "title": "Pope Benedict XII (197º): Avignon Papacy — Complete Guide",
+    "title": "Pope Benedict XII (197th): Avignon Papacy — Complete Guide",
     "excerpt": "Benedict XII — 20 December 1334–25 April 1342. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2382,7 +2382,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3198,
     "slug": "pope-clement-vi",
-    "title": "Pope Clement VI (198º): Avignon Papacy — Complete Guide",
+    "title": "Pope Clement VI (198th): Avignon Papacy — Complete Guide",
     "excerpt": "Clement VI — 7 May 1342–6 December 1352. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2394,7 +2394,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3199,
     "slug": "pope-innocent-vi",
-    "title": "Pope Innocent VI (199º): Avignon Papacy — Complete Guide",
+    "title": "Pope Innocent VI (199th): Avignon Papacy — Complete Guide",
     "excerpt": "Innocent VI — 18 December 1352–12 September 1362. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2406,7 +2406,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3200,
     "slug": "pope-bl-urban-v",
-    "title": "Pope Bl. Urban V (200º): Crusades & Avignon Papacy — Complete Guide",
+    "title": "Pope Bl. Urban V (200th): Crusades & Avignon Papacy — Complete Guide",
     "excerpt": "Bl. Urban V — 28 September 1362–19 December 1370. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2418,7 +2418,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3201,
     "slug": "pope-gregory-xi",
-    "title": "Pope Gregory XI (201º): Avignon Papacy — Complete Guide",
+    "title": "Pope Gregory XI (201st): Avignon Papacy — Complete Guide",
     "excerpt": "Gregory XI — 30 December 1370–27 March 1378. Subject of the Kingdom of France.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2430,7 +2430,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3202,
     "slug": "pope-urban-vi",
-    "title": "Pope Urban VI (202º): Western Schism — Complete Guide",
+    "title": "Pope Urban VI (202nd): Western Schism — Complete Guide",
     "excerpt": "Urban VI — 8 April 1378–15 October 1389. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2442,7 +2442,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3203,
     "slug": "pope-boniface-ix",
-    "title": "Pope Boniface IX (203º): Western Schism — Complete Guide",
+    "title": "Pope Boniface IX (203rd): Western Schism — Complete Guide",
     "excerpt": "Boniface IX — 2 November 1389–1 October 1404. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2454,7 +2454,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3204,
     "slug": "pope-innocent-vii",
-    "title": "Pope Innocent VII (204º): Western Schism — Complete Guide",
+    "title": "Pope Innocent VII (204th): Western Schism — Complete Guide",
     "excerpt": "Innocent VII — 17 October 1404–6 November 1406. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2466,7 +2466,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3205,
     "slug": "pope-gregory-xii",
-    "title": "Pope Gregory XII (205º): Western Schism — Complete Guide",
+    "title": "Pope Gregory XII (205th): Western Schism — Complete Guide",
     "excerpt": "Gregory XII — 30 November 1406–4 July 1415. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2478,7 +2478,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3206,
     "slug": "pope-martin-v",
-    "title": "Pope Martin V (206º): Western Schism — Complete Guide",
+    "title": "Pope Martin V (206th): Western Schism — Complete Guide",
     "excerpt": "Martin V — 11 November 1417–20 February 1431. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2490,7 +2490,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3207,
     "slug": "pope-eugene-iv",
-    "title": "Pope Eugene IV (207º): Biography, Pontificate & Legacy",
+    "title": "Pope Eugene IV (207th): Biography, Pontificate & Legacy",
     "excerpt": "Eugene IV — 3 March 1431–23 February 1447. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -2502,7 +2502,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3208,
     "slug": "pope-nicholas-v",
-    "title": "Pope Nicholas V (208º): Biography, Pontificate & Legacy",
+    "title": "Pope Nicholas V (208th): Biography, Pontificate & Legacy",
     "excerpt": "Nicholas V — 6 March 1447–24 March 1455. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2514,7 +2514,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3209,
     "slug": "pope-callixtus-iii",
-    "title": "Pope Callixtus III (209º): Biography, Pontificate & Legacy",
+    "title": "Pope Callixtus III (209th): Biography, Pontificate & Legacy",
     "excerpt": "Callixtus III — 8 April 1455–6 August 1458. Subject of the Kingdom of Valencia(and therefore subject of the Crown of Aragon).",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2526,7 +2526,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3210,
     "slug": "pope-pius-ii",
-    "title": "Pope Pius II (210º): Biography, Pontificate & Legacy",
+    "title": "Pope Pius II (210th): Biography, Pontificate & Legacy",
     "excerpt": "Pius II — 19 August 1458–15 August 1464. Citizen of the Republic of Siena.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2538,7 +2538,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3211,
     "slug": "pope-paul-ii",
-    "title": "Pope Paul II (211º): Biography, Pontificate & Legacy",
+    "title": "Pope Paul II (211th): Biography, Pontificate & Legacy",
     "excerpt": "Paul II — 30 August 1464–26 July 1471. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2550,7 +2550,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3212,
     "slug": "pope-sixtus-iv",
-    "title": "Pope Sixtus IV (212º): Sistine Chapel & Art — Complete Guide",
+    "title": "Pope Sixtus IV (212th): Sistine Chapel & Art — Complete Guide",
     "excerpt": "Sixtus IV — 9 August 1471–12 August 1484. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2562,7 +2562,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3213,
     "slug": "pope-innocent-viii",
-    "title": "Pope Innocent VIII (213º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent VIII (213th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent VIII — 29 August 1484–25 July 1492. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2574,7 +2574,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3214,
     "slug": "pope-alexander-vi",
-    "title": "Pope Alexander VI (214º): Borgia Papacy, Inter Caetera & Controversy",
+    "title": "Pope Alexander VI (214th): Borgia Papacy, Inter Caetera & Controversy",
     "excerpt": "Alexander VI — 11 August 1492–18 August 1503. Subject of the Kingdom of Valencia(and therefore subject of the Crown of Aragon).",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2586,7 +2586,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3215,
     "slug": "pope-pius-iii",
-    "title": "Pope Pius III (215º): Biography, Pontificate & Legacy",
+    "title": "Pope Pius III (215th): Biography, Pontificate & Legacy",
     "excerpt": "Pius III — 22 September 1503–18 October 1503. Citizen of the Republic of Siena.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2598,7 +2598,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3216,
     "slug": "pope-julius-ii",
-    "title": "Pope Julius II (216º): Warrior Pope, Sistine Chapel & Renaissance Rome",
+    "title": "Pope Julius II (216th): Warrior Pope, Sistine Chapel & Renaissance Rome",
     "excerpt": "Julius II — 31 October 1503–21 February 1513. Citizen of the Republic of Genoa.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -2610,8 +2610,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3217,
     "slug": "pope-leo-x-leo-decimus",
-    "title": "Pope Leo X (217º): Medici Pope, Luther & St. Peter's Basilica",
-    "excerpt": "Leo X LEO Decimus — 9 March 1513–1 December 1521. Citizen of the Republic of Florence.",
+    "title": "Pope Leo X (217th): Medici Pope, Luther & St. Peter's Basilica",
+    "excerpt": "Leo X — 9 March 1513–1 December 1521. Citizen of the Republic of Florence.",
     "date": "2026-05-30",
     "readTime": "14 min",
     "category": "Popes",
@@ -2622,7 +2622,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3218,
     "slug": "pope-adrian-vi",
-    "title": "Pope Adrian VI (218º): Reformation Era — Complete Guide",
+    "title": "Pope Adrian VI (218th): Reformation Era — Complete Guide",
     "excerpt": "Adrian VI — 9 January 1522–14 September 1523. Subject of the Bishopric of Utrecht.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -2634,7 +2634,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3219,
     "slug": "pope-clement-vii",
-    "title": "Pope Clement VII (219º): Sistine Chapel & Art — Complete Guide",
+    "title": "Pope Clement VII (219th): Sistine Chapel & Art — Complete Guide",
     "excerpt": "Clement VII — 26 November 1523–25 September 1534. Citizen of the Republic of Florence.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2646,7 +2646,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3220,
     "slug": "pope-paul-iii",
-    "title": "Pope Paul III (220º): Council of Trent & Sistine Chapel & Art — Complete Guide",
+    "title": "Pope Paul III (220th): Council of Trent & Sistine Chapel & Art — Complete Guide",
     "excerpt": "Paul III — 13 October 1534–10 November 1549. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2658,7 +2658,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3221,
     "slug": "pope-julius-iii",
-    "title": "Pope Julius III (221º): Council of Trent — Complete Guide",
+    "title": "Pope Julius III (221st): Council of Trent — Complete Guide",
     "excerpt": "Julius III — 7 February 1550–29 March 1555. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2670,7 +2670,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3222,
     "slug": "pope-marcellus-ii",
-    "title": "Pope Marcellus II (222º): Biography, Pontificate & Legacy",
+    "title": "Pope Marcellus II (222nd): Biography, Pontificate & Legacy",
     "excerpt": "Marcellus II — 9 April 1555–1 May 1555. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2682,7 +2682,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3223,
     "slug": "pope-paul-iv",
-    "title": "Pope Paul IV (223º): Sistine Chapel & Art — Complete Guide",
+    "title": "Pope Paul IV (223rd): Sistine Chapel & Art — Complete Guide",
     "excerpt": "Paul IV — 23 May 1555–18 August 1559. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2694,7 +2694,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3224,
     "slug": "pope-pius-iv",
-    "title": "Pope Pius IV (224º): Council of Trent — Complete Guide",
+    "title": "Pope Pius IV (224th): Council of Trent — Complete Guide",
     "excerpt": "Pius IV — 26 December 1559–9 December 1565. Subject of the Duchy of Milan.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2706,7 +2706,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3225,
     "slug": "pope-st-pius-v",
-    "title": "Pope St. Pius V (225º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Pius V (225th): Biography, Pontificate & Legacy",
     "excerpt": "St. Pius V — 7 January 1566–1 May 1572. Subject of the Duchy of Milan.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2718,7 +2718,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3226,
     "slug": "pope-gregory-xiii",
-    "title": "Pope Gregory XIII (226º): Vatican I & Dogma & Gregorian Calendar — Complete Guide",
+    "title": "Pope Gregory XIII (226th): Vatican I & Dogma & Gregorian Calendar — Complete Guide",
     "excerpt": "Gregory XIII — 13 May 1572–10 April 1585. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2730,7 +2730,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3227,
     "slug": "pope-sixtus-v",
-    "title": "Pope Sixtus V (227º): Biography, Pontificate & Legacy",
+    "title": "Pope Sixtus V (227th): Biography, Pontificate & Legacy",
     "excerpt": "Sixtus V — 24 April 1585–27 August 1590. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2742,7 +2742,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3228,
     "slug": "pope-urban-vii",
-    "title": "Pope Urban VII (228º): Biography, Pontificate & Legacy",
+    "title": "Pope Urban VII (228th): Biography, Pontificate & Legacy",
     "excerpt": "Urban VII — 15 September 1590–27 September 1590. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2754,7 +2754,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3229,
     "slug": "pope-gregory-xiv",
-    "title": "Pope Gregory XIV (229º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory XIV (229th): Biography, Pontificate & Legacy",
     "excerpt": "Gregory XIV — 5 December 1590–16 October 1591. Subject of the Duchy of Milan.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2766,7 +2766,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3230,
     "slug": "pope-innocent-ix",
-    "title": "Pope Innocent IX (230º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent IX (230th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent IX — 29 October 1591–30 December 1591. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2778,7 +2778,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3231,
     "slug": "pope-clement-viii",
-    "title": "Pope Clement VIII (231º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement VIII (231st): Biography, Pontificate & Legacy",
     "excerpt": "Clement VIII — 30 January 1592–3 March 1605. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2790,8 +2790,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3232,
     "slug": "pope-leo-xi-leo-undecimus",
-    "title": "Pope Leo XI LEO Undecimus (232º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo XI LEO Undecimus — 1 April 1605–27 April 1605. Subject of the Duchy of Florence.",
+    "title": "Pope Leo XI (232nd): Biography, Pontificate & Legacy",
+    "excerpt": "Leo XI — 1 April 1605–27 April 1605. Subject of the Duchy of Florence.",
     "date": "2026-05-30",
     "readTime": "10 min",
     "category": "Popes",
@@ -2802,7 +2802,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3233,
     "slug": "pope-paul-v",
-    "title": "Pope Paul V (233º): Biography, Pontificate & Legacy",
+    "title": "Pope Paul V (233rd): Biography, Pontificate & Legacy",
     "excerpt": "Paul V — 16 May 1605–28 January 1621. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2814,7 +2814,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3234,
     "slug": "pope-gregory-xv",
-    "title": "Pope Gregory XV (234º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory XV (234th): Biography, Pontificate & Legacy",
     "excerpt": "Gregory XV — 9 February 1621–8 July 1623. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2826,7 +2826,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3235,
     "slug": "pope-urban-viii",
-    "title": "Pope Urban VIII (235º): Biography, Pontificate & Legacy",
+    "title": "Pope Urban VIII (235th): Biography, Pontificate & Legacy",
     "excerpt": "Urban VIII — 6 August 1623–29 July 1644. Subject of the Grand Duchy of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2838,7 +2838,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3236,
     "slug": "pope-innocent-x",
-    "title": "Pope Innocent X (236º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent X (236th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent X — 15 September 1644–7 January 1655. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2850,7 +2850,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3237,
     "slug": "pope-alexander-vii",
-    "title": "Pope Alexander VII (237º): Vatican I & Dogma — Complete Guide",
+    "title": "Pope Alexander VII (237th): Vatican I & Dogma — Complete Guide",
     "excerpt": "Alexander VII — 7 April 1655–22 May 1667. Subject of the Grand Duchy of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2862,7 +2862,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3238,
     "slug": "pope-clement-ix",
-    "title": "Pope Clement IX (238º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement IX (238th): Biography, Pontificate & Legacy",
     "excerpt": "Clement IX — 20 June 1667–9 December 1669. Subject of the Grand Duchy of Tuscany.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2874,7 +2874,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3239,
     "slug": "pope-clement-x",
-    "title": "Pope Clement X (239º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement X (239th): Biography, Pontificate & Legacy",
     "excerpt": "Clement X — 29 April 1670–22 July 1676. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2886,7 +2886,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3240,
     "slug": "pope-bl-innocent-xi",
-    "title": "Pope Bl. Innocent XI (240º): Biography, Pontificate & Legacy",
+    "title": "Pope Bl. Innocent XI (240th): Biography, Pontificate & Legacy",
     "excerpt": "Bl. Innocent XI — 21 September 1676–12 August 1689. Subject of the Duchy of Milan.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2898,7 +2898,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3241,
     "slug": "pope-alexander-viii",
-    "title": "Pope Alexander VIII (241º): Biography, Pontificate & Legacy",
+    "title": "Pope Alexander VIII (241st): Biography, Pontificate & Legacy",
     "excerpt": "Alexander VIII — 6 October 1689–1 February 1691. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2910,7 +2910,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3242,
     "slug": "pope-innocent-xii",
-    "title": "Pope Innocent XII (242º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent XII (242nd): Biography, Pontificate & Legacy",
     "excerpt": "Innocent XII — 12 July 1691–27 September 1700. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -2922,7 +2922,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3243,
     "slug": "pope-clement-xi",
-    "title": "Pope Clement XI (243º): Vatican I & Dogma — Complete Guide",
+    "title": "Pope Clement XI (243rd): Vatican I & Dogma — Complete Guide",
     "excerpt": "Clement XI — 23 November 1700–19 March 1721. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2934,7 +2934,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3244,
     "slug": "pope-innocent-xiii",
-    "title": "Pope Innocent XIII (244º): Biography, Pontificate & Legacy",
+    "title": "Pope Innocent XIII (244th): Biography, Pontificate & Legacy",
     "excerpt": "Innocent XIII — 8 May 1721–7 March 1724. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2946,7 +2946,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3245,
     "slug": "pope-servant-of-god-benedict-xiii",
-    "title": "Pope Servant of God Benedict XIII (245º): Biography, Pontificate & Legacy",
+    "title": "Pope Servant of God Benedict XIII (245th): Biography, Pontificate & Legacy",
     "excerpt": "Servant of God Benedict XIII — 29 May 1724–21 February 1730. Subject of the Kingdom of Naples.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2958,7 +2958,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3246,
     "slug": "pope-clement-xii",
-    "title": "Pope Clement XII (246º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement XII (246th): Biography, Pontificate & Legacy",
     "excerpt": "Clement XII — 12 July 1730–6 February 1740. Subject of the Grand Duchy of Tuscany.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2970,7 +2970,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3247,
     "slug": "pope-benedict-xiv",
-    "title": "Pope Benedict XIV (247º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict XIV (247th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict XIV — 17 August 1740–3 May 1758. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2982,7 +2982,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3248,
     "slug": "pope-clement-xiii",
-    "title": "Pope Clement XIII (248º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement XIII (248th): Biography, Pontificate & Legacy",
     "excerpt": "Clement XIII — 6 July 1758–2 February 1769. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -2994,7 +2994,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3249,
     "slug": "pope-clement-xiv",
-    "title": "Pope Clement XIV (249º): Biography, Pontificate & Legacy",
+    "title": "Pope Clement XIV (249th): Biography, Pontificate & Legacy",
     "excerpt": "Clement XIV — 19 May 1769–22 September 1774. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -3006,7 +3006,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3250,
     "slug": "pope-pius-vi",
-    "title": "Pope Pius VI (250º): Biography, Pontificate & Legacy",
+    "title": "Pope Pius VI (250th): Biography, Pontificate & Legacy",
     "excerpt": "Pius VI — 15 February 1775–29 August 1799. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -3018,7 +3018,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3251,
     "slug": "pope-servant-of-god-pius-vii",
-    "title": "Pope Servant of God Pius VII (251º): Biography, Pontificate & Legacy",
+    "title": "Pope Servant of God Pius VII (251st): Biography, Pontificate & Legacy",
     "excerpt": "Servant of God Pius VII — 14 March 1800–20 August 1823. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3030,8 +3030,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3252,
     "slug": "pope-leo-xii-leo-duodecimus",
-    "title": "Pope Leo XII LEO Duodecimus (252º): Biography, Pontificate & Legacy",
-    "excerpt": "Leo XII LEO Duodecimus — 28 September 1823–10 February 1829. Subject and later the sovereign of the Papal States.",
+    "title": "Pope Leo XII (252nd): Biography, Pontificate & Legacy",
+    "excerpt": "Leo XII — 28 September 1823–10 February 1829. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "12 min",
     "category": "Popes",
@@ -3042,7 +3042,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3253,
     "slug": "pope-pius-viii",
-    "title": "Pope Pius VIII (253º): Biography, Pontificate & Legacy",
+    "title": "Pope Pius VIII (253rd): Biography, Pontificate & Legacy",
     "excerpt": "Pius VIII — 31 March 1829–30 November 1830. Subject and later the sovereign of the Papal States.",
     "date": "2026-05-30",
     "readTime": "10 min",
@@ -3054,7 +3054,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3254,
     "slug": "pope-gregory-xvi",
-    "title": "Pope Gregory XVI (254º): Biography, Pontificate & Legacy",
+    "title": "Pope Gregory XVI (254th): Biography, Pontificate & Legacy",
     "excerpt": "Gregory XVI — 2 February 1831–1 June 1846. Citizen of the Republic of Venice.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3066,7 +3066,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3255,
     "slug": "pope-bl-pius-ix",
-    "title": "Pope Bl. Pius IX (255º): Vatican I, Immaculate Conception & Longest Reign",
+    "title": "Pope Bl. Pius IX (255th): Vatican I, Immaculate Conception & Longest Reign",
     "excerpt": "Bl. Pius IX — 16 June 1846–7 February 1878. Subject and later the last sovereign of the Papal States, finally becoming an Italian citizen.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3078,8 +3078,8 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3256,
     "slug": "pope-leo-xiii-leo-tertius-decimus",
-    "title": "Pope Leo XIII (256º): Rerum Novarum, Social Teaching & Modern Papacy",
-    "excerpt": "Leo XIII LEO Tertius Decimus — 20 February 1878–20 July 1903. French citizen of Italian ethnicity, later becoming a subject of the Papal States and...",
+    "title": "Pope Leo XIII (256th): Rerum Novarum, Social Teaching & Modern Papacy",
+    "excerpt": "Leo XIII — 20 February 1878–20 July 1903. French citizen of Italian ethnicity, later becoming a subject of the Papal States and...",
     "date": "2026-05-30",
     "readTime": "14 min",
     "category": "Popes",
@@ -3090,7 +3090,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3257,
     "slug": "pope-st-pius-x",
-    "title": "Pope St. Pius X (257º): Biography, Pontificate & Legacy",
+    "title": "Pope St. Pius X (257th): Biography, Pontificate & Legacy",
     "excerpt": "St. Pius X — 4 August 1903–20 August 1914. Subject of the Kingdom of Lombardy–Venetia, later becoming an Italian citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3102,7 +3102,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3258,
     "slug": "pope-benedict-xv",
-    "title": "Pope Benedict XV (258º): Biography, Pontificate & Legacy",
+    "title": "Pope Benedict XV (258th): Biography, Pontificate & Legacy",
     "excerpt": "Benedict XV — 3 September 1914–22 January 1922. Subject of the Kingdom of Sardinia, later becoming an Italian citizen.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3114,7 +3114,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3259,
     "slug": "pope-pius-xi",
-    "title": "Pope Pius XI (259º): Biography, Pontificate & Legacy",
+    "title": "Pope Pius XI (259th): Biography, Pontificate & Legacy",
     "excerpt": "Pius XI — 6 February 1922–10 February 1939. Subject of the Kingdom of Lombardy–Venetia, later becoming an Italian citizen.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3126,7 +3126,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3260,
     "slug": "pope-ven-pius-xii",
-    "title": "Pope Ven. Pius XII (260º): Vatican I & Dogma — Complete Guide",
+    "title": "Pope Ven. Pius XII (260th): Vatican I & Dogma — Complete Guide",
     "excerpt": "Ven. Pius XII — 2 March 1939–9 October 1958. Italian citizen; first pope born after the unification of Italy.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3138,7 +3138,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3261,
     "slug": "pope-st-john",
-    "title": "Pope St. John XXIII (261º): Vatican II, Pacem in Terris & Good Pope John",
+    "title": "Pope St. John XXIII (261st): Vatican II, Pacem in Terris & Good Pope John",
     "excerpt": "St. John — 28 October 1958–3 June 1963. Opened the Second Vatican Council(1962).",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3150,7 +3150,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3262,
     "slug": "pope-st-paul-vi",
-    "title": "Pope St. Paul VI (262º): the Great & Vatican II — Complete Guide",
+    "title": "Pope St. Paul VI (262nd): the Great & Vatican II — Complete Guide",
     "excerpt": "St. Paul VI — 21 June 1963–6 August 1978. Last pope to be crowned.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3162,7 +3162,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3263,
     "slug": "pope-john-paul-i",
-    "title": "Pope John Paul I (263º): Biography, Pontificate & Legacy",
+    "title": "Pope John Paul I (263rd): Biography, Pontificate & Legacy",
     "excerpt": "John Paul I — 26 August 1978–28 September 1978. Italian citizen; most recent Italian pope.",
     "date": "2026-05-30",
     "readTime": "12 min",
@@ -3174,7 +3174,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3264,
     "slug": "pope-john-paul-ii",
-    "title": "Pope St. John Paul II (264º): Complete Biography, Legacy & Impact",
+    "title": "Pope St. John Paul II (264th): Complete Biography, Legacy & Impact",
     "excerpt": "John Paul II — 16 October 1978– 2 April 2005. Polish citizen; first pope from Poland and first of Slavic origin.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3186,7 +3186,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3265,
     "slug": "pope-benedict-xvi",
-    "title": "Pope Benedict XVI (265º): Biography, Resignation & Theological Legacy",
+    "title": "Pope Benedict XVI (265th): Biography, Resignation & Theological Legacy",
     "excerpt": "Benedict XVI — 19 April 2005– 28 February 2013. German citizen; first German pope since Stephen IX(1057–1058).",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3198,7 +3198,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3266,
     "slug": "pope-francis",
-    "title": "Pope Francis (266º): Biography, Legacy & First Latin American Pope",
+    "title": "Pope Francis (266th): Biography, Legacy & First Latin American Pope",
     "excerpt": "Francis — 13 March 2013– 21 April 2025. Argentine citizen of Italian descent.",
     "date": "2026-05-30",
     "readTime": "14 min",
@@ -3210,7 +3210,7 @@ export const POPE_BLOG_POSTS: PopeBlogPostEntry[] = [
   {
     "id": 3267,
     "slug": "pope-leo-xiv",
-    "title": "Pope Leo XIV (267º): Biography, Election & First American Pope",
+    "title": "Pope Leo XIV (267th): Biography, Election & First American Pope",
     "excerpt": "Leo XIV — 8 May 2025–present. Dual American and Peruvian citizen of French, Italian, Spanish and Louisiana Creole descent; first pope born in the...",
     "date": "2026-05-30",
     "readTime": "12 min",

@@ -421,7 +421,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Christmas",
     "titleHook": "When Angels Broke the Silence of Night",
-    "title": "Christmas Midnight Mass 2026: Time, Readings, and Why It Is Celebrated at Night",
+    "title": "Christmas Midnight Mass 2026: Time, Readings & Meaning",
     "metaDescription": "Christmas Midnight Mass 2026 is the night of Thursday, Dec 24, into Friday, Dec 25. Its real name, the readings (Isaiah 9, Titus 2, Luke 2), why it is at night, and the three Masses of Christmas.",
     "excerpt": "Christmas Midnight Mass — When Angels Broke the Silence of Night. Midnight Mass tradition links to the belief that Christ was born at the darkest hour,...",
     "readTime": "9 min",

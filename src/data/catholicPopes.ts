@@ -482,7 +482,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 80,
-    "name": "St. Leo II LEO Secundus",
+    "name": "St. Leo II",
     "reign": "17 August 682 –3 July 683",
     "slug": "st-leo-ii-leo-secundus"
   },
@@ -578,7 +578,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 96,
-    "name": "St. Leo III LEO Tertius",
+    "name": "St. Leo III",
     "reign": "26 December 795 –12 June 816",
     "slug": "st-leo-iii-leo-tertius"
   },
@@ -620,7 +620,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 103,
-    "name": "St. Leo IV LEO Quartus",
+    "name": "St. Leo IV",
     "reign": "10 April 847 –17 July 855",
     "slug": "st-leo-iv-leo-quartus"
   },
@@ -710,7 +710,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 118,
-    "name": "Leo V LEO Quintus",
+    "name": "Leo V",
     "reign": "30 July 903 –December 903",
     "slug": "leo-v-leo-quintus"
   },
@@ -740,7 +740,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 123,
-    "name": "Leo VI LEO Sextus",
+    "name": "Leo VI",
     "reign": "28 May 928 –February 929",
     "slug": "leo-vi-leo-sextus"
   },
@@ -758,7 +758,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 126,
-    "name": "Leo VII LEO Septimus",
+    "name": "Leo VII",
     "reign": "3 January 936 –13 July 939",
     "slug": "leo-vii-leo-septimus"
   },
@@ -794,7 +794,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 132,
-    "name": "Leo VIII LEO Octavus",
+    "name": "Leo VIII",
     "reign": "23 June 964 –1 March 965",
     "slug": "leo-viii-leo-octavus"
   },
@@ -914,7 +914,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 152,
-    "name": "St. Leo IX LEO Nonus",
+    "name": "St. Leo IX",
     "reign": "12 February 1049 –19 April 1054",
     "slug": "st-leo-ix-leo-nonus"
   },
@@ -1304,7 +1304,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 217,
-    "name": "Leo X LEO Decimus",
+    "name": "Leo X",
     "reign": "9 March 1513–1 December 1521",
     "slug": "leo-x-leo-decimus"
   },
@@ -1394,7 +1394,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 232,
-    "name": "Leo XI LEO Undecimus",
+    "name": "Leo XI",
     "reign": "1 April 1605–27 April 1605",
     "slug": "leo-xi-leo-undecimus"
   },
@@ -1514,7 +1514,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 252,
-    "name": "Leo XII LEO Duodecimus",
+    "name": "Leo XII",
     "reign": "28 September 1823–10 February 1829",
     "slug": "leo-xii-leo-duodecimus"
   },
@@ -1538,7 +1538,7 @@ export const CATHOLIC_POPES: PopeEntry[] = [
   },
   {
     "num": 256,
-    "name": "Leo XIII LEO Tertius Decimus",
+    "name": "Leo XIII",
     "reign": "20 February 1878–20 July 1903",
     "slug": "leo-xiii-leo-tertius-decimus"
   },

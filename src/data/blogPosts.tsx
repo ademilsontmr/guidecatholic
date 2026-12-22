@@ -646,8 +646,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1698,
     slug: "three-kings-day",
-    title: "Three Kings Day 2027 (Jan 6): Día de Reyes, Rosca & Traditions",
-    excerpt: "Three Kings Day is Wednesday, January 6, 2027. The Rosca de Reyes and the hidden baby, shoes and hay for the camels, and customs from Mexico, Puerto Rico and Spain.",
+    title: "Three Kings Day 2027: Prayers, House Blessing & Rosca",
+    excerpt: "Three Kings Day is Wednesday, January 6, 2027. A family prayer, the chalk house blessing step by step, the Rosca de Reyes, and customs from Mexico, Puerto Rico and Spain.",
     date: "2026-12-08",
     readTime: "8 min",
     category: "Saints & Feast Days",
@@ -5626,7 +5626,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1130,
     slug: "christmas-mass-near-me",
-    title: "Christmas Mass Near Me 2026: How to Find Christmas Eve and Midnight Mass Times, and What to Expect",
+    title: "Christmas Mass Near Me: Find Christmas Eve & Day Times 2026",
     excerpt: "Find Christmas Mass times 2026 near you — Christmas Eve and Christmas Day. What to expect at Midnight Mass, how to find your nearest Catholic church, and how to prepare.",
     date: "2026-04-24",
     readTime: "11 min",

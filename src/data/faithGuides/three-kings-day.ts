@@ -4,13 +4,13 @@ const CBO = "https://catholicbibleonline.com/bible/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "three-kings-day",
-  title: "Three Kings Day 2027 (Jan 6): Día de Reyes, Rosca & Traditions",
+  title: "Three Kings Day 2027: Prayers, House Blessing & Rosca",
   h1: "Three Kings Day 2027: Wednesday, January 6",
-  description: "Three Kings Day, Día de Reyes, is Wednesday, January 6, 2027. The Rosca de Reyes and the hidden baby, shoes and hay for the camels, customs from Mexico, Puerto Rico and Spain.",
-  keywords: "three kings day, three kings day 2027, dia de reyes, dia de los reyes magos, día de reyes 2027, rosca de reyes, rosca de reyes baby, king cake, three kings day traditions, three kings day puerto rico, three kings day mexico, el dia de los reyes, january 6 2027, la befana",
+  description: "Keep Three Kings Day (Día de Reyes) at home on January 6, 2027: a family prayer, the chalk house blessing step by step, the Rosca and children's customs.",
+  keywords: "three kings day, three kings day prayer, three kings day house blessing, three kings day 2027, dia de reyes, dia de los reyes magos, día de reyes 2027, rosca de reyes, rosca de reyes baby, king cake, three kings day traditions, three kings day puerto rico, three kings day mexico, el dia de los reyes, january 6 2027, la befana",
   readTime: "12 min",
   datePublished: "2026-12-08",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-22",
   crumb: "Three Kings Day",
   category: "Saints & Feast Days",
   lede: "On the night of January 5, children across Latin America, Spain and the Philippines put out their shoes, and in the morning they find gifts from the Magi. Three Kings Day, Día de Reyes, is the old date of the Epiphany and one of the best-loved feasts of the Catholic year. In 2027 it falls on Wednesday, January 6.",
@@ -43,6 +43,22 @@ const guide: LiturgicalFeastGuide = {
         "Is it the same as the Epiphany? Yes. Three Kings Day is the popular name for the Epiphany, the day the Church remembers the Magi worshiping the Child Jesus.",
         "What do families do? Share a Rosca de Reyes with a hidden baby, leave shoes and hay for the camels, move the Kings to the crib, and bless the house with chalk.",
       ],
+    },
+    {
+      id: "prayer-and-house-blessing",
+      heading: "Three Kings Day prayer and house blessing, step by step",
+      paragraphs: [
+        "This short blessing takes about ten minutes, and a parent or any member of the family can lead it. You need chalk (blessed chalk, if your parish offers it), a Bible and, if you have it, holy water.",
+      ],
+      list: [
+        "Gather at the front door and make the Sign of the Cross.",
+        `Read the Gospel of the Magi aloud: {{${CBO}matthew/2/|Matthew 2:1–12}}.`,
+        "Write 20 + C + M + B + 27 above the door. The numbers are the year. The letters stand for Christus mansionem benedicat, \"May Christ bless this house,\" and recall the traditional names Caspar, Melchior and Balthasar.",
+        "Sprinkle the doorway with holy water, if you have it.",
+        "Pray: \"Lord Jesus, you welcomed the Magi who came from far away. Bless this house and everyone who lives here or comes through this door. Keep us in your peace, and make our home a place where you are always welcome. Amen.\"",
+        "Finish with the Our Father, then carry the Kings to the crib and share the Rosca.",
+      ],
+      callout: { label: "Good to know", text: "You can do this on Sunday, January 3, when the Epiphany is celebrated in the U.S., or on January 6 itself. For the meaning of the chalk and the full guide, see the [[/blog/epiphany-prayer-three-kings-house-blessing/|Epiphany prayer and chalk blessing]]." },
     },
     {
       id: "magi-in-scripture",
@@ -151,6 +167,7 @@ const guide: LiturgicalFeastGuide = {
     { question: "When is Three Kings Day 2027?", answer: "Wednesday, January 6, 2027. The eve, when children put out their shoes, is Tuesday, January 5." },
     { question: "Is Three Kings Day a Holy Day of Obligation?", answer: "Not in the United States, where the Epiphany is celebrated on Sunday, January 3, 2027, and that Sunday Mass fulfills the obligation. In countries that keep the Epiphany on January 6 as a Holy Day of Obligation, such as Spain and Italy, Catholics go to Mass that day." },
     { question: "Is Epiphany on January 3 or January 6 in 2027?", answer: "Both, depending on where you live. The universal calendar keeps the Epiphany on January 6. In the United States it is moved to the Sunday between January 2 and 8, which in 2027 is January 3. Three Kings Day customs at home still fall on January 6." },
+    { question: "How do you bless your house on Three Kings Day?", answer: "Gather at the front door, read Matthew 2:1–12, write 20 + C + M + B + 27 above the door in chalk, sprinkle holy water if you have it, and pray for everyone who lives there. A parent or any member of the family can lead the prayer." },
     { question: "Why is Three Kings Day on January 6?", answer: "January 6 is the ancient date of the Epiphany, kept in the East by the fourth century as the feast of Christ's manifestation to the world. It falls twelve days after Christmas, which is why it closes the Twelve Days of Christmas." },
     { question: "What is a Rosca de Reyes?", answer: "A ring-shaped sweet bread, decorated with candied fruit like the jewels of a crown, with a small figure of the Child Jesus hidden inside. Whoever finds the figure becomes the Child's godparent for the year and hosts a tamales dinner on February 2, Candlemas." },
     { question: "What do kids get on Three Kings Day?", answer: "Small gifts and sweets left by the Kings in the shoes or under the tree, after the children leave a letter and hay or grass for the camels on the night of January 5. In Spain a naughty child may get a lump of sugar coal as a joke." },

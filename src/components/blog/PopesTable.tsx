@@ -66,7 +66,7 @@ export function PopesTable() {
         <table className="w-full text-sm text-left min-w-[720px]">
           <thead className="bg-accent/10 sticky top-0 z-10">
             <tr>
-              <th className="px-3 py-3 font-semibold text-text w-12">Nº</th>
+              <th className="px-3 py-3 font-semibold text-text w-12">No.</th>
               <th className="px-3 py-3 font-semibold text-text w-14">Photo</th>
               <th className="px-3 py-3 font-semibold text-text min-w-[140px]">Pope</th>
               <th className="px-3 py-3 font-semibold text-text min-w-[180px]">Pontificate</th>

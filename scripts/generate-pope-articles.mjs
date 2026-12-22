@@ -204,25 +204,28 @@ function parseWikipediaPopes(mdPath) {
 }
 
 function popeOrd(n) {
-  return `${n}º`;
+  const rest = n % 100;
+  if (rest >= 11 && rest <= 13) return `${n}th`;
+  return `${n}${{ 1: "st", 2: "nd", 3: "rd" }[n % 10] ?? "th"}`;
 }
 
 const NOTABLE_TITLE_OVERRIDES = {
-  1: "Pope St. Peter (1º): Life, Martyrdom & Why He Is the First Pope",
-  45: "Pope St. Leo I the Great (45º): Attila, Chalcedon & Papal Authority",
-  64: "Pope St. Gregory I the Great (64º): Biography, Legacy & Medieval Church",
-  157: "Pope St. Gregory VII (157º): Canossa, Reform & Church vs. State",
-  176: "Pope Innocent III (176º): Lateran IV, Power & Medieval Papacy",
-  214: "Pope Alexander VI (214º): Borgia Papacy, Inter Caetera & Controversy",
-  216: "Pope Julius II (216º): Warrior Pope, Sistine Chapel & Renaissance Rome",
-  217: "Pope Leo X (217º): Medici Pope, Luther & St. Peter's Basilica",
-  255: "Pope Bl. Pius IX (255º): Vatican I, Immaculate Conception & Longest Reign",
-  256: "Pope Leo XIII (256º): Rerum Novarum, Social Teaching & Modern Papacy",
-  261: "Pope St. John XXIII (261º): Vatican II, Pacem in Terris & Good Pope John",
-  264: "Pope St. John Paul II (264º): Complete Biography, Legacy & Impact",
-  265: "Pope Benedict XVI (265º): Biography, Resignation & Theological Legacy",
-  266: "Pope Francis (266º): Biography, Legacy & First Latin American Pope",
-  267: "Pope Leo XIV (267º): Biography, Election & First American Pope",
+  1: "Pope St. Peter (1st): Life, Martyrdom & Why He Is the First Pope",
+  45: "Pope St. Leo I the Great (45th): Attila, Chalcedon & Papal Authority",
+  64: "Pope St. Gregory I the Great (64th): Biography, Legacy & Medieval Church",
+  111: "Pope Formosus and the Cadaver Synod: The Trial of a Dead Pope",
+  157: "Pope St. Gregory VII (157th): Canossa, Reform & Church vs. State",
+  176: "Pope Innocent III (176th): Lateran IV, Power & Medieval Papacy",
+  214: "Pope Alexander VI (214th): Borgia Papacy, Inter Caetera & Controversy",
+  216: "Pope Julius II (216th): Warrior Pope, Sistine Chapel & Renaissance Rome",
+  217: "Pope Leo X (217th): Medici Pope, Luther & St. Peter's Basilica",
+  255: "Pope Bl. Pius IX (255th): Vatican I, Immaculate Conception & Longest Reign",
+  256: "Pope Leo XIII (256th): Rerum Novarum, Social Teaching & Modern Papacy",
+  261: "Pope St. John XXIII (261st): Vatican II, Pacem in Terris & Good Pope John",
+  264: "Pope St. John Paul II (264th): Complete Biography, Legacy & Impact",
+  265: "Pope Benedict XVI (265th): Biography, Resignation & Theological Legacy",
+  266: "Pope Francis (266th): Biography, Legacy & First Latin American Pope",
+  267: "Pope Leo XIV (267th): Biography, Election & First American Pope",
 };
 
 function extractTitleHook(name, notes) {
@@ -652,7 +655,7 @@ function buildFaqs(pope, wiki, isSaint, era, prev, next) {
   } else {
     faqs.push({
       question: "How does this pope relate to the current pope?",
-      answer: `Every pope from St. Peter through Pope Leo XIV (267º) holds the same office of Supreme Pontiff. ${pope.name} was pope ${popeOrd(pope.num)} in that unbroken line of apostolic succession.`,
+      answer: `Every pope from St. Peter through Pope Leo XIV (267th) holds the same office of Supreme Pontiff. ${pope.name} was pope ${popeOrd(pope.num)} in that unbroken line of apostolic succession.`,
     });
   }
 

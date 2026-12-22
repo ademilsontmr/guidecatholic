@@ -20,9 +20,11 @@ export function popeToSlug(name: string): string {
     .replace(/^-|-$/g, "");
 }
 
-/** Ordinal label for a pope number, e.g. 267 → "267º" */
+/** Ordinal label for a pope number, e.g. 267 → "267th" */
 export function popeOrdinal(n: number): string {
-  return `${n}º`;
+  const rest = n % 100;
+  if (rest >= 11 && rest <= 13) return `${n}th`;
+  return `${n}${({ 1: "st", 2: "nd", 3: "rd" } as Record<number, string>)[n % 10] ?? "th"}`;
 }
 
 /** Full blog path segment: e.g. `pope-st-peter`, `pope-leo-xiv` */

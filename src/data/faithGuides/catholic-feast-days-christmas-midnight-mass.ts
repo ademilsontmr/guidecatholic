@@ -6,10 +6,10 @@ const CBO_CHRISTMAS_NOVENA = "https://catholicbibleonline.com/novenas/christmas-
 
 const guide: LiturgicalFeastGuide = {
   slug: "catholic-feast-days/christmas-midnight-mass",
-  title: "Christmas Midnight Mass 2026: Time, Readings, and Why It Is Celebrated at Night",
+  title: "Christmas Midnight Mass 2026: Time, Readings & Meaning",
   h1: "Christmas Midnight Mass",
   description:
-    "Christmas Midnight Mass 2026 is the night of Thursday, December 24, into Friday, December 25. Its real name, the readings (Isaiah 9, Titus 2, Luke 2), why it is at night, the three Masses of Christmas, the \"Mass of the Rooster,\" and whether it fulfills the obligation.",
+    "Midnight Mass 2026 is the night of Thursday, December 24. When it starts, the readings, why it is held at night, and whether it counts for Christmas Day.",
   keywords:
     "christmas midnight mass, midnight mass 2026, what time is midnight mass, mass during the night, midnight mass readings, why is midnight mass at midnight, three masses of christmas, misa de gallo, missa do galo, mass of the rooster, does midnight mass count for christmas, christmas proclamation kalenda, midnight mass meaning",
   readTime: "11 min",

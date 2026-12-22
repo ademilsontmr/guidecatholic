@@ -4,7 +4,7 @@ const CBO = "https://catholicbibleonline.com/bible/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "christmas-mass-near-me",
-  title: "Christmas Mass Near Me 2026: How to Find Christmas Eve and Midnight Mass Times, and What to Expect",
+  title: "Christmas Mass Near Me: Find Christmas Eve & Day Times 2026",
   h1: "Christmas Mass Near Me (2026)",
   description:
     "How to find Christmas Eve, Midnight and Christmas Day Mass times near you in 2026, which Mass fulfills the obligation, the four Christmas Masses and what to expect.",

@@ -76,7 +76,7 @@ export default function PopeArticlePage() {
             <header className="mb-8">
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
-                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Pope {popeOrdinal(article.num)}</span>
+                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">{popeOrdinal(article.num)} Pope</span>
                 <span className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-medium">Catholic History</span>
                 <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />May 30, 2026</span>
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{article.readTime} read</span>

@@ -54,7 +54,7 @@ const slim = articles.map((a) => {
     num: a.num,
     slug: a.slug,
     title: a.title,
-    metaDescription: metaFrom(profile.directAnswer),
+    metaDescription: profile.metaDescription ?? metaFrom(profile.directAnswer),
     excerpt: a.excerpt,
     readTime: `${Math.max(3, Math.round(words / 200))} min`,
     relatedPopes: a.relatedPopes,
