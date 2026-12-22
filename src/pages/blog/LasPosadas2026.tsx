@@ -184,8 +184,7 @@ export default function LasPosadas2026() {
                 At the door the group splits in two. The pilgrims outside sing the verses of <em>“Pedir posada,”</em> the traditional song of asking for lodging, which opens with Joseph’s plea:
               </p>
               <blockquote className="border-l-4 border-accent/40 pl-4 italic text-text mb-6">
-                “En nombre del cielo, os pido posada…”
-                <span className="block not-italic text-text-muted text-base mt-1">“In the name of heaven, I ask you for lodging…”</span>
+                “In the name of heaven, I ask you for lodging…”
               </blockquote>
               <p className="text-text leading-relaxed mb-6">
                 The innkeepers inside sing back that this is no inn, that they suspect a trick, that they will not open. The exchange goes back and forth, Joseph explaining that his wife is tired and that she is to be the Queen of Heaven, until the innkeepers realize who is standing at their door. The door opens, the whole crowd sings <em>“Entren, santos peregrinos”</em> (“Come in, holy pilgrims”), and everyone crowds inside.
