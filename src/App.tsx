@@ -1286,6 +1286,8 @@ export function AppRoutes() {
             <Route path="/blog/catholic-novena-calendar/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/difference-between-catholic-and-christian/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/nine-month-novena-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/feast-of-the-seven-fishes/" element={<LiturgicalFeastGuidePage />} />
+            <Route path="/blog/malocchio-prayer-evil-eye-catholic/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/pope-christmas-mass/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />
             <Route path="/blog/prayer-to-our-lady-of-guadalupe/" element={<LiturgicalFeastGuidePage />} />

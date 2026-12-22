@@ -595,7 +595,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "The crib and Catholic customs",
         paragraphs: [
           "Saint Francis of Assisi staged a living Nativity at Greccio in 1223, and the Christmas crib spread from that night. A family can bless its crib, place the figure of the Child on Christmas Eve, and add the Magi at Epiphany.",
-          "Other customs are local, not required: the Polish Wigilia meal, the Italian Feast of the Seven Fishes on Christmas Eve, Las Posadas in Mexican communities, and the Christmas novena, such as the [[/blog/st-andrew-christmas-novena-2026/|St. Andrew Christmas novena]]. Each is a way to keep Christ at the center, and none replaces Mass.",
+          "Other customs are local, not required: the Polish Wigilia meal, the Italian [[/blog/feast-of-the-seven-fishes/|Feast of the Seven Fishes]] on Christmas Eve, Las Posadas in Mexican communities, and the Christmas novena, such as the [[/blog/st-andrew-christmas-novena-2026/|St. Andrew Christmas novena]]. Each is a way to keep Christ at the center, and none replaces Mass.",
           "The most widespread of these is the Christmas Novena, nine days of prayer from December 16 to Christmas Eve. The Holy See's Directory on Popular Piety and the Liturgy (n. 103) recommends it as a way of living the last days of Advent, in harmony with the O Antiphons of December 17 to 23. Pray it with the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}}, which has the prayers for each day, or follow our [[/blog/christmas-novena/|Christmas Novena guide]].",
         ],
       },

@@ -93,7 +93,7 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
     "title": "Christmas Midnight Mass 2026: Time, Readings & Meaning",
     "excerpt": "Midnight Mass 2026 is the night of Thursday, Dec 24, into Friday, Dec 25. Its real name, the readings, why it is at night, the three Masses of Christmas and the \"Mass of the Rooster.\"",
     "date": "2026-05-30",
-    "readTime": "11 min",
+    "readTime": "18 min",
     "category": "Catholic Feast Days",
     "icon": Calendar as LucideIcon,
     "bgColor": "bg-violet-50",

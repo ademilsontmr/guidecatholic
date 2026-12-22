@@ -85,7 +85,7 @@ export default function CatholicPrayerForProtection() {
                 The Catholic Church has always recognized that human beings live in a world where spiritual forces are at work — both good and evil. St. Paul writes: "For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the powers of this dark world and against the spiritual forces of evil in the heavenly realms" (Ephesians 6:12). In response to this reality, the Church has developed a rich treasury of prayers for protection — prayers that have been prayed by saints, martyrs, and ordinary Catholics for centuries.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-prayer-for-protection">
-                These prayers are not magic formulas. They are acts of faith — expressions of trust in God's protection and in the intercession of the angels and saints. They work not by their own power but by the power of God, to whom they are addressed.
+                These prayers are not magic formulas. They are acts of faith — expressions of trust in God's protection and in the intercession of the angels and saints. They work not by their own power but by the power of God, to whom they are addressed. If your family has a custom against the evil eye, see <Link to="/blog/malocchio-prayer-evil-eye-catholic/" className="text-accent font-semibold underline underline-offset-2">what Catholics should know about the malocchio prayer</Link>.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. The Prayer to Saint Michael the Archangel</h2>

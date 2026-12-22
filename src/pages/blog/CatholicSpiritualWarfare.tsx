@@ -196,7 +196,7 @@ export default function CatholicSpiritualWarfare() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Role of Sacramentals in Spiritual Warfare</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="spiritual-warfare-catholic">
-                Sacramentals are sacred signs — objects, actions, and blessings — that the Church uses to sanctify various aspects of life and to invoke God's protection. They are not magic, but they are real channels of grace when used with faith.
+                Sacramentals are sacred signs — objects, actions, and blessings — that the Church uses to sanctify various aspects of life and to invoke God's protection. They are not magic, but they are real channels of grace when used with faith. Charms against the <Link to="/blog/malocchio-prayer-evil-eye-catholic/" className="text-accent font-semibold underline underline-offset-2">evil eye</Link> are a different thing, and the Church warns against them.
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li><strong>Holy Water.</strong> Blessed water is one of the most ancient and powerful sacramentals. Using holy water — blessing yourself when entering a church, sprinkling it in your home, using it in prayer — is a direct act of spiritual warfare. The Church's blessing of water invokes God's protection against evil.</li>

@@ -32,6 +32,30 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1751,
+    slug: "feast-of-the-seven-fishes",
+    title: "Feast of the Seven Fishes: Catholic Meaning, Menu and Prayers",
+    excerpt: "Why Italian American Catholics eat fish on Christmas Eve, where the number seven comes from, a simple seven-dish menu, and a blessing to pray at the table.",
+    date: "2026-12-22",
+    readTime: "9 min",
+    category: "Catholic Living",
+    icon: Utensils,
+    bgColor: "bg-sky-50",
+    iconColor: "text-sky-600"
+  },
+  {
+    id: 1750,
+    slug: "malocchio-prayer-evil-eye-catholic",
+    title: "Malocchio Prayer: What Catholics Should Know About the Evil Eye",
+    excerpt: "What the Italian malocchio prayer is, why families pass it on at Christmas Eve, what the Church teaches about the evil eye and charms, and five Catholic prayers for protection.",
+    date: "2026-12-22",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Shield,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1749,
     slug: "catholic-stewardship-financial-responsibility",
     title: "Catholic Stewardship and Financial Responsibility: A Practical Guide for Families in America",

@@ -1,7 +1,7 @@
 import { lazy, Suspense, type ComponentType } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users, Sprout, KeyRound, Crown } from "lucide-react";
+import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users, Utensils, Sprout, KeyRound, Crown } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -100,6 +100,8 @@ const ICONS: Record<string, LucideIcon> = {
   "catholic-novena-calendar": Calendar,
   "difference-between-catholic-and-christian": BookOpen,
   "nine-month-novena-our-lady-of-guadalupe": Heart,
+  "feast-of-the-seven-fishes": Utensils,
+  "malocchio-prayer-evil-eye-catholic": Shield,
   "pope-christmas-mass": Church,
   "miracle-of-guadalupe-science": Sparkles,
   "christmas-mass-near-me": Church,

@@ -339,7 +339,7 @@ export default function CatholicSacramentalsGuide() {
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li><strong>Not magic:</strong> Sacramentals work through faith, not automatically</li>
-                <li><strong>Not superstition:</strong> They are based on Church teaching, not folk beliefs</li>
+                <li><strong>Not superstition:</strong> They are based on Church teaching, not folk beliefs such as the <Link to="/blog/malocchio-prayer-evil-eye-catholic/" className="text-accent font-semibold underline underline-offset-2">evil eye (malocchio)</Link></li>
                 <li><strong>Not necessary for salvation:</strong> They help but aren't required for salvation</li>
                 <li><strong>Not replacement for sacraments:</strong> They complement, don't replace sacraments</li>
               </ul>
