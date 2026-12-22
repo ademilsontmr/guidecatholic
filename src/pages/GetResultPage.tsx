@@ -4,29 +4,22 @@ import { Helmet } from "react-helmet-async";
 import { Cross, ArrowRight, Lock, Star, FileText, CheckCircle, Shield, Clock, Gift } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-
-const STORAGE_KEY = "gc_quiz_session";
+import { listQuizSessions, saveQuizSession, type QuizSessionData } from "@/lib/quizPayment";
 
 interface LocationState {
   answers: number[];
   score: number;
   maxScore: number;
-  localMode: boolean;
-}
-
-export interface QuizSessionData {
-  userName: string;
-  answers: number[];
-  score: number;
-  maxScore: number;
-  localMode: boolean;
-  createdAt: number;
 }
 
 export default function GetResultPage() {
   const navigate = useNavigate();
   const location = useLocation();
-  const state = location.state as LocationState | null;
+  // Coming back from Stripe without paying is a full page load with no router state:
+  // use the saved answers so the visitor does not have to take the quiz again.
+  const [state] = useState<LocationState | null>(
+    () => (location.state as LocationState | null) ?? listQuizSessions()[0] ?? null
+  );
   const [name, setName] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -63,19 +56,10 @@ export default function GetResultPage() {
       answers: state.answers,
       score: state.score,
       maxScore: state.maxScore,
-      localMode: true,
       createdAt: Date.now(),
     };
 
-    // Store with session ID as key
-    const sessions = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-    sessions[sessionId] = sessionData;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
-
-    // Save session ID separately so ResultadoPage can find it on return
-    localStorage.setItem("gc_pending_session", sessionId);
-    // Also save in sessionStorage as backup (persists through external redirects)
-    sessionStorage.setItem("gc_pending_session", sessionId);
+    saveQuizSession(sessionId, sessionData);
 
     try {
       // Call Cloudflare Pages Function to create Stripe Checkout Session
@@ -89,6 +73,8 @@ export default function GetResultPage() {
       const data = await response.json();
 
       if (data.url) {
+        // Lets the result page verify the payment even if the visitor returns without the success link.
+        saveQuizSession(sessionId, { ...sessionData, checkoutId: data.checkoutId });
         window.location.href = data.url;
         return;
       }

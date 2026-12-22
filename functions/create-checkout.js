@@ -24,7 +24,8 @@ export async function onRequestPost(context) {
 
     const STRIPE_SECRET_KEY = env.STRIPE_SECRET_KEY;
     const PRICE_ID = "price_1UECy9QVTLesvEF7U8S45eqK"; // prod_VEgKjDoWW9ASMJ
-    const SUCCESS_URL = `https://guidecatholic.com/result/?sid=${sessionId}`;
+    // Stripe replaces {CHECKOUT_SESSION_ID}; the result page needs it to verify the payment.
+    const SUCCESS_URL = `https://guidecatholic.com/result/?sid=${encodeURIComponent(sessionId)}&cs={CHECKOUT_SESSION_ID}`;
     const CANCEL_URL = "https://guidecatholic.com/get-result/";
 
     // Create Stripe Checkout Session
@@ -57,7 +58,7 @@ export async function onRequestPost(context) {
       });
     }
 
-    return new Response(JSON.stringify({ url: session.url }), {
+    return new Response(JSON.stringify({ url: session.url, checkoutId: session.id }), {
       status: 200,
       headers: { ...corsHeaders, "Content-Type": "application/json" },
     });
