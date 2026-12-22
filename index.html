@@ -3,6 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Recovers from a missing code file instead of leaving the page blank. Each deploy renames the
+         built files, so a tab opened before a deploy (or a visit during one) can ask for files that
+         are not there. This refreshes the browser's copies and reloads, at most three times.
+         <AppErrorBoundary /> shows a message if that does not help. -->
+    <script>
+      (function () {
+        var KEY = "gc_recover", WAITS = [200, 3000, 8000];
+        window.__gcRecover = function () {
+          if (window.__gcRecovering) return true;
+          if (navigator.onLine === false) return false;
+          var n = 0;
+          try {
+            var last = JSON.parse(sessionStorage.getItem(KEY) || "null");
+            if (last && Date.now() - last.t < 120000) n = last.n;
+            if (n >= WAITS.length) return false;
+            sessionStorage.setItem(KEY, JSON.stringify({ n: n + 1, t: Date.now() }));
+          } catch (e) {
+            return false; // Without storage the attempts cannot be counted, so never risk a loop.
+          }
+          window.__gcRecovering = true;
+          setTimeout(function () {
+            var urls = {};
+            performance.getEntriesByType("resource").forEach(function (r) {
+              if (r.name.indexOf(location.origin + "/static/") === 0) urls[r.name] = 1;
+            });
+            var reload = function () { location.reload(); };
+            setTimeout(reload, 6000);
+            Promise.all(Object.keys(urls).map(function (u) {
+              return fetch(u, { cache: "reload" }).catch(function () {});
+            })).then(reload);
+          }, WAITS[n]);
+          return true;
+        };
+        window.addEventListener("vite:preloadError", function () { window.__gcRecover(); });
+        window.addEventListener("error", function (e) {
+          var t = e.target;
+          if (!t || !t.tagName) return;
+          var url = t.tagName === "SCRIPT" ? t.src : t.tagName === "LINK" && t.rel === "stylesheet" ? t.href : "";
+          if (url.indexOf(location.origin + "/static/") === 0) window.__gcRecover();
+        }, true);
+        // Chrome reports a stylesheet answered with HTML as loaded, only without any rules.
+        window.addEventListener("load", function () {
+          document.querySelectorAll('link[rel="stylesheet"][href^="/static/"]').forEach(function (l) {
+            if (!l.sheet || !l.sheet.cssRules.length) window.__gcRecover();
+          });
+        });
+      })();
+    </script>
     <title>Guide Catholic - Catholic Faith, Prayer and Spiritual Growth</title>
     <meta data-rh="true" name="description" content="Guide Catholic helps you grow in Catholic faith with articles on prayer, sacraments, saints, Catholic doctrine, Scripture and spiritual life." />
     <link data-rh="true" rel="canonical" href="https://guidecatholic.com/" />

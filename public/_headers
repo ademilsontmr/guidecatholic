@@ -1,7 +1,5 @@
-# Built files live under /static/ with content-hashed names. Do NOT mark them immutable:
-# a missing file falls back to index.html (status 200) through the SPA rule in _redirects,
-# and during a deploy a browser can briefly ask for a new file the edge does not have yet.
-# With a year-long immutable cache that HTML got stored as the CSS/JS and the site stayed blank.
-# Revalidating keeps each request cheap (304 from the edge) and lets a bad response heal itself.
+# Built files live under /static/ with content-hashed names. Do NOT mark them immutable: during a deploy
+# a browser can briefly ask for a new file the edge does not have yet. Missing files answer 404
+# (dist/404.html, see scripts/prerender-static.mjs) and index.html reloads the page when one fails.
 /static/*
   Cache-Control: public, max-age=0, must-revalidate

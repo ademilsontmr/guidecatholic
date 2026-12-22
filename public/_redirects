@@ -94,10 +94,6 @@
 /daily-catholic-prayers    /blog/daily-catholic-prayers/    301
 /daily-catholic-prayers/   /blog/daily-catholic-prayers/    301
 
-/sitemap.xml 200
-/robots.txt 200
-/ads.txt 200
-/9a827ff362bd4399108a66b41d1d6c1f.txt 200
 
 # Consolidated duplicate novena pages (Dec 2026)
 /blog/st-michaels-lent-2026-calendar    /blog/st-michaels-lent-46-day-novena/    301
@@ -129,4 +125,12 @@
 /blog/novena-our-lady-undoer-of-knots    /blog/undoer-of-knots-novena-guide/    301
 /blog/novena-our-lady-undoer-of-knots/   /blog/undoer-of-knots-novena-guide/    301
 
-/*    /index.html   200
+# Old Portuguese addresses
+/termos          /terms/      301
+/termos/         /terms/      301
+/privacidade     /privacy/    301
+/privacidade/    /privacy/    301
+/contato         /contact/    301
+/contato/        /contact/    301
+
+# No "/* /index.html 200" rule here: missing files must answer 404 (see scripts/prerender-static.mjs).

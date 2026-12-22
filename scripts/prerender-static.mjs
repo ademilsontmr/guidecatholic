@@ -21,6 +21,18 @@ const serverEntry = path.join(root, ".ssg-build/server/entry-server.js");
 const CONCURRENCY = 8;
 const SKIP_PREFIXES = ["/quiz", "/checkout", "/get-result", "/result"];
 
+const LOADING = `
+    <style>
+      #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; font: 16px system-ui, sans-serif; color: #44546a; }
+      #root:not(:empty) + style + #loading { display: none; }
+      #loading i { width: 32px; height: 32px; border: 4px solid #d9a514; border-top-color: transparent; border-radius: 50%; animation: loading-spin 1s linear infinite; }
+      #loading p { opacity: 0; animation: loading-help 0s 10s forwards; }
+      #loading a { color: #0c4b94; }
+      @keyframes loading-spin { to { transform: rotate(360deg); } }
+      @keyframes loading-help { to { opacity: 1; } }
+    </style>
+    <div id="loading"><i></i><p>Taking too long? <a href="">Reload the page</a></p></div>`;
+
 async function main() {
   if (!fs.existsSync(serverEntry)) {
     console.error("Missing SSR bundle. Run: vite build --ssr src/entry-server.tsx --outDir .ssg-build/server");
@@ -76,13 +88,19 @@ async function main() {
   // homepage canonical, and a hydration mismatch); the app renders them in the browser.
   const shell = template
     .replace(/<meta data-rh="true" name="robots"[^>]*>/, '<meta data-rh="true" name="robots" content="noindex, follow" />')
-    .replace(/<link data-rh="true" rel="canonical"[^>]*>\n?/, "");
+    .replace(/<link data-rh="true" rel="canonical"[^>]*>\n?/, "")
+    // Something to see until the app draws the page. Hidden by CSS as soon as #root has content.
+    .replace('<div id="root"></div>', `<div id="root"></div>${LOADING}`);
   for (const route of ["/quiz/", "/checkout/", "/result/", "/get-result/"]) {
     const outFile = routeToOutputFile(route);
     fs.mkdirSync(path.dirname(outFile), { recursive: true });
     fs.writeFileSync(outFile, shell);
   }
-  console.log("Wrote noindex app shells for /quiz/, /checkout/, /result/, /get-result/");
+  // With a 404.html, Cloudflare Pages answers 404 for anything missing. Without it, a missing /static/
+  // file came back as the homepage with status 200, browsers kept that HTML as the code file, and the
+  // page stayed blank. The shell still runs the app, so any route it knows is drawn as usual.
+  fs.writeFileSync(path.join(distDir, "404.html"), shell);
+  console.log("Wrote noindex app shells for /quiz/, /checkout/, /result/, /get-result/ and 404.html");
   if (errors.length > 0) {
     console.log("First failures:");
     errors.slice(0, 10).forEach((e) => console.log(`  ${e.route}: ${e.message}`));

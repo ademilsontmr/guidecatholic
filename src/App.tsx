@@ -685,6 +685,7 @@ const TermsOfUse = lazy(() => import("./pages/TermsOfUse"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const Contact = lazy(() => import("./pages/Contact"));
 import NotFound from "./pages/NotFound";
+import { AppErrorBoundary } from "./components/AppErrorBoundary";
 const LockscreenPage = lazy(() => import("./pages/LockscreenPage"));
 const RosaryPage = lazy(() => import("./pages/RosaryPage"));
 const DonatePage = lazy(() => import("./pages/DonatePage"));
@@ -700,6 +701,7 @@ const suspenseFallback = (
 
 export function AppRoutes() {
   return (
+    <AppErrorBoundary>
     <Suspense fallback={suspenseFallback}>
       <Routes>
             <Route path="/" element={<Index />} />
@@ -1630,6 +1632,7 @@ export function AppRoutes() {
       </Routes>
       <AdSenseLoader />
     </Suspense>
+    </AppErrorBoundary>
   );
 }
 
