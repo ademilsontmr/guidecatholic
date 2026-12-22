@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { ArrowLeft, Calendar, Clock, Crown } from "lucide-react";
+import { ArrowLeft, Clock, Crown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -14,6 +14,7 @@ import { PopesTable } from "@/components/blog/PopesTable";
 import { TOTAL_POPES } from "@/data/catholicPopes";
 import { POPE_TABLE_SOURCE, POPE_TABLE_UPDATED } from "@/lib/popeTableData";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -62,7 +63,7 @@ export default function ListOfAllPopesCatholicGuide() {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Catholic History</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />May 30, 2026</span>
+                <ArticleDates />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />25 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">

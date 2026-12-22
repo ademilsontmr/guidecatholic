@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { BookOpen, Calendar, Clock, ArrowLeft } from "lucide-react";
+import { BookOpen, Clock, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -11,6 +11,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 import { BlogMain } from "@/components/blog/BlogMain";
@@ -64,7 +65,7 @@ export default function CatholicConfessionGuide() {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Mass & Sacraments</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />April 24, 2026</span>
+                <ArticleDates />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />12 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
@@ -171,6 +172,9 @@ export default function CatholicConfessionGuide() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-confession-guide">
                 For the penitent, the seal is what makes total honesty possible. You can say the thing you have never told anyone, knowing it will go no further than the priest and God.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                If you are ready to go, begin with an <Link to="/blog/examination-of-conscience-before-confession/" className="text-accent hover:underline">examination of conscience</Link>, keep the <Link to="/blog/act-of-contrition/" className="text-accent hover:underline">Act of Contrition</Link> at hand, and look up <Link to="/blog/confession-times-near-me/" className="text-accent hover:underline">confession times near you</Link>.
+              </p>
             </div>
 
             <TopicSeriesNav currentSlug="catholic-confession-guide" />

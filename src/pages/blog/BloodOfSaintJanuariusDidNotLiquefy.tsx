@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { Droplets, Calendar, Clock, ArrowLeft, ExternalLink } from "lucide-react";
+import { Droplets, Clock, ArrowLeft, ExternalLink } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
@@ -9,6 +9,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -40,12 +41,12 @@ export default function BloodOfSaintJanuariusDidNotLiquefy() {
         <meta name="description" content={DESCRIPTION} />
         <meta
           name="keywords"
-          content="blood of st januarius did not liquefy, san gennaro blood did not liquefy, san gennaro december 16 2026, miracle of san gennaro 2026, blood of san gennaro, saint januarius blood, naples blood miracle, san gennaro bad omen, did the blood of san gennaro liquefy"
+          content="catholic blood ritual, blood of st januarius did not liquefy, san gennaro blood did not liquefy, san gennaro december 16 2026, miracle of san gennaro 2026, blood of san gennaro, saint januarius blood, naples blood miracle, san gennaro bad omen, did the blood of san gennaro liquefy"
         />
         <link rel="canonical" href={PAGE_URL} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title={TITLE} description={DESCRIPTION} url={PAGE_URL} datePublished="2026-12-18" />
+      <ArticleSchema title={TITLE} description={DESCRIPTION} url={PAGE_URL} datePublished="2026-12-18" dateModified="2026-12-22" />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -79,7 +80,7 @@ export default function BloodOfSaintJanuariusDidNotLiquefy() {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Saints &amp; Feast Days</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />December 18, 2026</span>
+                <ArticleDates />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />7 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
@@ -135,6 +136,14 @@ export default function BloodOfSaintJanuariusDidNotLiquefy() {
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Is the “Catholic Blood Ritual”?</h2>
+              <p className="text-text leading-relaxed mb-6">
+                Some people call this event a “Catholic blood ritual.” The name is misleading. No blood is shed, offered or drunk, and it is not one of the sacraments. It is the veneration of a relic: the clergy bring out two sealed glass ampoules held to contain the blood of a martyr, and the people pray, hear Mass and wait to see whether the dried substance turns liquid.
+              </p>
+              <p className="text-text leading-relaxed mb-6">
+                When it “fails,” no ceremony has gone wrong. It means only that the substance stayed solid. Catholics honor the relics of the saints because they belonged to people who gave their lives to Christ, and the prayer is addressed to God, who alone works miracles.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What the Abbot Told the Faithful</h2>
               <p className="text-text leading-relaxed mb-6">
@@ -241,6 +250,10 @@ export default function BloodOfSaintJanuariusDidNotLiquefy() {
 
             <BlogFAQ
               faqs={[
+                {
+                  question: "What is the \"Catholic blood ritual\" in Naples?",
+                  answer: "It is a popular name for the veneration of the blood of St. Januarius. It is not a blood ritual: no blood is shed, offered or drunk. Three times a year the clergy bring out a sealed relic, and the people pray and watch to see whether the dried substance turns liquid.",
+                },
                 {
                   question: "Did the blood of San Gennaro liquefy on December 16, 2026?",
                   answer: "No. The relic was exposed in Naples Cathedral from the morning Mass to the evening Mass, and the blood stayed solid at every check. As of December 18, 2026, no liquefaction had been reported.",

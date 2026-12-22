@@ -175,6 +175,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/pope-christmas-mass/", label: "The Pope's Christmas Mass: time and how to watch" },
     { href: "/blog/christmas-day/", label: "Christmas Day: what Catholics celebrate on December 25" },
     { href: "/blog/christmas-eve-prayer-vigil-creche-guide/", label: "Christmas Eve prayer and the crib" },
+    { href: "/blog/prayer-before-christmas-dinner-catholic-grace/", label: "Prayer before Christmas dinner" },
+    { href: "/blog/confession-times-near-me/", label: "Confession times near me before Christmas" },
     { href: "/blog/o-emmanuel-antiphon/", label: "O Emmanuel: the last O Antiphon (December 23)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
     { href: "/blog/can-catholics-eat-meat-on-christmas-2026/", label: "Can Catholics eat meat on Christmas 2026?" },

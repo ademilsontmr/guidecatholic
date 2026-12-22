@@ -12,7 +12,7 @@ const guide: LiturgicalFeastGuide = {
     "blood of saint januarius, saint januarius blood, san gennaro blood, miracle of san gennaro, san gennaro liquefaction, saint januarius, san gennaro december 16, blood did not liquefy, naples miracle, feast of san gennaro, san gennaro little italy",
   readTime: "9 min",
   datePublished: "2026-12-17",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-22",
   crumb: "Blood of St. Januarius",
   category: "Saints & Feast Days",
   lede:
@@ -141,6 +141,10 @@ const guide: LiturgicalFeastGuide = {
     {
       question: "What is the blood of Saint Januarius?",
       answer: "A relic in Naples Cathedral: two sealed glass ampoules holding a dried substance venerated as the blood of Saint Januarius (San Gennaro), a bishop martyred around 305. It is recorded as turning liquid when exposed and prayed over.",
+    },
+    {
+      question: "What is the \"Catholic blood ritual\" in Naples?",
+      answer: "It is a popular name for the veneration of the blood of St. Januarius. It is not a blood ritual: no blood is shed, offered or drunk. Three times a year the clergy bring out a sealed relic, and the people pray and watch to see whether the dried substance turns liquid.",
     },
     {
       question: "When does the blood of San Gennaro liquefy?",

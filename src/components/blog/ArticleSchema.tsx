@@ -33,13 +33,16 @@ export function ArticleSchema({
   author = "Guide Catholic",
   image = "https://guidecatholic.com/og-image.png?v=3",
 }: ArticleSchemaProps) {
-  // Fall back to the blog listing date so every Article has datePublished and dateModified.
+  // Every Article gets datePublished and dateModified.
   const slug = url.match(/\/blog\/([^/]+)\/?$/)?.[1];
   const listedDate = slug ? ARTICLE_DATES[slug] : undefined;
-  datePublished = datePublished ?? listedDate;
-  // The page's last real change (git) wins, but never earlier than the publish date.
-  const changed = slug ? ARTICLE_UPDATED[slug] : undefined;
-  dateModified = [changed, dateModified, datePublished].filter(Boolean).sort().pop();
+  if (slug && listedDate) {
+    // Same dates the reader sees (ArticleDates): true publish date, and the last real update if any.
+    datePublished = listedDate;
+    dateModified = ARTICLE_UPDATED[slug] ?? listedDate;
+  } else {
+    dateModified = [dateModified, datePublished].filter(Boolean).sort().pop();
+  }
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",

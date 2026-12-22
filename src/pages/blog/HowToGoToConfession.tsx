@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { Church, Calendar, Clock, ArrowLeft, ShieldCheck, Sparkles, Heart, FileText } from "lucide-react";
+import { Church, Clock, ArrowLeft, ShieldCheck, Sparkles, Heart, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -11,6 +11,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema, HowToSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 import { BlogMain } from "@/components/blog/BlogMain";
@@ -82,10 +83,7 @@ export default function HowToGoToConfession() {
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">
                   Sacraments
                 </span>
-                <span className="flex items-center gap-1">
-                  <Calendar className="w-4 h-4" />
-                  April 16, 2026
-                </span>
+                <ArticleDates />
                 <span className="flex items-center gap-1">
                   <Clock className="w-4 h-4" />
                   10 min read
@@ -179,7 +177,7 @@ export default function HowToGoToConfession() {
               </h2>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li><strong>Face to face is an option.</strong> Many parishes have a reconciliation room where you can kneel behind a screen or sit facing the priest. The choice is yours.</li>
-                <li><strong>The prayers may sound different.</strong> If you learned an older Act of Contrition, it is still fine to pray it. Newer versions are also approved.</li>
+                <li><strong>The prayers may sound different.</strong> If you learned an older <Link to="/blog/act-of-contrition/" className="text-accent hover:underline">Act of Contrition</Link>, it is still fine to pray it. Newer versions are also approved.</li>
                 <li><strong>The priest may read Scripture.</strong> The current rite allows a short reading at the start. Just listen.</li>
                 <li><strong>Every priest can absolve abortion.</strong> Since 2016, the faculty to absolve the sin of abortion has been extended to all priests, so you do not need to seek out a special confessor.</li>
               </ul>

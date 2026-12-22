@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { DailyPrayersHubLink } from "@/components/blog/DailyPrayerExtras";
 import { Link } from "react-router-dom";
-import { Cross, Calendar, Clock, ArrowLeft, BookOpen } from "lucide-react";
+import { Cross, Clock, ArrowLeft, BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -12,6 +12,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -67,10 +68,7 @@ export default function ActOfContrition() {
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">
                   Prayers
                 </span>
-                <span className="flex items-center gap-1">
-                  <Calendar className="w-4 h-4" />
-                  April 14, 2026
-                </span>
+                <ArticleDates />
                 <span className="flex items-center gap-1">
                   <Clock className="w-4 h-4" />
                   8 min read
@@ -179,6 +177,9 @@ export default function ActOfContrition() {
                 <li><strong>After any sin:</strong> Perfect contrition, prayed with the intention to confess, restores the soul to grace</li>
                 <li><strong>In danger of death:</strong> When a priest is unavailable, perfect contrition with the intention to confess reconciles the soul to God</li>
               </ul>
+              <p className="text-text leading-relaxed mb-6">
+                Getting ready to go? Read the <Link to="/blog/complete-guide-to-catholic-confession/" className="text-accent hover:underline">complete guide to Catholic Confession</Link>, then find <Link to="/blog/confession-times-near-me/" className="text-accent hover:underline">confession times near you</Link>.
+              </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
                 Perfect vs. Imperfect Contrition

@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { DailyPrayersHubLink } from "@/components/blog/DailyPrayerExtras";
 import { Link } from "react-router-dom";
-import { BookOpen, Calendar, Clock, ArrowLeft } from "lucide-react";
+import { BookOpen, Clock, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -12,6 +12,7 @@ import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema, HowToSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 import { BlogMain } from "@/components/blog/BlogMain";
@@ -82,10 +83,7 @@ export default function ExaminationOfConscienceGuide() {
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">
                   Spirituality
                 </span>
-                <span className="flex items-center gap-1">
-                  <Calendar className="w-4 h-4" />
-                  April 14, 2026
-                </span>
+                <ArticleDates />
                 <span className="flex items-center gap-1">
                   <Clock className="w-4 h-4" />
                   11 min read

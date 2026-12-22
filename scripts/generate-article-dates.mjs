@@ -1,16 +1,28 @@
 #!/usr/bin/env node
 /**
- * Write src/data/articleDates.ts: slug → listing date for every article whose
- * <ArticleSchema> omits datePublished, so its Article JSON-LD still gets dates.
+ * Write src/data/articleDates.ts: the true publish date of every article that has its own page
+ * component, and the date of its last real update, if there was one.
+ *
+ * - Published: the listing date, unless it disagrees with the day the page entered git by more than
+ *   a week (some old pages carried dates from before the site existed); then the git date.
+ * - Updated: the last commit that changed at least MIN_WORDS words of the text readers see, three days
+ *   or more after publishing. Links, styling, titles, schema and other site-wide edits do not count.
+ *
  * Does not touch public/sitemap.xml.
  * Run: npm run generate:article-dates
  */
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { execSync } from "child_process";
+import { execFile } from "child_process";
+import { promisify } from "util";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+const MIN_WORDS = 40;
+const DAY = 86400000;
+const run = promisify(execFile);
+const git = async (...args) => (await run("git", args, { cwd: root, maxBuffer: 1 << 26 })).stdout;
 
 const blogSource = [
   "src/data/blogPosts.tsx",
@@ -26,29 +38,6 @@ for (const m of blogSource.matchAll(/"?slug"?: "([^"]+)"[\s\S]*?"?date"?: "(\d{4
   dates.set(m[1], m[2]);
 }
 
-const needDates = new Set();
-(function walk(dir) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const p = path.join(dir, entry.name);
-    if (entry.isDirectory()) walk(p);
-    else if (entry.name.endsWith(".tsx")) {
-      for (const m of fs.readFileSync(p, "utf8").matchAll(/<ArticleSchema\b([\s\S]*?)\/>/g)) {
-        if (/datePublished/.test(m[1])) continue;
-        const slug = m[1].match(/url="https:\/\/guidecatholic\.com\/blog\/([^"/]+)\/?"/)?.[1];
-        if (slug) needDates.add(slug);
-      }
-    }
-  }
-})(path.join(root, "src"));
-
-const out = Object.fromEntries(
-  [...dates].filter(([slug]) => needDates.has(slug)).sort(([a], [b]) => a.localeCompare(b))
-);
-const missing = [...needDates].filter((s) => !dates.has(s));
-
-// Last real change of each article: the git date of the page component that renders only that URL
-// (shared template components are skipped, since their date says nothing about one article).
-// A file with uncommitted edits counts as changed today.
 const app = fs.readFileSync(path.join(root, "src/App.tsx"), "utf8");
 const componentFile = new Map(
   [...app.matchAll(/const (\w+) = lazy\(\(\) => import\("\.\/(pages\/[^"]+)"\)\)/g)].map((m) => [m[1], `src/${m[2]}.tsx`])
@@ -56,30 +45,74 @@ const componentFile = new Map(
 const routes = [...app.matchAll(/<Route path="\/blog\/([^"/:]+)\/" element=\{<(\w+) \/>\}/g)].map((m) => [m[1], m[2]]);
 const routesPerComponent = new Map();
 for (const [, c] of routes) routesPerComponent.set(c, (routesPerComponent.get(c) ?? 0) + 1);
-const dirty = new Set(
-  execSync("git status --porcelain", { cwd: root, encoding: "utf8" })
-    .split("\n")
-    .map((l) => l.slice(3).trim())
-    .filter(Boolean)
-);
-const today = new Date().toLocaleDateString("en-CA"); // local YYYY-MM-DD
-const updated = {};
-for (const [slug, comp] of routes.sort(([a], [b]) => a.localeCompare(b))) {
-  const file = componentFile.get(comp);
-  if (!file || routesPerComponent.get(comp) !== 1 || !fs.existsSync(path.join(root, file))) continue;
-  const date = dirty.has(file)
-    ? today
-    : execSync(`git log -1 --format=%cs -- "${file}"`, { cwd: root, encoding: "utf8" }).trim();
-  if (date) updated[slug] = date;
+
+/** The words a reader sees: no imports, meta tags, schema, attributes, markup or date labels. */
+function visibleWords(source) {
+  const text = source
+    .replace(/<Helmet>[\s\S]*?<\/Helmet>|<script[\s\S]*?<\/script>|<(?:ArticleSchema|BreadcrumbSchema)\b[\s\S]*?\/>|\/\*[\s\S]*?\*\//g, " ")
+    .replace(/^import [\s\S]*?;[ \t]*$/gm, " ")
+    .replace(/\b[a-zA-Z-]+=(?:"[^"]*"|\{[^{}]*\})/g, " ")
+    .replace(/https?:\/\/\S+|<\/?[A-Za-z][^<>]*>|<\/?>/g, " ")
+    .replace(/&[a-z]+;|&#\d+;|[’‘]/g, "'")
+    .replace(/(?:January|February|March|April|May|June|July|August|September|October|November|December) \d+, 20\d\d/g, " ");
+  return text.match(/[\p{L}\p{N}]+/gu) ?? [];
 }
+
+/** How many words were added or removed (whichever is larger); moving text around counts as nothing. */
+function wordsChanged(before, after) {
+  const count = new Map();
+  for (const w of before) count.set(w, (count.get(w) ?? 0) - 1);
+  for (const w of after) count.set(w, (count.get(w) ?? 0) + 1);
+  let added = 0;
+  let removed = 0;
+  for (const n of count.values()) n > 0 ? (added += n) : (removed -= n);
+  return Math.max(added, removed);
+}
+
+const today = new Date().toLocaleDateString("en-CA"); // local YYYY-MM-DD
+const time = (iso) => Date.parse(`${iso}T12:00:00Z`);
+
+async function history(file) {
+  const log = await git("log", "--follow", "--format=@%H %cs", "--name-only", "--", file);
+  const commits = [...log.matchAll(/@(\w+) (\S+)\n+([^@\n]+)/g)].reverse();
+  let words;
+  let changed;
+  const added = commits[0]?.[2] ?? today;
+  for (const [, hash, date, name] of commits) {
+    const next = visibleWords(await git("show", `${hash}:${name}`));
+    if (words && wordsChanged(words, next) >= MIN_WORDS) changed = date;
+    words = next;
+  }
+  const current = visibleWords(fs.readFileSync(path.join(root, file), "utf8"));
+  if (words && wordsChanged(words, current) >= MIN_WORDS) changed = today;
+  return { added, changed };
+}
+
+const jobs = routes
+  .map(([slug, comp]) => ({ slug, comp, file: componentFile.get(comp) }))
+  .filter(({ comp, file }) => file && routesPerComponent.get(comp) === 1 && fs.existsSync(path.join(root, file)));
+const published = {};
+const updated = {};
+const queue = [...jobs];
+await Promise.all(
+  Array.from({ length: 10 }, async () => {
+    for (let job = queue.pop(); job; job = queue.pop()) {
+      const { added, changed } = await history(job.file);
+      const listed = dates.get(job.slug);
+      const date = listed && Math.abs(time(listed) - time(added)) <= 7 * DAY ? listed : added;
+      published[job.slug] = date;
+      if (changed && time(changed) - time(date) >= 3 * DAY) updated[job.slug] = changed;
+    }
+  })
+);
+const sorted = (map) => JSON.stringify(Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b))));
 
 fs.writeFileSync(
   path.join(root, "src/data/articleDates.ts"),
   `// Generated by scripts/generate-article-dates.mjs — do not edit by hand.\n` +
-    `export const ARTICLE_DATES: Record<string, string> = ${JSON.stringify(out)};\n` +
-    `/** Last real change of each article page (git), used for the visible "Updated" date and dateModified. */\n` +
-    `export const ARTICLE_UPDATED: Record<string, string> = ${JSON.stringify(updated)};\n`
+    `/** True publish date of each article page. */\n` +
+    `export const ARTICLE_DATES: Record<string, string> = ${sorted(published)};\n` +
+    `/** Last real change to the text of an article; articles never updated since publishing are not listed. */\n` +
+    `export const ARTICLE_UPDATED: Record<string, string> = ${sorted(updated)};\n`
 );
-console.log(`articleDates.ts: ARTICLE_UPDATED for ${Object.keys(updated).length} articles`);
-console.log(`articleDates.ts: ${Object.keys(out).length} slugs (${missing.length} without a listing date)`);
-if (missing.length) console.log("  no date:", missing.join(", "));
+console.log(`articleDates.ts: ${Object.keys(published).length} articles, ${Object.keys(updated).length} with a real update`);

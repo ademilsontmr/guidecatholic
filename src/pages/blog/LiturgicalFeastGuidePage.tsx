@@ -11,6 +11,7 @@ import { QuizCTA } from "@/components/blog/QuizCTA";
 import { BlogFAQ } from "@/components/blog/BlogFAQ";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { CopyPrayerButton } from "@/components/blog/DailyPrayerExtras";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
@@ -203,8 +204,6 @@ function GuideView({ guide, isRosary }: LoadedGuide) {
   const timelineHeading = guide.timelineHeading ?? "Key dates";
   const published = guide.datePublished ?? "2026-10-31";
   const modified = guide.dateModified ?? published;
-  const formatDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
-  const dateLabel = guide.dateModified ? `Updated ${formatDate(guide.dateModified)}` : formatDate(published);
 
   return (
     <>
@@ -253,7 +252,7 @@ function GuideView({ guide, isRosary }: LoadedGuide) {
               <ArticleByline />
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">{guide.category}</span>
-                <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" />{dateLabel}</span>
+                <ArticleDates published={published} updated={modified} />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" aria-hidden="true" />{guide.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">{guide.h1}</h1>
