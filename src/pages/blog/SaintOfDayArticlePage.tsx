@@ -1,3 +1,4 @@
+import { lazy, Suspense, type ComponentType } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { ArrowLeft, Calendar, Clock, Heart } from "lucide-react";
@@ -10,28 +11,55 @@ import { ArticleBottomCTA } from "@/components/blog/ArticleBottomCTA";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
-import { SAINT_OF_DAY_BY_DATE } from "@/data/saintOfDayArticles";
-import { parseDateSlug, saintOfDayArticlePath } from "@/lib/saintOfDaySlugs";
+import { SAINT_OF_DAY_INDEX, loadSaintMonth } from "@/lib/saintOfDay";
+import { formatFeastDate, parseDateSlug, saintOfDayArticlePath, type SaintOfDayArticleContent } from "@/lib/saintOfDaySlugs";
 import NotFound from "@/pages/NotFound";
 import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
+type SaintViewProps = { dateSlug: string };
+
+/** One lazy component per month, so SSR waits for the text and the client hydrates the same HTML. */
+const monthViews = new Map<number, ComponentType<SaintViewProps>>();
+
+function monthView(month: number): ComponentType<SaintViewProps> {
+  let view = monthViews.get(month);
+  if (!view) {
+    view = lazy(async () => {
+      const byDate = new Map((await loadSaintMonth(month)).map((a) => [a.dateSlug, a]));
+      return {
+        default: ({ dateSlug }: SaintViewProps) => {
+          const article = byDate.get(dateSlug);
+          return article ? <SaintView article={article} /> : <Navigate to="/blog/saint-of-the-day/" replace />;
+        },
+      };
+    });
+    monthViews.set(month, view);
+  }
+  return view;
+}
+
 export default function SaintOfDayArticlePage() {
   const { dateSlug } = useParams<{ dateSlug: string }>();
   const parsed = parseDateSlug(dateSlug);
-  if (!parsed) return <NotFound />;
+  if (!parsed || !dateSlug) return <NotFound />;
 
-  const article = dateSlug ? SAINT_OF_DAY_BY_DATE[dateSlug] : undefined;
-  if (!article) return <Navigate to="/blog/saint-of-the-day/" replace />;
+  const View = monthView(parsed.month);
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-background" />}>
+      <View dateSlug={dateSlug} />
+    </Suspense>
+  );
+}
 
+function SaintView({ article }: { article: SaintOfDayArticleContent }) {
   const canonical = `https://guidecatholic.com${saintOfDayArticlePath(article.dateSlug)}`;
   const blogSlug = `saint-of-the-day/${article.dateSlug}`;
 
-  const allSorted = Object.values(SAINT_OF_DAY_BY_DATE).sort((a, b) => a.dayOfYear - b.dayOfYear);
-  const idx = allSorted.findIndex((a) => a.dateSlug === article.dateSlug);
-  const prevArticle = idx > 0 ? allSorted[idx - 1] : null;
-  const nextArticle = idx < allSorted.length - 1 ? allSorted[idx + 1] : null;
+  const idx = SAINT_OF_DAY_INDEX.findIndex((a) => a.dateSlug === article.dateSlug);
+  const prevArticle = SAINT_OF_DAY_INDEX[idx - 1];
+  const nextArticle = SAINT_OF_DAY_INDEX[idx + 1];
   const liturgical = article.contentType === "liturgical";
 
   return (
@@ -163,14 +191,14 @@ export default function SaintOfDayArticlePage() {
                   <Link to={saintOfDayArticlePath(prevArticle.dateSlug)} className="group flex-1">
                     <span className="text-xs text-text-muted uppercase tracking-wide">Previous day</span>
                     <p className="font-medium text-text group-hover:text-accent transition-colors">{prevArticle.name}</p>
-                    <span className="text-sm text-text-muted">{prevArticle.feastDateLabel}</span>
+                    <span className="text-sm text-text-muted">{formatFeastDate(prevArticle.month, prevArticle.day)}</span>
                   </Link>
                 ) : <div className="flex-1" />}
                 {nextArticle ? (
                   <Link to={saintOfDayArticlePath(nextArticle.dateSlug)} className="group flex-1 text-right">
                     <span className="text-xs text-text-muted uppercase tracking-wide">Next day</span>
                     <p className="font-medium text-text group-hover:text-accent transition-colors">{nextArticle.name}</p>
-                    <span className="text-sm text-text-muted">{nextArticle.feastDateLabel}</span>
+                    <span className="text-sm text-text-muted">{formatFeastDate(nextArticle.month, nextArticle.day)}</span>
                   </Link>
                 ) : <div className="flex-1" />}
               </nav>

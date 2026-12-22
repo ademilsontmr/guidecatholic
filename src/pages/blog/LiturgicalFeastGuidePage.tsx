@@ -1,3 +1,4 @@
+import { lazy, Suspense, type ComponentType } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowLeft, BookOpen, Droplets, Music, Leaf, Calendar, Church, CircleDot, Clock, Cloud, Compass, Cross, Flame, Gift, Heart, Shield, Sparkles, Star, Sun, TreePine, Users, Sprout, KeyRound, Crown } from "lucide-react";
@@ -13,10 +14,7 @@ import { ArticleByline } from "@/components/blog/ArticleByline";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { CopyPrayerButton } from "@/components/blog/DailyPrayerExtras";
 import { cboLinkClass } from "@/lib/catholicBibleOnlineLinks";
-import { christmasMomentGuideBySlug } from "@/data/christmasMomentGuides";
-import { liturgicalFeastGuideBySlug } from "@/data/liturgicalFeastGuides";
-import { rosaryGuideBySlug } from "@/data/rosaryGuides";
-import { faithGuideBySlug } from "@/data/faithGuides";
+import { loadFeastGuide, type LoadedGuide } from "@/lib/feastGuides";
 import { RosaryHubCTA } from "@/components/blog/RosaryHubCTA";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 import { SaintPortrait } from "@/components/blog/SaintPortrait";
@@ -173,15 +171,35 @@ function Rich({ text }: { text: string }) {
   );
 }
 
+/** One lazy component per guide, so SSR waits for the text and the client hydrates the same HTML. */
+const guideViews = new Map<string, ComponentType>();
+
+function guideView(slug: string): ComponentType {
+  let view = guideViews.get(slug);
+  if (!view) {
+    view = lazy(async () => {
+      const loaded = await loadFeastGuide(slug);
+      return { default: () => (loaded ? <GuideView {...loaded} /> : null) };
+    });
+    guideViews.set(slug, view);
+  }
+  return view;
+}
+
 export default function LiturgicalFeastGuidePage() {
   const { pathname } = useLocation();
   const slug = pathname.replace(/^\/blog\//, "").replace(/\/$/, "");
-  const rosaryGuide = rosaryGuideBySlug(slug);
-  const guide = liturgicalFeastGuideBySlug(slug) ?? christmasMomentGuideBySlug(slug) ?? rosaryGuide ?? faithGuideBySlug(slug);
-  if (!guide) return null;
+  const View = guideView(slug);
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-background" />}>
+      <View />
+    </Suspense>
+  );
+}
 
+function GuideView({ guide, isRosary }: LoadedGuide) {
   const pageUrl = `https://guidecatholic.com/blog/${guide.slug}/`;
-  const Icon = ICONS[guide.slug] ?? (guide.slug.startsWith("st-michaels-lent-novena-day-") ? Shield : rosaryGuide ? CircleDot : Church);
+  const Icon = ICONS[guide.slug] ?? (guide.slug.startsWith("st-michaels-lent-novena-day-") ? Shield : isRosary ? CircleDot : Church);
   const timelineHeading = guide.timelineHeading ?? "Key dates";
   const published = guide.datePublished ?? "2026-10-31";
   const modified = guide.dateModified ?? published;
@@ -252,7 +270,7 @@ export default function LiturgicalFeastGuidePage() {
               <p className="text-lg text-text leading-relaxed font-medium"><Rich text={guide.answer} /></p>
             </div>
             <BlogArticleAd slot="1906776249" />
-            {rosaryGuide && <RosaryHubCTA />}
+            {isRosary && <RosaryHubCTA />}
             {guide.image && (
               <figure className="mb-10 rounded-2xl border border-border bg-surface p-3 md:p-4">
                 <img

@@ -541,22 +541,17 @@ export const SAINT_OF_DAY_INTERLINK_MAP: Record<string, string> = ${JSON.stringi
 `
 );
 
-fs.writeFileSync(
-  path.join(root, "src/data/saintOfDayArticles.ts"),
-  `/** Auto-generated — run scripts/generate-saint-of-day.mjs to regenerate */
-import type { SaintOfDayArticleContent } from "@/lib/saintOfDaySlugs";
-
-export const SAINT_OF_DAY_ARTICLES: SaintOfDayArticleContent[] = ${JSON.stringify(articles, null, 2)};
-
-export const SAINT_OF_DAY_BY_DATE: Record<string, SaintOfDayArticleContent> = Object.fromEntries(
-  SAINT_OF_DAY_ARTICLES.map((a) => [a.dateSlug, a])
-);
-
-export const SAINT_OF_DAY_BY_SLUG: Record<string, SaintOfDayArticleContent> = Object.fromEntries(
-  SAINT_OF_DAY_ARTICLES.map((a) => [a.saintSlug, a])
-);
-`
-);
+// A small index for the calendar, and one file per month so a day page only downloads its own month.
+const saintDir = path.join(root, "src/data/saintOfDay");
+fs.mkdirSync(path.join(saintDir, "months"), { recursive: true });
+const index = articles.map((a) => ({ dateSlug: a.dateSlug, month: a.month, day: a.day, name: a.name, patron: a.patronOf[0] }));
+fs.writeFileSync(path.join(saintDir, "index.json"), `[\n${index.map((e) => `  ${JSON.stringify(e)}`).join(",\n")}\n]\n`);
+for (let month = 1; month <= 12; month++) {
+  fs.writeFileSync(
+    path.join(saintDir, "months", `${String(month).padStart(2, "0")}.json`),
+    `${JSON.stringify(articles.filter((a) => a.month === month), null, 2)}\n`
+  );
+}
 
 const blogPosts = articles.map((a) => ({
   id: 4000 + a.dayOfYear,

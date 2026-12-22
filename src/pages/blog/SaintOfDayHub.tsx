@@ -1,10 +1,11 @@
+import { lazy, Suspense } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { Calendar, Heart, ArrowRight } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { CollectionPageSchema } from "@/components/blog/CollectionPageSchema";
-import { SAINT_OF_DAY_ARTICLES } from "@/data/saintOfDayArticles";
+import { SAINT_OF_DAY_INDEX, loadSaintMonth } from "@/lib/saintOfDay";
 import { getTodayDateSlug, saintOfDayArticlePath } from "@/lib/saintOfDaySlugs";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -27,17 +28,21 @@ const SAINT_DESCRIPTION =
   "Discover today's Catholic saint of the day — 365 famous saints with complete biographies, feast days, patronages, and devotion guides.";
 
 // Calendar order (January 1 → December 31), matching the page layout.
-const SAINT_LIST_ITEMS = [...SAINT_OF_DAY_ARTICLES]
-  .sort((a, b) => a.month - b.month || a.day - b.day)
-  .map((a) => ({ name: a.name, path: saintOfDayArticlePath(a.dateSlug) }));
+const SAINT_LIST_ITEMS = SAINT_OF_DAY_INDEX.map((a) => ({ name: a.name, path: saintOfDayArticlePath(a.dateSlug) }));
 
 function getSaintForDay(month: number, day: number) {
-  return SAINT_OF_DAY_ARTICLES.find((a) => a.month === month && a.day === day);
+  return SAINT_OF_DAY_INDEX.find((a) => a.month === month && a.day === day);
 }
+
+/** The excerpt lives with the month's biographies, so only today's month is downloaded for it. */
+const TodayExcerpt = lazy(async () => {
+  const saints = await loadSaintMonth(new Date().getMonth() + 1);
+  return { default: ({ dateSlug }: { dateSlug: string }) => <>{saints.find((a) => a.dateSlug === dateSlug)?.excerpt}</> };
+});
 
 export default function SaintOfDayHub() {
   const todaySlug = getTodayDateSlug();
-  const todaySaint = SAINT_OF_DAY_ARTICLES.find((a) => a.dateSlug === todaySlug);
+  const todaySaint = SAINT_OF_DAY_INDEX.find((a) => a.dateSlug === todaySlug);
 
   return (
     <>
@@ -95,7 +100,7 @@ export default function SaintOfDayHub() {
                   Today's Saint
                 </div>
                 <h2 className="font-display text-2xl md:text-3xl font-bold text-text mb-2">{todaySaint.name}</h2>
-                <p className="text-text-muted mb-4">{todaySaint.excerpt}</p>
+                <p className="text-text-muted mb-4"><Suspense fallback={null}><TodayExcerpt dateSlug={todaySaint.dateSlug} /></Suspense></p>
                 <Link
                   to={saintOfDayArticlePath(todaySaint.dateSlug)}
                   className="inline-flex items-center gap-2 text-accent font-medium hover:text-accent/80"
@@ -127,7 +132,7 @@ export default function SaintOfDayHub() {
                             <p className="text-sm font-medium text-text group-hover:text-accent transition-colors line-clamp-2">
                               {saint.name}
                             </p>
-                            <p className="text-xs text-text-muted line-clamp-1">{saint.patronOf[0]}</p>
+                            <p className="text-xs text-text-muted line-clamp-1">{saint.patron}</p>
                           </div>
                         </Link>
                       );
