@@ -53,7 +53,7 @@ const content = {
     cta: "Finish strong →",
     quote: "\"He who perseveres to the end will be saved.\"",
     quoteAuthor: "— Matthew 24:13",
-    tip: "🏆 Your personalized 10-page guide is almost ready. These last 5 questions are the most important!",
+    tip: "🏆 Your personalized 50-page guide is almost ready. These last 5 questions are the most important!",
   },
 };
 

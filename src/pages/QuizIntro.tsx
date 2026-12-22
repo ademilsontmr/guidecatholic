@@ -24,7 +24,7 @@ export default function QuizIntro() {
       answer: "Yes! Your guide is customized based on your answers across 5 spiritual areas: Eucharistic Life, Prayer Life, Formation, Devotions, and Christian Witness."
     },
     {
-      question: "What's included in the 10-page PDF guide?",
+      question: "What's included in the 50-page PDF guide?",
       answer: "Your guide includes: personalized spiritual assessment, recommended prayers, sacramental guidance, daily and weekly action plans, and teachings from the Catholic Church."
     }
   ];
@@ -39,7 +39,7 @@ export default function QuizIntro() {
     <>
       <Helmet>
         <title>Take Your Catholic Life Assessment - Guide Catholic</title>
-        <meta name="description" content="Discover your spiritual strengths and areas for growth with our comprehensive Catholic life assessment. Get your personalized 10-page guide instantly." />
+        <meta name="description" content="Discover your spiritual strengths and areas for growth with our comprehensive Catholic life assessment. Get your personalized 50-page guide instantly." />
         <link rel="canonical" href="https://guidecatholic.com/quiz-intro/" />
       </Helmet>
 
@@ -70,7 +70,7 @@ export default function QuizIntro() {
               </h1>
               
               <p className="text-xl text-text-muted max-w-2xl mx-auto leading-relaxed mb-8">
-                Take our comprehensive 30-question assessment and receive a personalized 10-page spiritual growth guide tailored to your journey.
+                Take our comprehensive 30-question assessment and receive a personalized 50-page spiritual growth guide tailored to your journey.
               </p>
 
               {/* CTA Above the Fold */}
@@ -172,7 +172,7 @@ export default function QuizIntro() {
                 <div className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
                   <p className="text-text-muted">
-                    <strong className="text-text">10-Page PDF Guide:</strong> Complete with prayers, sacraments, devotions, and Church teachings
+                    <strong className="text-text">50-Page PDF Guide:</strong> Complete with prayers, sacraments, devotions, and Church teachings
                   </p>
                 </div>
                 <div className="flex items-start gap-3">

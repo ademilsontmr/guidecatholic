@@ -1,0 +1,5 @@
+Playfair Display and Source Sans 3 (subset to Latin) are licensed under the
+SIL Open Font License, Version 1.1: https://openfontlicense.org
+
+Playfair Display: Copyright The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+Source Sans 3: Copyright Adobe (https://github.com/adobe-fonts/source-sans)

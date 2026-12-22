@@ -200,7 +200,7 @@ export default function GetResultPage() {
                   <h1 className="font-display text-xl font-bold text-text leading-tight">
                     Get Your Personalized Catholic Life Guide
                   </h1>
-                  <p className="text-sm text-text-muted">10 pages · Instant download · Made for you</p>
+                  <p className="text-sm text-text-muted">50+ pages · Instant download · Made for you</p>
                 </div>
               </div>
 
@@ -223,10 +223,10 @@ export default function GetResultPage() {
                 <p className="text-sm font-semibold text-text">What's included in your guide:</p>
                 {[
                   { icon: "📊", text: "Full breakdown of your score across 5 spiritual areas" },
-                  { icon: "🙏", text: "Personalized prayers and devotions for your level" },
-                  { icon: "📅", text: "7-day spiritual action plan tailored to your results" },
-                  { icon: "✝️", text: "Sacramental guidance and recommended practices" },
-                  { icon: "📖", text: "10-page PDF with your name on the cover" },
+                  { icon: "🙏", text: "A patron saint and first steps chosen from your answers" },
+                  { icon: "📅", text: "Four-week plan ordered by your results" },
+                  { icon: "✝️", text: "The Mass, the sacraments, the Rosary, the saints and 15 prayers" },
+                  { icon: "📖", text: "50+ page PDF with your name on the cover" },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <span className="text-lg leading-none mt-0.5">{item.icon}</span>
@@ -330,7 +330,7 @@ export default function GetResultPage() {
               {[
                 { q: "What happens after I pay?", a: "You get instant access to your full results and can download your personalized PDF guide immediately." },
                 { q: "Is this a subscription?", a: "No. This is a one-time payment of $15.90. You will never be charged again." },
-                { q: "Why is this worth $15.90?", a: "Your guide is 100% personalized based on your 30 answers — not a generic PDF. It includes your score breakdown, a 7-day spiritual plan, patron saint, prayers, and Church teachings tailored to your level." },
+                { q: "Why is this worth $15.90?", a: "The first part is built from your 30 answers: your score in five areas, your next steps, a patron saint and a four-week plan. The rest is a complete companion to Catholic life, with chapters on the faith, the Church, the Mass, the sacraments, prayer and the saints." },
               ].map((item, i) => (
                 <div key={i} className="bg-surface border border-border rounded-xl p-4">
                   <p className="text-sm font-semibold text-text mb-1">{item.q}</p>

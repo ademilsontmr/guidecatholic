@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Loader2, CheckCircle } from "lucide-react";
 import { useNoAds } from "@/lib/adsense";
 import { getResultLevel } from "@/data/quizQuestions";
+import { quizScore } from "@/lib/quizResult";
 import { isPaid, listQuizSessions, saveQuizSession, type QuizSessionData } from "@/lib/quizPayment";
 
 type Status = "checking" | "paid" | "unpaid" | "error";
@@ -113,9 +114,7 @@ const ResultadoPage = () => {
     );
   }
 
-  const maxPoints = sessionData.answers.length * 3 || 90;
-  const scorePercent = Math.min(100, Math.round((sessionData.score / maxPoints) * 100));
-  const level = getResultLevel(scorePercent);
+  const level = getResultLevel(quizScore(sessionData.answers));
 
   return (
     <>
@@ -127,18 +126,15 @@ const ResultadoPage = () => {
       </Helmet>
 
       <div className="min-h-screen bg-background">
-        <QuizHeader />
-
-        {/* Payment confirmed banner */}
-        <div className="bg-green-50 border-b border-green-200 py-2">
-          <div className="container mx-auto px-4 flex items-center justify-center gap-2 text-sm text-green-700">
-            <CheckCircle className="w-4 h-4" />
-            <span>Payment confirmed — your personalized guide is ready!</span>
-          </div>
-        </div>
+        <header className="px-5 py-4 text-center">
+          <Link to="/" className="font-display text-xl font-bold text-primary">Guide Catholic</Link>
+        </header>
+        <p className="flex items-center justify-center gap-2 bg-accent/15 px-4 py-2.5 text-center text-sm text-text">
+          <CheckCircle className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+          Payment confirmed. Thank you, your guide is ready.
+        </p>
 
         <ResultScreen
-          score={scorePercent}
           level={level}
           userName={sessionData.userName}
           answers={sessionData.answers}
