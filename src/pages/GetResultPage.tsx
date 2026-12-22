@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Cross, ArrowRight, Lock, Star, FileText, CheckCircle, Shield, Clock, Gift } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import { useNoAds } from "@/lib/adsense";
 import { listQuizSessions, saveQuizSession, type QuizSessionData } from "@/lib/quizPayment";
 
 interface LocationState {
@@ -13,6 +14,7 @@ interface LocationState {
 }
 
 export default function GetResultPage() {
+  useNoAds();
   const navigate = useNavigate();
   const location = useLocation();
   // Coming back from Stripe without paying is a full page load with no router state:

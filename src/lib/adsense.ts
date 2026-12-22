@@ -5,7 +5,7 @@ import { useEffect } from "react";
  * these paths and pauses ad requests until <AdSenseLoader /> resumes them.
  * Keep NO_ADS_PATH in sync with the regex there.
  */
-const NO_ADS_PATH = /^\/quiz(-intro)?(\/|$)/;
+const NO_ADS_PATH = /^\/(quiz|quiz-intro|get-result|checkout|result)(\/|$)/;
 const ADSENSE_SRC = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
 const ADSENSE_URL = `https://${ADSENSE_SRC}?client=ca-pub-7369074864505211`;
 

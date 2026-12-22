@@ -5,6 +5,7 @@ import { QuizHeader } from "@/components/quiz/QuizHeader";
 import { ResultScreen } from "@/components/quiz/ResultScreen";
 import { Button } from "@/components/ui/button";
 import { Loader2, CheckCircle } from "lucide-react";
+import { useNoAds } from "@/lib/adsense";
 import { getResultLevel } from "@/data/quizQuestions";
 import { isPaid, listQuizSessions, saveQuizSession, type QuizSessionData } from "@/lib/quizPayment";
 
@@ -14,6 +15,7 @@ type Status = "checking" | "paid" | "unpaid" | "error";
 const MAX_CHECKS = 5;
 
 const ResultadoPage = () => {
+  useNoAds();
   const navigate = useNavigate();
   const [status, setStatus] = useState<Status>("checking");
   const [sessionData, setSessionData] = useState<QuizSessionData | null>(null);
