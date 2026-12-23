@@ -12,6 +12,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema
 import { LinkedText } from "@/components/blog/LinkedText";
 import { StMichaelCboCTA } from "@/components/blog/StMichaelCboCTA";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { TopicSeriesNav } from "@/components/blog/TopicSeriesNav";
 import { BlogMain } from "@/components/blog/BlogMain";
@@ -64,7 +65,7 @@ export default function SaintMichaelLent() {
 
             <header className="mb-8">
               <ArticleByline />
-              <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
+              <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">
                   History &amp; Devotion
                 </span>
@@ -72,6 +73,7 @@ export default function SaintMichaelLent() {
                   <Calendar className="w-4 h-4" />
                   August 15 – Sept 29
                 </span>
+                <ArticleDates />
                 <span className="flex items-center gap-1">
                   <Clock className="w-4 h-4" />
                   12 min read

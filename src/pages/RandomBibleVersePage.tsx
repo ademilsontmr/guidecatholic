@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { BookOpen, Copy, Share2, Shuffle } from "lucide-react";
+import { ShareButtons } from "@/components/blog/ShareButtons";
+import { BookOpen, Copy, Shuffle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
@@ -79,16 +80,6 @@ export default function RandomBibleVersePage() {
   const copy = async () => {
     await navigator.clipboard.writeText(versePlain);
     toast.success("Verse copied.");
-  };
-
-  const share = async () => {
-    const text = `${versePlain}\n\nRandom Bible Verse from Guide Catholic`;
-    if (navigator.share) {
-      await navigator.share({ title: "Random Bible Verse", text, url: PAGE_URL });
-    } else {
-      await navigator.clipboard.writeText(`${text}\n${PAGE_URL}`);
-      toast.success("Verse copied to clipboard!");
-    }
   };
 
   return (
@@ -187,11 +178,8 @@ export default function RandomBibleVersePage() {
                   <Copy className="w-4 h-4" />
                   Copy
                 </Button>
-                <Button onClick={share} variant="outline" className="gap-2">
-                  <Share2 className="w-4 h-4" />
-                  Share
-                </Button>
               </div>
+              <ShareButtons className="justify-center mt-4" url={PAGE_URL} text={versePlain} />
               <div className="mt-4">
                 <a href={chapterUrl(verse.ref)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-accent font-semibold underline underline-offset-2">
                   <BookOpen className="w-4 h-4" />

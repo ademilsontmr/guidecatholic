@@ -12,20 +12,20 @@ const DEFAULT_PROMPT = "Found this helpful? Share it with someone who would appr
 
 type Network = "whatsapp" | "telegram" | "facebook" | "x" | "email";
 
-function shareHref(network: Network, url: string, title: string): string {
+function shareHref(network: Network, url: string, title: string, message = title): string {
   const u = encodeURIComponent(url);
-  const t = encodeURIComponent(title);
+  const t = encodeURIComponent(message);
   switch (network) {
     case "whatsapp":
-      return `https://wa.me/?text=${title ? `${t}%20` : ""}${u}`;
+      return `https://wa.me/?text=${message ? `${t}%20` : ""}${u}`;
     case "telegram":
-      return `https://t.me/share/url?url=${u}${title ? `&text=${t}` : ""}`;
+      return `https://t.me/share/url?url=${u}${message ? `&text=${t}` : ""}`;
     case "facebook":
       return `https://www.facebook.com/sharer/sharer.php?u=${u}`;
     case "x":
-      return `https://x.com/intent/post?url=${u}${title ? `&text=${t}` : ""}`;
+      return `https://x.com/intent/post?url=${u}${message ? `&text=${t}` : ""}`;
     case "email":
-      return `mailto:?subject=${t}&body=${title ? `${t}%0A%0A` : ""}${u}`;
+      return `mailto:?subject=${encodeURIComponent(title)}&body=${message ? `${t}%0A%0A` : ""}${u}`;
   }
 }
 
@@ -73,11 +73,15 @@ interface ShareButtonsProps {
   prompt?: string;
   /** Extra classes for the inline row, e.g. "justify-center" under a centered header. */
   className?: string;
+  /** Page to share, when it is not the current one. */
+  url?: string;
+  /** Message sent with the link, e.g. a verse; defaults to the page title. */
+  text?: string;
 }
 
-export function ShareButtons({ variant = "inline", prompt, className = "" }: ShareButtonsProps) {
+export function ShareButtons({ variant = "inline", prompt, className = "", url: sharedUrl, text }: ShareButtonsProps) {
   const { pathname } = useLocation();
-  const url = `${SITE}${pathname}`;
+  const url = sharedUrl ?? `${SITE}${pathname}`;
   const slug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1] ?? "";
   // The native share sheet exists only in the browser; decide after mount so the prerendered HTML matches.
   const [canShare, setCanShare] = useState(false);
@@ -95,7 +99,7 @@ export function ShareButtons({ variant = "inline", prompt, className = "" }: Sha
 
   const nativeShare = async () => {
     try {
-      await navigator.share({ title: pageTitle(), url });
+      await navigator.share({ title: pageTitle(), text, url });
     } catch {
       // The reader closed the share sheet.
     }
@@ -112,7 +116,7 @@ export function ShareButtons({ variant = "inline", prompt, className = "" }: Sha
 
   // Add the article title to the link at click time, once Helmet has set it.
   const withTitle = (network: Network) => (e: MouseEvent<HTMLAnchorElement>) => {
-    e.currentTarget.href = shareHref(network, url, pageTitle());
+    e.currentTarget.href = shareHref(network, url, pageTitle(), text);
   };
 
   const block = variant === "block";
@@ -125,7 +129,7 @@ export function ShareButtons({ variant = "inline", prompt, className = "" }: Sha
       {NETWORKS.map(({ id, label, Icon }) => (
         <a
           key={id}
-          href={shareHref(id, url, "")}
+          href={shareHref(id, url, "", text)}
           onClick={withTitle(id)}
           target={id === "email" ? undefined : "_blank"}
           rel="noopener noreferrer nofollow"
@@ -144,7 +148,7 @@ export function ShareButtons({ variant = "inline", prompt, className = "" }: Sha
 
   if (!block) {
     return (
-      <div className={`flex items-center gap-1 ${className || "-ml-1.5 sm:ml-0"}`} role="group" aria-label="Share this article">
+      <div className={`flex items-center gap-1 ${className || "-ml-1.5 sm:ml-0"}`} role="group" aria-label="Share">
         {canShare && (
           <button type="button" onClick={nativeShare} aria-label="Share" title="Share" className={iconClass}>
             <Share2 className="w-4 h-4" aria-hidden="true" />

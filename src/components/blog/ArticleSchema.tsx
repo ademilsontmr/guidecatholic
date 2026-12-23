@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { ARTICLE_DATES, ARTICLE_UPDATED } from "@/data/articleDates";
+import { datesForPath } from "@/lib/pageDates";
 import { toSchemaDateTime } from "@/lib/schemaDate";
 
 const MAX_HEADLINE = 110;
@@ -34,12 +34,11 @@ export function ArticleSchema({
   image = "https://guidecatholic.com/og-image.png?v=3",
 }: ArticleSchemaProps) {
   // Every Article gets datePublished and dateModified.
-  const slug = url.match(/\/blog\/([^/]+)\/?$/)?.[1];
-  const listedDate = slug ? ARTICLE_DATES[slug] : undefined;
-  if (slug && listedDate) {
+  const listed = datesForPath(new URL(url).pathname);
+  if (listed) {
     // Same dates the reader sees (ArticleDates): true publish date, and the last real update if any.
-    datePublished = listedDate;
-    dateModified = ARTICLE_UPDATED[slug] ?? listedDate;
+    datePublished = listed.published;
+    dateModified = listed.updated ?? listed.published;
   } else {
     dateModified = [dateModified, datePublished].filter(Boolean).sort().pop();
   }

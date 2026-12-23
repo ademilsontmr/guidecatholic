@@ -149,6 +149,11 @@ export default function CatholicTithingGuide() {
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="catholic-tithing-guide">
                 If you are not currently giving to your parish or to the poor, the best approach is to start where you are and grow. Begin with a percentage you can sustain — even 1% or 2% — and increase it gradually. Set up automatic giving to your parish so it becomes a habit rather than a decision made under pressure. Pray about your giving: ask God what He is calling you to give, and trust that He will provide. Many Catholics who have committed to generous giving report that they have never lacked what they needed.
               </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                It also helps to give the offering its own line when you plan the month. Our guide to a{" "}
+                <Link to="/blog/catholic-family-budget/" className="text-accent underline underline-offset-2 hover:text-accent/80">Catholic family budget</Link>{" "}
+                shows where it fits, with a sample month.
+              </p>
 
             </div>
 

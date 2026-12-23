@@ -23,9 +23,10 @@ export function ogFile(route) {
 
 /** Bump with a new image design, so social apps that cache by URL fetch the new images. */
 export const OG_IMAGE_VERSION = "3";
+const VERSE_IMAGE_VERSION = "4"; // verse-of-the-day images
 
 export function ogUrl(route) {
-  return `${SITE}/og/${ogKey(route)}.jpg?v=${OG_IMAGE_VERSION}`;
+  return `${SITE}/og/${ogKey(route)}.jpg?v=${ogKey(route).startsWith("daily-verses/") ? VERSE_IMAGE_VERSION : OG_IMAGE_VERSION}`;
 }
 
 /** Image URLs a generated image may replace: the site-wide default (with or without ?v=) and SVGs, which social apps do not show. */

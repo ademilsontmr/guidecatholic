@@ -51,7 +51,7 @@ export const CHRISTMAS_MOMENT_GUIDES: LiturgicalFeastGuide[] = [
         id: "when-to-put-it-up",
         heading: "When Catholics put the tree up — and when they take it down",
         paragraphs: [
-          "The Book of Blessings is modest: the tree is set up just before Christmas and may remain until the Solemnity of Epiphany. In 2027 that Sunday in the United States is January 3. An older household custom keeps the crib until Candlemas, February 2. Either is Catholic. Putting the tree up in early November, while the Church is still in Ordinary Time and then in Advent, teaches the house that Christmas is a product launch.",
+          "The Book of Blessings is modest: the tree is set up just before Christmas and may remain until the Solemnity of Epiphany. In 2027 that Sunday in the United States is January 3. An older household custom keeps the crib until Candlemas, February 2. Either is Catholic, and our guide to [[/blog/when-do-catholics-take-down-christmas-tree/|when to take down the tree]] compares the dates. Putting the tree up in early November, while the Church is still in Ordinary Time and then in Advent, teaches the house that Christmas is a product launch.",
         ],
         table: {
           caption: "A Catholic timetable for the tree, 2026–27",

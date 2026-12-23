@@ -13,6 +13,9 @@ import { RelatedArticles } from "@/components/blog/RelatedArticles";
 import { CATHOLIC_FEAST_DATE_BY_SLUG } from "@/data/catholicFeastDateArticles";
 import { catholicFeastDateBlogSlug, catholicFeastDatePath, FEAST_DATE_REDIRECTS } from "@/lib/catholicFeastDateSlugs";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
+import { FEAST_DATES } from "@/data/seriesDates";
+import { datesInSeries } from "@/lib/pageDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -24,6 +27,7 @@ export default function CatholicFeastDateArticlePage() {
 
   const canonical = `https://guidecatholic.com${catholicFeastDatePath(article.slug)}`;
   const blogSlug = catholicFeastDateBlogSlug(article.slug);
+  const dates = datesInSeries(FEAST_DATES, article.slug);
 
   const sorted = [...Object.values(CATHOLIC_FEAST_DATE_BY_SLUG)]
     .filter((a) => a.slug === article.slug || !FEAST_DATE_REDIRECTS[a.slug])
@@ -44,7 +48,7 @@ export default function CatholicFeastDateArticlePage() {
         <link rel="canonical" href={canonical} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished="2026-05-30" />
+      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished={dates.published} dateModified={dates.updated} />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -81,6 +85,7 @@ export default function CatholicFeastDateArticlePage() {
                   <span className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-medium">Holy Day (USA)</span>
                 )}
                 <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />{article.dateLabel}</span>
+                <ArticleDates {...dates} />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{article.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">{article.title}</h1>

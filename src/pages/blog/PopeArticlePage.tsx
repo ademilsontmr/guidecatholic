@@ -12,14 +12,12 @@ import { parsePopeArticleSlug, popeOrdinal } from "@/lib/popeSlugs";
 import { POPE_TABLE_ROWS } from "@/lib/popeTableData";
 import NotFound from "@/pages/NotFound";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { POPE_DATES } from "@/data/seriesDates";
+import { datesInSeries } from "@/lib/pageDates";
 import { ArticleDates } from "@/components/blog/ArticleDates";
 import { popeProfileComponent } from "@/components/blog/PopeProfileBody";
 import { Suspense } from "react";
 import { BlogMain } from "@/components/blog/BlogMain";
-
-const PUBLISHED = "2026-05-30";
-/** The day the written profiles replaced the generated text. */
-const PROFILES_WRITTEN = "2026-11-19";
 
 export default function PopeArticlePage() {
   const { articleSlug } = useParams<{ articleSlug: string }>();
@@ -38,9 +36,9 @@ export default function PopeArticlePage() {
     ? tableRow.image.replace("width=80", "width=640")
     : "";
   const canonical = `https://guidecatholic.com/blog/pope-${article.slug}/`;
+  const dates = datesInSeries(POPE_DATES, article.slug);
   // A written profile replaces the generated template sections when one exists for this pope.
   const Profile = popeProfileComponent(article.slug);
-  const updated = Profile ? PROFILES_WRITTEN : undefined;
 
   return (
     <>
@@ -51,7 +49,7 @@ export default function PopeArticlePage() {
         <link rel="canonical" href={canonical} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished={PUBLISHED} dateModified={updated} />
+      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished={dates.published} dateModified={dates.updated} />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -84,7 +82,7 @@ export default function PopeArticlePage() {
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">{popeOrdinal(article.num)} Pope</span>
                 <span className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-medium">Catholic History</span>
-                <ArticleDates published={PUBLISHED} updated={updated} />
+                <ArticleDates {...dates} />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{article.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">{article.title}</h1>

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, Check, ChevronDown, Church, Download, HandHeart, Heart, Loader2, RotateCcw, Share2, Sparkles, type LucideIcon } from "lucide-react";
+import { ShareButtons } from "@/components/blog/ShareButtons";
+import { ArrowRight, BookOpen, Check, ChevronDown, Church, Download, HandHeart, Heart, Loader2, RotateCcw, Sparkles, type LucideIcon } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import type { ResultLevel } from "@/data/quizQuestions";
@@ -160,21 +161,6 @@ export const ResultScreen = ({ level, userName, answers, onRestart }: ResultScre
       console.error("PDF error:", error);
       setPdf("idle");
       toast.error("We could not create your guide. Check your connection and try again.");
-    }
-  };
-
-  const share = async () => {
-    const text = "I took this quiz about Catholic life and it gave me a lot to pray about.";
-    const url = "https://guidecatholic.com/quiz-intro/";
-    try {
-      if (navigator.share) {
-        await navigator.share({ title: "Guide Catholic", text, url });
-      } else {
-        await navigator.clipboard.writeText(`${text} ${url}`);
-        toast.success("Link copied");
-      }
-    } catch (error) {
-      if (!(error instanceof Error && error.name === "AbortError")) toast.error("Unable to share. Please try again.");
     }
   };
 
@@ -437,8 +423,14 @@ export const ResultScreen = ({ level, userName, answers, onRestart }: ResultScre
             </li>
           ))}
         </ul>
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <Button onClick={share} variant="outline" className="h-12"><Share2 className="mr-2 h-4 w-4" />Share the quiz with a friend</Button>
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span className="font-semibold text-primary">Share the quiz with a friend</span>
+            <ShareButtons
+              url="https://guidecatholic.com/quiz-intro/"
+              text="I took this quiz about Catholic life and it gave me a lot to pray about."
+            />
+          </div>
           <Button onClick={onRestart} variant="ghost" className="h-12"><RotateCcw className="mr-2 h-4 w-4" />Take the quiz again</Button>
         </div>
       </section>

@@ -15,6 +15,9 @@ import { SAINT_OF_DAY_INDEX, loadSaintMonth } from "@/lib/saintOfDay";
 import { formatFeastDate, parseDateSlug, saintOfDayArticlePath, type SaintOfDayArticleContent } from "@/lib/saintOfDaySlugs";
 import NotFound from "@/pages/NotFound";
 import { ArticleByline } from "@/components/blog/ArticleByline";
+import { ArticleDates } from "@/components/blog/ArticleDates";
+import { SAINT_DATES } from "@/data/seriesDates";
+import { datesInSeries } from "@/lib/pageDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
@@ -56,6 +59,7 @@ export default function SaintOfDayArticlePage() {
 function SaintView({ article }: { article: SaintOfDayArticleContent }) {
   const canonical = `https://guidecatholic.com${saintOfDayArticlePath(article.dateSlug)}`;
   const blogSlug = `saint-of-the-day/${article.dateSlug}`;
+  const dates = datesInSeries(SAINT_DATES, article.dateSlug);
 
   const idx = SAINT_OF_DAY_INDEX.findIndex((a) => a.dateSlug === article.dateSlug);
   const prevArticle = SAINT_OF_DAY_INDEX[idx - 1];
@@ -74,7 +78,7 @@ function SaintView({ article }: { article: SaintOfDayArticleContent }) {
         <link rel="canonical" href={canonical} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
-      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished="2026-05-30" />
+      <ArticleSchema title={article.title} description={article.metaDescription} url={canonical} datePublished={dates.published} dateModified={dates.updated} />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
@@ -108,6 +112,7 @@ function SaintView({ article }: { article: SaintOfDayArticleContent }) {
                 <span className="bg-rose-100 text-rose-700 px-3 py-1 rounded-full text-xs font-medium">Saint of the Day</span>
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium capitalize">{article.category}</span>
                 <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />{article.feastDateLabel}</span>
+                <ArticleDates {...dates} />
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{article.readTime} read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">{article.title}</h1>

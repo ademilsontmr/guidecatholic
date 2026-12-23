@@ -130,7 +130,8 @@ export default function CatholicStewardshipFinancialResponsibility() {
 
               <h2 className={h2}>Building a Responsible Household Budget</h2>
               <p className={p}>
-                Jesus used budgeting as an image of discipleship: “Which of you wishing to construct a tower does not first sit down and calculate the cost to see if there is enough for its completion?” ({ext(`${CBO_BIBLE}luke/14/`, "Luke 14:28")}). A household budget is the same kind of sitting down. It is about knowing what you have so you can decide where it goes.
+                Jesus used budgeting as an image of discipleship: “Which of you wishing to construct a tower does not first sit down and calculate the cost to see if there is enough for its completion?” ({ext(`${CBO_BIBLE}luke/14/`, "Luke 14:28")}). A household budget is the same kind of sitting down. It is about knowing what you have so you can decide where it goes. For a sample month with numbers, see{" "}
+                <Link to="/blog/catholic-family-budget/" className={linkClass}>how to make a Catholic family budget</Link>.
               </p>
               <h3 className={h3}>Start with income and essentials</h3>
               <p className={p}>

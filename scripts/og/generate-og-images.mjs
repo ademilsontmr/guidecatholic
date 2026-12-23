@@ -9,6 +9,7 @@
  *   node scripts/og/generate-og-images.mjs --preview <outDir> <route> [<route>…]
  *                              (renders only those routes into outDir; public/og/ is left alone)
  *
+ * Verse-of-the-day pages have their own design (verse-template.mjs): the verse beside a landscape.
  * Pages with their own photo keep it; the home page keeps the brand image; the Mass readings use
  * their own shared image. Uses the puppeteer dev dependency, so it runs locally, not on Cloudflare.
  */
@@ -17,12 +18,18 @@ import path from "node:path";
 import crypto from "node:crypto";
 import puppeteer from "puppeteer";
 import { renderOg, splitTitle } from "./template.mjs";
+import { renderVerse, VERSE_SCENES } from "./verse-template.mjs";
 import { ROOT, OG_DIR, SITE, GENERIC_IMAGE, ogFile, ogKey, isReplaceableImage } from "./paths.mjs";
 
 const DIST = path.join(ROOT, "dist");
 const MANIFEST = path.join(OG_DIR, "manifest.json");
 const CONCURRENCY = 4;
 const DESIGN_VERSION = "3"; // bump to re-render every image after a template change
+
+const VERSE_DESIGN_VERSION = "1"; // the same, for the verse-of-the-day images only
+const VERSES = new Map(
+  JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/dailyVerses/index.json"), "utf8")).map((v) => [`/daily-verses/${v.slug}/`, v]),
+);
 
 const SKIP = [
   /^\/$/,
@@ -76,8 +83,6 @@ function readCategories() {
 }
 
 function kickerFor(route, title, categories) {
-  const verse = title.match(/^(.+?) — Verse of the Day \(([^)]+)\)$/);
-  if (verse) return { kicker: `Verse of the Day · ${verse[2]}`, title: verse[1] };
   if (route.startsWith("/blog/catholic-feast-days/")) return { kicker: "Catholic Feast Days", title };
   if (route === "/rosary/") return { kicker: "Rosary", title };
   const slug = route.match(/^\/blog\/([^/]+)\/$/)?.[1];
@@ -87,7 +92,6 @@ function kickerFor(route, title, categories) {
 /** The label in the footer button, by kind of page. */
 function pillFor(kicker) {
   if (kicker.startsWith("Saint of the Day")) return "Saint of the day";
-  if (kicker.startsWith("Verse of the Day")) return "Verse of the day";
   return "Free Catholic guide";
 }
 
@@ -102,6 +106,13 @@ function collectPages(categories) {
     const route = `/${path.relative(DIST, dir).split(path.sep).join("/")}/`.replace(/^\/\/$/, "/");
     if (SKIP.some((re) => re.test(route))) return;
     const html = fs.readFileSync(file, "utf8");
+    const verse = VERSES.get(route);
+    if (verse) {
+      const [month, day] = verse.slug.split("-");
+      const dayLabel = `${month[0].toUpperCase()}${month.slice(1)} ${day}`;
+      pages.push({ route, kicker: "Verse of the Day", verse: { ...verse, dayLabel, scene: VERSE_SCENES[verse.slug] } });
+      return;
+    }
     if (/name="robots" content="noindex/.test(html)) return;
     const og = html.match(/property="og:image" content="([^"]+)"/g)?.pop()?.match(/content="([^"]+)"/)?.[1] ?? GENERIC_IMAGE;
     // A page already pointing at its own generated image (an earlier prerender applied it) still
@@ -125,7 +136,12 @@ function collectPages(categories) {
 const categories = readCategories();
 const pages = collectPages(categories);
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
-const hash = (p) => crypto.createHash("sha1").update(`${DESIGN_VERSION}|${p.kicker}|${p.title}|${p.desc}|${p.pill}`).digest("hex").slice(0, 12);
+const hash = (p) => {
+  const content = p.verse
+    ? `verse${VERSE_DESIGN_VERSION}|${p.verse.dayLabel}|${p.verse.text}|${p.verse.ref}|${p.verse.scene}`
+    : `${DESIGN_VERSION}|${p.kicker}|${p.title}|${p.desc}|${p.pill}`;
+  return crypto.createHash("sha1").update(content).digest("hex").slice(0, 12);
+};
 
 const render = async (list, outFor) => {
   const browser = await puppeteer.launch({ headless: "new" });
@@ -135,7 +151,7 @@ const render = async (list, outFor) => {
     await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
     while (list.length > 0) {
       const p = list.shift();
-      await renderOg(page, p);
+      await (p.verse ? renderVerse(page, p.verse) : renderOg(page, p));
       const out = outFor(p);
       fs.mkdirSync(path.dirname(out), { recursive: true });
       await page.screenshot({ path: out, type: "jpeg", quality: 80, clip: { x: 0, y: 0, width: 1200, height: 630 } });

@@ -587,7 +587,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         heading: "The octave and the Christmas season",
         paragraphs: [
           "Christmas has an octave: eight days kept as one feast, from December 25 to January 1, with the Gloria every day. The feasts of Saint Stephen (December 26), Saint John (December 27), and the Holy Innocents (December 28) fall inside it. The season continues through Epiphany to the Baptism of the Lord.",
-          "That is why Catholic homes keep the tree and the crib up past New Year's. A common custom is to leave them until Epiphany or the Baptism of the Lord; an older custom keeps the crib until the Presentation on February 2. Taking everything down on December 26 misses the season the Church just began.",
+          "That is why Catholic homes keep the tree and the crib up past New Year's. A common custom is to leave them until Epiphany or the Baptism of the Lord; an older custom keeps the crib until the Presentation on February 2 ([[/blog/when-do-catholics-take-down-christmas-tree/|which date to choose]]). Taking everything down on December 26 misses the season the Church just began.",
         ],
       },
       {
@@ -1613,7 +1613,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
         id: "end-of-christmas",
         heading: "When Christmas ends: the Baptism of the Lord and Candlemas",
         paragraphs: [
-          "The liturgical season of Christmas ends on the Baptism of the Lord, Sunday, January 10, 2027 (" + `{{${CBO}matthew/3/|Matthew 3}}` + "). That is the earliest date a Catholic home should think about taking down decorations.",
+          "The liturgical season of Christmas ends on the Baptism of the Lord, Sunday, January 10, 2027 (" + `{{${CBO}matthew/3/|Matthew 3}}` + "). It is the natural day to put the decorations away, though the Church has no rule about it: see [[/blog/when-do-catholics-take-down-christmas-tree/|when Catholics take down the Christmas tree]].",
           "An older and still widespread custom keeps the crib until February 2, the Presentation of the Lord, called Candlemas because candles are blessed and carried in procession that day. It closes the forty days after Christmas with Simeon's song: Christ is \"a light for revelation to the Gentiles\" (" + `{{${CBO}luke/2/|Luke 2:32}}` + "). In 2027 it falls on a Tuesday. For the shape of the whole year, see the [[/blog/liturgical-seasons-guide/|liturgical seasons guide]].",
         ],
       },
@@ -1662,7 +1662,7 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
       { question: "What does 20 + C + M + B + 27 mean on a door?", answer: "It is the Epiphany house blessing for 2027. C, M, and B are the traditional names of the magi and the initials of Christus mansionem benedicat, \"May Christ bless this house.\"" },
       { question: "Is the Christmas tree a Catholic tradition?", answer: "It began in German Christian homes, documented from the sixteenth century, and the Church provides a blessing for it. Stories that Saint Boniface or Martin Luther invented it are legend." },
       { question: "Is \"The Twelve Days of Christmas\" a secret Catholic catechism?", answer: "There is no historical evidence for that claim. The song is an eighteenth-century English counting song built on the real Twelve Days of the season." },
-      { question: "When should Catholics take down Christmas decorations?", answer: "Not before the Baptism of the Lord, January 10, 2027, when the liturgical season ends. Keeping the crib until Candlemas on February 2 is an older custom." },
+      { question: "When should Catholics take down Christmas decorations?", answer: "The Church has no rule. The Baptism of the Lord, January 10, 2027, when the liturgical season ends, is the natural day. Keeping the crib until Candlemas on February 2 is an older custom." },
     ],
   },
   {

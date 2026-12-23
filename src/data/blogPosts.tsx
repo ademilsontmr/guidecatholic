@@ -32,6 +32,42 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1754,
+    slug: "when-do-catholics-take-down-christmas-tree",
+    title: "When Do Catholics Take Down the Christmas Tree?",
+    excerpt: "Keep it until the Baptism of the Lord, January 10, 2027, as the Vatican does. What Church documents say about Epiphany, Candlemas and the Nativity scene, and a family rite for the last evening.",
+    date: "2026-12-23",
+    readTime: "11 min",
+    category: "Catholic Living",
+    icon: TreePine,
+    bgColor: "bg-green-50",
+    iconColor: "text-green-600"
+  },
+  {
+    id: 1753,
+    slug: "catholic-new-years-resolutions",
+    title: "Catholic New Year's Resolutions You Can Actually Keep",
+    excerpt: "One fault, one habit and the grace of God. What the Imitation of Christ and St. Francis de Sales advise, how to choose a patron saint for the year, and what to do when you fail.",
+    date: "2026-12-23",
+    readTime: "12 min",
+    category: "Catholic Living",
+    icon: Sparkles,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
+    id: 1752,
+    slug: "catholic-family-budget",
+    title: "Catholic Family Budget: How to Plan a Month at Home",
+    excerpt: "A plain way to plan family money: giving on the first line, a sample month with numbers, saving for Christmas and First Communion, and a 20-minute talk that keeps the peace.",
+    date: "2026-12-23",
+    readTime: "8 min",
+    category: "Catholic Living",
+    icon: Coins,
+    bgColor: "bg-emerald-50",
+    iconColor: "text-emerald-600"
+  },
+  {
     id: 1751,
     slug: "feast-of-the-seven-fishes",
     title: "Feast of the Seven Fishes: Catholic Meaning, Menu and Prayers",

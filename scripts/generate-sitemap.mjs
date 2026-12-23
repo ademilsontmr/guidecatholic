@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /**
- * Regenerate public/sitemap.xml from App routes, src/data blog post metadata, and URL fragment files.
- * Run: node scripts/generate-sitemap.mjs
+ * Regenerate the URL list of public/sitemap.xml from App routes, src/data blog post metadata, and URL
+ * fragment files. The <lastmod> written here is only a placeholder: generate-article-dates.mjs then sets
+ * each page's real date.
+ * Run: npm run generate:sitemap   (runs both)
  */
 import fs from "fs";
 import path from "path";
@@ -16,14 +18,6 @@ const POSTS_PER_PAGE = 9;
 
 function read(file) {
   return fs.readFileSync(path.join(root, file), "utf8");
-}
-
-function parseBlogDates(blogPageSource) {
-  const dates = new Map();
-  for (const m of blogPageSource.matchAll(/"?slug"?: "([^"]+)"[\s\S]*?"?date"?: "(\d{4}-\d{2}-\d{2})"/g)) {
-    dates.set(m[1], m[2]);
-  }
-  return dates;
 }
 
 function extractAppBlogPaths(appSource) {
@@ -72,18 +66,6 @@ function urlBlock({ loc, lastmod, changefreq, priority }, compact = false) {
   </url>`;
 }
 
-function slugFromBlogPath(p) {
-  return p.replace(/^\/blog\//, "").replace(/\/$/, "");
-}
-
-/** Blog articles use today's date after content/SEO updates; fallback to publish date if newer. */
-function articleLastmod(pathname, blogDates) {
-  const slug = slugFromBlogPath(pathname);
-  const published = blogDates.get(slug);
-  if (published && published > TODAY) return published;
-  return TODAY;
-}
-
 const appSource = read("src/App.tsx");
 // Blog listing data lives in src/data (blogPosts.tsx spreads the pope / saint / feast arrays).
 const blogSource = [
@@ -92,11 +74,15 @@ const blogSource = [
   "src/data/saintOfDayBlogPosts.ts",
   "src/data/catholicFeastDateBlogPosts.ts",
 ].map(read).join("\n");
-const blogDates = parseBlogDates(blogSource);
 const blogPaths = extractAppBlogPaths(appSource);
-const totalPages = Math.ceil(
-  (blogSource.match(/"?slug"?: "/g) ?? []).length / POSTS_PER_PAGE
+// Feast pages that redirect elsewhere are not listed on the blog.
+const feastRedirects = new Set(
+  [...read("src/lib/catholicFeastDateSlugs.ts").match(/FEAST_DATE_REDIRECTS[^{]*\{([\s\S]*?)\n\}/)[1].matchAll(/"([^"]+)": "/g)].map(
+    (m) => `catholic-feast-days/${m[1]}`
+  )
 );
+const listedSlugs = new Set([...blogSource.matchAll(/"?slug"?: "([^"]+)"/g)].map((m) => m[1]).filter((s) => !feastRedirects.has(s)));
+const totalPages = Math.ceil(listedSlugs.size / POSTS_PER_PAGE);
 
 const staticPages = [
   { loc: `${SITE}/`, changefreq: "weekly", priority: "1.0" },
@@ -132,38 +118,37 @@ const blogArticles = blogPaths
   )
   .map((p) => ({
   loc: `${SITE}${p}`,
-  lastmod: articleLastmod(p, blogDates),
+  lastmod: TODAY,
   changefreq: "monthly",
   priority: "0.8",
 }));
 
 const popeUrls = readUrlFragments("scripts/pope-sitemap-urls.txt");
 const saintUrls = readUrlFragments("scripts/saint-of-day-sitemap-urls.txt");
-const feastUrls = readUrlFragments("scripts/catholic-feast-dates-sitemap-urls.txt");
+const articleLocs = new Set(blogArticles.map((a) => a.loc));
+const feastUrls = readUrlFragments("scripts/catholic-feast-dates-sitemap-urls.txt").filter((u) => !articleLocs.has(u.loc));
 
-function dailyVerseArchiveUrls() {
-  const start = new Date(2026, 8, 29);
-  const urls = [];
-  for (let i = 0; i < 100; i++) {
-    const day = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
-    const iso = `${day.getFullYear()}-${String(day.getMonth() + 1).padStart(2, "0")}-${String(day.getDate()).padStart(2, "0")}`;
-    urls.push({
-      loc: `${SITE}/daily-verses/${iso}/`,
-      lastmod: TODAY,
-      changefreq: "weekly",
-      priority: "0.8",
-    });
-  }
-  return urls;
-}
+// All 366 days, with no year in the URL (see src/lib/dailyVersePaths.ts).
+const dailyVersePages = JSON.parse(read("src/data/dailyVerses/index.json")).map(({ slug }) => ({
+  loc: `${SITE}/daily-verses/${slug}/`,
+  lastmod: TODAY,
+  changefreq: "weekly",
+  priority: "0.8",
+}));
 
-const dailyVersePages = dailyVerseArchiveUrls();
+const massReadingsPages = ["", ...JSON.parse(read("src/data/massReadings/index.json")).map((d) => `${d.slug}/`)].map((p) => ({
+  loc: `${SITE}/daily-mass-readings/${p}`,
+  lastmod: TODAY,
+  changefreq: p ? "weekly" : "daily",
+  priority: p ? "0.8" : "0.95",
+}));
 
 const parts = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   ...staticPages.map((u) => urlBlock(u)),
   ...dailyVersePages.map((u) => urlBlock(u)),
+  ...massReadingsPages.map((u) => urlBlock(u)),
   ...paginationPages.map((u) => urlBlock(u, true)),
   ...blogArticles.map((u) => urlBlock(u)),
   ...popeUrls.map((u) => urlBlock(u, true)),
@@ -178,6 +163,8 @@ fs.writeFileSync(outPath, parts.join("\n"));
 
 const total =
   staticPages.length +
+  dailyVersePages.length +
+  massReadingsPages.length +
   paginationPages.length +
   blogArticles.length +
   popeUrls.length +
@@ -192,4 +179,3 @@ console.log(`  Popes: ${popeUrls.length}`);
 console.log(`  Saint of the day: ${saintUrls.length}`);
 console.log(`  Feast dates: ${feastUrls.length}`);
 console.log(`  Total URLs: ${total}`);
-console.log(`  lastmod: ${TODAY}`);

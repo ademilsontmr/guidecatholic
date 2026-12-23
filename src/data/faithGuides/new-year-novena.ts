@@ -86,7 +86,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         `January 1 is the eighth day of Christmas. On it the Church looks at the Child of Bethlehem through his mother's eyes: \"Mary kept all these words, pondering them in her heart\" ({{${CBO}luke/2/|Luke 2:19}}). That line, from the Gospel of the day, is a program for a new year: not anxious planning, but keeping and pondering what God has done.`,
         "Calling Mary the Mother of God is first of all a statement about Jesus. The child she bore is not a man who later became close to God, but the eternal Son of God made man, one divine Person; so his mother is truly the Mother of God (Catechism of the Catholic Church 495, 509). For the doctrine and its history, see [[/blog/mary-mother-of-god-catholic-dogma/|Mary, Mother of God: the dogma explained]].",
-        "Entrusting a year to her is an old Christian instinct. The novena turns the noise of New Year resolutions into prayer: gratitude for the past, trust for the future, and peace, asked for every home and every nation.",
+        "Entrusting a year to her is an old Christian instinct. The novena turns the noise of New Year resolutions into prayer: gratitude for the past, trust for the future, and peace, asked for every home and every nation. If you also want to choose one small habit for the year, see [[/blog/catholic-new-years-resolutions/|Catholic New Year's resolutions]].",
       ],
     },
     {

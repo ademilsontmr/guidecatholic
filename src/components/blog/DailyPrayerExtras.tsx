@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { ShareButtons } from "@/components/blog/ShareButtons";
 import { CLUSTER_LINKS, DAILY_PRAYER_GUIDES, DAILY_PRAYERS_HUB } from "@/data/dailyCatholicPrayers";
 
 function normalizePath(pathname: string): string {
@@ -47,35 +48,9 @@ export function DailyPrayersHubLink() {
 }
 
 export function SharePage({ title, url }: { title: string; url: string }) {
-  const [note, setNote] = useState("");
-
-  async function share() {
-    if (typeof navigator.share === "function") {
-      try {
-        await navigator.share({ title, url });
-        return;
-      } catch {
-        return;
-      }
-    }
-    try {
-      await navigator.clipboard.writeText(url);
-      setNote("Link copied");
-    } catch {
-      setNote("Copy the address from the browser bar");
-    }
-  }
-
   return (
-    <div className="mb-8 flex flex-wrap items-center gap-3">
-      <button
-        type="button"
-        onClick={share}
-        className="rounded-full border border-border px-4 py-2 text-sm font-semibold text-accent hover:bg-background-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      >
-        Share this guide
-      </button>
-      {note ? <span className="text-sm text-text-muted">{note}</span> : null}
+    <div className="mb-8">
+      <ShareButtons url={url} text={title} />
     </div>
   );
 }
