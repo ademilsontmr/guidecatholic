@@ -166,9 +166,11 @@ export default function SaintMichaelArchangel() {
                 <p className="text-text italic leading-relaxed mb-6">
                   "Saint Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil..."
                 </p>
-                <Link to="/blog/saint-michael-prayer/">
-                  <Button variant="outline" size="sm" className="rounded-full">Read the Full History</Button>
-                </Link>
+                <Button asChild variant="outline" size="sm" className="rounded-full">
+                  <Link to="/blog/saint-michael-prayer/">
+                    Read the Full History
+                  </Link>
+                </Button>
               </div>
 
               <QuizCTA

@@ -38,20 +38,16 @@ function SleepCalculatorCTA() {
               <strong>Sleep Calculator</strong> at sleepcalculator.bio to align your alarm with natural sleep cycles — so you rise rested and ready for the day God gives you.
             </p>
           </div>
-          <a
-            href={SLEEP_CALCULATOR_URL}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="shrink-0 w-full sm:w-auto"
-          >
-            <Button
-              size="lg"
-              className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 shadow-sm transition-all duration-300 group"
+          <Button asChild size="lg" className="shrink-0 w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 shadow-sm transition-all duration-300 group">
+            <a
+              href={SLEEP_CALCULATOR_URL}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
             >
               Try Sleep Calculator
               <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-0.5 transition-transform" />
-            </Button>
-          </a>
+            </a>
+          </Button>
         </div>
       </div>
     </aside>

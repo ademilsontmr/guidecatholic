@@ -47,15 +47,15 @@ export function FinalCTASection() {
             </div>
 
             {/* CTA Button */}
-            <Link to="/quiz-intro/">
-              <Button
-                size="lg"
-                className="h-16 px-12 bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold text-xl shadow-glow transition-all duration-300 group"
-              >
+            <Button asChild
+              size="lg"
+              className="h-16 px-12 bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold text-xl shadow-glow transition-all duration-300 group"
+            >
+              <Link to="/quiz-intro/">
                 Start the Quiz Now
                 <ChevronRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </Link>
+              </Link>
+            </Button>
 
             <p className="mt-6 text-sm text-text-muted">
               Your answers are confidential and will not be shared.

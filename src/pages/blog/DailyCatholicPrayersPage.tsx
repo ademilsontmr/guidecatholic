@@ -397,7 +397,7 @@ export default function DailyCatholicPrayersPage() {
             <QuizCTA />
             <div id="questions" className="scroll-mt-24">
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               faqs={[
                 {
                   question: "What prayers should Catholics say every day?",

@@ -145,7 +145,7 @@ export default function SaintJuniperoSerra() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about Saint Junípero Serra"
               faqs={[
                 {

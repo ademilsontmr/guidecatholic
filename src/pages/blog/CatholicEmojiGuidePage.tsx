@@ -282,7 +282,7 @@ export default function CatholicEmojiGuidePage() {
                 </li>
               ))}
             </ul>
-            <BlogFAQ htmlAnswers title="Questions about these emojis" faqs={guide.faqs} />
+            <BlogFAQ answersOpen title="Questions about these emojis" faqs={guide.faqs} />
             <RelatedArticles currentSlug={guide.slug} />
             <ArticleBottomCTA
               title="Want a guide for the habit, not only the caption?"

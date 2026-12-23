@@ -173,7 +173,7 @@ export default function MaryMotherOfGodCatholicDogma() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about Mary, Mother of God"
               faqs={[
                 {

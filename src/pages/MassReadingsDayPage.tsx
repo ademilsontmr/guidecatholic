@@ -257,7 +257,12 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
                 isPartOf: { "@type": "WebSite", name: "Guide Catholic", url: SITE },
                 speakable: { "@type": "SpeakableSpecification", cssSelector: ["#reflection-text"] },
                 author: { "@type": "Organization", name: "Guide Catholic", url: SITE },
-                publisher: { "@type": "Organization", name: "Guide Catholic", url: SITE },
+                publisher: {
+                  "@type": "Organization",
+                  name: "Guide Catholic",
+                  url: SITE,
+                  logo: { "@type": "ImageObject", url: `${SITE}/favicon-192.png`, width: 192, height: 192 },
+                },
                 citation: day.readings.map((r) => ({
                   "@type": "CreativeWork",
                   name: `${r.label}: ${r.citation}`,
@@ -416,7 +421,7 @@ function DayView({ day, reflection }: { day: MassReadingsDay; reflection?: MassR
               </Link>
             </p>
 
-            <BlogFAQ faqs={faqs} htmlAnswers title={`Questions about the readings for ${medium}`} />
+            <BlogFAQ faqs={faqs} answersOpen title={`Questions about the readings for ${medium}`} />
 
             <ShareButtons variant="block" prompt="Share these readings with your family, friends or parish group." />
 

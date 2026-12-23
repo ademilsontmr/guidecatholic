@@ -74,12 +74,12 @@ export default function QuizIntro() {
               </p>
 
               {/* CTA Above the Fold */}
-              <Link to="/quiz">
-                <Button size="lg" className="text-lg px-8 py-6 h-auto group mb-6">
+              <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group mb-6">
+                <Link to="/quiz">
                   Start Your Assessment Now
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Button>
-              </Link>
+                </Link>
+              </Button>
 
               {/* Social Proof Counter */}
               <div className="flex items-center justify-center gap-6 text-sm text-text-muted mb-4">
@@ -192,12 +192,12 @@ export default function QuizIntro() {
 
             {/* CTA Section */}
             <div className="text-center mb-12">
-              <Link to="/quiz">
-                <Button size="lg" className="text-lg px-8 py-6 h-auto group">
+              <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group">
+                <Link to="/quiz">
                   Start Your Assessment Now
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Button>
-              </Link>
+                </Link>
+              </Button>
               
               <p className="text-sm text-text-muted mt-4">
                 ✓ No Registration  •  ✓ Instant Results
@@ -269,12 +269,12 @@ export default function QuizIntro() {
               <p className="text-text-muted mb-6">
                 Join thousands of Catholics who have already discovered their personalized path to holiness.
               </p>
-              <Link to="/quiz">
-                <Button size="lg" className="text-lg px-8 py-6 h-auto group">
+              <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group">
+                <Link to="/quiz">
                   Begin Your Assessment
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Button>
-              </Link>
+                </Link>
+              </Button>
               <p className="text-xs text-text-muted mt-4">
                 ⏱️ Takes only 10 minutes • 🎁 Get instant access to your guide
               </p>

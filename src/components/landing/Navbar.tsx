@@ -58,11 +58,9 @@ export function Navbar() {
             >
               Donate
             </Link>
-            <Link to="/quiz-intro/">
-              <Button className="bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
-                Take the Quiz
-              </Button>
-            </Link>
+            <Button asChild className="bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
+              <Link to="/quiz-intro/">Take the Quiz</Link>
+            </Button>
           </div>
 
           {/* Mobile: Donate, Quiz, Menu */}
@@ -104,11 +102,9 @@ export function Navbar() {
                     </Link>
                   </SheetClose>
                   <SheetClose asChild>
-                    <Link to="/quiz-intro/" className="mt-6">
-                      <Button className="w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
-                        Take the Quiz
-                      </Button>
-                    </Link>
+                    <Button asChild className="mt-6 w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
+                      <Link to="/quiz-intro/">Take the Quiz</Link>
+                    </Button>
                   </SheetClose>
                 </div>
               </SheetContent>

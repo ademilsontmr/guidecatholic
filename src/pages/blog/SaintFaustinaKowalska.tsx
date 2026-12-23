@@ -178,7 +178,7 @@ export default function SaintFaustinaKowalska() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about Saint Faustina Kowalska"
               faqs={[
                 {

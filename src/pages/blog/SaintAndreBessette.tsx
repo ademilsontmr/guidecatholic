@@ -198,7 +198,7 @@ export default function SaintAndreBessette() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about Saint André Bessette"
               faqs={[
                 {

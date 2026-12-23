@@ -176,7 +176,7 @@ export default function WhyDidGodMakeMeCatholic() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about why God made you"
               faqs={[
                 {

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState, type ComponentType } from "react";
+import { lazy, Suspense, type ComponentType } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { BookOpen, ArrowRight, ChevronLeft, ChevronRight, Copy, Download } from "lucide-react";
@@ -102,7 +102,12 @@ const themeIndex = Array.from(
     return map;
   }, new Map<string, DailyVerse[]>()),
 ).sort((a, b) => b[1].length - a[1].length);
-const MAIN_THEMES = themeIndex.filter(([, verses]) => verses.length >= 5).length;
+// Themes with only a few verses share one group, so the list stays short on a phone.
+const isMainTheme = ([, verses]: [string, DailyVerse[]]) => verses.length >= 5;
+const themeGroups: [string, DailyVerse[]][] = [
+  ...themeIndex.filter(isMainTheme),
+  ["More themes", themeIndex.filter((entry) => !isMainTheme(entry)).flatMap(([, verses]) => verses)],
+];
 
 interface Day {
   date: Date;
@@ -153,8 +158,6 @@ export default function DailyVersesPage() {
 }
 
 function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps & { dailyCopy: DailyVerseCopy }) {
-  const [allThemes, setAllThemes] = useState(false);
-  const [themeFilter, setThemeFilter] = useState<string | null>(null);
   const todayVerse = active.verse;
   const today = formatLongDate(active.date);
   const shortDate = active.date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
@@ -185,9 +188,10 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
   const pageTitle = isDated
     ? `${todayVerse.ref} — Verse of the Day (${shortDate}) | Guide Catholic`
     : `Verse of the Day (${shortDate}) | Guide Catholic`;
-  const description = `"${quote}"${descriptionTail}`;
+  const description = isDated
+    ? `"${quote}"${descriptionTail}`
+    : `Today's Catholic Bible verse, ${shortDate}: ${todayVerse.ref}. Read its meaning, pray with it, share the image, and find verses by theme for every day.`;
   const themeArticle = themeArticles[todayVerse.theme];
-  const filtered = themeIndex.find(([theme]) => theme === themeFilter)?.[1] ?? [];
 
   const versePlain = `"${todayVerse.text}" — ${todayVerse.ref}`;
 
@@ -198,6 +202,50 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
 
   // The page's own share image; "v" matches VERSE_IMAGE_VERSION in scripts/og/paths.mjs.
   const verseImage = `/og/daily-verses/${todayVerse.slug}.jpg?v=4`;
+  const shareImage = `https://guidecatholic.com${verseImage}`;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://guidecatholic.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Daily Verses", "item": "https://guidecatholic.com/daily-verses/" },
+          ...(isDated ? [{ "@type": "ListItem", "position": 3, "name": todayVerse.ref, "item": pageUrl }] : [])
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": pageTitle.replace(" | Guide Catholic", ""),
+        "description": description,
+        "datePublished": toSchemaDateTime(publishedIso),
+        "dateModified": toSchemaDateTime(modifiedIso),
+        "inLanguage": "en",
+        "url": pageUrl,
+        "author": { "@type": "Organization", "name": "Guide Catholic Editorial Team", "url": "https://guidecatholic.com/about/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Guide Catholic",
+          "url": "https://guidecatholic.com",
+          "logo": { "@type": "ImageObject", "url": "https://guidecatholic.com/favicon-192.png", "width": 192, "height": 192 }
+        },
+        "image": { "@type": "ImageObject", "url": shareImage, "width": 1200, "height": 630 },
+        "about": { "@type": "Quotation", "name": todayVerse.ref, "text": todayVerse.text },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Bible verses coming up this week",
+        "itemListElement": upcoming.map((day, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "name": `${day.verse.ref}: ${day.verse.text}`,
+          "url": `https://guidecatholic.com${day.path}`
+        }))
+      }
+    ]
+  };
 
   const longVerse = todayVerse.text.length > 130;
   const monthDay = (date: Date) => date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -216,45 +264,16 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
         <meta property="og:description" content={`"${todayVerse.text}" — ${todayVerse.ref}`} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={pageUrl} />
-        <meta property="article:published_time" content={publishedIso} />
-        <meta property="article:modified_time" content={modifiedIso} />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://guidecatholic.com/" },
-                { "@type": "ListItem", "position": 2, "name": "Daily Bible Verse", "item": "https://guidecatholic.com/daily-verses/" },
-                ...(isDated ? [{ "@type": "ListItem", "position": 3, "name": todayVerse.ref, "item": pageUrl }] : [])
-              ]
-            },
-            {
-              "@type": "Article",
-              "headline": pageTitle.replace(" | Guide Catholic", ""),
-              "description": description,
-              "datePublished": toSchemaDateTime(publishedIso),
-              "dateModified": toSchemaDateTime(modifiedIso),
-              "inLanguage": "en",
-              "url": pageUrl,
-              "author": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },
-              "publisher": { "@type": "Organization", "name": "Guide Catholic", "url": "https://guidecatholic.com" },
-              "image": "https://guidecatholic.com/og-image.png?v=3",
-              "mainEntityOfPage": pageUrl
-            },
-            {
-              "@type": "ItemList",
-              "name": "Bible verses coming up this week",
-              "itemListElement": upcoming.map((day, index) => ({
-                "@type": "ListItem",
-                "position": index + 1,
-                "name": `${day.verse.ref}: ${day.verse.text}`,
-                "url": `https://guidecatholic.com${day.path}`
-              }))
-            }
-          ]
-        })}</script>
+        <meta property="og:image" content={shareImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={`${versePlain}. Verse of the day image`} />
+        <meta name="twitter:image" content={shareImage} />
+        <meta property="article:published_time" content={toSchemaDateTime(publishedIso)} />
+        <meta property="article:modified_time" content={toSchemaDateTime(modifiedIso)} />
       </Helmet>
+      {/* In the body, like the FAQ schema: validators count a copy in the head twice. */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -262,17 +281,17 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
         {/* Breadcrumb — with top padding for fixed navbar */}
         <div className="bg-background-muted/50 py-3 mt-16">
           <div className="container mx-auto px-4">
-            <nav className="flex items-center gap-2 text-sm text-text-muted">
+            <nav className="flex items-center gap-2 text-sm text-text-muted" aria-label="Breadcrumb">
               <Link to="/" className="hover:text-accent">Home</Link>
-              <span>/</span>
+              <span aria-hidden="true">/</span>
               {isDated ? (
                 <>
                   <Link to="/daily-verses/" className="hover:text-accent">Daily Verses</Link>
-                  <span>/</span>
-                  <span className="text-text">{todayVerse.ref}</span>
+                  <span aria-hidden="true">/</span>
+                  <span className="text-text" aria-current="page">{todayVerse.ref}</span>
                 </>
               ) : (
-                <span className="text-text">Daily Verses</span>
+                <span className="text-text" aria-current="page">Daily Verses</span>
               )}
             </nav>
           </div>
@@ -407,7 +426,7 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
             {isDated && (
               <>
                 <BlogArticleAd slot="7499507569" onlyOnBlog={false} />
-                <BlogFAQ title={`Questions about ${todayVerse.ref}`} faqs={dailyCopy.faqs} htmlAnswers showAd={false} />
+                <BlogFAQ title={`Questions about ${todayVerse.ref}`} faqs={dailyCopy.faqs} answersOpen showAd={false} />
                 <BlogArticleAd slot="7499507569" onlyOnBlog={false} />
               </>
             )}
@@ -488,39 +507,28 @@ function DailyVerseView({ active, isDated, invalidDate, dailyCopy }: ViewProps &
             <div id="bible-verses-by-theme" className="mb-4">
               <h2 className="font-display text-2xl font-bold text-text mb-3">Bible Verses by Theme</h2>
               <p className="text-text-muted leading-relaxed mb-4">
-                Choose a theme to see its verses. Each one is the verse of the day on its own date.
+                Open a theme to see its verses. Each one is the verse of the day on its own date.
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
-                {themeIndex.slice(0, allThemes ? undefined : MAIN_THEMES).map(([theme]) => (
-                  <button
-                    key={theme}
-                    type="button"
-                    aria-pressed={themeFilter === theme}
-                    onClick={() => setThemeFilter(themeFilter === theme ? null : theme)}
-                    className={`min-h-10 text-sm font-semibold px-4 py-2 rounded-full border transition-colors ${themeFilter === theme ? "bg-accent text-accent-foreground border-accent" : "bg-surface border-border text-text"}`}
-                  >
-                    {theme}
-                  </button>
+              {/* <details> keeps every verse and its link in the HTML, open or closed. */}
+              <div className="overflow-hidden rounded-3xl border border-border bg-surface">
+                {themeGroups.map(([theme, verses]) => (
+                  <details key={theme} name="verses-by-theme" className="group border-b border-border last:border-b-0">
+                    <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-5 py-3 transition-colors hover:bg-accent/5 md:px-6 [&::-webkit-details-marker]:hidden">
+                      <h3 className="font-semibold text-text">
+                        {theme} <span className="text-sm font-normal text-text-muted">({verses.length})</span>
+                      </h3>
+                      <ChevronRight className="h-5 w-5 shrink-0 text-accent transition-transform group-open:rotate-90" aria-hidden="true" />
+                    </summary>
+                    <ul className="space-y-3 border-t border-border px-5 py-4 md:px-6 [&_a]:font-semibold [&_a]:text-accent hover:[&_a]:underline">
+                      {verses.map((verse) => (
+                        <li key={verse.slug}>
+                          “{verse.text}” <Link to={versePath(verse.slug)}>{verse.ref}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
                 ))}
-                {!allThemes && (
-                  <button type="button" onClick={() => setAllThemes(true)} className="min-h-10 px-3 text-sm font-semibold text-accent underline underline-offset-2">
-                    More themes
-                  </button>
-                )}
               </div>
-              {themeFilter && (
-                <div className="space-y-3 mb-6">
-                  <h3 className="font-display text-lg font-bold text-text">{themeFilter} verses</h3>
-                  {filtered.map((verse) => (
-                    <div key={`${verse.ref}-${verse.text}`} className="bg-surface border border-border rounded-xl p-4">
-                      <p className="text-text italic">"{verse.text}"</p>
-                      <p className="text-sm font-medium mt-1">
-                        <Link to={versePath(verse.slug)} className="text-accent hover:underline">— {verse.ref}</Link>
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              )}
             </div>
             )}
 

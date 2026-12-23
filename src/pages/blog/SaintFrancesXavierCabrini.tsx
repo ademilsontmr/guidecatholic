@@ -147,7 +147,7 @@ export default function SaintFrancesXavierCabrini() {
             </div>
 
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               title="Questions about Saint Frances Xavier Cabrini"
               faqs={[
                 {

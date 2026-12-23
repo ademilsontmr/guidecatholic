@@ -421,7 +421,7 @@ function GuideView({ guide, isRosary }: LoadedGuide) {
 
             <QuizCTA />
             <TopicSeriesNav currentSlug={guide.slug} />
-            <BlogFAQ htmlAnswers faqs={guide.faqs} />
+            <BlogFAQ answersOpen faqs={guide.faqs} />
             <RelatedArticles currentSlug={guide.slug} />
             <ArticleBottomCTA />
           </div>

@@ -125,7 +125,7 @@ export default function SearchGuidePage() {
               description="A short look at prayer, the Eucharist, and daily practice."
             />
             <TopicSeriesNav currentSlug={guide.slug} />
-            <BlogFAQ htmlAnswers title={guide.faqTitle} faqs={guide.faqs} />
+            <BlogFAQ answersOpen title={guide.faqTitle} faqs={guide.faqs} />
             <RelatedArticles currentSlug={guide.slug} />
             <ArticleBottomCTA
               title="Bring the prayer into the week you already have"

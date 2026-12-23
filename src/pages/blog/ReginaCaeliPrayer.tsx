@@ -153,7 +153,7 @@ export default function ReginaCaeliPrayer() {
 
             <DailyPrayersHubLink />
             <QuizCTA />
-            <BlogFAQ htmlAnswers faqs={[
+            <BlogFAQ answersOpen faqs={[
               { question: "When do you pray the Regina Caeli instead of the Angelus?", answer: "From Easter Sunday through Pentecost Sunday, at morning, noon, and evening. On the Monday after Pentecost, the Angelus returns. It is a devotion, not a daily obligation for lay people." },
               { question: "What does Regina Caeli mean?", answer: "Queen of Heaven. The prayer greets Mary with the news that the Son she bore has risen, as he said." },
               { question: "Is the Regina Caeli the same as the Hail, Holy Queen?", answer: "No. The Hail, Holy Queen is another Marian antiphon, often used at the end of the Rosary and at Night Prayer outside Easter. The Regina Caeli belongs to Eastertide." },

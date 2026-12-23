@@ -186,7 +186,7 @@ export default function SaintLifeGuidePage() {
             </ul>
 
             <QuizCTA />
-            <BlogFAQ htmlAnswers faqs={guide.faqs} />
+            <BlogFAQ answersOpen faqs={guide.faqs} />
             <RelatedArticles currentSlug={guide.slug} />
             <ArticleBottomCTA />
           </div>

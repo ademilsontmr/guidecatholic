@@ -52,18 +52,18 @@ export function HeroSection() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-slide-up" style={{
           animationDelay: "0.2s"
         }}>
-            <Link to="/blog/" className="w-full sm:w-auto">
-              <Button size="lg" className="w-full sm:w-auto h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group">
+            <Button asChild size="lg" className="w-full sm:w-auto h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group">
+              <Link to="/blog/">
                 Read the guides
                 <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </Link>
-            <Link to={readingsPath} className="w-full sm:w-auto">
-              <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 border-2 border-accent bg-surface/80 text-primary hover:bg-accent/10 font-semibold text-lg">
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 border-2 border-accent bg-surface/80 text-primary hover:bg-accent/10 font-semibold text-lg">
+              <Link to={readingsPath}>
                 <CalendarDays className="w-5 h-5 mr-2 text-accent" />
                 Today's Mass Readings
-              </Button>
-            </Link>
+              </Link>
+            </Button>
             <Link
               to="/daily-verses/"
               className="text-primary font-medium hover:underline"

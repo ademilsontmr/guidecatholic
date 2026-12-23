@@ -221,7 +221,7 @@ export default function MassReadingsIndexPage() {
               </div>
             </section>
 
-            <BlogFAQ faqs={faqs} htmlAnswers title="Questions about the daily Mass readings" />
+            <BlogFAQ faqs={faqs} answersOpen title="Questions about the daily Mass readings" />
 
             <ShareButtons variant="block" prompt="Share the daily Mass readings with someone who wants to pray with the Church." />
           </div>

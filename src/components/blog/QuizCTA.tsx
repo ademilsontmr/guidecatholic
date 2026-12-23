@@ -40,15 +40,15 @@ export function QuizCTA({
             </p>
           </div>
 
-          <Link to="/quiz-intro/" className="shrink-0 w-full sm:w-auto">
-            <Button
-              size="lg"
-              className="w-full sm:w-auto bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold px-6 shadow-glow transition-all duration-300 group"
-            >
+          <Button asChild
+            size="lg"
+            className="shrink-0 w-full sm:w-auto bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold px-6 shadow-glow transition-all duration-300 group"
+          >
+            <Link to="/quiz-intro/">
               Take the Quiz Now
               <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-0.5 transition-transform" />
-            </Button>
-          </Link>
+            </Link>
+          </Button>
         </div>
       </div>
     </aside>

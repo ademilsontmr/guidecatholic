@@ -49,15 +49,15 @@ export function ArticleBottomCTA({
           </div>
 
           <div className="flex flex-col items-center gap-2 shrink-0">
-            <Link to="/quiz-intro/" className="w-full sm:w-auto">
-              <Button
-                size="lg"
-                className="w-full sm:w-auto h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold text-base shadow-glow transition-all duration-300 group"
-              >
+            <Button asChild
+              size="lg"
+              className="w-full sm:w-auto h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-bold text-base shadow-glow transition-all duration-300 group"
+            >
+              <Link to="/quiz-intro/">
                 Take the Quiz Now
                 <ChevronRight className="w-5 h-5 ml-1 group-hover:translate-x-0.5 transition-transform" />
-              </Button>
-            </Link>
+              </Link>
+            </Button>
             <p className="text-xs text-text-muted text-center">No account required</p>
           </div>
         </div>

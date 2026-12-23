@@ -144,7 +144,7 @@ export default function PrayerOfThanksgiving() {
             <DailyPrayersHubLink />
             <QuizCTA />
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               faqs={[
                 {
                   question: "Is there one official Catholic prayer of thanksgiving?",

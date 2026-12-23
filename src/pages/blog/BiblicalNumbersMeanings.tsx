@@ -348,7 +348,7 @@ export default function BiblicalNumbersMeanings() {
             </ul>
 
             <QuizCTA />
-            <BlogFAQ htmlAnswers faqs={FAQS} />
+            <BlogFAQ answersOpen faqs={FAQS} />
             <RelatedArticles currentSlug={SLUG} />
             <ArticleBottomCTA />
           </div>

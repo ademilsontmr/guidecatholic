@@ -22,9 +22,11 @@ export default function TermsOfUse() {
                             </div>
                             <span className="font-display text-xl font-bold">Guide Catholic</span>
                         </Link>
-                        <Link to="/quiz-intro/">
-                            <Button variant="secondary" size="sm">Take the Quiz</Button>
-                        </Link>
+                        <Button asChild variant="secondary" size="sm">
+                          <Link to="/quiz-intro/">
+                            Take the Quiz
+                          </Link>
+                        </Button>
                     </div>
                 </header>
 

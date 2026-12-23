@@ -141,7 +141,7 @@ export default function PrayerOfTrustInGod() {
             <DailyPrayersHubLink />
             <QuizCTA />
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               faqs={[
                 {
                   question: "What is a Catholic prayer of trust in God?",

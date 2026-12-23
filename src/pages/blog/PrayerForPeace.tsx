@@ -136,7 +136,7 @@ export default function PrayerForPeace() {
             <DailyPrayersHubLink />
             <QuizCTA />
             <BlogFAQ
-              htmlAnswers
+              answersOpen
               faqs={[
                 {
                   question: "Did St. Francis write the peace prayer?",
