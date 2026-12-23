@@ -15,8 +15,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        sans: ["Source Sans 3", "sans-serif"],
+        display: ["Playfair Display", "Playfair Fallback", "serif"],
+        sans: ["Source Sans 3", "Source Sans Fallback", "sans-serif"],
       },
       /* Text in the accent color uses a darker gold that keeps 4.5:1 contrast on the cream
          background; buttons, borders and fills keep the brand gold (--accent). */

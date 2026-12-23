@@ -47,9 +47,10 @@ export function BlogMain({ children, className }: { children: ReactNode; classNa
   const { pathname } = useLocation();
   return (
     <main className={className}>
-      <div className="xl:mx-auto xl:flex xl:max-w-[1280px] xl:justify-center xl:gap-8 xl:px-6">
-        <div className="min-w-0 xl:max-w-4xl xl:flex-1">{children}</div>
-        <aside className="hidden w-[300px] shrink-0 pt-12 xl:block" aria-label="Advertisement">
+      {/* Fixed columns: the ad's space exists before its HTML arrives, so the text never slides sideways. */}
+      <div className="xl:mx-auto xl:grid xl:max-w-[1280px] xl:grid-cols-[minmax(0,56rem)_300px] xl:justify-center xl:gap-8 xl:px-6">
+        <div className="min-w-0">{children}</div>
+        <aside className="hidden w-[300px] pt-12 xl:block" aria-label="Advertisement">
           <div className="sticky top-24 min-h-[600px]">
             <SidebarUnit key={pathname} />
           </div>

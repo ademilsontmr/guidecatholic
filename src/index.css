@@ -4,6 +4,44 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Shown until the web fonts load. Scaled to take the same space, so lines do not move at the swap. */
+@font-face {
+  font-family: 'Playfair Fallback';
+  font-weight: 400 500;
+  src: local('Georgia');
+  size-adjust: 101.4%;
+  ascent-override: 106.7%;
+  descent-override: 24.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Playfair Fallback';
+  font-weight: 600 700;
+  src: local('Georgia Bold'), local('Georgia-Bold');
+  size-adjust: 89.2%;
+  ascent-override: 121.3%;
+  descent-override: 28.1%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Source Sans Fallback';
+  font-weight: 300 500;
+  src: local('Arial');
+  size-adjust: 91.9%;
+  ascent-override: 111.4%;
+  descent-override: 43.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Source Sans Fallback';
+  font-weight: 600 700;
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  size-adjust: 88.3%;
+  ascent-override: 116%;
+  descent-override: 45.3%;
+  line-gap-override: 0%;
+}
+
 @layer base {
   :root {
     /* ===== SEMANTIC COLOR TOKENS ===== */
@@ -149,21 +187,21 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    font-family: 'Source Sans 3', sans-serif;
+    font-family: 'Source Sans 3', 'Source Sans Fallback', sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', serif;
   }
 }
 
 @layer utilities {
   .font-display {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', serif;
   }
 
   .font-body {
-    font-family: 'Source Sans 3', sans-serif;
+    font-family: 'Source Sans 3', 'Source Sans Fallback', sans-serif;
   }
 
   /* Gradient utilities */
