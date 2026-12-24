@@ -9,10 +9,10 @@ const day = (n: number, label: string) => `{{${CBO_AGUINALDOS}day-${n}/|${label}
 
 const guide: LiturgicalFeastGuide = {
   slug: "novena-de-aguinaldos",
-  title: "Novena de Aguinaldos in English (December 16–24, 2026): The Colombian Christmas Novena, Explained",
+  title: "Novena de Aguinaldos in English: Prayers, Gozos and All 9 Days",
   h1: "Novena de Aguinaldos in English",
   description:
-    "The Novena de Aguinaldos is the Christmas novena of Colombia, prayed at home from December 16 to 24 (2026: Wednesday to Thursday). Where it comes from, the order of each night, the prayers explained in English, the gozos, the customs, and how to pray it in English.",
+    "Pray Colombia's Christmas novena in English, December 16–24: the order of each night, what the prayers and gozos say, and links to the full text of all nine days.",
   keywords:
     "novena de aguinaldos in english, novena de aguinaldos, novena de navidad en ingles, colombian christmas novena, 9 day christmas novena, novena de navidad, novena al niño dios, gozos novena, christmas novena december 16, novena de aguinaldos 2026",
   readTime: "10 min",
