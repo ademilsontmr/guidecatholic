@@ -10,10 +10,10 @@ const CBO_CHRISTMAS_NOVENA = "https://catholicbibleonline.com/novenas/christmas-
 
 const guide: LiturgicalFeastGuide = {
   slug: "catholic-feast-days/christmas-midnight-mass",
-  title: "Christmas Midnight Mass 2026: Time, Readings & Meaning",
+  title: "Midnight Mass 2026: What Time It Starts and How Long It Lasts",
   h1: "Christmas Midnight Mass: The Mass during the Night",
   description:
-    "Midnight Mass 2026 is the night of Thursday, December 24. When it starts, the readings, why it is held at night, and whether it counts for Christmas Day.",
+    "Midnight Mass is Thursday, December 24, 2026. Many parishes start at midnight, others at 10 or 11 p.m.; the pope's is 10 p.m. in Rome (4 p.m. ET).",
   keywords:
     "christmas midnight mass, midnight mass 2026, what time is midnight mass, mass during the night, midnight mass readings, why is midnight mass at midnight, three masses of christmas, misa de gallo, missa do galo, mass of the rooster, does midnight mass count for christmas, christmas proclamation kalenda, midnight mass meaning, order of midnight mass, how long is midnight mass, what to wear to midnight mass, can non catholics go to midnight mass",
   readTime: "18 min",
@@ -46,7 +46,7 @@ const guide: LiturgicalFeastGuide = {
       id: "time-2026",
       heading: "What time is Midnight Mass in 2026?",
       paragraphs: [
-        "The name says midnight, and many parishes still begin at 12:00 a.m., usually with carols for half an hour beforehand. But the Missal does not fix an hour. It calls this Mass the Mass during the Night, and a parish may celebrate it at 10 p.m., 11 p.m. or another time in the night of December 24. Popes have celebrated it at St. Peter's in the evening for years (see [[/blog/pope-christmas-mass/|the Pope's Christmas Mass]]).",
+        "The name says midnight, and many parishes still begin at 12:00 a.m., usually with carols for half an hour beforehand. But the Missal does not fix an hour. It calls this Mass the Mass during the Night, and a parish may celebrate it at 10 p.m., 11 p.m. or another time in the night of December 24. Pope Leo XIV begins his at 10 p.m. in Rome, which is 4 p.m. Eastern (see [[/blog/pope-christmas-mass/|the Pope's Christmas Mass]]).",
         "In 2026 the night falls between Thursday, December 24, and Friday, December 25. A Mass that starts at midnight is, by the clock, already on Christmas Day. Because schedules change every year, the only reliable time is the one your parish publishes; our [[/blog/christmas-mass-near-me/|Christmas Mass near me]] guide shows where to find it.",
       ],
       callout: {

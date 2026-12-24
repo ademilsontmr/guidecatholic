@@ -90,8 +90,8 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5007,
     "slug": "catholic-feast-days/christmas-midnight-mass",
-    "title": "Christmas Midnight Mass 2026: Time, Readings & Meaning",
-    "excerpt": "Midnight Mass 2026 is the night of Thursday, Dec 24, into Friday, Dec 25. Its real name, the readings, why it is at night, the three Masses of Christmas and the \"Mass of the Rooster.\"",
+    "title": "Midnight Mass 2026: What Time It Starts and How Long It Lasts",
+    "excerpt": "Midnight Mass is Thursday, December 24, 2026. Many parishes start at midnight, others at 10 or 11 p.m.; the pope's is 10 p.m. in Rome (4 p.m. ET).",
     "date": "2026-05-30",
     "readTime": "18 min",
     "category": "Catholic Feast Days",
