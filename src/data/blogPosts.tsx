@@ -490,10 +490,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1716,
     slug: "pope-christmas-mass",
-    title: "Pope Leo XIV Christmas Mass 2026: Time, How to Watch, and the Urbi et Orbi Blessing",
-    excerpt: "Pope Leo XIV's second Christmas: when the Vatican Christmas Masses and the Urbi et Orbi blessing take place, how to watch from the U.S., time zones, tickets and the indulgence.",
+    title: "Pope's Christmas Mass 2026: Time, Schedule and How to Watch",
+    excerpt: "Pope Leo XIV's Christmas Mass is December 24, 2026 at 10 p.m. in Rome (4 p.m. ET). The official Vatican schedule in U.S. times, how to watch, and what happens at each Mass.",
     date: "2026-12-10",
-    readTime: "10 min",
+    readTime: "14 min",
     category: "Liturgy & Worship",
     icon: Church,
     bgColor: "bg-sky-50",
