@@ -20,6 +20,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { execFileSync } from "child_process";
 import ts from "typescript";
+import { parseBlogRoutes } from "./blog-routes.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://guidecatholic.com";
@@ -70,7 +71,7 @@ if (pending.length) {
 
 const isPage = (f) => /^src\/pages\/.*\.tsx$/.test(f);
 const isData = (f) => /^src\/data\/.*\.(ts|tsx|json)$/.test(f) && !/BlogPosts|blogPosts|articleDates|seriesDates|Interlinks|popeWiki|massReadings/.test(f);
-const wanted = (f) => f === "src/App.tsx" || isPage(f) || isData(f);
+const wanted = (f) => f === "src/App.tsx" || f === "src/blogRoutes.ts" || isPage(f) || isData(f);
 
 const blobs = new Map();
 {
@@ -166,7 +167,9 @@ function track(key, words, date) {
 
 const routeFirst = new Map(); // "/blog/x/" -> date
 let components = new Map();
-let routes = new Map();
+let appRoutes = new Map(); // in App.tsx, which also held the articles until they moved to blogRoutes.ts
+let blogRoutes = new Map();
+let routes = new Map(); // both
 const entriesByFile = new Map(); // data file -> Map(key -> entry)
 const filesByKey = new Map();
 
@@ -180,11 +183,17 @@ for (const { date, files } of commits) {
         ...[...text.matchAll(/import (\w+) from "(?:\.|@)\/(pages\/[^"]+)"/g)].map((m) => [m[1], `src/${m[2]}.tsx`]),
         ...[...text.matchAll(/const (\w+) = lazy\(\(\) => import\("(?:\.|@)\/(pages\/[^"]+)"\)\)/g)].map((m) => [m[1], `src/${m[2]}.tsx`]),
       ]);
-      routes = new Map(
+      appRoutes = new Map(
         [...text.matchAll(/<Route\s+path="([^":]+)"\s+element=\{<(\w+)/g)]
           .filter((m) => m[2] !== "Navigate")
           .map((m) => [m[1].endsWith("/") ? m[1] : `${m[1]}/`, components.get(m[2])])
       );
+    }
+    if (f.file === "src/blogRoutes.ts" && text) {
+      blogRoutes = new Map([...parseBlogRoutes(text)].map(([slug, file]) => [`/blog/${slug}/`, file]));
+    }
+    if (f.file === "src/App.tsx" || f.file === "src/blogRoutes.ts") {
+      routes = new Map([...appRoutes, ...blogRoutes]);
       for (const route of routes.keys()) {
         if (!routeFirst.has(route)) routeFirst.set(route, date);
       }

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Regenerate the URL list of public/sitemap.xml from App routes, src/data blog post metadata, and URL
+ * Regenerate the URL list of public/sitemap.xml from src/blogRoutes.ts, src/data blog post metadata, and URL
  * fragment files. The <lastmod> written here is only a placeholder: generate-article-dates.mjs then sets
  * each page's real date.
  * Run: npm run generate:sitemap   (runs both)
@@ -9,6 +9,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { BLOG_REDIRECT_ALIAS_PATHS } from "./blog-redirect-aliases.mjs";
+import { parseBlogRoutes } from "./blog-routes.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
@@ -18,23 +19,6 @@ const POSTS_PER_PAGE = 9;
 
 function read(file) {
   return fs.readFileSync(path.join(root, file), "utf8");
-}
-
-function extractAppBlogPaths(appSource) {
-  const skip = new Set([
-    "/blog",
-    "/blog/page/:page",
-    "/blog/catholic-feast-days/:feastSlug",
-    "/blog/saint-of-the-day/:dateSlug",
-    "/blog/:articleSlug",
-  ]);
-  const paths = new Set();
-  for (const m of appSource.matchAll(/path="(\/blog\/[^"]+)"/g)) {
-    const p = m[1];
-    if (skip.has(p) || p.includes(":")) continue;
-    paths.add(p.endsWith("/") ? p : `${p}/`);
-  }
-  return [...paths].sort();
 }
 
 function readUrlFragments(relPath) {
@@ -66,7 +50,6 @@ function urlBlock({ loc, lastmod, changefreq, priority }, compact = false) {
   </url>`;
 }
 
-const appSource = read("src/App.tsx");
 // Blog listing data lives in src/data (blogPosts.tsx spreads the pope / saint / feast arrays).
 const blogSource = [
   "src/data/blogPosts.tsx",
@@ -74,7 +57,7 @@ const blogSource = [
   "src/data/saintOfDayBlogPosts.ts",
   "src/data/catholicFeastDateBlogPosts.ts",
 ].map(read).join("\n");
-const blogPaths = extractAppBlogPaths(appSource);
+const blogPaths = [...parseBlogRoutes(read("src/blogRoutes.ts")).keys()].map((slug) => `/blog/${slug}/`).sort();
 // Feast pages that redirect elsewhere are not listed on the blog.
 const feastRedirects = new Set(
   [...read("src/lib/catholicFeastDateSlugs.ts").match(/FEAST_DATE_REDIRECTS[^{]*\{([\s\S]*?)\n\}/)[1].matchAll(/"([^"]+)": "/g)].map(
