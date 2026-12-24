@@ -497,9 +497,9 @@ export const LITURGICAL_FEAST_GUIDES: LiturgicalFeastGuide[] = [
   {
     slug: "catholic-christmas",
     dateModified: "2026-12-16",
-    title: "Catholic Christmas 2026: Mass Times, Octave & Meaning",
+    title: "Catholic Christmas 2026: Date, Mass Obligation and When It Ends",
     h1: "Catholic Christmas 2026: Friday, December 25",
-    description: "Christmas is Friday, December 25, 2026. The four Christmas Masses, the obligation, why Friday abstinence is lifted, the octave, and the season.",
+    description: "Christmas 2026 is Friday, December 25, a Holy Day of Obligation. Christmas Eve Mass counts, meat is allowed, and the season lasts until January 10, 2027.",
     keywords: "catholic christmas 2026, christmas mass 2026, christmas holy day of obligation, midnight mass, christmas octave, christmas season catholic, december 25 2026 friday meat",
     readTime: "8 min",
     crumb: "Catholic Christmas",

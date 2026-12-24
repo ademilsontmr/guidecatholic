@@ -2662,8 +2662,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1533,
     slug: "catholic-christmas",
-    title: "Catholic Christmas 2026: Mass Times, Octave & Meaning",
-    excerpt: "Christmas Day is Friday, December 25, 2026 — Vigil and Day Masses, Holy Day obligation, and the octave.",
+    title: "Catholic Christmas 2026: Date, Mass Obligation and When It Ends",
+    excerpt: "Christmas 2026 is Friday, December 25, a Holy Day of Obligation. Christmas Eve Mass counts, meat is allowed, and the season lasts until January 10, 2027.",
     date: "2026-10-31",
     readTime: "8 min",
     category: "Liturgy & Worship",
