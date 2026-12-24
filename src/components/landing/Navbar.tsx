@@ -28,8 +28,7 @@ export function Navbar() {
             <div className="w-7 h-7 md:w-8 md:h-8 shrink-0 rounded-full bg-gradient-accent flex items-center justify-center">
               <Cross className="w-4 h-4 text-button-text" />
             </div>
-            {/* Below 360px only the icon shows, so the three buttons always fit */}
-            <span className="font-display text-base min-[400px]:text-lg md:text-xl font-bold text-accent whitespace-nowrap max-[359px]:sr-only">
+            <span className="font-display text-base min-[400px]:text-lg md:text-xl font-bold text-accent whitespace-nowrap">
               Guide Catholic
             </span>
           </Link>
@@ -63,17 +62,17 @@ export function Navbar() {
             </Button>
           </div>
 
-          {/* Mobile: Donate, Quiz, Menu */}
+          {/* Mobile: Donate, Quiz, Menu. The name always shows; on very narrow screens Quiz, then Donate, are only in the menu */}
           <div className="flex md:hidden items-center gap-1 min-[400px]:gap-1.5 shrink-0">
             <Link
               to="/donate/"
-              className="inline-flex items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white text-[13px] min-[400px]:text-sm font-semibold transition-colors"
+              className="inline-flex max-[304px]:hidden items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white text-[13px] min-[400px]:text-sm font-semibold transition-colors"
             >
               Donate
             </Link>
             <Link
               to="/quiz-intro/"
-              className="inline-flex items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-accent hover:opacity-90 text-accent-foreground text-[13px] min-[400px]:text-sm font-semibold transition-opacity"
+              className="inline-flex max-[359px]:hidden items-center h-9 px-3 min-[400px]:px-3.5 rounded-full bg-accent hover:opacity-90 text-accent-foreground text-[13px] min-[400px]:text-sm font-semibold transition-opacity"
             >
               Quiz
             </Link>
@@ -97,12 +96,15 @@ export function Navbar() {
                     </SheetClose>
                   ))}
                   <SheetClose asChild>
-                    <Link to="/donate/" className="py-3 border-b border-border/60 text-[#3C7E44] font-semibold">
+                    <Link
+                      to="/donate/"
+                      className="mt-6 inline-flex items-center justify-center h-10 px-5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white font-semibold transition-colors"
+                    >
                       Donate
                     </Link>
                   </SheetClose>
                   <SheetClose asChild>
-                    <Button asChild className="mt-6 w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
+                    <Button asChild className="mt-3 w-full bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold">
                       <Link to="/quiz-intro/">Take the Quiz</Link>
                     </Button>
                   </SheetClose>
