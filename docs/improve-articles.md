@@ -1,7 +1,7 @@
 # Daily improvement of an older article
 
 One page a day that Google already shows but few people open. A Claude scheduled task improves it in a branch
-`claude/improve-<date>-<slug>`; the GitHub Action "Daily articles" checks it, builds the site and publishes it.
+`claude/improve-<date>-<slug>`; the GitHub Action "Daily articles" checks it, builds the site, publishes it and sends it to IndexNow.
 To stop, pause the task at claude.ai/code/routines. To undo one, `git revert` its commit.
 
 The queue at the end comes from Search Console (Performance, 3 months, by page and then by query). This repository is
@@ -29,14 +29,19 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 
 - **Title** (25 to 70 characters without the site name) and **description** (110 to 165): put the answer and the words people type near the start. Honest, no tricks, no capital letters for effect. Change the title in the page and in its entry in `src/data/blogPosts.tsx`.
 - **First answer**: direct, 40 to 80 words.
+- **Every improved page** ends with at least 1,000 words, 5 internal links and 3 links to other sites (official Church sources and CBO first, at least one of them on vatican.va or usccb.org), 4 headings and, where it helps, a list or a table. If it has less, add what is missing, always useful and with sources you opened. Do not remove good links to balance them. In a `.tsx` page write links and lists as the file already does.
+- **Doctrine and sources**: explain what the Church teaches and why, naming and linking the document (Catechism, canon law, council, papal text, liturgical book). No guesses: if an existing statement has no source, find one, or correct or remove the statement.
+- **Language**: natural and plain, as in part 4 of `docs/daily-articles.md`. No dashes as punctuation and no stock phrases in any line you write or change. If you change a paragraph that has a dash, take the dash out too.
+- **SEO**: the main search of the queue is in the title, the first answer and one heading, in natural English. The secondary searches become headings or questions.
 - **Text**: correct errors, update dates, add the one to three questions that are missing, each with a source you opened in this run. Usually 100 to 400 new words. Do not rewrite good paragraphs, do not pad, do not remove sections, prayers, tables or links to CBO.
 - Never change the address, the publish date, the category, the code or the layout. In a `.tsx` page change only text, following the way the file writes it.
-- If the page is already the best answer and nothing is wrong, improve only the title and the description.
+- If the page is already the best answer, nothing is wrong and it has the minimums above, improve only the title and the description.
 
 ## 4. Check
 
 - Compare every new or changed fact with the page you opened. Remove what does not match.
-- `node scripts/improve-article.mjs check <slug>` until it prints OK, then `npx tsc --noEmit -p tsconfig.app.json`, which must print nothing. Never edit the checker or the queue.
+- `node scripts/improve-article.mjs check <slug>` until it prints OK, then `npx tsc --noEmit -p tsconfig.app.json`, which must print nothing.
+- `npm run build && node scripts/improve-article.mjs built <slug>` until it prints OK: it counts the words, the links and the headings of the finished page. Never edit the checker or the queue.
 
 ## 5. Deliver
 

@@ -6,6 +6,7 @@
  *   node scripts/new-article.mjs date              today in New York, and how many daily articles it already has
  *   node scripts/new-article.mjs list              every article: slug | title
  *   node scripts/new-article.mjs check <slug>      prints OK or every problem (exit 1); opens the outside links
+ *   node scripts/new-article.mjs built <slug>      after the build: words, links, headings and search data of the real page
  *   node scripts/new-article.mjs register <slug>   adds it to blogRoutes.ts, blogPosts.tsx and autoArticles.json
  */
 import fs from "node:fs";
@@ -13,6 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ts from "typescript";
 import { parseBlogRoutes } from "./blog-routes.mjs";
+import { checkPage, MIN_INTERNAL, MIN_OUTSIDE, MIN_WORDS, OFFICIAL, styleProblems } from "./page-quality.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
@@ -72,20 +74,29 @@ async function check(slug) {
   need(g.timeline?.length >= 3, "At least 3 timeline items");
   need(g.sections?.length >= 4, "At least 4 sections");
   need(new Set(g.sections?.map((s) => s.id)).size === g.sections?.length, "Section ids must be unique");
+  need(new Set(g.sections?.map((s) => s.heading?.trim().toLowerCase())).size === g.sections?.length, "Section headings must be different");
+  need(g.sections?.some((s) => s.list?.length), "At least one section with a list");
+  need(g.sections?.some((s) => s.table || s.callout), "At least one table or callout");
+  const search = (g.keywords ?? "").split(",")[0].toLowerCase().match(/[a-z0-9]{4,}/g) ?? [];
+  if (search.some((w) => !g.title?.toLowerCase().includes(w))) warnings.push(`The title does not have every word of the main search: ${search.join(" ")}`);
   need(g.faqs?.length >= 4, "At least 4 questions in faqs");
   need(g.related?.length >= 4, "At least 4 related links");
 
   const text = strings({ lede: g.lede, answer: g.answer, sections: g.sections, faqs: g.faqs, prayer: g.prayer });
   const words = text.join(" ").replace(/\{\{[^|}]*\|/g, " ").replace(/\[\[[^|\]]*\|/g, " ").split(/\s+/).filter((w) => /[a-z0-9]/i.test(w)).length;
-  need(words >= 1000, `${words} words; at least 1000`);
+  need(words >= MIN_WORDS, `${words} words; at least ${MIN_WORDS}`);
   if (/\b(as an ai|language model|ai-generated)\b/i.test(text.join(" "))) problems.push("Do not write about how the text was made");
 
   const all = strings(g);
+  problems.push(...styleProblems(all));
   const internal = new Set([...all.flatMap((s) => [...s.matchAll(/\[\[([^|\]]+)\|[^\]]+\]\]/g)].map((m) => m[1])), ...(g.related ?? []).map((r) => r.href).filter((h) => h.startsWith("/"))]);
   const outside = new Set([...all.flatMap((s) => [...s.matchAll(/\{\{([^|}]+)\|[^}]+\}\}/g)].map((m) => m[1])), ...(g.related ?? []).map((r) => r.href).filter((h) => !h.startsWith("/"))]);
   const pages = new Set([...read("public/sitemap.xml").matchAll(/<loc>https:\/\/guidecatholic\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
   for (const link of internal) need(pages.has(link.split("#")[0]), `Internal link to a page that does not exist: ${link}`);
-  need(internal.size >= 5, `${internal.size} internal links; at least 5`);
+  need(internal.size >= MIN_INTERNAL, `${internal.size} internal links; at least ${MIN_INTERNAL}`);
+  need(outside.size >= MIN_OUTSIDE, `${outside.size} links to other sites; at least ${MIN_OUTSIDE}`);
+  need([...outside].some((l) => OFFICIAL.test(l)), "At least one link to an official source of the Church (vatican.va or usccb.org)");
+  need(Math.max(internal.size, outside.size) <= 2 * Math.min(internal.size, outside.size), `Links out of balance: ${internal.size} internal and ${outside.size} to other sites; neither may be more than twice the other`);
 
   const urls = [];
   for (const link of outside) {
@@ -156,9 +167,14 @@ if (command === "date") {
     process.exit(1);
   }
   console.log(`OK, ${words} words`);
+} else if (command === "built" && slug) {
+  const { problems, summary } = checkPage(slug);
+  problems.forEach((p) => console.log(`Problem: ${p}`));
+  if (problems.length) process.exit(1);
+  console.log(`OK, ${summary}`);
 } else if (command === "register" && slug) {
   await register(slug);
 } else {
-  console.error("Usage: node scripts/new-article.mjs date | list | check <slug> | register <slug>");
+  console.error("Usage: node scripts/new-article.mjs date | list | check <slug> | built <slug> | register <slug>");
   process.exit(1);
 }

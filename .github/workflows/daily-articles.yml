@@ -63,7 +63,7 @@ jobs:
         run: |
           npm run build
           grep -q "blog/$SLUG/" "dist/blog/$SLUG/index.html"
-          if [ "$SCRIPT" = improve-article ]; then node scripts/improve-article.mjs built "$SLUG"; fi
+          node "scripts/$SCRIPT.mjs" built "$SLUG"
       - name: Share image
         continue-on-error: true # without it the page uses the image of the site
         run: npm run generate:og
@@ -76,8 +76,8 @@ jobs:
           git commit -qm "$message"
           git pull -q --rebase origin main && git push origin HEAD:main
           git push -q origin --delete "$GITHUB_REF_NAME"
-      - name: Wait until it is live and tell the search engines
-        continue-on-error: true
+      - name: Wait until it is live and send it to IndexNow
+        # The page is already published here: a red run only means that IndexNow did not receive it.
         run: |
           url="https://guidecatholic.com/blog/$SLUG/"
           sha=$(git rev-parse HEAD)
@@ -89,4 +89,5 @@ jobs:
             if live; then node scripts/indexnow-submit.mjs "$url"; exit; fi
             sleep 30
           done
-          echo "::warning::$url was not live in 20 minutes"
+          echo "::error::$url was not live in 20 minutes, so IndexNow did not receive it. Run: node scripts/indexnow-submit.mjs $url"
+          exit 1

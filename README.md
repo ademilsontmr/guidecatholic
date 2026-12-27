@@ -62,6 +62,8 @@ The site opens at http://localhost:8080. If `npm ci` fails while downloading a b
 
 Scheduled Claude tasks write two new articles a day and improve one older page a day. Each pushes a `claude/article-*` or `claude/improve-*` branch. The [Daily articles](.github/workflows/daily-articles.yml) workflow checks the branch, builds the site and pushes the result to `main` without human review. If a check fails, `main` does not change.
 
+Every new or improved article must have at least 1,000 words, an official Church source, balanced internal and outside links, no dashes as punctuation, and complete headings and search data; `scripts/page-quality.mjs` checks the finished page.
+
 - [New articles](docs/daily-articles.md): schedule, rules and topics
 - [Improved articles](docs/improve-articles.md): rules and queue
 
@@ -72,6 +74,8 @@ To stop them, pause the tasks at claude.ai/code/routines. To undo an article, `g
 A push to `main` starts the Cloudflare Pages build and publishes the site.
 
 The same push also deploys the Control Center, a separate Worker configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc), through Cloudflare Workers Builds. Every hour it checks that the site is online and that the daily articles arrived.
+
+Every published or updated page is sent to IndexNow once it is live: the daily articles by their own workflow, and texts pushed by hand by [indexnow.yml](.github/workflows/indexnow.yml). Changes of design send nothing.
 
 ## Secrets
 

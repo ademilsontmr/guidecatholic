@@ -1,0 +1,40 @@
+# Sends to IndexNow the pages that a push made by hand published or updated, once they are live.
+# The daily articles send their own page (daily-articles.yml): the pushes of an Action do not start this one.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["src/data/**", "src/pages/**", "src/blogRoutes.ts", "public/sitemap.xml"]
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Wait until this commit is live and send its pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD~1 # a rewritten or first push
+          pages=$(node scripts/indexnow-submit.mjs --push "$BEFORE" --dry-run)
+          echo "$pages"
+          if [ "$pages" = "No URLs to submit." ]; then exit 0; fi
+          for i in $(seq 1 60); do
+            live=$(curl -s https://guidecatholic.com/data/status.json | grep -oE '"sha":"[0-9a-f]{40}"' | cut -d'"' -f4 || true)
+            git fetch -q origin main
+            # this commit, or a later one that has it
+            if [ -n "$live" ] && git merge-base --is-ancestor "$GITHUB_SHA" "$live" 2>/dev/null; then
+              node scripts/indexnow-submit.mjs --push "$BEFORE"
+              exit
+            fi
+            sleep 30
+          done
+          echo "::error::The commit was not live in 30 minutes, so IndexNow did not receive its pages"
+          exit 1

@@ -3,7 +3,7 @@
 ```
 09:00 and 13:00 New York   Claude scheduled task writes one article -> branch claude/article-<date>-<slug>
                            GitHub Action "Daily articles" checks it, builds the site and pushes it to main
-                           Cloudflare Pages publishes main; the Action tells the search engines
+                           Cloudflare Pages publishes main; the Action waits until it is live and sends it to IndexNow
 Every hour                 monitor/ (Control Center) checks the site and warns when an article is late
 ```
 
@@ -43,6 +43,9 @@ The test: `node scripts/new-article.mjs list` shows every article. Search it, an
 
 ## 3. Get the facts
 
+- The article is rich in Catholic doctrine: beyond what people do, it explains what the Church teaches and why, from Scripture, the Catechism, the councils, papal documents, canon law, the liturgical books or the Fathers and Doctors of the Church. At least two sections do this, and at least one link goes to vatican.va or usccb.org.
+- No guesses and no opinions of your own. Every statement of doctrine, law, history or date comes from a page you opened, is named in the text (for example "the Catechism, no. 1376" or "canon 919") and is linked near the statement. Never "many believe", "some say", "it is thought" or "probably" without saying who and where. When sources disagree, or the Church has not decided, say so and give the source.
+- Give each teaching its true weight: dogma, common teaching, discipline that can change, pious custom or private revelation.
 - Use WebSearch and WebFetch. Prefer vatican.va, usccb.org, the Catechism, the General Instruction of the Roman Missal, the General Norms for the Liturgical Year, and dioceses. Then established Catholic reference works and media. No forums, no wikis, no social networks.
 - Open every page you cite in this run. If a site refuses automated reading, do not work around it; use another source.
 - Dates of feasts: check the year and the country. The United States moves Epiphany, Ascension (in most dioceses) and Corpus Christi to Sunday. 2027 is liturgical Year B on Sundays and Year I on weekdays, from November 29, 2026.
@@ -55,14 +58,18 @@ The test: `node scripts/new-article.mjs list` shows every article. Search it, an
 
 - 100% English, natural and clear, warm and reverent. No Spanish or Portuguese text, except the proper name of a devotion.
 - The slug has no year. The year may appear in the title and the text.
+- Write as a well-read Catholic would explain it to a friend: plain words, concrete examples, active verbs, sentences of different lengths. No stock phrases ("delve", "rich tapestry", "in today's world", "it is important to note"), no "not just X, but Y" as a habit, no groups of three by reflex, no question that only announces its answer.
+- No dashes as punctuation, anywhere in the file: not "—", not " – ", not " -- ". Use a comma, a colon, parentheses or a new sentence. In a quotation that has a dash, quote a part without it. The short "–" is only for ranges, as in "March 10–18". The checker refuses the others.
 - `answer` answers the search directly in 40 to 80 words. `title` has 25 to 70 characters, `description` 110 to 165, and both answer the search, not tease it.
-- 1,000 words or more, usually 1,200 to 2,000. Every paragraph gives a fact, an explanation or something to do. No padding, no announcements of what comes next, no closing summary.
-- At least 4 sections, 3 facts, 3 timeline items, 4 questions in `faqs`, 4 links in `related`. A table or a list where it helps.
+- At least 1,000 words, usually 1,200 to 2,000. If a topic does not reach 1,000 without padding, choose another. Every paragraph gives a fact, an explanation or something to do. No padding, no announcements of what comes next, no closing summary.
+- At least 4 sections, 3 facts, 3 timeline items, 4 questions in `faqs`, 4 links in `related`.
+- Rich HTML: at least one section with a `list` and one with a `table` or `callout`, each where it makes the answer easier to see. Headings all different, each one saying what its section answers, in the words people search.
+- SEO: the first of the `keywords` is the main search. Its words are in the `title`, the `h1`, the first sentence of `answer` and one heading, always in natural English and never repeated for effect. The other searches become headings or `faqs`. The page builds its own Article, FAQ and breadcrumb data from these fields.
 - `category`: one of the names in CATEGORIES in `scripts/new-article.mjs`.
 - `prayer`: a traditional prayer in the public domain, or a short one written for this page. Never attribute your own prayer to a saint.
 - Never write about how the text was produced, and do not claim that a person wrote or reviewed it.
 
-Links inside the text:
+Links inside the text, balanced: at least 5 internal and 3 to other sites (`related` counts), and neither kind more than twice the other. Spread them through the sections, with words that say where the link goes.
 
 - `[[/blog/some-page/|words]]` for our pages: at least 5, each only once, where they help with that sentence.
 - `{{https://…|words}}` for other sites: always a specific page, never a homepage. At least one source besides CBO, and not many links to the same source.
@@ -71,7 +78,7 @@ Links inside the text:
 ## 5. Check
 
 - Reread the article one fact at a time against the pages you opened. Correct or remove what does not match exactly.
-- `node scripts/new-article.mjs check <slug>` until it prints OK. Read its warnings too. Never edit the checker.
+- `node scripts/new-article.mjs check <slug>` until it prints OK. It counts the words and the links; the Action checks the finished page again. Read its warnings too. Never edit the checker.
 - `npx tsc --noEmit -p tsconfig.app.json` must print nothing.
 - `git status` must show only your file.
 

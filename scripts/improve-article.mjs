@@ -6,7 +6,7 @@
  *
  *   node scripts/improve-article.mjs next            the next page of the queue, its file and the searches to answer
  *   node scripts/improve-article.mjs check <slug>    prints OK or every problem (exit 1); opens the new outside links
- *   node scripts/improve-article.mjs built <slug>    after the build: title, description and heading of the real page
+ *   node scripts/improve-article.mjs built <slug>    after the build: words, links, headings and search data of the real page
  *   node scripts/improve-article.mjs register <slug> writes it in improvedArticles.json
  */
 import fs from "node:fs";
@@ -14,6 +14,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { parseBlogRoutes } from "./blog-routes.mjs";
+import { checkPage, styleProblems } from "./page-quality.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
@@ -66,6 +67,9 @@ async function check(slug) {
   for (const i of imports(after)) need(known.has(i), `New import ${i}: change the text, not the code`);
   need((after.match(CODE) ?? []).length <= (before.match(CODE) ?? []).length, "New code in the page: change only the text");
 
+  const oldLines = new Set([...before.split("\n"), ...git("show", `HEAD:${LIST}`).split("\n")]);
+  problems.push(...styleProblems([...after.split("\n"), ...card(read(LIST), slug).entry.split("\n")].filter((l) => !oldLines.has(l) && !/^\s*(\/\/|\/?\*|\{\/\*)/.test(l))));
+
   const a = card(git("show", `HEAD:${LIST}`), slug), b = card(read(LIST), slug);
   need(a.rest === b.rest, `In ${LIST} only the entry of ${slug} may change`);
   for (const name of ["id", "slug", "date"]) need(a.entry.match(new RegExp(`^ {4}${name}: .*$`, "m"))?.[0] === b.entry.match(new RegExp(`^ {4}${name}: .*$`, "m"))?.[0], `${name} of the list entry must not change`);
@@ -88,18 +92,6 @@ async function check(slug) {
   return { problems, warnings };
 }
 
-const plain = (s) => s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
-function built(slug) {
-  const problems = [], html = read(`dist/blog/${slug}/index.html`);
-  const title = plain(html.match(/<title[^>]*>([^<]*)/)?.[1] ?? "").replace(/\s*\|\s*Guide Catholic\s*$/, "");
-  const description = plain(html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/)?.[1] ?? "");
-  if (title.length < 25 || title.length > 70) problems.push(`title has ${title.length} characters; use 25 to 70: ${title}`);
-  if (description.length < 110 || description.length > 165) problems.push(`description has ${description.length} characters; use 110 to 165: ${description}`);
-  if ((html.match(/<h1[\s>]/g) ?? []).length !== 1) problems.push("The page must have exactly one h1");
-  if (!html.includes(`href="https://guidecatholic.com/blog/${slug}/"`)) problems.push("The canonical address changed");
-  return { problems, warnings: [], title };
-}
-
 const [command, slug] = process.argv.slice(2);
 if (command === "next") {
   if (done().some((a) => a.date === today())) console.log("DONE: an article was already improved today");
@@ -108,11 +100,11 @@ if (command === "next") {
     console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${LIST}\nsearches: ${q.searches}\nlook at: ${q.note}` : "EMPTY: the queue needs new pages from Search Console");
   }
 } else if ((command === "check" || command === "built") && slug) {
-  const { problems, warnings, title } = command === "check" ? await check(slug) : built(slug);
+  const { problems, warnings, title, summary } = command === "check" ? await check(slug) : checkPage(slug);
   warnings.forEach((w) => console.log(`Warning: ${w}`));
   problems.forEach((p) => console.log(`Problem: ${p}`));
   if (problems.length) process.exit(1);
-  console.log(title ? `OK: ${title}` : "OK");
+  console.log(title ? `OK: ${title} (${summary})` : "OK");
 } else if (command === "register" && slug) {
   fs.writeFileSync(path.join(root, LOG), `${JSON.stringify([{ slug, date: today(), t: new Date().toISOString() }, ...done()], null, 1)}\n`);
 } else {
