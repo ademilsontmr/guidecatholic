@@ -1,11 +1,13 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { BlogCategoryFilter } from "@/components/blog/BlogCategoryFilter";
+import { BlogSearchBox, BlogSearchResults } from "@/components/blog/BlogSearch";
 import { Helmet } from "react-helmet-async";
-import { Link, useParams, useNavigate } from "react-router-dom";
-import { Clock, ChevronLeft, ChevronRight } from "lucide-react";
+import { Link, useLocation, useParams, useNavigate } from "react-router-dom";
+import { Calendar, Clock, ChevronLeft, ChevronRight } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { getCanonicalCategory } from "@/lib/blogCategories";
+import { datesForPost } from "@/lib/postDates";
 import { blogPosts } from "@/data/blogPosts";
 import { CollectionPageSchema } from "@/components/blog/CollectionPageSchema";
 
@@ -14,10 +16,20 @@ const trimMetaDescription = (description: string) => {
   return `${description.slice(0, 152).replace(/\s+\S*$/, "")}...`;
 };
 
+/** "Dec 27, 2026" — formatted in UTC so the prerendered HTML and the browser agree. */
+const shortDate = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+
 export default function BlogPage() {
   const { page } = useParams<{ page?: string }>();
   const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
+  // The search is kept in the address (/blog/?q=…), so going back from an article shows the results again.
+  // Read after load: the prerendered HTML is the page without a search.
+  const { search, state } = useLocation();
+  const [query, setQuery] = useState("");
+  const inAddress = useRef("");
+  const searching = query.trim().length > 1;
   const parsedPage = parseInt(page || "1", 10);
   const currentPage = Number.isNaN(parsedPage) ? 1 : parsedPage;
   const postsPerPage = 9;
@@ -76,6 +88,23 @@ export default function BlogPage() {
     }
   }, [page, currentPage, totalPages, navigate]);
   
+  useEffect(() => {
+    const q = new URLSearchParams(search).get("q") ?? "";
+    if (q === inAddress.current) return;
+    inAddress.current = q;
+    setQuery(q);
+  }, [search]);
+
+  // Not on every letter: Safari limits how often the address may change.
+  useEffect(() => {
+    if (query === inAddress.current) return;
+    const timer = setTimeout(() => {
+      inAddress.current = query;
+      navigate({ pathname: "/blog/", search: query ? `?q=${encodeURIComponent(query)}` : "" }, { replace: true });
+    }, 400);
+    return () => clearTimeout(timer);
+  }, [query, navigate]);
+
   // Reset to page 1 when category changes
   const handleCategoryChange = (category: string) => {
     setSelectedCategory(category);
@@ -123,17 +152,22 @@ export default function BlogPage() {
           </div>
         </div>
 
-        <div className="py-12">
+        <div className="py-8 md:py-12">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-10">
-              <h1 className="font-display text-3xl md:text-5xl font-bold text-text mb-3">
+            <div className="text-center mb-6">
+              <h1 className="font-display text-3xl md:text-5xl font-bold text-text mb-6">
                 Guide Catholic Blog{currentPage > 1 && ` — Page ${currentPage}`}
               </h1>
-              <p className="text-lg text-text-muted max-w-2xl mx-auto">
+              <BlogSearchBox query={query} onChange={setQuery} focusKey={state?.search} />
+              {!searching && (
+              <p className="mt-6 text-lg text-text-muted max-w-2xl mx-auto">
                 Articles, reflections and teachings to strengthen your faith and deepen your knowledge of Catholic doctrine.
               </p>
+              )}
             </div>
 
+            {searching ? <BlogSearchResults query={query} /> : (
+            <>
             <BlogCategoryFilter
               categories={categoryItems}
               selectedCategory={selectedCategory}
@@ -144,6 +178,9 @@ export default function BlogPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
               {currentPosts.map((post) => {
                 const Icon = post.icon;
+                const { published, updated } = datesForPost(post);
+                const isUpdated = !!updated && updated > published;
+                const shownDate = isUpdated ? updated : published;
                 return (
                   <Link
                     key={post.id}
@@ -161,6 +198,11 @@ export default function BlogPage() {
                         <span className="flex items-center gap-1 shrink-0">
                           <Clock className="w-3 h-3" />
                           {post.readTime}
+                        </span>
+                        <span className="flex items-center gap-1 shrink-0">
+                          <Calendar className="w-3 h-3" aria-hidden="true" />
+                          {isUpdated && "Updated "}
+                          <time dateTime={shownDate}>{shortDate(shownDate)}</time>
                         </span>
                       </div>
                       <h2 className="font-display text-base font-bold text-text mb-2 group-hover:text-accent transition-colors leading-snug line-clamp-2">
@@ -268,6 +310,8 @@ export default function BlogPage() {
                   </details>
                 )}
               </nav>
+            )}
+            </>
             )}
           </div>
         </div>

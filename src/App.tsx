@@ -2,6 +2,7 @@ import { lazy, Suspense, type ReactNode } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 import { AppErrorBoundary } from "@/components/AppErrorBoundary";
+import { MobileTabBar } from "@/components/MobileTabBar";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { Toaster } from "@/components/ui/sonner";
 import { AdSenseLoader } from "@/lib/adsense";
@@ -85,6 +86,7 @@ export function AppRoutes() {
         <Route path="/blog/:articleSlug/" element={<PopeArticlePage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <MobileTabBar />
       <AdSenseLoader />
     </Suspense>
     </AppErrorBoundary>

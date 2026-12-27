@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Cross } from "lucide-react";
+import { Cross, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MASS_READINGS_PATH, todayMassReadingsPath } from "@/lib/massReadingsPaths";
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
@@ -11,6 +11,16 @@ const NAV_LINKS = [
   { to: "/blog/", label: "Blog" },
   { to: "/daily-verses/", label: "Daily Verse" },
   { to: "/random-bible-verse/", label: "Random Bible Verse", wideOnly: true },
+];
+
+/** The menu of small screens: what the MobileTabBar at the bottom does not have (there the blog is only "Search"). */
+const MENU_LINKS = [
+  { to: "/blog/", label: "Blog" },
+  { to: "/blog/saint-of-the-day/", label: "Saint of the Day" },
+  { to: "/blog/catholic-feast-days/", label: "Feast Days" },
+  { to: "/blog/list-of-all-popes-catholic-complete-guide/", label: "Popes" },
+  { to: "/lockscreen/", label: "Lock Screens" },
+  { to: "/random-bible-verse/", label: "Random Bible Verse" },
 ];
 
 export function Navbar() {
@@ -34,7 +44,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-4 lg:gap-6 xl:gap-8">
+          <div className="hidden md:flex items-center gap-3 lg:gap-6 xl:gap-8">
             {links.map((link) => (
               <Link
                 key={link.to}
@@ -51,6 +61,14 @@ export function Navbar() {
                 )}
               </Link>
             ))}
+            <Link
+              to="/blog/"
+              state={{ search: Date.now() }}
+              aria-label="Search"
+              className="-mx-2 lg:mx-0 flex h-10 w-10 items-center justify-center rounded-full text-text-muted hover:bg-background-muted hover:text-text transition-colors"
+            >
+              <Search className="h-5 w-5" aria-hidden="true" />
+            </Link>
             <Link
               to="/donate/"
               className="inline-flex items-center h-10 px-5 rounded-full bg-[#3C7E44] hover:bg-[#336C3A] text-white font-semibold transition-colors"
@@ -88,7 +106,7 @@ export function Navbar() {
               <SheetContent side="right" className="w-72">
                 <SheetTitle className="font-display text-accent">Guide Catholic</SheetTitle>
                 <div className="mt-6 flex flex-col">
-                  {links.map((link) => (
+                  {MENU_LINKS.map((link) => (
                     <SheetClose asChild key={link.to}>
                       <Link to={link.to} className="py-3 border-b border-border/60 text-text hover:text-accent transition-colors">
                         {link.label}
