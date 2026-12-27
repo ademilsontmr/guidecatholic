@@ -71,7 +71,7 @@ To stop them, pause the tasks at claude.ai/code/routines. To undo an article, `g
 
 A push to `main` starts the Cloudflare Pages build and publishes the site.
 
-The Control Center is not part of that build. It is configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc) and deployed separately with Wrangler. Every hour it checks that the site is online and that the daily articles arrived.
+The same push also deploys the Control Center, a separate Worker configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc), through Cloudflare Workers Builds. Every hour it checks that the site is online and that the daily articles arrived.
 
 ## Secrets
 
