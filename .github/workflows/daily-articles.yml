@@ -1,0 +1,68 @@
+# Receives a daily article from a claude/ branch, checks it, registers it on the site and publishes it (docs/daily-articles.md).
+# The push to main starts the Cloudflare Pages build. If anything fails, main does not change.
+name: Daily articles
+on:
+  push:
+    branches: ["claude/article-**"]
+permissions:
+  contents: write
+concurrency: daily-articles
+env:
+  TZ: America/New_York
+  PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: "true"
+  PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0 # the article dates come from the git history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Take only the new article from the branch
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          git diff --name-status "$(git merge-base HEAD "$SHA")" "$SHA" > "$RUNNER_TEMP/changes"
+          cat "$RUNNER_TEMP/changes"
+          [ "$(wc -l < "$RUNNER_TEMP/changes")" -eq 1 ] || { echo "The branch must change exactly one file"; exit 1; }
+          slug=$(sed -nE 's/^A\tsrc\/data\/faithGuides\/([a-z0-9-]+)\.ts$/\1/p' "$RUNNER_TEMP/changes")
+          [ -n "$slug" ] || { echo "The change must be one new file in src/data/faithGuides/"; exit 1; }
+          git checkout "$SHA" -- "src/data/faithGuides/$slug.ts"
+          echo "SLUG=$slug" >> "$GITHUB_ENV"
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/new-article.mjs check "$SLUG"
+      - name: Register it and check the types
+        run: |
+          node scripts/new-article.mjs register "$SLUG" > "$RUNNER_TEMP/title"
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run generate:sitemap
+      - name: Build the whole site with the article
+        run: |
+          npm run build
+          grep -q "blog/$SLUG/" "dist/blog/$SLUG/index.html"
+      - name: Share image
+        continue-on-error: true # without it the page uses the image of the site
+        run: npm run generate:og
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/blogRoutes.ts src/data public/sitemap.xml public/og
+          git commit -qm "Add daily article: $(cat "$RUNNER_TEMP/title")"
+          git pull -q --rebase origin main && git push origin HEAD:main
+          git push -q origin --delete "$GITHUB_REF_NAME"
+      - name: Wait until it is live and tell the search engines
+        continue-on-error: true
+        run: |
+          url="https://guidecatholic.com/blog/$SLUG/"
+          for i in $(seq 1 40); do
+            if [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ]; then node scripts/indexnow-submit.mjs "$url"; exit; fi
+            sleep 30
+          done
+          echo "::warning::$url did not answer 200 in 20 minutes"
