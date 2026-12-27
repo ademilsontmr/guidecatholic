@@ -1,73 +1,84 @@
-# Welcome to your Lovable project
+# Guide Catholic
 
-## Project info
+Source of [guidecatholic.com](https://guidecatholic.com), an independent English-language site of Catholic guides: articles, popes, saints of the day, feast days, daily verses, daily Mass readings, the rosary, lock screens and a quiz. Its sister site is [catholicbibleonline.com](https://catholicbibleonline.com).
 
-**URL**: https://lovable.dev/projects/b6a1f5aa-391f-4e76-b973-d57710d35f5c
+Built with React 18, TypeScript, Vite, Tailwind CSS and shadcn/ui. Every page in the sitemap is prerendered to static HTML and served by Cloudflare Pages.
 
-## How can I edit this code?
+## Run it locally
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/b6a1f5aa-391f-4e76-b973-d57710d35f5c) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Use Node.js 24, the version the GitHub Action uses.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm ci
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The site opens at http://localhost:8080. If `npm ci` fails while downloading a browser, run it again with `PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true`; only the share images need that browser.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+`npm run dev` does not run the payment functions in `functions/`.
 
-**Use GitHub Codespaces**
+## Commands
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Development server |
+| `npm run build` | Full build in `dist/`: app, prerendered pages and `data/status.json` |
+| `npm run build:spa` | App only, without prerendering |
+| `npm run preview` | Serves the last build |
+| `npm run lint` | ESLint |
+| `npx tsc --noEmit -p tsconfig.app.json` | Type check |
+| `node --test tests/monitor.test.mjs` | Tests of the Control Center |
+| `npm run generate:sitemap` | Rebuilds the sitemap and the article dates (needs the full git history) |
+| `npm run generate:og` | Share images of new or changed titles; run it after a build, then build again |
+| `npm run generate:og:fixed` | Share images of the home page, the rosary and the Mass readings |
+| `npm run indexnow` | Sends every sitemap URL to IndexNow; run it only after the deploy |
 
-## What technologies are used for this project?
+## Where things are
 
-This project is built with:
+| Path | Content |
+| --- | --- |
+| `src/App.tsx` | Routes of the site |
+| `src/blogRoutes.ts` | Routes and redirects of the articles |
+| `src/pages/` | Pages; articles with a page of their own are in `src/pages/blog/` |
+| `src/data/` | Texts and data; `faithGuides/` has one file per article |
+| `src/components/`, `src/lib/` | Interface and shared code |
+| `src/entry-server.tsx` | Server rendering used by the prerender step |
+| `functions/` | Cloudflare Pages Functions for the quiz payment |
+| `monitor/` | Control Center, a separate Cloudflare Worker |
+| `scripts/` | Build, content, sitemap and image scripts |
+| `public/` | Static files, including `_headers`, `_redirects` and `sitemap.xml` |
+| `docs/` | Rules of the automatic articles |
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Add an article by hand
 
-## How can I deploy this project?
+1. Create `src/data/faithGuides/<slug>.ts`, using a recent file in that folder as the model.
+2. Run `node scripts/new-article.mjs check <slug>` until it prints OK.
+3. Add its slug to `GUIDE_TEMPLATES` in `src/blogRoutes.ts` and its card to `src/data/blogPosts.tsx`.
+4. Run `npm run generate:sitemap`, then `npm run build`.
 
-Simply open [Lovable](https://lovable.dev/projects/b6a1f5aa-391f-4e76-b973-d57710d35f5c) and click on Share -> Publish.
+`new-article.mjs register` does step 3 for the daily articles and also records the article in `autoArticles.json`, so it counts toward the two of the day.
 
-## Can I connect a custom domain to my Lovable project?
+## Automatic articles
 
-Yes, you can!
+Scheduled Claude tasks write two new articles a day and improve one older page a day. Each pushes a `claude/article-*` or `claude/improve-*` branch. The [Daily articles](.github/workflows/daily-articles.yml) workflow checks the branch, builds the site and pushes the result to `main` without human review. If a check fails, `main` does not change.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+- [New articles](docs/daily-articles.md): schedule, rules and topics
+- [Improved articles](docs/improve-articles.md): rules and queue
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+To stop them, pause the tasks at claude.ai/code/routines. To undo an article, `git revert` its commit.
+
+## Deploy
+
+A push to `main` starts the Cloudflare Pages build and publishes the site.
+
+The Control Center is not part of that build. It is configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc) and deployed separately with Wrangler. Every hour it checks that the site is online and that the daily articles arrived.
+
+## Secrets
+
+Set these in Cloudflare. Never commit them: this repository is public.
+
+| Secret | Where | Used for |
+| --- | --- | --- |
+| `STRIPE_SECRET_KEY` | Pages project | Creating and verifying the quiz payment |
+| `ADMIN_PASSWORD` | `guidecatholic-monitor` Worker | Signing in to the Control Center (12 characters or more) |
+| `DEPLOY_HOOK_URL` | `guidecatholic-monitor` Worker | Starting a new build of the site |
