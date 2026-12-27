@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1755,
+    slug: "consecration-to-the-holy-family",
+    title: "Consecration to the Holy Family: Prayer and How to Do It",
+    excerpt: "Pray Leo XIII's act of consecration together before an image of the Holy Family. The full prayer, a simple home rite, and the plenary indulgence for the first time.",
+    date: "2026-12-27",
+    readTime: "9 min",
+    category: "Family & Parenting",
+    icon: Users,
+    bgColor: "bg-orange-50",
+    iconColor: "text-orange-600"
+  },
+  {
     id: 1754,
     slug: "when-do-catholics-take-down-christmas-tree",
     title: "When Do Catholics Take Down the Christmas Tree?",

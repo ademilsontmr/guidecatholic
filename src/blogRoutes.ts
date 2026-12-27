@@ -556,6 +556,7 @@ export const GUIDE_TEMPLATES: { page: PageLoader; slugs: string[] }[] = [
   {
     page: () => import("./pages/blog/LiturgicalFeastGuidePage"),
     slugs: [
+      "consecration-to-the-holy-family",
       "12-days-of-christmas",
       "54-day-rosary-novena",
       "advent",
