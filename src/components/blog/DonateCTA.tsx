@@ -19,8 +19,7 @@ export function DonateCTA() {
           <p className="text-sm md:text-[0.95rem] text-text leading-relaxed">
             If this guide helped you, a small gift keeps Guide Catholic free for the next reader.{" "}
             <span className="text-text-muted italic">
-              “God loveth a cheerful giver.” —{" "}
-              <cite className="not-italic font-medium text-primary">2 Cor 9:7</cite>
+              “God loveth a cheerful giver” (<cite className="not-italic font-medium text-primary">2 Cor 9:7</cite>).
             </span>
           </p>
         </div>

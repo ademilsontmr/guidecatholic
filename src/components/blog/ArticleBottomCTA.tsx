@@ -9,7 +9,7 @@ interface ArticleBottomCTAProps {
 
 export function ArticleBottomCTA({
   title = "How deep is your Catholic faith?",
-  description = "Take our free 5-minute assessment and receive a personalized spiritual growth guide — tailored to your prayer life, sacraments, and daily habits.",
+  description = "Take our free 5-minute assessment and receive a personalized spiritual growth guide, tailored to your prayer life, sacraments, and daily habits.",
 }: ArticleBottomCTAProps) {
   return (
     <section
