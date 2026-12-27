@@ -15,7 +15,8 @@ export function today(daily, t) {
   const { date } = ny(t), done = daily.filter((a) => a.date === date).sort((a, b) => a.t.localeCompare(b.t));
   return SLOTS.map((s, i) => { const start = at(t, s.hour), article = done[i] ?? null; return { ...s, start, article, state: article ? 'published' : t < start ? 'waiting' : t < start + LATE ? 'writing' : 'late' }; });
 }
-export function nextArticle(t) { for (const d of [0, 1]) for (const s of SLOTS) { const x = at(t + d * 24 * H, s.hour); if (x > t) return x; } }
+/** The next slot; tomorrow's first one when today's articles are already out (the writer stops at two a day). */
+export function nextArticle(t, daily = []) { const full = today(daily, t).every((x) => x.article); for (const d of full ? [1] : [0, 1]) for (const s of SLOTS) { const x = at(t + d * 24 * H, s.hour); if (x > t) return x; } }
 
 /** One check: is the site online and does its newest article open? Asks for a new build when `build` is true. */
 export async function run({ kv, site, hook, t = Date.now(), fetcher = fetch, kind = 'hora', build = false }) {

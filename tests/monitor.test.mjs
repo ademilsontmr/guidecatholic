@@ -26,6 +26,9 @@ test('state of the two articles', () => {
   assert.equal(s('2026-12-27T18:30:00Z', [article('2026-12-27T14:40:00Z')]), 'published,writing');
   assert.equal(s('2026-12-27T13:00:00Z', [article('2026-12-26T18:40:00Z')]), 'waiting,waiting');
   assert.equal(nextArticle(T('2026-12-27T19:00:00Z')), T('2026-12-28T14:00:00Z'));
+  const two = [article('2026-12-27T05:10:00Z'), article('2026-12-27T05:17:00Z', 'b')];
+  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two), T('2026-12-28T14:00:00Z'));
+  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two.slice(1)), T('2026-12-27T14:00:00Z'));
 });
 test('a check records errors, and a build ends as published or failed', async () => {
   const kv = memory(), base = { kv, site: 'https://x.test', hook: 'https://hook.test/1' }, seen = [];

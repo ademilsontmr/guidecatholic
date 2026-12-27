@@ -76,7 +76,7 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
   ].filter(Boolean);
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ''}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
   const fold = (title, body) => `<details class="box fold"><summary>${title}</summary>${body}</details>`;
-  const next = nextArticle(now);
+  const next = nextArticle(now, status?.daily);
   const content = status && [['Artigos e papas', status.sections.articles, 'Dois por dia'], ['Versículo do dia', status.sections.verses, 'Vale para todos os anos'], ['Santo do dia', status.sections.saints, 'Vale para todos os anos'], ['Leituras da missa', status.sections.readings, `Até ${fullDay(noon(status.readingsUntil))}`], ['Datas de festas', status.sections.feasts, '–']];
 
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Guide Catholic Control Center</title><style>${CSS}</style></head>

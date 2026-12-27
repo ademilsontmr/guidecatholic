@@ -1,9 +1,10 @@
-# Receives a daily article from a claude/ branch, checks it, registers it on the site and publishes it (docs/daily-articles.md).
+# Receives a daily article (docs/daily-articles.md) or the improvement of an older one (docs/improve-articles.md) from a
+# claude/ branch, checks it, registers it and publishes it.
 # The push to main starts the Cloudflare Pages build. If anything fails, main does not change.
 name: Daily articles
 on:
   push:
-    branches: ["claude/article-**"]
+    branches: ["claude/article-**", "claude/improve-**"]
 permissions:
   contents: write
 concurrency: daily-articles
@@ -25,6 +26,7 @@ jobs:
           node-version: 24
           cache: npm
       - name: Take only the new article from the branch
+        if: startsWith(github.ref_name, 'claude/article-')
         env:
           SHA: ${{ github.sha }}
         run: |
@@ -35,17 +37,33 @@ jobs:
           [ -n "$slug" ] || { echo "The change must be one new file in src/data/faithGuides/"; exit 1; }
           git checkout "$SHA" -- "src/data/faithGuides/$slug.ts"
           echo "SLUG=$slug" >> "$GITHUB_ENV"
+          echo "SCRIPT=new-article" >> "$GITHUB_ENV"
+      - name: Take only the improved page from the branch
+        if: startsWith(github.ref_name, 'claude/improve-')
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          slug=$(sed -nE 's/^claude\/improve-[0-9]{4}-[0-9]{2}-[0-9]{2}-([a-z0-9-]+)$/\1/p' <<< "$GITHUB_REF_NAME")
+          [ -n "$slug" ] || { echo "The branch must be claude/improve-<date>-<slug>"; exit 1; }
+          base=$(git merge-base HEAD "$SHA")
+          # only texts: the branch may not touch the checker or this workflow
+          if git diff --name-only "$base" "$SHA" | grep -vE '^src/(pages/blog|data/faithGuides)/[A-Za-z0-9-]+\.tsx?$|^src/data/blogPosts\.tsx$'; then echo "The files above may not change"; exit 1; fi
+          git diff --binary "$base" "$SHA" | git apply --3way # keeps what main received meanwhile
+          git reset -q
+          echo "SLUG=$slug" >> "$GITHUB_ENV"
+          echo "SCRIPT=improve-article" >> "$GITHUB_ENV"
       - run: npm ci --no-audit --no-fund
-      - run: node scripts/new-article.mjs check "$SLUG"
+      - run: node "scripts/$SCRIPT.mjs" check "$SLUG"
       - name: Register it and check the types
         run: |
-          node scripts/new-article.mjs register "$SLUG" > "$RUNNER_TEMP/title"
+          node "scripts/$SCRIPT.mjs" register "$SLUG" > "$RUNNER_TEMP/title"
           npx tsc --noEmit -p tsconfig.app.json
           npm run generate:sitemap
       - name: Build the whole site with the article
         run: |
           npm run build
           grep -q "blog/$SLUG/" "dist/blog/$SLUG/index.html"
+          if [ "$SCRIPT" = improve-article ]; then node scripts/improve-article.mjs built "$SLUG"; fi
       - name: Share image
         continue-on-error: true # without it the page uses the image of the site
         run: npm run generate:og
@@ -53,16 +71,22 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/blogRoutes.ts src/data public/sitemap.xml public/og
-          git commit -qm "Add daily article: $(cat "$RUNNER_TEMP/title")"
+          git add src/blogRoutes.ts src/data src/pages/blog public/sitemap.xml public/og
+          if [ "$SCRIPT" = improve-article ]; then message="Improve article: $SLUG"; else message="Add daily article: $(cat "$RUNNER_TEMP/title")"; fi
+          git commit -qm "$message"
           git pull -q --rebase origin main && git push origin HEAD:main
           git push -q origin --delete "$GITHUB_REF_NAME"
       - name: Wait until it is live and tell the search engines
         continue-on-error: true
         run: |
           url="https://guidecatholic.com/blog/$SLUG/"
+          sha=$(git rev-parse HEAD)
+          live() { # an improved page already answers 200, so wait for the build of this commit
+            if [ "$SCRIPT" = improve-article ]; then curl -s https://guidecatholic.com/data/status.json | grep -q "$sha"
+            else [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ]; fi
+          }
           for i in $(seq 1 40); do
-            if [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ]; then node scripts/indexnow-submit.mjs "$url"; exit; fi
+            if live; then node scripts/indexnow-submit.mjs "$url"; exit; fi
             sleep 30
           done
-          echo "::warning::$url did not answer 200 in 20 minutes"
+          echo "::warning::$url was not live in 20 minutes"
