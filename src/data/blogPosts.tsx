@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1756,
+    slug: "why-catholics-kneel-during-the-creed-at-christmas",
+    title: "Why Do Catholics Kneel During the Creed at Christmas?",
+    excerpt: "At Christmas and the Annunciation all kneel at \"and by the Holy Spirit was incarnate,\" to adore God made man. On other days we bow. What the Missal says and why.",
+    date: "2026-12-27",
+    readTime: "8 min",
+    category: "Liturgy & Worship",
+    icon: Church,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1755,
     slug: "consecration-to-the-holy-family",
     title: "Consecration to the Holy Family: Prayer and How to Do It",
