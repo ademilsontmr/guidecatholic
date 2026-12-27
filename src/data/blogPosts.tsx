@@ -730,7 +730,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1698,
     slug: "three-kings-day",
-    title: "Three Kings Day 2027: Prayers, House Blessing & Rosca",
+    title: "Three Kings Day 2027: January 6 (Día de los Reyes Magos)",
     excerpt: "Three Kings Day is Wednesday, January 6, 2027. A family prayer, the chalk house blessing step by step, the Rosca de Reyes, and customs from Mexico, Puerto Rico and Spain.",
     date: "2026-12-08",
     readTime: "8 min",

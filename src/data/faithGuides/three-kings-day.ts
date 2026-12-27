@@ -4,9 +4,9 @@ const CBO = "https://catholicbibleonline.com/bible/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "three-kings-day",
-  title: "Three Kings Day 2027: Prayers, House Blessing & Rosca",
+  title: "Three Kings Day 2027: January 6 (Día de los Reyes Magos)",
   h1: "Three Kings Day 2027: Wednesday, January 6",
-  description: "Keep Three Kings Day (Día de Reyes) at home on January 6, 2027: a family prayer, the chalk house blessing step by step, the Rosca and children's customs.",
+  description: "Three Kings Day 2027 is Wednesday, January 6; in the U.S. the Epiphany Mass is Sunday, January 3. Traditions, Rosca de Reyes, house blessing and a prayer.",
   keywords: "three kings day, three kings day prayer, three kings day house blessing, three kings day 2027, dia de reyes, dia de los reyes magos, día de reyes 2027, rosca de reyes, rosca de reyes baby, king cake, three kings day traditions, three kings day puerto rico, three kings day mexico, el dia de los reyes, january 6 2027, la befana",
   readTime: "12 min",
   datePublished: "2026-12-08",
