@@ -19,7 +19,7 @@ const TITLE = "Blood of St. Januarius Did Not Liquefy (December 16, 2026)";
 const DESCRIPTION =
   "On December 16, 2026, the blood of St. Januarius (San Gennaro) stayed solid all day in Naples. What happened, what the abbot said, past years it failed, and whether it is a bad omen.";
 const CBO_ARTICLE =
-  "https://catholicbibleonline.com/blog/blood-of-st-januarius-did-not-liquefy-december-16-2026/";
+  "https://catholicbibleonline.com/blog/blood-of-st-januarius-did-not-liquefy-december-16/";
 const CBO_BIBLE = "https://catholicbibleonline.com/bible/";
 const linkClass = "text-accent underline underline-offset-2 hover:text-accent/80";
 const cboClass = "text-accent font-semibold underline underline-offset-2 hover:text-accent/80";

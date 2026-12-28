@@ -285,7 +285,7 @@ export default function PatronSaintOfPrisoners() {
             <p className="text-text leading-relaxed mb-8 p-5 bg-accent/5 border border-accent/20 rounded-xl">
               For nine days of prayer for someone facing charges or a sentence, use the{" "}
               <a href="https://catholicbibleonline.com/novenas/st-maximilian-kolbe/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">St. Maximilian Kolbe Novena</a> and the{" "}
-              <a href="https://catholicbibleonline.com/novenas/legal-matters/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Novena for Legal Matters</a>{" "}
+              <a href="https://catholicbibleonline.com/novenas/supreme-court/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Novena for Legal Matters</a>{" "}
               on Catholic Bible Online.
             </p>
 

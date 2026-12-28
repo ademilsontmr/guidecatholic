@@ -266,7 +266,7 @@ export default function SimbangGabi2026() {
 
             <p className="text-text leading-relaxed mb-8 p-5 bg-accent/5 border border-accent/20 rounded-xl">
               To keep Advent day by day, see the{" "}
-              <a href="https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers-how-to-prepare/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Advent 2026 novena guide</a> and{" "}
+              <a href="https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Advent 2026 novena guide</a> and{" "}
               <a href="https://catholicbibleonline.com/novenas/immaculate-conception/" target="_blank" rel="noopener" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Immaculate Conception Novena</a>{" "}
               on Catholic Bible Online.
             </p>

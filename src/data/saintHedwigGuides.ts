@@ -2,7 +2,7 @@ import type { LiturgicalFeastGuide } from "./liturgicalFeastGuides";
 
 const CBO = "https://catholicbibleonline.com/bible/";
 /** Same path on Guide Catholic and Catholic Bible Online — publish the CBO twin with this URL. */
-const CBO_HEDWIG = "https://catholicbibleonline.com/blog/saint-hedwig/";
+const CBO_HEDWIG = "https://catholicbibleonline.com/saints/st-hedwig/";
 const CBO_PRAYER = "https://catholicbibleonline.com/blog/saint-hedwig-prayer/";
 const CBO_NOVENA = "https://catholicbibleonline.com/blog/saint-hedwig-novena/";
 const CBO_FINANCE = "https://catholicbibleonline.com/blog/saint-hedwig-financial-help/";
@@ -80,7 +80,7 @@ export const SAINT_HEDWIG_GUIDES: LiturgicalFeastGuide[] = [
           "[[/blog/saint-hedwig-prayer/|Saint Hedwig prayer]] — short petitions and how to pray them: " + `{{${CBO_PRAYER}|same URL on Catholic Bible Online}}` + ".",
           "[[/blog/saint-hedwig-novena/|Saint Hedwig novena]] — nine days with Scripture: " + `{{${CBO_NOVENA}|same URL on Catholic Bible Online}}` + ".",
           "[[/blog/saint-hedwig-financial-help/|Financial help]] — debts, rent, and Providence without the prosperity gospel: " + `{{${CBO_FINANCE}|same URL on Catholic Bible Online}}` + ".",
-          "Pillar life of the saint (this page): " + `{{${CBO_HEDWIG}|catholicbibleonline.com/blog/saint-hedwig/}}` + ".",
+          "Pillar life of the saint (this page): " + `{{${CBO_HEDWIG}|catholicbibleonline.com/saints/st-hedwig/}}` + ".",
         ],
       },
       {

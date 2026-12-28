@@ -1,6 +1,6 @@
 /** Catholic Bible Online — St. Michael's Lent novena (canonical outbound for all St. Michael content) */
 export const CBO_ST_MICHAELS_LENT_GUIDE =
-  "https://catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us-2026/";
+  "https://catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us/";
 
 /** 46-day novena index (daily prayer pages) */
 export const CBO_ST_MICHAELS_LENT_NOVENA =
@@ -21,7 +21,7 @@ export const CBO_DAILY_VERSES = "https://catholicbibleonline.com/daily-verses/";
 export const CBO_ROSARY = "https://catholicbibleonline.com/prayers/holy-rosary/";
 export const CBO_GUARDIAN_ANGEL = "https://catholicbibleonline.com/prayers/guardian-angel-prayer/";
 export const CBO_ST_MICHAEL_PRAYER = "https://catholicbibleonline.com/prayers/st-michael-prayer/";
-export const CBO_ADVENT_2026 = "https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers-how-to-prepare/";
+export const CBO_ADVENT_2026 = "https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/";
 export const CBO_PSALM_91_GUIDE =
   "https://catholicbibleonline.com/blog/psalm-91-full-text-meaning-catholic-protection-guide/";
 export const CBO_PSALM_91 = "https://catholicbibleonline.com/bible/psalms/91/";

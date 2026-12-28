@@ -94,12 +94,12 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For prayers, Scripture, and devotionals related to Advent begins November 29, 2026, visit{" "}
-                  <a href="https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers-how-to-prepare/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Advent 2026 Novena &amp; Catholic Guide on Catholic Bible Online</a>
+                  <a href="https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Advent 2026 Novena &amp; Catholic Guide on Catholic Bible Online</a>
                   {" "}on{" "}
                   <a href="https://catholicbibleonline.com/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Catholic Bible Online</a>.
                 </p>
                 <a
-                  href="https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers-how-to-prepare/"
+                  href="https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
@@ -121,7 +121,7 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Prepare spiritually before Black Friday</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Schedule Confession, choose a charity gift budget, and download an Advent reading plan. Catholic Bible Online publishes a full <a href=\"https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers-how-to-prepare/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Advent 2026 novena and preparation guide</a> with daily links." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Schedule Confession, choose a charity gift budget, and download an Advent reading plan. Catholic Bible Online publishes a full <a href=\"https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Advent 2026 novena and preparation guide</a> with daily links." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Scripture during Advent</h2>
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Isaiah, John the Baptist, and Mary magnify the season. Use <a href=\"https://catholicbibleonline.com/daily-verses/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">daily Bible verses</a> or read the Sunday Gospel on <a href=\"https://catholicbibleonline.com/bible/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a> each Monday." }} />

@@ -3,7 +3,7 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 /** Catholic Bible Online novena guides (published December 9, 2026) */
 const CBO_BLOG = "https://catholicbibleonline.com/blog/";
 const CBO_IMMACULATE_CONCEPTION = `${CBO_BLOG}immaculate-conception-novena-guide/`;
-const CBO_CHRISTMAS = `${CBO_BLOG}christmas-novena-2026-meaning-how-to-pray-guide/`;
+const CBO_CHRISTMAS = `${CBO_BLOG}christmas-novena-meaning-how-to-pray-guide/`;
 const CBO_DIVINE_INFANT = `${CBO_BLOG}divine-infant-jesus-novena-guide/`;
 const CBO_ST_JOSEPH = `${CBO_BLOG}st-joseph-novena-guide/`;
 const CBO_ST_RITA = `${CBO_BLOG}st-rita-novena-guide/`;

@@ -92,12 +92,12 @@ export default function NativityOfMarySeptember82026FeastGuide() {
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For prayers, Scripture, and devotionals related to September 8, 2026, visit{" "}
-                  <a href="https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-feast-day-guide-2026/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Nativity of Mary feast guide on Catholic Bible Online</a>
+                  <a href="https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-guide/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Nativity of Mary feast guide on Catholic Bible Online</a>
                   {" "}on{" "}
                   <a href="https://catholicbibleonline.com/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Catholic Bible Online</a>.
                 </p>
                 <a
-                  href="https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-feast-day-guide-2026/"
+                  href="https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-guide/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
@@ -129,7 +129,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<ul class=\"list-disc list-inside text-text space-y-2 mb-6\"><li>Bake a simple birthday cake for Mary and sing \"Happy Birthday\" before a decade of the Rosary.</li><li>Plant fall flowers or place a bouquet by a home altar.</li><li>Read one chapter of a children's Mary book after dinner.</li><li>Give alms to a pregnancy center in Our Lady's name.</li><li>Begin a 54-day Rosary novena if you need sustained intercession.</li></ul>" }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Prayers for September 8</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Pray the <strong>Litany of Loreto</strong>, the <strong>Memorare</strong>, or one joyful mystery of the Rosary meditating on Mary's birth. For full prayer texts free online, visit <a href=\"https://catholicbibleonline.com/prayers/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online's prayer library</a> or the dedicated <a href=\"https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-feast-day-guide-2026/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Nativity of Mary 2026 guide</a>." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Pray the <strong>Litany of Loreto</strong>, the <strong>Memorare</strong>, or one joyful mystery of the Rosary meditating on Mary's birth. For full prayer texts free online, visit <a href=\"https://catholicbibleonline.com/prayers/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online's prayer library</a> or the dedicated <a href=\"https://catholicbibleonline.com/blog/nativity-of-the-blessed-virgin-mary-september-8-guide/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Nativity of Mary 2026 guide</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Nativity of Mary vs Immaculate Conception</h2>
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "December 8 celebrates Mary conceived without sin; September 8 celebrates her <em>birth</em>. Both are Marian pillars. Confusing them is common — clarify it when teaching RCIA or family catechism." }} />

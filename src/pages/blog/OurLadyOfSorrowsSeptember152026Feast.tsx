@@ -92,12 +92,12 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For prayers, Scripture, and devotionals related to September 15, 2026, visit{" "}
-                  <a href="https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-catholic-feast-day-guide-2026/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Our Lady of Sorrows 2026 guide on Catholic Bible Online</a>
+                  <a href="https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-guide/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Our Lady of Sorrows 2026 guide on Catholic Bible Online</a>
                   {" "}on{" "}
                   <a href="https://catholicbibleonline.com/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Catholic Bible Online</a>.
                 </p>
                 <a
-                  href="https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-catholic-feast-day-guide-2026/"
+                  href="https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-guide/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
@@ -129,7 +129,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Deeper reading on Catholic Bible Online</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "For a full September 15, 2026 article with prayers and traditions, open the <a href=\"https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-catholic-feast-day-guide-2026/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Our Lady of Sorrows feast guide</a>. Pair it with daily Scripture on <a href=\"https://catholicbibleonline.com/daily-verses/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online's daily verses</a>." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "For a full September 15, 2026 article with prayers and traditions, open the <a href=\"https://catholicbibleonline.com/blog/our-lady-of-sorrows-september-15-guide/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Our Lady of Sorrows feast guide</a>. Pair it with daily Scripture on <a href=\"https://catholicbibleonline.com/daily-verses/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online's daily verses</a>." }} />
 
               <QuizCTA
                 title={"How is your liturgical year going?"}

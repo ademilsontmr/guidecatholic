@@ -222,7 +222,7 @@ export default function SaintMichaelPrayer() {
             <BlogFAQ faqs={[
               {
                 question: "Where can I pray the full St. Michael's Lent novena?",
-                answer: "The complete 46-day St. Michael's Lent novena with daily prayer text is free at Catholic Bible Online (catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us-2026/)."
+                answer: "The complete 46-day St. Michael's Lent novena with daily prayer text is free at Catholic Bible Online (catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us/)."
               },
               {
                 question: "When should I pray the Prayer to Saint Michael?",

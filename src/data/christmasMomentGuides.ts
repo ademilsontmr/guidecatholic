@@ -5,7 +5,7 @@ import christmasIdeas from "./yearlyGuides/christmas-ideas";
 const CBO = "https://catholicbibleonline.com/bible/";
 const CBO_NATIVITY = "https://catholicbibleonline.com/blog/christmas-nativity-catholic-feast-guide/";
 const CBO_DEC25 = "https://catholicbibleonline.com/calendar/december/25/";
-const CBO_NATIVITY_2026 = "https://catholicbibleonline.com/blog/christmas-nativity-december-25-guide-2026/";
+const CBO_NATIVITY_2026 = "https://catholicbibleonline.com/blog/christmas-nativity-catholic-feast-guide/";
 const USCCB_TREE = "https://www.usccb.org/prayers/blessing-christmas-tree";
 
 export const CHRISTMAS_MOMENT_GUIDES: LiturgicalFeastGuide[] = [

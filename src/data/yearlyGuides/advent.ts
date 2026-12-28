@@ -2,7 +2,7 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 
 const CBO = "https://catholicbibleonline.com/bible/";
 const CBO_ADVENT = "https://catholicbibleonline.com/calendar/advent/";
-const CBO_ADVENT_NOVENA = "https://catholicbibleonline.com/blog/advent-2026-novena-catholic-guide-dates-prayers/";
+const CBO_ADVENT_NOVENA = "https://catholicbibleonline.com/blog/advent-novena-catholic-guide-dates-prayers/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "advent",

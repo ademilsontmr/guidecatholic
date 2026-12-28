@@ -95,7 +95,7 @@ export const searchGuides: SearchGuide[] = [
     category: "Prayers & Devotions",
     readTime: "12 min",
     answer: "Each day of St. Michael's Lent, pray the Prayer to St. Michael the Archangel, then an Our Father, a Hail Mary, and a Glory Be, and name one intention. If you have more time, add the Chaplet of St. Michael or the longer daily novena text, a short passage of Scripture, and the prayer to your Guardian Angel. Ten minutes is enough; fidelity matters more than length.",
-    cboUrl: "https://catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us-2026/",
+    cboUrl: "https://catholicbibleonline.com/blog/st-michaels-lent-novena-prayer-guide-us/",
     cboLabel: "St. Michael's Lent novena prayer guide on Catholic Bible Online",
     cboNote: "Catholic Bible Online prints the longer daily novena text for every date from August 15 to September 29. This page gives the core prayers themselves and explains where each one comes from.",
     faqTitle: "Questions about the daily prayers of St. Michael's Lent",

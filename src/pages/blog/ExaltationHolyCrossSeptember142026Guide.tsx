@@ -92,12 +92,12 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For prayers, Scripture, and devotionals related to September 14, 2026, visit{" "}
-                  <a href="https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-feast-day-guide-2026/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Exaltation of the Holy Cross guide on Catholic Bible Online</a>
+                  <a href="https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-guide/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Exaltation of the Holy Cross guide on Catholic Bible Online</a>
                   {" "}on{" "}
                   <a href="https://catholicbibleonline.com/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Catholic Bible Online</a>.
                 </p>
                 <a
-                  href="https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-feast-day-guide-2026/"
+                  href="https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-guide/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
@@ -125,7 +125,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<ul class=\"list-disc list-inside text-text space-y-2 mb-6\"><li>Display a crucifix in a central room and bless it with holy water.</li><li>Pray the Stations of the Cross — even five stations if time is short.</li><li>Make a sacrifice you have postponed and offer it with the Sign of the Cross.</li><li>Visit a cemetery or memorial for someone who died in faith.</li><li>Read John 19 slowly as a family lectio.</li></ul>" }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Exaltation of the Cross during St. Michael&apos;s Lent</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Many U.S. Catholics praying the Assumption-to-Michaelmas novena reach September 14 as a penitential checkpoint. Let the Cross re-order your intentions: Michael's combat only makes sense under the Crucified King. Pair this feast with the free <a href=\"https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-feast-day-guide-2026/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Holy Cross feast guide on Catholic Bible Online</a>." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Many U.S. Catholics praying the Assumption-to-Michaelmas novena reach September 14 as a penitential checkpoint. Let the Cross re-order your intentions: Michael's combat only makes sense under the Crucified King. Pair this feast with the free <a href=\"https://catholicbibleonline.com/blog/exaltation-of-the-holy-cross-september-14-guide/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Holy Cross feast guide on Catholic Bible Online</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Scripture readings to pray with</h2>
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Numbers 21:4–9 (bronze serpent lifted up), Philippians 2:6–11 (Christ humbled and exalted), and John 3:13–17 appear in the lectionary cycle. Use the full text on <a href=\"https://catholicbibleonline.com/bible/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a> if you do not own a missal." }} />

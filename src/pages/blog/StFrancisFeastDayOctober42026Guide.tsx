@@ -92,12 +92,12 @@ export default function StFrancisFeastDayOctober42026Guide() {
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For prayers, Scripture, and devotionals related to October 4, 2026, visit{" "}
-                  <a href="https://catholicbibleonline.com/saints/st-francis-of-assisi/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">St. Francis of Assisi on Catholic Bible Online</a>
+                  <a href="https://catholicbibleonline.com/saints/st-francis/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">St. Francis of Assisi on Catholic Bible Online</a>
                   {" "}on{" "}
                   <a href="https://catholicbibleonline.com/" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-2 hover:text-accent/80">Catholic Bible Online</a>.
                 </p>
                 <a
-                  href="https://catholicbibleonline.com/saints/st-francis-of-assisi/"
+                  href="https://catholicbibleonline.com/saints/st-francis/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
@@ -123,7 +123,7 @@ export default function StFrancisFeastDayOctober42026Guide() {
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Connect Francis to creation and Scripture</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Psalm 148 and Job 38–39 praise God through creation. Read them on <a href=\"https://catholicbibleonline.com/bible/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a>. Learn more about Francis on the <a href=\"https://catholicbibleonline.com/saints/st-francis-of-assisi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">St. Francis saint page</a>." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Psalm 148 and Job 38–39 praise God through creation. Read them on <a href=\"https://catholicbibleonline.com/bible/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a>. Learn more about Francis on the <a href=\"https://catholicbibleonline.com/saints/st-francis/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">St. Francis saint page</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">St. Francis and St. Michael&apos;s Lent</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-guide">

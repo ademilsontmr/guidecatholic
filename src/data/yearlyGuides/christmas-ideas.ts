@@ -2,7 +2,7 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 
 const CBO = "https://catholicbibleonline.com/bible/";
 const CBO_DEC25 = "https://catholicbibleonline.com/calendar/december/25/";
-const CBO_NATIVITY_2026 = "https://catholicbibleonline.com/blog/christmas-nativity-december-25-guide-2026/";
+const CBO_NATIVITY_2026 = "https://catholicbibleonline.com/blog/christmas-nativity-catholic-feast-guide/";
 
 const guide: LiturgicalFeastGuide = {
   slug: "christmas-ideas",
