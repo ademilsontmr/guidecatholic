@@ -20,15 +20,15 @@ test('New York time, in winter, in summer and on the days the clocks change', ()
 });
 test('state of the two articles', () => {
   const s = (t, d = []) => today(d, T(t)).map((x) => x.state).join();
-  assert.equal(s('2026-12-27T13:00:00Z'), 'waiting,waiting');
-  assert.equal(s('2026-12-27T14:30:00Z'), 'writing,waiting');
-  assert.equal(s('2026-12-27T16:00:00Z'), 'late,waiting');
+  assert.equal(s('2026-12-27T09:00:00Z'), 'waiting,waiting');
+  assert.equal(s('2026-12-27T10:30:00Z'), 'writing,waiting');
+  assert.equal(s('2026-12-27T12:00:00Z'), 'late,waiting');
   assert.equal(s('2026-12-27T18:30:00Z', [article('2026-12-27T14:40:00Z')]), 'published,writing');
-  assert.equal(s('2026-12-27T13:00:00Z', [article('2026-12-26T18:40:00Z')]), 'waiting,waiting');
-  assert.equal(nextArticle(T('2026-12-27T19:00:00Z')), T('2026-12-28T14:00:00Z'));
+  assert.equal(s('2026-12-27T09:00:00Z', [article('2026-12-26T18:40:00Z')]), 'waiting,waiting');
+  assert.equal(nextArticle(T('2026-12-27T19:00:00Z')), T('2026-12-28T10:00:00Z'));
   const two = [article('2026-12-27T05:10:00Z'), article('2026-12-27T05:17:00Z', 'b')];
-  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two), T('2026-12-28T14:00:00Z'));
-  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two.slice(1)), T('2026-12-27T14:00:00Z'));
+  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two), T('2026-12-28T10:00:00Z'));
+  assert.equal(nextArticle(T('2026-12-27T06:00:00Z'), two.slice(1)), T('2026-12-27T10:00:00Z'));
 });
 test('a check records errors, and a build ends as published or failed', async () => {
   const kv = memory(), base = { kv, site: 'https://x.test', hook: 'https://hook.test/1' }, seen = [];
@@ -47,7 +47,7 @@ test('a check records errors, and a build ends as published or failed', async ()
 });
 test('the page shows alerts, escapes text and survives missing data', () => {
   const now = T('2026-12-27T16:00:00Z'), S = { runs: [{ t: now - 6e4, kind: 'hora', errors: [], action: 'Site no ar' }], pending: null }, base = { S, t: now, ready: true, site: 'https://guidecatholic.com' };
-  assert.match(panel({ ...base, status: status() }), /artigo das 9h de Nova York não chegou/);
+  assert.match(panel({ ...base, status: status() }), /artigo das 5h de Nova York não chegou/);
   const good = panel({ ...base, status: status({ daily: [article('2026-12-27T14:40:00Z')] }) });
   assert.match(good, /Tudo em dia/); assert.ok(!good.includes('<b>A</b>') && !good.includes('<b>A & B'));
   assert.match(panel({ ...base, S: { runs: [], pending: null }, status: null, error: 'HTTP 404', ready: false }), /HTTP 404/);

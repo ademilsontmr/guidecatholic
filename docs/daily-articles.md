@@ -1,7 +1,7 @@
 # Daily articles
 
 ```
-09:00 and 13:00 New York   Claude scheduled task writes one article -> branch claude/article-<date>-<slug>
+05:00 and 13:00 New York   Claude scheduled task writes one article -> branch claude/article-<date>-<slug>
                            GitHub Action "Daily articles" checks it, builds the site and pushes it to main
                            Cloudflare Pages publishes main; the Action waits until it is live and sends it to IndexNow
 Every hour                 monitor/ (Control Center) checks the site and warns when an article is late
