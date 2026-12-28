@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1758,
+    slug: "octave-of-christmas",
+    title: "What Is the Octave of Christmas? The Eight Days Explained",
+    excerpt: "The Octave of Christmas runs from December 25 to January 1. What the Church celebrates each day, why it lasts eight days, and whether Friday penance applies.",
+    date: "2026-12-28",
+    readTime: "8 min",
+    category: "Liturgy & Worship",
+    icon: Church,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1757,
     slug: "holy-name-of-jesus",
     title: "Holy Name of Jesus: Feast Day, Meaning and Prayers",
