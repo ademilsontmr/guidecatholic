@@ -20,7 +20,7 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 ## 1. Prepare
 
 - `git fetch origin main && git checkout -B work origin/main && npm ci --no-audit --no-fund`. If it fails while downloading a browser, run it again with `PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true`.
-- `node scripts/improve-article.mjs next` gives the page, its file, the searches and what to look at. If it prints DONE or EMPTY, stop and say so. If it prints `RENEW FOR <year>`, follow part 6 in place of parts 2 and 3.
+- `node scripts/improve-article.mjs next` gives the page, its file, the searches and what to look at. If it prints DONE or EMPTY, stop and say so. If it prints `RENEW FOR <year>`, follow part 3b in place of parts 2 and 3.
 - If a branch `origin/claude/improve-*` for this page exists, its change was refused or is being published. If it is not in main after 30 minutes, you may fix it and deliver again under a new branch name.
 - Read the whole page file, and part 3 (facts) and part 4 (writing and links) of `docs/daily-articles.md`. The same rules apply here.
 
@@ -41,19 +41,7 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 - Never change the address, the publish date, the category, the code or the layout. In a `.tsx` page change only text, following the way the file writes it.
 - If the page is already the best answer, nothing is wrong and it has the minimums above, improve only the title and the description.
 
-## 4. Check
-
-- Compare every new or changed fact with the page you opened. Remove what does not match.
-- `node scripts/improve-article.mjs check <slug>` until it prints OK, then `npx tsc --noEmit -p tsconfig.app.json`, which must print nothing.
-- `npm run build && node scripts/improve-article.mjs built <slug>` until it prints OK: it counts the words, the links and the headings of the finished page. Never edit the checker or the queue.
-
-## 5. Deliver
-
-- Branch `claude/improve-<date>-<slug>` from origin/main, one commit with only the page and, if changed, `src/data/blogPosts.tsx`. Message: `[CF-Pages-Skip] Improve: <title>`. Push it. Never push to main, never open a pull request.
-- Every 60 seconds, up to 25 times: `git fetch -q origin main && git grep -q '"slug": "<slug>"' origin/main -- src/data/improvedArticles.json`. If it does not arrive, say so clearly.
-- Finish with a short report in Brazilian Portuguese: the page, the title before and after, what changed and why, the sources, and whether it reached main.
-
-## 6. Renew a yearly page
+## 3b. Renew a yearly page
 
 `RENEW FOR <year>` means that people will soon search for the next date and the page still speaks of the last one. The address never changes. The title, the description and the text do. Parts 1, 4 and 5 and the rules of part 3 about language, doctrine and sources apply; the branch name is the one `next` prints.
 
@@ -66,6 +54,18 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 - Links to pages of Catholic Bible Online with a year in the address stay as they are, unless you opened the page of the new year.
 - Keep the prayers and what does not depend on the year. Correct what is wrong and add an answer that is missing. The finished page has the minimums of part 3.
 - **St. Michael's Lent**: `next` names one file with 11 or 12 days, each one a page. Change the year in every `date`, then the `observance`, the texts and the questions of each day. `day`, `theme` and the month and day stay, except that a Sunday which is now a weekday (or the other way round) needs the saint, the Gospel and the title of the new celebration. The lengths of titles and descriptions and the minimum of outside links are not asked of these pages.
+
+## 4. Check
+
+- Compare every new or changed fact with the page you opened. Remove what does not match.
+- `node scripts/improve-article.mjs check <slug>` until it prints OK, then `npx tsc --noEmit -p tsconfig.app.json`, which must print nothing.
+- `npm run build && node scripts/improve-article.mjs built <slug>` until it prints OK: it counts the words, the links and the headings of the finished page. Never edit the checker or the queue.
+
+## 5. Deliver
+
+- Branch `claude/improve-<date>-<slug>` from origin/main, one commit with only the page and, if changed, `src/data/blogPosts.tsx`. Message: `[CF-Pages-Skip] Improve: <title>`. Push it. Never push to main, never open a pull request.
+- Every 60 seconds, up to 25 times: `git fetch -q origin main && git grep -q '"slug": "<slug>"' origin/main -- src/data/improvedArticles.json`. If it does not arrive, say so clearly.
+- Finish with a short report in Brazilian Portuguese: the page, the title before and after, what changed and why, the sources, and whether it reached main.
 
 ---
 

@@ -162,7 +162,7 @@ if (command === "next") {
   if (done().some((a) => a.date === today())) console.log("DONE: an article was already improved today");
   else {
     const y = renewals()[0], q = queue().find((x) => !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
-    if (y) console.log(`RENEW FOR ${y.year} (part 6)\nslug: ${y.slug}\nbranch: claude/improve-${today()}-${y.slug.replace(/\//g, "-")}\nfile: ${y.file}\nlook at: ${y.note}`);
+    if (y) console.log(`RENEW FOR ${y.year} (part 3b)\nslug: ${y.slug}\nbranch: claude/improve-${today()}-${y.slug.replace(/\//g, "-")}\nfile: ${y.file}\nlook at: ${y.note}`);
     else console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${LIST}\nsearches: ${q.searches}\nlook at: ${q.note}` : "EMPTY: the queue needs new pages from Search Console");
   }
 } else if ((command === "check" || command === "built") && slug) {
