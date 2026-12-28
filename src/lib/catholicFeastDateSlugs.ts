@@ -57,8 +57,8 @@ export const FEAST_DATE_REDIRECTS: Record<string, string> = {
   "easter-sunday": "/blog/catholic-easter/",
   "pentecost": "/blog/pentecost-sunday/",
   "corpus-christi": "/blog/corpus-christi-usa/",
-  "christ-the-king": "/blog/christ-the-king-sunday-2026-usa/",
-  "archangels": "/blog/feast-of-archangels-michaelmas-september-29-2026-guide/",
+  "christ-the-king": "/blog/christ-the-king-sunday-usa/",
+  "archangels": "/blog/feast-of-archangels-michaelmas-september-29-guide/",
 };
 
 export function isRedirectedFeastDate(slugOrBlogSlug: string): boolean {

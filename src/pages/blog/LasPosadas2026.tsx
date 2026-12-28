@@ -14,7 +14,7 @@ import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
-const SLUG = "las-posadas-2026";
+const SLUG = "las-posadas";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
 const TITLE = "Las Posadas 2026: Dates, Meaning & How to Celebrate";
 const DESCRIPTION =
@@ -171,7 +171,7 @@ export default function LasPosadas2026() {
               </p>
               <p className="text-text leading-relaxed mb-6">
                 Read more about{" "}
-                <Link to="/blog/our-lady-of-guadalupe/" className={linkClass}>Our Lady of Guadalupe on December 12, 2026</Link>
+                <Link to="/blog/our-lady-of-guadalupe/" className={linkClass}>Our Lady of Guadalupe on December 12</Link>
                 {" and the rest of the season in our "}
                 <Link to="/blog/complete-catholic-advent-guide/" className={linkClass}>complete Catholic Advent guide</Link>.
               </p>

@@ -80,8 +80,8 @@ const LIBRARY: { title: string; links: { to: string; label: string; note: string
   {
     title: "Rosary devotions and Marian feasts",
     links: [
-      { to: "/blog/october-month-of-the-holy-rosary-2026/", label: "October, Month of the Rosary", note: "Why the Church gives October to the Rosary" },
-      { to: "/blog/our-lady-of-the-rosary-october-7-2026-feast-day/", label: "Our Lady of the Rosary, October 7", note: "The feast and Lepanto" },
+      { to: "/blog/october-month-of-the-holy-rosary/", label: "October, Month of the Rosary", note: "Why the Church gives October to the Rosary" },
+      { to: "/blog/our-lady-of-the-rosary-october-7-feast-day/", label: "Our Lady of the Rosary, October 7", note: "The feast and Lepanto" },
       { to: "/blog/rosary-for-the-dead/", label: "Rosary for the Dead", note: "Offering the Rosary for the souls in purgatory" },
       { to: "/blog/seven-sorrows-rosary-guide/", label: "Seven Sorrows Rosary", note: "The Servite chaplet of Our Lady of Sorrows" },
       { to: "/blog/divine-mercy-chaplet/", label: "Divine Mercy Chaplet", note: "Prayed on ordinary rosary beads" },

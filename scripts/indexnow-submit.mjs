@@ -52,13 +52,14 @@ function parseSitemap(xml) {
 function urlsSince(base, current) {
   const git = (...a) => execFileSync("git", a, { cwd: root, encoding: "utf8", maxBuffer: 1 << 28 });
   const files = new Set(git("diff", "--name-only", "--diff-filter=AM", base, "HEAD").split("\n"));
+  const edited = new Set(git("diff", "--name-only", "--diff-filter=M", base, "HEAD").split("\n"));
   const before = new Set(parseSitemap(git("show", `${base}:public/sitemap.xml`)).map((e) => `${e.loc}|${e.lastmod}`));
   const routes = parseBlogRoutes(fs.readFileSync(path.join(root, "src/blogRoutes.ts"), "utf8"));
   const uses = new Map();
   for (const f of routes.values()) uses.set(f, (uses.get(f) ?? 0) + 1);
   const touched = new Set();
   for (const [slug, f] of routes) {
-    if (files.has(`src/data/faithGuides/${slug}.ts`) || (files.has(f) && uses.get(f) === 1)) touched.add(`${SITE}/blog/${slug}/`);
+    if (files.has(`src/data/faithGuides/${slug.replace(/\//g, "-")}.ts`) || edited.has(`src/data/yearlyGuides/${slug}.ts`) || (files.has(f) && uses.get(f) === 1)) touched.add(`${SITE}/blog/${slug}/`);
   }
   return current.filter((e) => touched.has(e.loc) || !before.has(`${e.loc}|${e.lastmod}`)).map((e) => e.loc);
 }

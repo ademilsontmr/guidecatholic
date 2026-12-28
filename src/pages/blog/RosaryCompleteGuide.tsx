@@ -181,7 +181,7 @@ export default function RosaryCompleteGuide() {
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">From Our Lady of Victory to Our Lady of the Rosary (October 7)</h3>
               <p className="text-text leading-relaxed mb-6">
-                Pius V's successor, Gregory XIII, renamed the commemoration the Feast of the Holy Rosary in 1573 and allowed it in churches with a Rosary altar. Clement XI extended it to the whole Church in 1716, after another victory over Ottoman forces. Its date moved over time, and Pope St. Pius X fixed it on October 7. In today's calendar it is the obligatory memorial of Our Lady of the Rosary, kept every October 7. You can read about praying on that day in our guide to <Link className="text-accent hover:underline" to="/blog/our-lady-of-the-rosary-october-7-2026-feast-day/">Our Lady of the Rosary</Link>.
+                Pius V's successor, Gregory XIII, renamed the commemoration the Feast of the Holy Rosary in 1573 and allowed it in churches with a Rosary altar. Clement XI extended it to the whole Church in 1716, after another victory over Ottoman forces. Its date moved over time, and Pope St. Pius X fixed it on October 7. In today's calendar it is the obligatory memorial of Our Lady of the Rosary, kept every October 7. You can read about praying on that day in our guide to <Link className="text-accent hover:underline" to="/blog/our-lady-of-the-rosary-october-7-feast-day/">Our Lady of the Rosary</Link>.
               </p>
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">St. Louis de Montfort and The Secret of the Rosary</h3>
@@ -194,7 +194,7 @@ export default function RosaryCompleteGuide() {
 
               <h3 className="font-display text-xl font-bold text-text mt-8 mb-3">Pope Leo XIII, the &quot;Rosary Pope&quot;</h3>
               <p className="text-text leading-relaxed mb-6">
-                Beginning with the encyclical Supremi Apostolatus Officio in 1883, Leo XIII wrote a long series of encyclicals and letters on the Rosary, one nearly every autumn, and dedicated the month of October to it. That is why October is still called the month of the Rosary, a custom we describe in our page on <Link className="text-accent hover:underline" to="/blog/october-month-of-the-holy-rosary-2026/">October, the month of the Holy Rosary</Link>.
+                Beginning with the encyclical Supremi Apostolatus Officio in 1883, Leo XIII wrote a long series of encyclicals and letters on the Rosary, one nearly every autumn, and dedicated the month of October to it. That is why October is still called the month of the Rosary, a custom we describe in our page on <Link className="text-accent hover:underline" to="/blog/october-month-of-the-holy-rosary/">October, the month of the Holy Rosary</Link>.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4 flex items-center gap-2">

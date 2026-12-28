@@ -29,7 +29,7 @@ const guide: LiturgicalFeastGuide = {
     { when: "Monday, December 7", what: "Saint Ambrose. Evening vigil Masses of the Immaculate Conception." },
     { when: "Tuesday, December 8", what: "[[/blog/immaculate-conception/|Solemnity of the Immaculate Conception]], a holy day of obligation in the United States." },
     { when: "Saturday, December 12", what: "[[/blog/our-lady-of-guadalupe/|Our Lady of Guadalupe]]." },
-    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday-2026/|Gaudete Sunday]], the Third Sunday of Advent. The pink candle is lit." },
+    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday/|Gaudete Sunday]], the Third Sunday of Advent. The pink candle is lit." },
     { when: "Sunday, December 20", what: "[[/blog/fourth-sunday-of-advent/|Fourth Sunday of Advent]]. All four candles are lit." },
   ],
   sections: [
@@ -46,7 +46,7 @@ const guide: LiturgicalFeastGuide = {
         rows: [
           ["First Sunday of Advent", "November 29", "Violet", "Hope (the Prophets' candle)"],
           ["Second Sunday of Advent", "December 6", "Violet", "Peace (the Bethlehem candle)"],
-          ["Third Sunday of Advent ([[/blog/gaudete-sunday-2026/|Gaudete]])", "December 13", "Pink (rose)", "Joy (the Shepherds' candle)"],
+          ["Third Sunday of Advent ([[/blog/gaudete-sunday/|Gaudete]])", "December 13", "Pink (rose)", "Joy (the Shepherds' candle)"],
           ["[[/blog/fourth-sunday-of-advent/|Fourth Sunday of Advent]]", "December 20", "Violet", "Love (the Angels' candle)"],
         ],
       },
@@ -118,12 +118,12 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the Second Sunday of Advent",
   prayer: "Lord God, you sent John the Baptist to prepare the way for your Son. Fill the valleys of our hearts where love is lacking, bring low the mountains of our pride, and make straight the paths we have made crooked. Give us the courage to turn back to you, and the patience to wait for you as you wait for us. Mary, Immaculate Virgin, pray for us. Amen.",
   related: [
-    { href: "/blog/advent/", label: "Advent 2026: calendar and how to prepare" },
+    { href: "/blog/advent/", label: "Advent: calendar and how to prepare" },
     { href: READINGS, label: "Mass readings for December 6, 2026" },
     { href: "/blog/saint-nicholas/", label: "Saint Nicholas, December 6" },
     { href: "/blog/immaculate-conception/", label: "Immaculate Conception, December 8" },
-    { href: "/blog/gaudete-sunday-2026/", label: "Gaudete Sunday 2026 (December 13)" },
-    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent 2026 (December 20)" },
+    { href: "/blog/gaudete-sunday/", label: "Gaudete Sunday" },
+    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent" },
   ],
   faqs: [
     { question: "When was the Second Sunday of Advent 2026?", answer: "Sunday, December 6, 2026. The Saturday evening Mass on December 5 counted for it." },

@@ -14,7 +14,7 @@ import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
-const SLUG = "can-catholics-eat-meat-on-christmas-2026";
+const SLUG = "can-catholics-eat-meat-on-christmas";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
 const TITLE = "Can Catholics Eat Meat on Christmas 2026?";
 const DESCRIPTION =
@@ -144,7 +144,7 @@ export default function CanCatholicsEatMeatOnChristmas2026() {
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
                 For Mass times and the obligation on both days, see{" "}
-                <Link to="/blog/holy-days-of-obligation-2026-usa/" className={linkClass}>holy days of obligation in 2026</Link>
+                <Link to="/blog/holy-days-of-obligation-usa/" className={linkClass}>holy days of obligation</Link>
                 {" and "}
                 <Link to="/blog/christmas-mass-near-me/" className={linkClass}>how to find a Christmas Mass near you</Link>
                 {". For the feast itself, read our "}

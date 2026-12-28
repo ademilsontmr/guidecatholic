@@ -85,7 +85,7 @@ export default function OurLadyGuadalupePatronessAmericas() {
               </div>
               <p className="text-text leading-relaxed mb-6">
                 In 2026 the feast falls on <strong>Saturday, December 12</strong>. In the United States it is a feast, not a Holy Day of Obligation. For this year&apos;s date, Mass and customs, see{" "}
-                <Link to="/blog/our-lady-of-guadalupe/" className="text-accent underline underline-offset-2">Our Lady of Guadalupe 2026</Link>; to pray the nine days before it, see the{" "}
+                <Link to="/blog/our-lady-of-guadalupe/" className="text-accent underline underline-offset-2">Our Lady of Guadalupe</Link>; to pray the nine days before it, see the{" "}
                 <Link to="/blog/our-lady-of-guadalupe-novena-guide/" className="text-accent underline underline-offset-2">Guadalupe novena guide</Link>.
               </p>
               <BlogArticleAd slot="1906776249" />

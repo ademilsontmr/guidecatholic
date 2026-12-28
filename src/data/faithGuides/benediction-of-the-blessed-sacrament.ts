@@ -112,7 +112,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer before the Blessed Sacrament",
   prayer: "Lord Jesus Christ, truly present in this Sacrament, I believe in you, I adore you, I hope in you and I love you. Bless me as you blessed the crowds and the children. Supply by faith what my senses cannot see, and let me carry your presence into my home and my work. Amen.",
   related: [
-    { href: "/blog/corpus-christi-usa/", label: "Corpus Christi 2027 in the USA" },
+    { href: "/blog/corpus-christi-usa/", label: "Corpus Christi in the USA" },
     { href: "/blog/eucharistic-adoration/", label: "Eucharistic adoration" },
     { href: "/blog/divine-praises-catholic/", label: "The Divine Praises" },
     { href: "/blog/how-to-do-a-holy-hour/", label: "How to make a holy hour" },

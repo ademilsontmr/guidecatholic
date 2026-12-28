@@ -48,7 +48,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "The feast of October 2",
       paragraphs: [
         "Devotion to the guardian angels is ancient; a separate feast is more recent. In the sixteenth century, churches in Spain and Portugal kept a feast of the Guardian Angel. In the seventeenth century Rome permitted it more widely and then extended it to the whole Church, and October 2 became its fixed date. Today it is an obligatory memorial in the General Roman Calendar.",
-        "The memorial comes three days after the feast of the archangels Michael, Gabriel and Raphael on September 29, so the novena runs through both. Many Catholics use the last days of September to thank God for all the angels, and the novena to bring that gratitude down to the one angel who has been at their side all their life. See the [[/blog/catholic-feast-days/guardian-angels/|Guardian Angels feast day page]] and the [[/blog/feast-of-archangels-michaelmas-september-29-2026-guide/|feast of the archangels]].",
+        "The memorial comes three days after the feast of the archangels Michael, Gabriel and Raphael on September 29, so the novena runs through both. Many Catholics use the last days of September to thank God for all the angels, and the novena to bring that gratitude down to the one angel who has been at their side all their life. See the [[/blog/catholic-feast-days/guardian-angels/|Guardian Angels feast day page]] and the [[/blog/feast-of-archangels-michaelmas-september-29-guide/|feast of the archangels]].",
       ],
     },
     {

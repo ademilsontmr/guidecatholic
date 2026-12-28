@@ -789,7 +789,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1694,
-    slug: "gaudete-sunday-2026",
+    slug: "gaudete-sunday",
     title: "Gaudete Sunday 2026 (Dec 13): Third Sunday of Advent & Pink Candle",
     excerpt: "Gaudete Sunday is December 13, 2026. Why the third Advent candle and the vestments are pink (rose), the Year B readings, and Saint Lucy on the same day.",
     date: "2026-12-08",
@@ -801,7 +801,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1693,
-    slug: "lent-2027",
+    slug: "when-is-lent",
     title: "Lent 2027 Dates: When Does Lent Start and End?",
     excerpt: "Lent 2027 runs from Ash Wednesday, February 10, to Holy Thursday, March 25, before Easter on March 28. Every date, the forty days, and Orthodox Lent 2027.",
     date: "2026-12-08",
@@ -1845,7 +1845,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1606,
-    slug: "holy-days-of-obligation-2027-usa",
+    slug: "holy-days-of-obligation-usa",
     title: "Holy Days of Obligation 2027 in the US: Dates and Rules",
     excerpt: "All six US holy days in 2027 with dates and weekdays: Jan 1, Dec 8 and Christmas require Mass, All Saints on a Monday does not, and Christmas weekend needs two Masses.",
     date: "2026-11-20",
@@ -1857,7 +1857,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1605,
-    slug: "can-catholics-eat-meat-on-christmas-2026",
+    slug: "can-catholics-eat-meat-on-christmas",
     title: "Can Catholics Eat Meat on Christmas 2026? Yes, Even Though It Is a Friday",
     excerpt: "Christmas 2026 and New Year's Day 2027 both fall on Fridays. Why Catholics may eat meat on both, why no substitute penance is needed, and which other Fridays in 2027 (including St. Joseph in Lent) are exempt.",
     date: "2026-11-20",
@@ -1869,7 +1869,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1604,
-    slug: "simbang-gabi-2026",
+    slug: "simbang-gabi",
     title: "Simbang Gabi 2026: The Nine Dawn Masses Before Christmas, Day by Day",
     excerpt: "Simbang Gabi 2026 runs December 16–24. What the Filipino \"night Mass\" novena means, Misa de Gallo, the Gospel for each day, how US parishes schedule evening Masses, and how to keep it at home.",
     date: "2026-11-20",
@@ -1881,7 +1881,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1603,
-    slug: "las-posadas-2026",
+    slug: "las-posadas",
     title: "Las Posadas 2026: Dates, Meaning and How to Celebrate at Home or in Your Parish",
     excerpt: "Las Posadas 2026 runs nine nights, Wednesday, December 16 to Christmas Eve: the night-by-night calendar, where the custom comes from, what the songs, ponche and piñata mean, and how to host a posada at home or in your parish.",
     date: "2026-11-20",
@@ -3177,7 +3177,7 @@ export const blogPosts: BlogPost[] = [
   },
 {
     id: 1439,
-    slug: "nativity-of-mary-september-8-2026-feast-day-guide",
+    slug: "nativity-of-mary-september-8-feast-day-guide",
     title: "Nativity of Mary (September 8, 2026): Feast Day Guide for U.S. Catholics",
     excerpt: "Complete guide to the Nativity of Mary on September 8, 2026 — history, Scripture, U.S. parish customs, prayers, and family traditions.",
     date: "2026-08-31",
@@ -3189,7 +3189,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1440,
-    slug: "exaltation-of-holy-cross-september-14-2026-guide",
+    slug: "exaltation-of-holy-cross-september-14-guide",
     title: "Exaltation of the Holy Cross (September 14, 2026): Catholic Feast Guide",
     excerpt: "September 14, 2026: Exaltation of the Holy Cross explained — Constantine, St. Helena, veneration, and parish customs in the United States.",
     date: "2026-08-31",
@@ -3201,7 +3201,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1441,
-    slug: "our-lady-of-sorrows-september-15-2026-feast-day",
+    slug: "our-lady-of-sorrows-september-15-feast-day",
     title: "Our Lady of Sorrows (September 15, 2026): Seven Sorrows & Feast Day Guide",
     excerpt: "September 15, 2026: Our Lady of Sorrows — the Seven Sorrows, Scriptural roots, and how Catholics pray with Mary in grief and hope.",
     date: "2026-08-31",
@@ -3213,7 +3213,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1442,
-    slug: "feast-of-archangels-michaelmas-september-29-2026-guide",
+    slug: "feast-of-archangels-michaelmas-september-29-guide",
     title: "Feast of the Archangels (September 29, 2026): Michaelmas Guide for U.S. Catholics",
     excerpt: "Michaelmas 2026 (September 29): Feast of the Archangels — who they are, St. Michael Prayer, parish customs, and end of St. Michael's Lent.",
     date: "2026-08-31",
@@ -3225,7 +3225,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1443,
-    slug: "guardian-angels-feast-day-october-2-2026",
+    slug: "guardian-angels-feast-day-october-2",
     title: "Guardian Angels Feast Day (October 2, 2026): Prayer & Catholic Guide",
     excerpt: "October 2, 2026: Guardian Angels feast — what the Church teaches, full prayer text, and family traditions for U.S. Catholics.",
     date: "2026-08-31",
@@ -3237,7 +3237,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1444,
-    slug: "st-francis-feast-day-october-4-2026-guide",
+    slug: "st-francis-feast-day-october-4-guide",
     title: "St. Francis Feast Day (October 4, 2026): Blessing of Animals & Catholic Guide",
     excerpt: "October 4, 2026: St. Francis of Assisi — blessing of animals, Franciscan poverty, and parish events across the United States.",
     date: "2026-08-31",
@@ -3249,7 +3249,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1445,
-    slug: "our-lady-of-the-rosary-october-7-2026-feast-day",
+    slug: "our-lady-of-the-rosary-october-7-feast-day",
     title: "Our Lady of the Rosary (October 7, 2026): Feast Day & How to Pray",
     excerpt: "October 7, 2026: Our Lady of the Rosary — Lepanto, the power of the Rosary, and a practical guide for October devotion in the United States.",
     date: "2026-08-31",
@@ -3261,7 +3261,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1448,
-    slug: "advent-2026-start-date-when-does-advent-begin",
+    slug: "when-does-advent-begin",
     title: "When Does Advent 2026 Start? Dates, Calendar & Catholic Guide",
     excerpt: "Advent 2026 starts Sunday, November 29 — four weeks until Christmas. Dates, wreath blessings, and a practical preparation guide for American Catholics.",
     date: "2026-08-31",
@@ -3273,7 +3273,7 @@ export const blogPosts: BlogPost[] = [
   },
 {
     id: 1393,
-    slug: "st-michaels-lent-novena-day-1-august-15-2026",
+    slug: "st-michaels-lent-novena-day-1-august-15",
     title: "Day 1 of St. Michael's Lent (August 15, 2026): Beginning the 46 Days with the Assumption",
     excerpt: "Day 1 of St. Michael's Lent falls on the Assumption. Why the season starts with Mary, what Revelation 12 says, and how to begin the 46 days well.",
     date: "2026-08-14",
@@ -3285,7 +3285,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1394,
-    slug: "st-michaels-lent-novena-day-2-august-16-2026",
+    slug: "st-michaels-lent-novena-day-2-august-16",
     title: "Day 2 of St. Michael's Lent (August 16, 2026): The Canaanite Woman and Persevering Prayer",
     excerpt: "Day 2 of St. Michael's Lent is a Sunday. The Canaanite woman of Matthew 15 teaches the kind of persevering prayer these 46 days ask for.",
     date: "2026-08-14",
@@ -3297,7 +3297,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1395,
-    slug: "st-michaels-lent-novena-day-3-august-17-2026",
+    slug: "st-michaels-lent-novena-day-3-august-17",
     title: "Day 3 of St. Michael's Lent (August 17, 2026): Pride and the Refusal to Serve",
     excerpt: "Day 3 of St. Michael's Lent looks at pride, the sin of the fallen angels: what the Church teaches about their refusal and how pride works in us.",
     date: "2026-08-14",
@@ -3309,7 +3309,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1396,
-    slug: "st-michaels-lent-novena-day-4-august-18-2026",
+    slug: "st-michaels-lent-novena-day-4-august-18",
     title: "Day 4 of St. Michael's Lent (August 18, 2026): The Meaning of the Name Michael",
     excerpt: "Day 4 of St. Michael's Lent turns to the archangel's name, \"Who is like God?\", and to the humility of Christ in Philippians 2.",
     date: "2026-08-14",
@@ -3321,7 +3321,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1397,
-    slug: "st-michaels-lent-novena-day-5-august-19-2026",
+    slug: "st-michaels-lent-novena-day-5-august-19",
     title: "Day 5 of St. Michael's Lent (August 19, 2026): Guarding the Heart with St. John Eudes",
     excerpt: "Day 5 of St. Michael's Lent, with St. John Eudes: why the heart is the first battlefield and how to guard it, from Proverbs 4:23.",
     date: "2026-08-14",
@@ -3333,7 +3333,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1398,
-    slug: "st-michaels-lent-novena-day-6-august-20-2026",
+    slug: "st-michaels-lent-novena-day-6-august-20",
     title: "Day 6 of St. Michael's Lent (August 20, 2026): St. Bernard and the Guardian Angels",
     excerpt: "Day 6 of St. Michael's Lent, with St. Bernard of Clairvaux, whose sermon on Psalm 91 the Church reads for the Guardian Angels: reverence, devotion and trust.",
     date: "2026-08-14",
@@ -3345,7 +3345,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1399,
-    slug: "st-michaels-lent-novena-day-7-august-21-2026",
+    slug: "st-michaels-lent-novena-day-7-august-21",
     title: "Day 7 of St. Michael's Lent (August 21, 2026): St. Pius X and the Strength of Obedience",
     excerpt: "Day 7 of St. Michael's Lent, with St. Pius X: obedience as the angels' strength, the Eucharist as daily bread, and \"restore all things in Christ.\"",
     date: "2026-08-14",
@@ -3357,7 +3357,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1400,
-    slug: "st-michaels-lent-novena-day-8-august-22-2026",
+    slug: "st-michaels-lent-novena-day-8-august-22",
     title: "Day 8 of St. Michael's Lent (August 22, 2026): The Queenship of Mary, Queen of Angels",
     excerpt: "Day 8 of St. Michael's Lent falls on the Queenship of Mary. Why the Church calls her Queen of Angels and what her reign of service means.",
     date: "2026-08-14",
@@ -3369,7 +3369,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1401,
-    slug: "st-michaels-lent-novena-day-9-august-23-2026",
+    slug: "st-michaels-lent-novena-day-9-august-23",
     title: "Day 9 of St. Michael's Lent (August 23, 2026): Peter's Confession and the Church that Stands",
     excerpt: "Day 9 of St. Michael's Lent is a Sunday: Peter's confession in Matthew 16 and Christ's promise that the gates of the netherworld will not prevail.",
     date: "2026-08-14",
@@ -3381,7 +3381,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1402,
-    slug: "st-michaels-lent-novena-day-10-august-24-2026",
+    slug: "st-michaels-lent-novena-day-10-august-24",
     title: "Day 10 of St. Michael's Lent (August 24, 2026): St. Bartholomew and a Heart Without Deceit",
     excerpt: "Day 10 of St. Michael's Lent is the feast of St. Bartholomew. Nathanael, the man without deceit, and the promise of angels ascending and descending.",
     date: "2026-08-14",
@@ -3393,7 +3393,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1403,
-    slug: "st-michaels-lent-novena-day-11-august-25-2026",
+    slug: "st-michaels-lent-novena-day-11-august-25",
     title: "Day 11 of St. Michael's Lent (August 25, 2026): St. Louis, St. Joseph Calasanz and the Duties of Your State",
     excerpt: "Day 11 of St. Michael's Lent, with St. Louis of France and St. Joseph Calasanz: holiness in the duties of your state, from Micah 6:8.",
     date: "2026-08-14",
@@ -3405,7 +3405,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1404,
-    slug: "st-michaels-lent-novena-day-12-august-26-2026",
+    slug: "st-michaels-lent-novena-day-12-august-26",
     title: "Day 12 of St. Michael's Lent (August 26, 2026): The Armor of God and the First Steps of Spiritual Combat",
     excerpt: "Day 12 of St. Michael's Lent: the armor of God in Ephesians 6 and practical first steps in the spiritual combat, with Lorenzo Scupoli's classic.",
     date: "2026-08-14",
@@ -3417,7 +3417,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1405,
-    slug: "st-michaels-lent-novena-day-13-august-27-2026",
+    slug: "st-michaels-lent-novena-day-13-august-27",
     title: "Day 13 of St. Michael's Lent (August 27, 2026): St. Monica and the Prayer That Does Not Give Up",
     excerpt: "Day 13 of St. Michael's Lent falls on St. Monica's memorial: a day on persevering prayer, the persistent widow, and the angel who carries prayer to God.",
     date: "2026-08-14",
@@ -3429,7 +3429,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1406,
-    slug: "st-michaels-lent-novena-day-14-august-28-2026",
+    slug: "st-michaels-lent-novena-day-14-august-28",
     title: "Day 14 of St. Michael's Lent (August 28, 2026): St. Augustine and the Heart That Rests Only in God",
     excerpt: "Day 14 of St. Michael's Lent, St. Augustine's memorial: the restless heart, conversion, and what Augustine taught about the angels and the two cities.",
     date: "2026-08-14",
@@ -3441,7 +3441,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1407,
-    slug: "st-michaels-lent-novena-day-15-august-29-2026",
+    slug: "st-michaels-lent-novena-day-15-august-29",
     title: "Day 15 of St. Michael's Lent (August 29, 2026): The Passion of John the Baptist and the Courage to Tell the Truth",
     excerpt: "Day 15 of St. Michael's Lent, the Passion of St. John the Baptist: courage to speak the truth with charity, and the forerunner Scripture calls God's messenger.",
     date: "2026-08-14",
@@ -3453,7 +3453,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1408,
-    slug: "st-michaels-lent-novena-day-16-august-30-2026",
+    slug: "st-michaels-lent-novena-day-16-august-30",
     title: "Day 16 of St. Michael's Lent (August 30, 2026): Sunday Worship and the Question in Michael's Name",
     excerpt: "Day 16 of St. Michael's Lent is a Sunday: why worship comes before spiritual combat, and why the angel in Revelation tells John to worship God alone.",
     date: "2026-08-14",
@@ -3465,7 +3465,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1409,
-    slug: "st-michaels-lent-novena-day-17-august-31-2026",
+    slug: "st-michaels-lent-novena-day-17-august-31",
     title: "Day 17 of St. Michael's Lent (August 31, 2026): Guarding the Tongue, and the Archangel Who Would Not Slander",
     excerpt: "Day 17 of St. Michael's Lent: guarding the tongue. What James says about speech, why the devil is called the accuser, and how St. Michael answered him in Jude 9.",
     date: "2026-08-14",
@@ -3477,7 +3477,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1410,
-    slug: "st-michaels-lent-novena-day-18-september-1-2026",
+    slug: "st-michaels-lent-novena-day-18-september-1",
     title: "Day 18 of St. Michael's Lent (September 1, 2026): Purity of Heart and the Angels Who See God's Face",
     excerpt: "Day 18 of St. Michael's Lent, the first day of September: purity of heart, the beatitude of seeing God, and the guardian angels who always see the Father's face.",
     date: "2026-08-14",
@@ -3489,7 +3489,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1411,
-    slug: "st-michaels-lent-novena-day-19-september-2-2026",
+    slug: "st-michaels-lent-novena-day-19-september-2",
     title: "Day 19 of St. Michael's Lent (September 2, 2026): Temptation, Vigilance and the Roaring Lion of 1 Peter",
     excerpt: "Day 19 of St. Michael's Lent: temptation and vigilance. What 1 Peter 5:8 means, what the Church teaches about the devil's limited power, and how to resist.",
     date: "2026-08-14",
@@ -3501,7 +3501,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1412,
-    slug: "st-michaels-lent-novena-day-20-september-3-2026",
+    slug: "st-michaels-lent-novena-day-20-september-3",
     title: "Day 20 of St. Michael's Lent (September 3, 2026): St. Gregory the Great, the Nine Choirs and the Angel over Rome",
     excerpt: "Day 20 of St. Michael's Lent, St. Gregory the Great: his teaching on the nine choirs of angels, the meaning of Michael's name, and the angel over Castel Sant'Angelo.",
     date: "2026-08-14",
@@ -3513,7 +3513,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1413,
-    slug: "st-michaels-lent-novena-day-21-september-4-2026",
+    slug: "st-michaels-lent-novena-day-21-september-4",
     title: "Day 21 of St. Michael's Lent (September 4, 2026): Friday Fasting, Isaiah 58 and the Angel Who Fed Elijah",
     excerpt: "Day 21 of St. Michael's Lent is a Friday: fasting that frees, the true fast of Isaiah 58, Friday penance, and the angel who fed Elijah for his journey.",
     date: "2026-08-14",
@@ -3525,7 +3525,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1414,
-    slug: "st-michaels-lent-novena-day-22-september-5-2026",
+    slug: "st-michaels-lent-novena-day-22-september-5",
     title: "Day 22 of St. Michael's Lent (September 5, 2026): St. Teresa of Calcutta and the Christ Hidden in the Poor",
     excerpt: "Day 22 of St. Michael's Lent, the day of St. Teresa of Calcutta: service to the poor, Christ's thirst, faith in darkness, and the angels at the Last Judgment.",
     date: "2026-08-14",
@@ -3537,7 +3537,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1415,
-    slug: "st-michaels-lent-novena-day-23-september-6-2026",
+    slug: "st-michaels-lent-novena-day-23-september-6",
     title: "Day 23 of St. Michael's Lent (September 6, 2026): A Sunday for Reconciliation and the Joy of the Angels",
     excerpt: "Day 23 of St. Michael's Lent, a Sunday at the halfway point: reconciliation, correcting one another with love, and the joy of the angels over one sinner who repents.",
     date: "2026-08-14",
@@ -3549,7 +3549,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1416,
-    slug: "st-michaels-lent-novena-day-24-september-7-2026",
+    slug: "st-michaels-lent-novena-day-24-september-7",
     title: "Day 24 of St. Michael's Lent (September 7, 2026): Labor Day, St. Joseph the Worker and the Angels Who Serve",
     excerpt: "Day 24 of St. Michael's Lent falls on Labor Day: work as service, St. Joseph the Worker, the dignity of labor, and the angels as ministering spirits sent to serve.",
     date: "2026-08-14",
@@ -3561,7 +3561,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1417,
-    slug: "st-michaels-lent-novena-day-25-september-8-2026",
+    slug: "st-michaels-lent-novena-day-25-september-8",
     title: "Day 25 of St. Michael's Lent (September 8, 2026): The Nativity of Mary and the Small Beginnings God Prepares",
     excerpt: "Day 25 of St. Michael's Lent falls on the Nativity of Mary. Reflection, Scripture, intention, penance and a prayer for trusting God's hidden beginnings.",
     date: "2026-08-14",
@@ -3573,7 +3573,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1418,
-    slug: "st-michaels-lent-novena-day-26-september-9-2026",
+    slug: "st-michaels-lent-novena-day-26-september-9",
     title: "Day 26 of St. Michael's Lent (September 9, 2026): St. Peter Claver and the Dignity of Every Person",
     excerpt: "Day 26 of St. Michael's Lent honors St. Peter Claver, who served enslaved Africans at Cartagena. Reflection, Scripture, intention and penance on human dignity.",
     date: "2026-08-14",
@@ -3585,7 +3585,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1419,
-    slug: "st-michaels-lent-novena-day-27-september-10-2026",
+    slug: "st-michaels-lent-novena-day-27-september-10",
     title: "Day 27 of St. Michael's Lent (September 10, 2026): Praying for Peace in a Violent World",
     excerpt: "Day 27 of St. Michael's Lent is a plain weekday given to peace: why Michael's battle is against evil, not people, and how to be a peacemaker today.",
     date: "2026-08-14",
@@ -3597,7 +3597,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1420,
-    slug: "st-michaels-lent-novena-day-28-september-11-2026",
+    slug: "st-michaels-lent-novena-day-28-september-11",
     title: "Day 28 of St. Michael's Lent (September 11, 2026): September 11, First Responders and Courage in the Hour of Danger",
     excerpt: "Day 28 of St. Michael's Lent falls on September 11, 25 years after 2001. A day to pray for the dead, the grieving and all who run toward danger to protect others.",
     date: "2026-08-14",
@@ -3609,7 +3609,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1421,
-    slug: "st-michaels-lent-novena-day-29-september-12-2026",
+    slug: "st-michaels-lent-novena-day-29-september-12",
     title: "Day 29 of St. Michael's Lent (September 12, 2026): The Holy Name of Mary: Calling on Her in the Battle",
     excerpt: "Day 29 of St. Michael's Lent is the Holy Name of Mary, a feast born from the 1683 relief of Vienna. Reflection, Scripture, intention and penance.",
     date: "2026-08-14",
@@ -3621,7 +3621,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1422,
-    slug: "st-michaels-lent-novena-day-30-september-13-2026",
+    slug: "st-michaels-lent-novena-day-30-september-13",
     title: "Day 30 of St. Michael's Lent (September 13, 2026): The Twenty-fourth Sunday and Forgiving Seventy-Seven Times",
     excerpt: "Day 30 of St. Michael's Lent is the 24th Sunday in Ordinary Time, with the Gospel of the unforgiving servant. How forgiveness disarms the accuser.",
     date: "2026-08-14",
@@ -3633,7 +3633,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1423,
-    slug: "st-michaels-lent-novena-day-31-september-14-2026",
+    slug: "st-michaels-lent-novena-day-31-september-14",
     title: "Day 31 of St. Michael's Lent (September 14, 2026): The Exaltation of the Holy Cross and St. Francis's Stigmata",
     excerpt: "Day 31 of St. Michael's Lent is the Exaltation of the Holy Cross, near the day St. Francis received the stigmata on La Verna in 1224. The heart of the season.",
     date: "2026-08-14",
@@ -3645,7 +3645,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1424,
-    slug: "st-michaels-lent-novena-day-32-september-15-2026",
+    slug: "st-michaels-lent-novena-day-32-september-15",
     title: "Day 32 of St. Michael's Lent (September 15, 2026): Our Lady of Sorrows and Standing by Those Who Suffer",
     excerpt: "Day 32 of St. Michael's Lent is Our Lady of Sorrows. Mary stood by the Cross; today asks us to stay with those who suffer. Scripture, intention, penance, prayer.",
     date: "2026-08-14",
@@ -3657,7 +3657,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1425,
-    slug: "st-michaels-lent-novena-day-33-september-16-2026",
+    slug: "st-michaels-lent-novena-day-33-september-16",
     title: "Day 33 of St. Michael's Lent (September 16, 2026): Sts. Cornelius and Cyprian: Unity When the Church Is Divided",
     excerpt: "Day 33 of St. Michael's Lent honors Sts. Cornelius and Cyprian, a pope and a bishop who held the Church together in persecution and schism. Reflection and prayer.",
     date: "2026-08-14",
@@ -3669,7 +3669,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1426,
-    slug: "st-michaels-lent-novena-day-34-september-17-2026",
+    slug: "st-michaels-lent-novena-day-34-september-17",
     title: "Day 34 of St. Michael's Lent (September 17, 2026): Sts. Robert Bellarmine and Hildegard: Holding to the Truth",
     excerpt: "Day 34 of St. Michael's Lent honors two Doctors of the Church, Robert Bellarmine and Hildegard of Bingen, who wrote on the angels. Truth, lies and the father of lies.",
     date: "2026-08-14",
@@ -3681,7 +3681,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1427,
-    slug: "st-michaels-lent-novena-day-35-september-18-2026",
+    slug: "st-michaels-lent-novena-day-35-september-18",
     title: "Day 35 of St. Michael's Lent (September 18, 2026): Elijah, the Angel and Bread for the Journey",
     excerpt: "Day 35 of St. Michael's Lent, with eleven days left, turns to Elijah under the broom tree and the angel who said ‘Get up and eat.’ Strength when you are tired.",
     date: "2026-08-14",
@@ -3693,7 +3693,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1428,
-    slug: "st-michaels-lent-novena-day-36-september-19-2026",
+    slug: "st-michaels-lent-novena-day-36-september-19",
     title: "Day 36 of St. Michael's Lent (September 19, 2026): St. Januarius and Holding Steady Near the End",
     excerpt: "Day 36 of St. Michael's Lent, September 19, 2026: St. Januarius, steady faith in the last stretch, and the angels who guard the Church in persecution.",
     date: "2026-08-14",
@@ -3705,7 +3705,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1429,
-    slug: "st-michaels-lent-novena-day-37-september-20-2026",
+    slug: "st-michaels-lent-novena-day-37-september-20",
     title: "Day 37 of St. Michael's Lent (September 20, 2026): The Laborers in the Vineyard and the Poison of Envy",
     excerpt: "Day 37 of St. Michael's Lent, Sunday September 20, 2026: the laborers in the vineyard, God's generosity, and envy, the sin the Fathers linked to the devil's fall.",
     date: "2026-08-14",
@@ -3717,7 +3717,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1430,
-    slug: "st-michaels-lent-novena-day-38-september-21-2026",
+    slug: "st-michaels-lent-novena-day-38-september-21",
     title: "Day 38 of St. Michael's Lent (September 21, 2026): St. Matthew and Being Called as You Are",
     excerpt: "Day 38 of St. Michael's Lent, September 21, 2026: the feast of St. Matthew, the tax collector Jesus called, and the joy of heaven over one sinner who repents.",
     date: "2026-08-14",
@@ -3729,7 +3729,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1431,
-    slug: "st-michaels-lent-novena-day-39-september-22-2026",
+    slug: "st-michaels-lent-novena-day-39-september-22",
     title: "Day 39 of St. Michael's Lent (September 22, 2026): St. Gabriel and the Discipline of Listening",
     excerpt: "Day 39 of St. Michael's Lent, September 22, 2026: St. Gabriel the messenger, Mary's listening, and how to make room for God's word in a noisy day.",
     date: "2026-08-14",
@@ -3741,7 +3741,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1432,
-    slug: "st-michaels-lent-novena-day-40-september-23-2026",
+    slug: "st-michaels-lent-novena-day-40-september-23",
     title: "Day 40 of St. Michael's Lent (September 23, 2026): Padre Pio, the Gargano and Spiritual Combat",
     excerpt: "Day 40 of St. Michael's Lent, September 23, 2026: St. Padre Pio, the Gargano of St. Michael, and why confession is the front line of spiritual combat.",
     date: "2026-08-14",
@@ -3753,7 +3753,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1433,
-    slug: "st-michaels-lent-novena-day-41-september-24-2026",
+    slug: "st-michaels-lent-novena-day-41-september-24",
     title: "Day 41 of St. Michael's Lent (September 24, 2026): Your Guardian Angel, Before the Feast of October 2",
     excerpt: "Day 41 of St. Michael's Lent, September 24, 2026: the guardian angel at every believer's side, what the Church teaches, and how to pray with your angel.",
     date: "2026-08-14",
@@ -3765,7 +3765,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1434,
-    slug: "st-michaels-lent-novena-day-42-september-25-2026",
+    slug: "st-michaels-lent-novena-day-42-september-25",
     title: "Day 42 of St. Michael's Lent (September 25, 2026): St. Raphael and the Companion on the Road",
     excerpt: "Day 42 of St. Michael's Lent, September 25, 2026: St. Raphael in the Book of Tobit, the angel who travels with us, and keeping Friday penance on the road home.",
     date: "2026-08-14",
@@ -3777,7 +3777,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1435,
-    slug: "st-michaels-lent-novena-day-43-september-26-2026",
+    slug: "st-michaels-lent-novena-day-43-september-26",
     title: "Day 43 of St. Michael's Lent (September 26, 2026): Sts. Cosmas and Damian and Serving Without Payment",
     excerpt: "Day 43 of St. Michael's Lent, September 26, 2026: Sts. Cosmas and Damian, the physicians who healed without charge, and the angels as ministering spirits.",
     date: "2026-08-14",
@@ -3789,7 +3789,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1436,
-    slug: "st-michaels-lent-novena-day-44-september-27-2026",
+    slug: "st-michaels-lent-novena-day-44-september-27",
     title: "Day 44 of St. Michael's Lent (September 27, 2026): The Parable of the Two Sons: Saying Yes and Doing It",
     excerpt: "Day 44 of St. Michael's Lent, Sunday September 27, 2026: the parable of the two sons, the gap between promises and deeds, and the angels who do God's word.",
     date: "2026-08-14",
@@ -3801,7 +3801,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1437,
-    slug: "st-michaels-lent-novena-day-45-september-28-2026",
+    slug: "st-michaels-lent-novena-day-45-september-28",
     title: "Day 45 of St. Michael's Lent (September 28, 2026): Wenceslaus, Lawrence Ruiz and Faith to the Last Hour",
     excerpt: "Day 45 of St. Michael's Lent, September 28, 2026: St. Wenceslaus, St. Lawrence Ruiz, the vigil of Michaelmas and St. Michael at the hour of death.",
     date: "2026-08-14",
@@ -3813,7 +3813,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1438,
-    slug: "st-michaels-lent-novena-day-46-september-29-2026",
+    slug: "st-michaels-lent-novena-day-46-september-29",
     title: "Day 46 of St. Michael's Lent (September 29, 2026): Michaelmas, the Feast of the Archangels, and How to End Well",
     excerpt: "Day 46 of St. Michael's Lent, September 29, 2026: Michaelmas, the feast of Michael, Gabriel and Raphael, and how to end the season with Mass, thanks and one practice kept.",
     date: "2026-08-14",
@@ -4353,7 +4353,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1340,
-    slug: "michaelmas-2026-when-is-it",
+    slug: "michaelmas-when-is-it",
     title: "Michaelmas 2026: When Is It? (September 29 Date)",
     excerpt: "Michaelmas 2026 is Tuesday, September 29 — the Feast of St. Michael, Gabriel & Raphael. Exact date, meaning, and how to celebrate.",
     date: "2026-08-06",
@@ -4364,20 +4364,8 @@ export const blogPosts: BlogPost[] = [
     iconColor: "text-indigo-700"
   },
   {
-    id: 1338,
-    slug: "holy-days-of-obligation-2026-usa",
-    title: "Holy Days of Obligation 2026 (USA): Full Calendar & Rules",
-    excerpt: "Every U.S. Catholic holy day of obligation in 2026 — dates, when Mass is required, and why the Assumption on August 15 is not obligatory this year.",
-    date: "2026-07-30",
-    readTime: "14 min",
-    category: "Liturgy & Worship",
-    icon: Calendar,
-    bgColor: "bg-amber-100",
-    iconColor: "text-amber-700"
-  },
-  {
     id: 1337,
-    slug: "october-month-of-the-holy-rosary-2026",
+    slug: "october-month-of-the-holy-rosary",
     title: "October Month of the Holy Rosary 2026: Feast & How to Pray",
     excerpt: "October is the Month of the Holy Rosary. Our Lady of the Rosary feast is October 7, 2026 — daily plan, mysteries schedule, and how to pray.",
     date: "2026-07-30",
@@ -4401,7 +4389,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1334,
-    slug: "national-eucharistic-revival-complete-guide-2026",
+    slug: "national-eucharistic-revival-complete-guide",
     title: "National Eucharistic Revival: Complete Guide for Catholics in 2026",
     excerpt: "What was the U.S. National Eucharistic Revival, what changed, and how Catholics live Eucharistic faith today — adoration, processions, Real Presence, and practical next steps.",
     date: "2026-05-31",
@@ -5673,7 +5661,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1126,
-    slug: "ash-wednesday-2026",
+    slug: "ash-wednesday-fasting-rules",
     title: "Ash Wednesday Fasting and Abstinence Rules, Explained in Full",
     excerpt: "Who must fast and who only abstains on Ash Wednesday, what two smaller meals means, what counts as meat, who is excused, and the Fridays of Lent.",
     date: "2026-04-24",
@@ -6909,7 +6897,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 25,
-    slug: "prayers-of-hope-2026",
+    slug: "prayers-of-hope",
     title: "Prayers of Hope for Times of Crisis in 2026",
     excerpt: "When strength seems exhausted, prayer is our refuge. Discover powerful prayers to renew your trust in God.",
     date: "2026-04-12",
@@ -8093,7 +8081,7 @@ export const blogPosts: BlogPost[] = [
   { id: 1241, slug: "complete-guide-to-discernment", title: "The Complete Guide to Discernment: How to Know God's Will for Your Life", excerpt: "The complete Catholic guide to discernment — the Ignatian method, consolation vs. desolation, a 6-step process for major decisions, signs of God's will, and how to discern your vocation.", date: "2026-05-01", readTime: "19 min", category: "Spiritual Life", icon: MapPin, bgColor: "bg-teal-50", iconColor: "text-teal-600" },
   { id: 1242, slug: "traditional-latin-mass-guide", title: "The Traditional Latin Mass: A Complete Guide for American Catholics", excerpt: "Everything you need to know about the Traditional Latin Mass — how it differs from the Novus Ordo, how to follow it as a beginner, how to find a TLM near you, and why young Americans are drawn to it.", date: "2026-05-01", readTime: "20 min", category: "Liturgy & Worship", icon: Cross, bgColor: "bg-amber-50", iconColor: "text-amber-700" },
   { id: 1243, slug: "catholic-bible-study-guide", title: "Catholic Bible Study Guide: How to Study Scripture the Catholic Way", excerpt: "How to study the Bible as a Catholic — which translation to use, the four senses of Scripture, Lectio Divina, the best Catholic Bible study programs, and a 30-day reading plan.", date: "2026-05-01", readTime: "18 min", category: "Bible & Faith", icon: BookOpen, bgColor: "bg-emerald-50", iconColor: "text-emerald-600" },
-  { id: 1244, slug: "best-catholic-prayer-apps-2026", title: "Best Catholic Prayer Apps 2026: Hallow, Laudate & More Reviewed", excerpt: "The best Catholic apps for 2026 — Hallow, Laudate, Universalis, Formed.org, and more. Honest reviews, pricing, and which app is right for your prayer life.", date: "2026-05-01", readTime: "15 min", category: "Catholic Living", icon: Sparkles, bgColor: "bg-sky-50", iconColor: "text-sky-600" },
+  { id: 1244, slug: "best-catholic-prayer-apps", title: "Best Catholic Prayer Apps 2026: Hallow, Laudate & More Reviewed", excerpt: "The best Catholic apps for 2026 — Hallow, Laudate, Universalis, Formed.org, and more. Honest reviews, pricing, and which app is right for your prayer life.", date: "2026-05-01", readTime: "15 min", category: "Catholic Living", icon: Sparkles, bgColor: "bg-sky-50", iconColor: "text-sky-600" },
   { id: 1245, slug: "catholic-confirmation-preparation-guide", title: "Catholic Confirmation Preparation: The Complete Guide for Teens & Adults", excerpt: "Everything you need to prepare for Confirmation — the 7 gifts of the Holy Spirit, how to choose a name and sponsor, what happens at the ceremony, and what comes after.", date: "2026-05-01", readTime: "18 min", category: "Sacraments", icon: Flame, bgColor: "bg-orange-50", iconColor: "text-orange-600" },
   { id: 1246, slug: "catholic-baptism-preparation-guide", title: "Preparing for Your Baby's Catholic Baptism: A Parent Guide", excerpt: "Everything parents and godparents need to know — when to baptize, godparent requirements, the ceremony explained step by step, baptism symbols, and how to raise a Catholic child.", date: "2026-05-01", readTime: "17 min", category: "Sacraments", icon: Droplets, bgColor: "bg-sky-50", iconColor: "text-sky-600" },
   { id: 1247, slug: "catholic-retreats-guide", title: "Catholic Retreats: How to Find, Choose & Make the Most of a Spiritual Retreat", excerpt: "Everything about Catholic retreats — types of retreats, how to find one near you, how to prepare, how to make the most of it, and how to make a retreat at home.", date: "2026-05-01", readTime: "16 min", category: "Spiritual Life", icon: MapPin, bgColor: "bg-green-50", iconColor: "text-green-600" },
@@ -8145,7 +8133,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1455,
-    slug: "st-simon-and-jude-feast-day-october-28-2026",
+    slug: "st-simon-and-jude-feast-day-october-28",
     title: "St. Simon and Jude Feast Day (October 28, 2026): Novena Timing & Mass",
     excerpt: "St. Simon and Jude feast day October 28, 2026 (Wednesday) — start the St. Jude novena October 20, patron comparisons, parish checklist, and apostle theology for U.S. Catholics.",
     date: "2026-09-22",
@@ -8157,7 +8145,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1456,
-    slug: "christ-the-king-sunday-2026-usa",
+    slug: "christ-the-king-sunday-usa",
     title: "Christ the King Sunday 2026 (November 22): Meaning & Mass Guide",
     excerpt: "Christ the King Sunday 2026 is November 22 — solemnity meaning, Matthew 25, comparison with Corpus Christi, Scripture for families, and Advent starting November 29 in the USA.",
     date: "2026-09-22",
@@ -8169,7 +8157,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1457,
-    slug: "catholic-thanksgiving-prayer-usa-2026",
+    slug: "catholic-thanksgiving-prayer-usa",
     title: "Catholic Thanksgiving Prayer (USA 2026): Grace, Mass & Family Rites",
     excerpt: "Catholic Thanksgiving prayer for USA 2026 — Thursday, November 26 table grace, Eucharist theology, November liturgical calendar, Scripture for the meal, and parish checklist.",
     date: "2026-09-22",
@@ -8181,7 +8169,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1458,
-    slug: "presentation-of-mary-november-21-2026",
+    slug: "presentation-of-mary-november-21",
     title: "Presentation of Mary (November 21, 2026): Feast Day Guide",
     excerpt: "Presentation of Mary November 21, 2026 (Saturday) — feast date, Marian feasts compared, Protoevangelium teaching, Memorare prayer, and Advent prep one week before November 29.",
     date: "2026-09-22",
@@ -8193,7 +8181,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1459,
-    slug: "st-andrew-christmas-novena-2026",
+    slug: "st-andrew-christmas-novena",
     title: "St. Andrew Christmas Novena 2026: Dates, Prayer & How to Begin",
     excerpt: "St. Andrew Christmas novena 2026 — November 30 through December 24, fifteen daily prayers, Advent 2026 calendar, Immaculate Conception December 8, and home checklist.",
     date: "2026-09-22",
@@ -8205,7 +8193,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1460,
-    slug: "holy-souls-novena-all-souls-2026",
+    slug: "holy-souls-novena-all-souls",
     title: "Holy Souls Novena for All Souls 2026: How to Pray for the Dead",
     excerpt: "Holy Souls novena for All Souls 2026 — October 25–November 2 plan, All Saints vs All Souls, Eternal Rest prayer, indulgences, Scripture, and parish checklist.",
     date: "2026-09-22",
@@ -8541,7 +8529,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 1462,
-    slug: "st-francis-blessing-of-animals-october-4-2026",
+    slug: "st-francis-blessing-of-animals-october-4",
     title: "St. Francis Feast Day 2026 (Oct 4): Blessing of Animals & How to Keep It",
     excerpt: "St. Francis blessing of animals October 4, 2026 (Sunday) — pet blessing etiquette, Canticle of the Sun, October feast calendar, Scripture on creation, and Laudato si' stewardship.",
     date: "2026-09-22",

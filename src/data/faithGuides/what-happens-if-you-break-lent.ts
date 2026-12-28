@@ -87,7 +87,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/what-to-give-up-for-lent/", label: "What to give up for Lent" },
     { href: "/blog/can-you-eat-chicken-during-lent/", label: "Can you eat chicken during Lent?" },
     { href: "/blog/catholic-fasting-rules/", label: "Catholic fasting rules" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
     { href: "/blog/how-to-go-to-confession/", label: "How to go to confession" },
   ],
   faqs: [

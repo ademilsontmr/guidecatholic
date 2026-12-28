@@ -76,7 +76,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "In 357 the emperor Constantius II had relics of Andrew moved from Patras to Constantinople, where they were placed in the Church of the Holy Apostles. Because Constantinople claimed him as its founding apostle, Andrew became the patron of the Ecumenical Patriarchate. During the Fourth Crusade in 1204 many relics were taken west, and in 1208 those of Andrew reached Amalfi, on the Italian coast, where they rest in the crypt of the cathedral.",
         "A relic of his head was brought to Rome in the fifteenth century. In 1964 Pope Saint Paul VI returned it to Patras as a gesture of friendship toward the Orthodox Church, and it is kept in the large Basilica of Saint Andrew there. Every year on November 30 a Vatican delegation visits the Patriarch of Constantinople for his feast, and an Orthodox delegation comes to Rome for Saints Peter and Paul on June 29: the two brothers, two Churches, one hope of unity.",
-        "Andrew's feast has been kept on November 30 for well over a thousand years. It also helps set the calendar: the First Sunday of Advent is the Sunday closest to his feast. Many families begin the [[/blog/st-andrew-christmas-novena-2026/|Saint Andrew Christmas Novena]] on this day and repeat its short prayer until Christmas.",
+        "Andrew's feast has been kept on November 30 for well over a thousand years. It also helps set the calendar: the First Sunday of Advent is the Sunday closest to his feast. Many families begin the [[/blog/st-andrew-christmas-novena/|Saint Andrew Christmas Novena]] on this day and repeat its short prayer until Christmas.",
       ],
     },
     {
@@ -117,7 +117,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/twelve-apostles/", label: "The Twelve Apostles: names, lives and feast days" },
     { href: "/blog/saint-peter-apostle/", label: "Saint Peter the Apostle, Andrew's brother" },
     { href: "/blog/st-andrew-prayer-catholic-guide/", label: "Prayers to Saint Andrew" },
-    { href: "/blog/st-andrew-christmas-novena-2026/", label: "Saint Andrew Christmas Novena 2026" },
+    { href: "/blog/st-andrew-christmas-novena/", label: "Saint Andrew Christmas Novena" },
     { href: "/blog/saint-philip-apostle/", label: "Saint Philip the Apostle" },
     { href: "/blog/list-of-saints-and-what-they-protect/", label: "Guide to patron saints" },
   ],

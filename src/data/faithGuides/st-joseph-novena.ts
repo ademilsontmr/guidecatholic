@@ -105,8 +105,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/saint-joseph-complete-guide/", label: "Saint Joseph: complete guide" },
     { href: "/blog/solemnity-of-saint-joseph/", label: "The Solemnity of Saint Joseph" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/our-lady-of-lourdes-novena/", label: "Our Lady of Lourdes novena 2027" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/our-lady-of-lourdes-novena/", label: "Our Lady of Lourdes novena" },
   ],
   faqs: [
     { question: "When do you start the St. Joseph novena in 2027?", answer: "On Wednesday, March 10, 2027, to finish on Thursday, March 18, the eve of his solemnity." },

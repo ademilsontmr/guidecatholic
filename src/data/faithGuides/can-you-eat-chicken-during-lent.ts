@@ -102,10 +102,10 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/can-catholics-eat-meat-on-fridays/", label: "Can Catholics eat meat on Fridays?" },
     { href: "/blog/catholic-fasting-rules/", label: "Catholic fasting rules" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
     { href: "/blog/what-happens-if-you-break-lent/", label: "What happens if you break Lent?" },
-    { href: "/blog/fat-tuesday/", label: "Fat Tuesday 2027" },
+    { href: "/blog/fat-tuesday/", label: "Fat Tuesday" },
   ],
   faqs: [
     { question: "Can you eat chicken during Lent?", answer: "Yes, except on Ash Wednesday and the Fridays of Lent, when Catholics 14 and older abstain from meat, and chicken counts as meat." },

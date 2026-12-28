@@ -122,11 +122,11 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for each day of Lent",
   prayer: "Lord Jesus, you fasted forty days in the desert for us. Walk with me through this day of Lent. Make my prayer honest, my fasting quiet, and my giving generous, so that day by day I may come closer to you and arrive at Easter with a new heart. Amen.",
   related: [
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
     { href: "/blog/can-you-eat-chicken-during-lent/", label: "Can you eat chicken during Lent?" },
     { href: "/blog/what-happens-if-you-break-lent/", label: "What happens if you break Lent?" },
-    { href: "/blog/catholic-liturgical-calendar/", label: "Catholic liturgical calendar 2027" },
+    { href: "/blog/catholic-liturgical-calendar/", label: "Catholic liturgical calendar" },
     { href: "/blog/stations-of-the-cross/", label: "The Stations of the Cross" },
   ],
   faqs: [

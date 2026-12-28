@@ -118,8 +118,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/what-to-give-up-for-lent/", label: "What to give up for Lent" },
     { href: "/blog/corporal-works-of-mercy-catholic/", label: "The corporal works of mercy" },
     { href: "/blog/spiritual-works-of-mercy-catholic/", label: "The spiritual works of mercy" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
   ],
   faqs: [
     { question: "What does almsgiving mean?", answer: "Giving to people in need, money, goods or time, out of love for God and neighbor. \"Alms\" comes from the Greek word for mercy." },

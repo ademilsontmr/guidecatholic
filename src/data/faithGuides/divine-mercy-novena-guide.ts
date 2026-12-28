@@ -120,7 +120,7 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Lord Jesus, from the cross you opened your heart for the whole world. For these nine days I want to bring others to you: sinners, priests, the faithful, those who do not know you, Christians divided from us, little ones, those who love your mercy, the souls in purgatory and those whose love has grown cold. I am among them. Pour out your mercy on each of them and on me. Give me a heart that forgives as you forgive and trusts you when I do not understand. Jesus, I trust in You. Amen.",
   related: [
     { href: "/blog/divine-mercy-chaplet/", label: "The Divine Mercy Chaplet" },
-    { href: "/blog/catholic-feast-days/divine-mercy-sunday/", label: "Divine Mercy Sunday 2027" },
+    { href: "/blog/catholic-feast-days/divine-mercy-sunday/", label: "Divine Mercy Sunday" },
     { href: "/blog/saint-faustina-kowalska/", label: "St. Faustina Kowalska" },
     { href: "/blog/easter-prayers/", label: "Easter prayers" },
     { href: "/blog/plenary-indulgence-guide/", label: "Plenary indulgences" },

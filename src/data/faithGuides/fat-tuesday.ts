@@ -69,7 +69,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "The next morning: Ash Wednesday 2027",
       paragraphs: [
         "Fat Tuesday is only half of the pair. On Wednesday, February 10, 2027, Catholics aged 18 to 59 fast (one full meal and two smaller ones that together do not equal a full meal), and everyone 14 and older abstains from meat. Ashes are received with the words \"Remember that you are dust, and to dust you shall return,\" or \"Repent, and believe in the Gospel.\"",
-        `Ash Wednesday is not a holy day of obligation, but it is one of the most attended days of the year. The first reading that day is {{${CBO}joel/2/|Joel 2:12–18}}: "Return to me with your whole heart, with fasting, and weeping, and mourning." For times, readings and the fasting rules, see [[/blog/ash-wednesday/|Ash Wednesday 2027]] and the [[/blog/lent-2027/|Lent 2027 dates]].`,
+        `Ash Wednesday is not a holy day of obligation, but it is one of the most attended days of the year. The first reading that day is {{${CBO}joel/2/|Joel 2:12–18}}: "Return to me with your whole heart, with fasting, and weeping, and mourning." For times, readings and the fasting rules, see [[/blog/ash-wednesday/|Ash Wednesday 2027]] and the [[/blog/when-is-lent/|Lent 2027 dates]].`,
       ],
     },
     {
@@ -88,9 +88,9 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the eve of Lent",
   prayer: "Lord God, thank you for the good things of this world and for the joy of this table. Tomorrow we begin the forty days. Give us honest hearts to confess our sins, strength to fast, generosity to give, and faithfulness to pray, so that we may come to Easter with hearts made new. Through Christ our Lord. Amen.",
   related: [
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027 (February 10)" },
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
     { href: "/blog/what-to-give-up-for-lent/", label: "What to give up for Lent" },
     { href: "/blog/can-you-eat-chicken-during-lent/", label: "Can you eat chicken during Lent?" },
     { href: "/blog/epiphany/", label: "The Epiphany and the king cake" },

@@ -83,7 +83,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "The Assumption in 2027",
       paragraphs: [
         "The Solemnity of the Assumption falls on Sunday, August 15, 2027. It outranks the Twentieth Sunday in Ordinary Time, so parishes celebrate the Assumption that day: the Vigil Mass on Saturday evening, August 14, and the Mass during the Day on Sunday. One Mass fulfills both the Sunday and the holy day obligation. The Queenship of Mary, a week later, falls on Sunday, August 22, and is not celebrated in 2027.",
-        "See the [[/blog/assumption-of-mary-catholic-guide/|Assumption of Mary feast guide]], the [[/blog/catholic-feast-days/assumption/|Assumption 2027 feast day page]] and [[/blog/holy-days-of-obligation-2027-usa/|holy days of obligation in 2027]].",
+        "See the [[/blog/assumption-of-mary-catholic-guide/|Assumption of Mary feast guide]], the [[/blog/catholic-feast-days/assumption/|Assumption 2027 feast day page]] and [[/blog/holy-days-of-obligation-usa/|holy days of obligation in 2027]].",
       ],
     },
   ],
@@ -91,9 +91,9 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Holy Mary, Mother of God, you were taken up body and soul to be with your Son forever. You know the weight of our bodies and the weariness of our days. Keep our eyes on heaven while we work and suffer here. Help us to live so that we may share in the resurrection you already enjoy, and pray for us now and at the hour of our death. Amen.",
   related: [
     { href: "/blog/assumption-of-mary-catholic-guide/", label: "Assumption of Mary: feast guide" },
-    { href: "/blog/catholic-feast-days/assumption/", label: "Assumption 2027 (August 15)" },
+    { href: "/blog/catholic-feast-days/assumption/", label: "Assumption" },
     { href: "/blog/queenship-of-mary-catholic-guide/", label: "The Queenship of Mary" },
-    { href: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy days of obligation 2027" },
+    { href: "/blog/holy-days-of-obligation-usa/", label: "Holy days of obligation" },
     { href: "/blog/mary-mother-of-god-catholic-dogma/", label: "Mary, Mother of God: the dogma" },
     { href: "/blog/ascension-of-jesus/", label: "The Ascension of Jesus" },
   ],

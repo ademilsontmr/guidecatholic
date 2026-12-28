@@ -97,7 +97,7 @@ const guide: LiturgicalFeastGuide = {
       id: "obligation",
       heading: "Holy days of obligation in 2027 (United States)",
       paragraphs: [
-        "Besides every Sunday, Catholics in the United States are obliged to attend Mass on these days in 2027. For the full rules and diocesan exceptions, see [[/blog/holy-days-of-obligation-2027-usa/|holy days of obligation 2027]].",
+        "Besides every Sunday, Catholics in the United States are obliged to attend Mass on these days in 2027. For the full rules and diocesan exceptions, see [[/blog/holy-days-of-obligation-usa/|holy days of obligation 2027]].",
       ],
       list: [
         "Friday, January 1: Solemnity of Mary, Mother of God.",
@@ -135,9 +135,9 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the new year",
   prayer: "Lord God, Lord of time and of eternity, you give us this year as a gift. Lead us through its seasons: through the waiting of Advent and the joy of Christmas, through the penance of Lent and the glory of Easter, through the ordinary days where most of life is lived. Make every day of it holy, and bring us at its end closer to you. Through Christ our Lord. Amen.",
   related: [
-    { href: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy days of obligation 2027" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
+    { href: "/blog/holy-days-of-obligation-usa/", label: "Holy days of obligation" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },
     { href: "/blog/liturgical-seasons-guide/", label: "The liturgical seasons explained" },
   ],

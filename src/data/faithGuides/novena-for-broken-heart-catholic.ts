@@ -47,7 +47,7 @@ const guide: LiturgicalFeastGuide = {
       id: "sorrows",
       heading: "Our Lady of Sorrows and the saints who knew heartbreak",
       paragraphs: [
-        "Mary knows a broken heart. The Church remembers her seven sorrows: Simeon's prophecy, the flight into Egypt, losing the child Jesus in Jerusalem, meeting him on the way to Calvary, standing at the Cross, receiving his body, and his burial. Her memorial as Our Lady of Sorrows is September 15, the day after the Exaltation of the Holy Cross. Many people pray this novena with her, or with the {{" + CBO_SORROWS + "|Our Lady of Sorrows novena}}. See also the [[/blog/seven-sorrows-rosary-guide/|Seven Sorrows Rosary]] and [[/blog/our-lady-of-sorrows-september-15-2026-feast-day/|Our Lady of Sorrows]].",
+        "Mary knows a broken heart. The Church remembers her seven sorrows: Simeon's prophecy, the flight into Egypt, losing the child Jesus in Jerusalem, meeting him on the way to Calvary, standing at the Cross, receiving his body, and his burial. Her memorial as Our Lady of Sorrows is September 15, the day after the Exaltation of the Holy Cross. Many people pray this novena with her, or with the {{" + CBO_SORROWS + "|Our Lady of Sorrows novena}}. See also the [[/blog/seven-sorrows-rosary-guide/|Seven Sorrows Rosary]] and [[/blog/our-lady-of-sorrows-september-15-feast-day/|Our Lady of Sorrows]].",
       ],
       list: [
         "The Sacred Heart of Jesus: a heart pierced, and still open. See the [[/blog/sacred-heart-novena-guide/|Sacred Heart novena]].",

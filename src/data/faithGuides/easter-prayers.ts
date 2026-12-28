@@ -117,12 +117,12 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the Easter season",
   prayer: "Lord Jesus Christ, risen from the dead, you came through locked doors and said, \"Peace be with you.\" Come into the places I have locked, breathe your Spirit on me, and send me out as you sent your disciples. Let the joy of these fifty days outlast the flowers and the feasting, and keep me faithful until I see you face to face. Alleluia. Amen.",
   related: [
-    { href: "/blog/catholic-easter/", label: "Easter 2027 (March 28): Catholic guide" },
+    { href: "/blog/catholic-easter/", label: "Easter: Catholic guide" },
     { href: "/blog/easter-vigil/", label: "The Easter Vigil" },
     { href: "/blog/regina-caeli-prayer/", label: "The Regina Caeli prayer" },
-    { href: "/blog/easter-mass-times/", label: "Easter Mass times 2027" },
+    { href: "/blog/easter-mass-times/", label: "Easter Mass times" },
     { href: "/blog/divine-mercy-chaplet/", label: "The Divine Mercy Chaplet" },
-    { href: "/blog/pentecost-sunday/", label: "Pentecost 2027" },
+    { href: "/blog/pentecost-sunday/", label: "Pentecost" },
   ],
   faqs: [
     { question: "What is the traditional Catholic Easter prayer?", answer: "The Regina Caeli, which replaces the Angelus from Easter Sunday to Pentecost, and the Easter Sequence, Victimae paschali laudes, sung at Mass on Easter Sunday. The Easter greeting, \"Christ is risen! He is risen indeed!\", is the oldest of all." },

@@ -21,6 +21,7 @@ import { fileURLToPath } from "url";
 import { execFileSync } from "child_process";
 import ts from "typescript";
 import { parseBlogRoutes } from "./blog-routes.mjs";
+import { MOVED_SLUGS } from "./blog-redirect-aliases.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://guidecatholic.com";
@@ -43,6 +44,9 @@ if (git(["rev-parse", "--is-shallow-repository"]).toString().trim() === "true") 
 
 // ---------------------------------------------------------------- git history of src/
 
+/** The address a page has today: the yearly pages lost the year in theirs and are still the same page. */
+const nowAt = (slug) => MOVED_SLUGS[slug] ?? slug;
+
 /** Every commit that touched src/, oldest first: { date, files: [{ file, from?, blob? }] } (no blob = deleted). */
 const commits = [];
 for (const line of git(["log", "--reverse", "--first-parent", "-m", "--raw", "--no-abbrev", "-M", "-l0", "--format=@%cs", "--", "src"]).toString().split("\n")) {
@@ -59,7 +63,7 @@ for (const line of git(["log", "--reverse", "--first-parent", "-m", "--raw", "--
 }
 // Edits not committed yet count as made today.
 const pending = [
-  ...git(["diff", "HEAD", "--name-only", "--", "src"]).toString().split("\n"),
+  ...git(["diff", "HEAD", "--name-only", "--no-renames", "--", "src"]).toString().split("\n"),
   ...git(["ls-files", "--others", "--exclude-standard", "src"]).toString().split("\n"),
 ].filter(Boolean);
 if (pending.length) {
@@ -128,7 +132,7 @@ function dataEntries(file, source) {
         ? props.dateSlug
         : props.titleTail && props.date
           ? `michael-day-${props.day}`
-          : props.slug;
+          : props.slug && nowAt(props.slug);
       if (key) {
         const out = [];
         collect(n, out);
@@ -186,11 +190,11 @@ for (const { date, files } of commits) {
       appRoutes = new Map(
         [...text.matchAll(/<Route\s+path="([^":]+)"\s+element=\{<(\w+)/g)]
           .filter((m) => m[2] !== "Navigate")
-          .map((m) => [m[1].endsWith("/") ? m[1] : `${m[1]}/`, components.get(m[2])])
+          .map((m) => [`${m[1].replace(/\/$/, "").replace(/^\/blog\/([^/]+)$/, (_, slug) => `/blog/${nowAt(slug)}`)}/`, components.get(m[2])])
       );
     }
     if (f.file === "src/blogRoutes.ts" && text) {
-      blogRoutes = new Map([...parseBlogRoutes(text)].map(([slug, file]) => [`/blog/${slug}/`, file]));
+      blogRoutes = new Map([...parseBlogRoutes(text)].map(([slug, file]) => [`/blog/${nowAt(slug)}/`, file]));
     }
     if (f.file === "src/App.tsx" || f.file === "src/blogRoutes.ts") {
       routes = new Map([...appRoutes, ...blogRoutes]);
@@ -235,6 +239,9 @@ for (const f of ["src/data/blogPosts.tsx", "src/data/popeBlogPosts.ts", "src/dat
   for (const m of read(f).matchAll(/"?slug"?: "([^"]+)"[\s\S]*?"?date"?: "(\d{4}-\d{2}-\d{2})"/g)) listed.set(m[1], m[2]);
 }
 
+/** A yearly page renewed for a new year (scripts/improve-article.mjs) was updated that day, even when few words changed. */
+const renewed = new Map(JSON.parse(read("src/data/improvedArticles.json")).filter((a) => a.year).reverse().flatMap((a) => (a.pages ?? [a.slug]).map((slug) => [slug, a.date])));
+
 const later = (...dates) => dates.filter(Boolean).sort().at(-1);
 const log = (...args) => report && console.log(...args);
 
@@ -278,7 +285,7 @@ for (const [route, file] of routes) {
     textFrom = entry?.first;
     written = data?.modified;
   }
-  articles[slug] = decide(slug, { first, declared, changed, textFrom });
+  articles[slug] = decide(slug, { first, declared, changed: later(changed, renewed.get(slug)), textFrom });
   const { updated } = articles[slug];
   if (written && written !== updated) log(`updated    ${slug}: written ${written}, git ${updated ?? "never"}`);
 }
@@ -286,7 +293,7 @@ for (const [route, file] of routes) {
 const series = { pope: {}, saint: {}, feast: {} };
 for (const [key, t] of tracked) {
   const [, family, slug] = key.match(/^(pope|saint|feast):(.+)$/) ?? [];
-  if (family && filesByKey.get(key)?.size) series[family][slug] = decide(key, t);
+  if (family && filesByKey.get(key)?.size) series[family][slug] = decide(key, { ...t, changed: later(t.changed, family === "feast" && renewed.get(`catholic-feast-days/${slug}`)) });
 }
 
 // ---------------------------------------------------------------- write

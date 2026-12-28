@@ -96,7 +96,7 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/our-lady-of-fatima-guide/", label: "Our Lady of Fatima guide" },
     { href: "/blog/our-lady-of-fatima-novena-guide/", label: "Our Lady of Fatima novena" },
-    { href: "/blog/catholic-feast-days/immaculate-heart/", label: "Immaculate Heart of Mary 2027 (June 5)" },
+    { href: "/blog/catholic-feast-days/immaculate-heart/", label: "Immaculate Heart of Mary" },
     { href: "/blog/catholic-feast-days/sacred-heart-first-friday/", label: "The nine First Fridays" },
     { href: "/blog/rosary-complete-guide/", label: "How to pray the Rosary" },
     { href: "/blog/fatima-prayer-o-my-jesus/", label: "The Fatima prayer" },

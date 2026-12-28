@@ -93,7 +93,7 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Holy Apostles Peter and Paul, you gave your lives for Christ in this city and rest here in hope of the resurrection. Peter, rock of the Church, strengthen the faith of the Pope and of all who follow Jesus. Paul, teacher of the nations, give us your courage to proclaim the Gospel to everyone. Keep the Church united in truth and love, and bring us with you to the Lord for whom you died. Amen.",
   related: [
     { href: "/blog/saints-peter-and-paul-feast-guide/", label: "Saints Peter and Paul: feast day guide" },
-    { href: "/blog/catholic-feast-days/saints-peter-and-paul/", label: "Saints Peter and Paul 2027 (June 29)" },
+    { href: "/blog/catholic-feast-days/saints-peter-and-paul/", label: "Saints Peter and Paul" },
     { href: "/blog/saint-peter-apostle/", label: "Saint Peter the Apostle" },
     { href: "/blog/saint-paul-apostle/", label: "Saint Paul the Apostle" },
     { href: "/blog/how-did-the-apostles-die/", label: "How did the apostles die?" },

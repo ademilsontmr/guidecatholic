@@ -116,7 +116,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "The St. Jude novena in 2027",
       paragraphs: [
         "In 2027 the novena before the feast runs from Tuesday, October 19, to Wednesday, October 27. The feast of Saints Simon and Jude, Apostles, falls on Thursday, October 28; it has the rank of a feast, so the Mass of the day honors both apostles. If you prefer to end on the feast itself, begin on Wednesday, October 20.",
-        "Pray it day by day with the {{" + CBO_NOVENA + "|St. Jude novena on Catholic Bible Online}}, which has a page for each of the nine days, and read their {{" + CBO_GUIDE + "|St. Jude Novena 2027 guide}} for more on the saint's life and the traditional prayer. For the feast itself see our [[/blog/st-simon-and-jude-feast-day-october-28-2026/|Saints Simon and Jude feast day guide]], and for every other novena of the year the [[/blog/catholic-novena-calendar/|Catholic novena calendar]].",
+        "Pray it day by day with the {{" + CBO_NOVENA + "|St. Jude novena on Catholic Bible Online}}, which has a page for each of the nine days, and read their {{" + CBO_GUIDE + "|St. Jude Novena 2027 guide}} for more on the saint's life and the traditional prayer. For the feast itself see our [[/blog/st-simon-and-jude-feast-day-october-28/|Saints Simon and Jude feast day guide]], and for every other novena of the year the [[/blog/catholic-novena-calendar/|Catholic novena calendar]].",
       ],
     },
     {
@@ -135,7 +135,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/st-jude-prayer/", label: "Prayers to St. Jude" },
     { href: "/blog/st-rita-novena-impossible-causes/", label: "St. Rita novena for impossible causes" },
     { href: "/blog/patron-saint-of-impossible-causes/", label: "Patron saints of impossible causes" },
-    { href: "/blog/st-simon-and-jude-feast-day-october-28-2026/", label: "Saints Simon and Jude, October 28" },
+    { href: "/blog/st-simon-and-jude-feast-day-october-28/", label: "Saints Simon and Jude, October 28" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },
   ],
   faqs: [

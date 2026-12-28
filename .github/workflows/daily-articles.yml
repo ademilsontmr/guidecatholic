@@ -47,9 +47,10 @@ jobs:
           [ -n "$slug" ] || { echo "The branch must be claude/improve-<date>-<slug>"; exit 1; }
           base=$(git merge-base HEAD "$SHA")
           # only texts: the branch may not touch the checker or this workflow
-          if git diff --name-only "$base" "$SHA" | grep -vE '^src/(pages/blog|data/faithGuides)/[A-Za-z0-9-]+\.tsx?$|^src/data/blogPosts\.tsx$'; then echo "The files above may not change"; exit 1; fi
+          if git diff --name-only "$base" "$SHA" | grep -vE '^src/(pages/blog|data/(faithGuides|yearlyGuides|catholicFeastDateYearly))/[A-Za-z0-9-]+\.tsx?$|^src/data/stMichaelsLentDays/days-[0-9-]+\.ts$|^src/data/blogPosts\.tsx$'; then echo "The files above may not change"; exit 1; fi
           git diff --binary "$base" "$SHA" | git apply --3way # keeps what main received meanwhile
           git reset -q
+          slug=$(node scripts/improve-article.mjs slug "$slug") # a feast page has "/" in its address
           echo "SLUG=$slug" >> "$GITHUB_ENV"
           echo "SCRIPT=improve-article" >> "$GITHUB_ENV"
       - run: npm ci --no-audit --no-fund
@@ -86,7 +87,10 @@ jobs:
             else [ "$(curl -s -o /dev/null -w '%{http_code}' "$url")" = 200 ]; fi
           }
           for i in $(seq 1 40); do
-            if live; then node scripts/indexnow-submit.mjs "$url"; exit; fi
+            if live; then
+              if [ "$SCRIPT" = improve-article ]; then url=$(node scripts/improve-article.mjs urls "$SLUG"); fi
+              node scripts/indexnow-submit.mjs $url; exit
+            fi
             sleep 30
           done
           echo "::error::$url was not live in 20 minutes, so IndexNow did not receive it. Run: node scripts/indexnow-submit.mjs $url"

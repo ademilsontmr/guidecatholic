@@ -122,7 +122,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Praying it with the other Christmas novenas",
       paragraphs: [
         `December 16 to 24 is the season of novenas. The {{${CBO_CHRISTMAS_NOVENA}|Christmas Novena}} follows the O Antiphons and the Advent prophecies (see our [[/blog/christmas-novena/|Christmas novena guide]]), and Colombian families pray the [[/blog/novena-de-aguinaldos/|Novena de Aguinaldos]] every evening. The Divine Infant Jesus Novena is short enough to pray alongside either one: many families pray the Prayer of Trust at the end of the Aguinaldos, or in the morning before work and school.`,
-        "If you began the St. Andrew Christmas Novena on November 30, you can keep it too; see the [[/blog/st-andrew-christmas-novena-2026/|St. Andrew Christmas Novena]]. Choose what your family can sustain: one novena prayed with love is better than three rushed.",
+        "If you began the St. Andrew Christmas Novena on November 30, you can keep it too; see the [[/blog/st-andrew-christmas-novena/|St. Andrew Christmas Novena]]. Choose what your family can sustain: one novena prayed with love is better than three rushed.",
       ],
     },
     {
@@ -142,7 +142,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/christmas-novena/", label: "The Christmas novena (December 16–24)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
     { href: "/blog/prayer-to-baby-jesus-nativity-catholic-guide/", label: "Prayers to Baby Jesus" },
-    { href: "/blog/st-andrew-christmas-novena-2026/", label: "St. Andrew Christmas Novena" },
+    { href: "/blog/st-andrew-christmas-novena/", label: "St. Andrew Christmas Novena" },
     { href: "/blog/christmas-eve-prayer-vigil-creche-guide/", label: "Christmas Eve prayer and the crib" },
   ],
   faqs: [

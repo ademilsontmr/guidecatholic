@@ -86,7 +86,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Christmas 2026 falls on a Friday",
       paragraphs: [
         "Fridays are days of penance for Catholics, and in the United States Fridays outside Lent can be kept with abstinence from meat or another penance. But canon 1251 says Friday abstinence does not bind when a solemnity falls on a Friday, and Christmas is one of the highest solemnities of the year. You may eat meat on Friday, December 25, 2026.",
-        "The same rule applies a week later: Friday, January 1, 2027, is the Solemnity of Mary, Mother of God, so Friday abstinence does not apply that day either. For more, see [[/blog/can-catholics-eat-meat-on-christmas-2026/|can Catholics eat meat on Christmas 2026]].",
+        "The same rule applies a week later: Friday, January 1, 2027, is the Solemnity of Mary, Mother of God, so Friday abstinence does not apply that day either. For more, see [[/blog/can-catholics-eat-meat-on-christmas/|can Catholics eat meat on Christmas 2026]].",
       ],
     },
     {
@@ -135,7 +135,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "After Christmas: two more days of Mass",
       paragraphs: [
         "Christmas begins a season, not a single day. Sunday, December 27, is the Holy Family, with the usual Sunday obligation; see [[/blog/holy-family-sunday-prayer-feast-guide/|the Holy Family]].",
-        "Friday, January 1, 2027, is the Solemnity of Mary, Mother of God. In the United States it is a holy day of obligation, and the obligation is lifted only when January 1 falls on a Saturday or a Monday, which is not the case in 2027. Many parishes hold a vigil Mass on the evening of December 31. See [[/blog/mary-mother-of-god-prayer-feast-guide/|Mary, Mother of God]] and the lists of [[/blog/holy-days-of-obligation-2026-usa/|holy days of obligation in 2026]] and [[/blog/holy-days-of-obligation-2027-usa/|in 2027]].",
+        "Friday, January 1, 2027, is the Solemnity of Mary, Mother of God. In the United States it is a holy day of obligation, and the obligation is lifted only when January 1 falls on a Saturday or a Monday, which is not the case in 2027. Many parishes hold a vigil Mass on the evening of December 31. See [[/blog/mary-mother-of-god-prayer-feast-guide/|Mary, Mother of God]] and the list of [[/blog/holy-days-of-obligation-usa/|holy days of obligation]].",
         "For the meaning of the feast itself, read [[/blog/christmas-day/|Christmas Day: what Catholics celebrate]].",
       ],
     },
@@ -147,13 +147,13 @@ const guide: LiturgicalFeastGuide = {
       { href: "/blog/pope-christmas-mass/", label: "Pope Leo XIV's Christmas Mass: time and how to watch" },
     { href: "/blog/catholic-feast-days/christmas-midnight-mass/", label: "Christmas Midnight Mass: time, readings and meaning" },
     { href: "/blog/christmas-day/", label: "Christmas Day: what Catholics celebrate on December 25" },
-    { href: "/blog/can-catholics-eat-meat-on-christmas-2026/", label: "Can Catholics eat meat on Christmas 2026?" },
+    { href: "/blog/can-catholics-eat-meat-on-christmas/", label: "Can Catholics eat meat on Christmas?" },
     { href: "/blog/confession-times-near-me/", label: "Confession times near me" },
     { href: "/blog/christmas-eve-prayer-vigil-creche-guide/", label: "Christmas Eve prayer at the crib" },
     { href: "/blog/prayer-before-christmas-dinner-catholic-grace/", label: "Prayer before Christmas dinner" },
     { href: "/blog/christmas-novena/", label: "The Christmas novena (December 16–24)" },
     { href: "/blog/catholic-christmas-prayers-complete-guide/", label: "Catholic Christmas prayers" },
-    { href: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy days of obligation 2027 (USA)" },
+    { href: "/blog/holy-days-of-obligation-usa/", label: "Holy days of obligation (USA)" },
   ],
   faqs: [
     {

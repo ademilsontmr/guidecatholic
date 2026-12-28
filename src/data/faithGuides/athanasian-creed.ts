@@ -169,7 +169,7 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Father, Son and Holy Spirit, one God, I adore you. You made me, you saved me, you live in me. Keep me in the true faith, so that I may never confuse what you have revealed or divide what you are. Let my life give glory to you, the Father eternal, the Son eternal, the Holy Spirit eternal, one God for ever and ever. Amen.",
   related: [
     { href: "/blog/what-is-the-holy-trinity/", label: "The Holy Trinity explained" },
-    { href: "/blog/catholic-feast-days/trinity-sunday/", label: "Trinity Sunday 2027 (May 23)" },
+    { href: "/blog/catholic-feast-days/trinity-sunday/", label: "Trinity Sunday" },
     { href: "/blog/what-is-the-nicene-creed/", label: "The Nicene Creed" },
     { href: "/blog/apostles-creed-prayer/", label: "The Apostles' Creed" },
     { href: "/blog/glory-be-prayer/", label: "The Glory Be" },

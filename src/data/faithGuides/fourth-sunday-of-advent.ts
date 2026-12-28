@@ -23,8 +23,8 @@ const guide: LiturgicalFeastGuide = {
   ],
   timelineHeading: "The last days of Advent 2026",
   timeline: [
-    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday-2026/|Gaudete Sunday]], the Third Sunday of Advent. The pink candle is lit." },
-    { when: "Wednesday, December 16", what: "[[/blog/simbang-gabi-2026/|Simbang Gabi]] begins: nine dawn Masses before Christmas, in Filipino communities." },
+    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday/|Gaudete Sunday]], the Third Sunday of Advent. The pink candle is lit." },
+    { when: "Wednesday, December 16", what: "[[/blog/simbang-gabi/|Simbang Gabi]] begins: nine dawn Masses before Christmas, in Filipino communities." },
     { when: "Thursday, December 17", what: "The O Antiphons begin. The weekday readings now follow the days before Christmas, not the week of Advent." },
     { when: "Saturday, December 19", what: "Evening Masses are the Sunday Masses of the Fourth Sunday of Advent." },
     { when: "Sunday, December 20", what: "Fourth Sunday of Advent. All four candles are lit. The O Antiphon of the day is \"O Key of David.\"" },
@@ -46,7 +46,7 @@ const guide: LiturgicalFeastGuide = {
         rows: [
           ["First Sunday of Advent", "November 29", "Violet", "Hope (the Prophets' candle)"],
           ["[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]", "December 6", "Violet", "Peace (the Bethlehem candle)"],
-          ["Third Sunday of Advent ([[/blog/gaudete-sunday-2026/|Gaudete]])", "December 13", "Pink (rose)", "Joy (the Shepherds' candle)"],
+          ["Third Sunday of Advent ([[/blog/gaudete-sunday/|Gaudete]])", "December 13", "Pink (rose)", "Joy (the Shepherds' candle)"],
           ["Fourth Sunday of Advent", "December 20", "Violet", "Love (the Angels' candle)"],
         ],
       },
@@ -128,9 +128,9 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the Fourth Sunday of Advent",
   prayer: "Lord God, you promised David a house that would last forever, and you kept your promise in the womb of the Virgin Mary. As we light the last candle of Advent, make our hearts a home for your Son. Give us Mary's faith to ask honest questions and her courage to say yes. Let the light we wait for find us ready on the night of his birth. Through Christ our Lord. Amen.",
   related: [
-    { href: "/blog/advent/", label: "Advent 2026: calendar and how to prepare" },
-    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent 2026 (December 6)" },
-    { href: "/blog/gaudete-sunday-2026/", label: "Gaudete Sunday 2026 (December 13)" },
+    { href: "/blog/advent/", label: "Advent: calendar and how to prepare" },
+    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent" },
+    { href: "/blog/gaudete-sunday/", label: "Gaudete Sunday" },
     { href: READINGS, label: "Mass readings for December 20, 2026" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/christmas-mass-near-me/", label: "Christmas Mass near me" },

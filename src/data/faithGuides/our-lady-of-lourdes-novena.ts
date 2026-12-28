@@ -99,8 +99,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/our-lady-of-lourdes-guide/", label: "Our Lady of Lourdes guide" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },
     { href: "/blog/presentation-of-the-lord-prayer-catholic-guide/", label: "The Presentation of the Lord, February 2" },
-    { href: "/blog/st-joseph-novena/", label: "St. Joseph novena 2027" },
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+    { href: "/blog/st-joseph-novena/", label: "St. Joseph novena" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
   ],
   faqs: [
     { question: "When do you start the Our Lady of Lourdes novena in 2027?", answer: "On Tuesday, February 2, 2027, finishing on Wednesday, February 10, the day before her feast." },

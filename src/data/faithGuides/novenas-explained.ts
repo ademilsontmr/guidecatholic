@@ -46,10 +46,10 @@ const guide: LiturgicalFeastGuide = {
           ["Preparation", "Get ready for a feast, ending on its eve", "[[/blog/catholic-feast-days/pentecost-novena/|Holy Spirit]], [[/blog/christmas-novena/|Christmas]], [[/blog/immaculate-conception/|Immaculate Conception]]"],
           ["Petition", "Ask a saint's intercession for a need", "[[/blog/st-jude-novena-guide/|St. Jude]], [[/blog/st-anthony-novena-lost-things/|St. Anthony]], [[/blog/novena-for-anxiety-catholic/|anxiety]], [[/blog/novena-for-exams-catholic/|exams]]"],
           ["Mourning", "Pray for someone who has died", "[[/blog/novena-for-the-dead-catholic/|novena for the dead]], papal novendiales"],
-          ["Seasonal", "Pray for the dead or a cause at a set time each year", "[[/blog/holy-souls-novena-all-souls-2026/|Holy Souls before All Souls]]"],
+          ["Seasonal", "Pray for the dead or a cause at a set time each year", "[[/blog/holy-souls-novena-all-souls/|Holy Souls before All Souls]]"],
           ["Revelation-based", "Follow a prayer received by a saint", "[[/blog/divine-mercy-novena-guide/|Divine Mercy]] (St. Faustina)"],
           ["Perpetual (weekly)", "One set day each week, without end", "[[/blog/our-lady-of-perpetual-help-novena-guide/|Our Lady of Perpetual Help]] Wednesdays"],
-          ["Extended", "Longer devotions that borrow the name", "[[/blog/54-day-rosary-novena/|54-day Rosary]], [[/blog/st-michaels-lent-46-day-novena/|St. Michael's Lent]], [[/blog/st-andrew-christmas-novena-2026/|St. Andrew]]"],
+          ["Extended", "Longer devotions that borrow the name", "[[/blog/54-day-rosary-novena/|54-day Rosary]], [[/blog/st-michaels-lent-46-day-novena/|St. Michael's Lent]], [[/blog/st-andrew-christmas-novena/|St. Andrew]]"],
         ],
       },
     },
@@ -84,7 +84,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "In ancient Rome, mourning lasted nine days and ended with a rite called the novendiale. Christians kept the custom of praying for the dead on set days and filled it with faith in the resurrection: \"it is a holy and wholesome thought to pray for the dead\" ({{" + CBO + "2-maccabees/12/|2 Maccabees 12:44–46}}). In many Catholic cultures, families still pray the Rosary or have Masses said for nine days after a death, the Filipino pasiyam and the Latin American novenario among them.",
         "The Church keeps the most visible form after a pope dies. Universi Dominici Gregis (1996) provides for nine consecutive days of Masses for the deceased pope, the novendiales, celebrated in Rome before the conclave. The nine days after Pope Francis's death in April 2025 followed this pattern.",
-        "For a person you have lost, see our [[/blog/novena-for-the-dead-catholic/|novena for the dead]], the " + novena("novena-for-the-holy-souls", "Novena for the Holy Souls on CBO") + ", and the November [[/blog/holy-souls-novena-all-souls-2026/|Holy Souls novena]] before All Souls' Day.",
+        "For a person you have lost, see our [[/blog/novena-for-the-dead-catholic/|novena for the dead]], the " + novena("novena-for-the-holy-souls", "Novena for the Holy Souls on CBO") + ", and the November [[/blog/holy-souls-novena-all-souls/|Holy Souls novena]] before All Souls' Day.",
       ],
     },
     {
@@ -123,7 +123,7 @@ const guide: LiturgicalFeastGuide = {
       list: [
         "The 54-day Rosary Novena: six novenas of the Rosary, three in petition and three in thanksgiving, whether or not the prayer seems answered. It is linked to an 1884 account from Naples connected with Our Lady of Pompeii. See the [[/blog/54-day-rosary-novena/|54-day Rosary novena guide]].",
         "St. Michael's Lent: about forty days of prayer and fasting from the Assumption (August 15) to Michaelmas (September 29), kept by St. Francis of Assisi, who received the stigmata on La Verna during it in 1224. See [[/blog/st-michaels-lent-46-day-novena/|how the days are counted]] and the " + novena("st-michaels-lent-novena", "St. Michael's Lent on CBO") + ".",
-        "The St. Andrew Christmas Novena: a short prayer said fifteen times a day from November 30 to Christmas. It is not a novena in the strict sense, but it has been called one for generations. See [[/blog/st-andrew-christmas-novena-2026/|our St. Andrew guide]] and the " + novena("st-andrew-christmas-novena", "prayer on CBO") + ".",
+        "The St. Andrew Christmas Novena: a short prayer said fifteen times a day from November 30 to Christmas. It is not a novena in the strict sense, but it has been called one for generations. See [[/blog/st-andrew-christmas-novena/|our St. Andrew guide]] and the " + novena("st-andrew-christmas-novena", "prayer on CBO") + ".",
         "The Nine First Fridays and the Five First Saturdays, linked to the Sacred Heart and Fatima, which spread the \"novena\" idea across months.",
       ],
     },

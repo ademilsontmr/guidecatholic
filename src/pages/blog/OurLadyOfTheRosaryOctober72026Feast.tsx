@@ -21,20 +21,20 @@ export default function OurLadyOfTheRosaryOctober72026Feast() {
         <title>{"Our Lady of the Rosary October 7, 2026 Feast Guide | Guide Catholic"}</title>
         <meta name="description" content={"Our Lady of the Rosary on October 7, 2026 — Battle of Lepanto, how to pray the Rosary, and October devotion guide for U.S. Catholics."} />
         <meta name="keywords" content={"our lady of the rosary 2026, feast of the rosary october 7, october rosary month, lepanto feast, how to pray rosary catholic"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-2026-feast-day/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-feast-day/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Our Lady of the Rosary (October 7, 2026): Feast Day & How to Pray"}
         description={"Our Lady of the Rosary on October 7, 2026 — Battle of Lepanto, how to pray the Rosary, and October devotion guide for U.S. Catholics."}
-        url="https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-2026-feast-day/"
+        url="https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-feast-day/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "our lady of the rosary 2026", url: "https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-2026-feast-day/" },
+          { name: "our lady of the rosary 2026", url: "https://guidecatholic.com/blog/our-lady-of-the-rosary-october-7-feast-day/" },
         ]}
       />
 
@@ -108,7 +108,7 @@ export default function OurLadyOfTheRosaryOctober72026Feast() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Lepanto and why October 7 matters</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-feast-day">
                 Pope St. Pius V attributed the Christian naval victory at Lepanto to Rosary prayer across Europe. The feast was once called Our Lady of Victory — a reminder that Marian devotion is not passive. Americans facing cultural battles, family fracture, or personal addiction can treat the Rosary as a daily discipline, not a decoration.
               </LinkedText>
 
@@ -116,17 +116,17 @@ export default function OurLadyOfTheRosaryOctober72026Feast() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<ol class=\"list-decimal list-inside text-text space-y-2 mb-6\"><li>Sign of the Cross, Apostles' Creed, Our Father, three Hail Marys, Glory Be.</li><li>Announce the mystery; pray one Our Father, ten Hail Marys, Glory Be; optional Fatima prayer.</li><li>Repeat for five decades; conclude with Hail Holy Queen and optional St. Michael Prayer.</li></ol> Full step-by-step with all mysteries: <a href=\"https://catholicbibleonline.com/prayers/holy-rosary/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online Rosary guide</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Which mysteries on October 7?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-feast-day">
                 Wednesday in Ordinary Time suggests Joyful or Glorious mysteries depending on your custom; many U.S. parishes pray a public Rosary after Mass on the feast. Pick one set and finish it — completeness beats perfection.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">October Rosary month in U.S. parishes</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-feast-day">
                 Forty Hours, living Rosary with school children, and family rosary challenges. Hispanic parishes often crown a statue of Our Lady. Offer one decade in the car if evenings are chaotic.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Rosary promises and realistic expectations</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-the-rosary-october-7-feast-day">
                 Traditional promises linked to the Rosary emphasize perseverance and conversion — not magic. Pray expecting to be changed, not only to change others.
               </LinkedText>
 
@@ -148,7 +148,7 @@ export default function OurLadyOfTheRosaryOctober72026Feast() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="our-lady-of-the-rosary-october-7-2026-feast-day"
+              linkAnswersSlug="our-lady-of-the-rosary-october-7-feast-day"
               faqs={[
                 { question: "When is Our Lady of the Rosary 2026?", answer: "Wednesday, October 7, 2026." },
                 { question: "Why is October rosary month?", answer: "Popular piety plus the October 7 feast anchors Marian prayer all month." },
@@ -157,7 +157,7 @@ export default function OurLadyOfTheRosaryOctober72026Feast() {
                 { question: "What was Lepanto?", answer: "1571 naval battle; Pope Pius V credited victory to Rosary prayer." }
               ]}
             />
-            <RelatedArticles currentSlug="our-lady-of-the-rosary-october-7-2026-feast-day" />
+            <RelatedArticles currentSlug="our-lady-of-the-rosary-october-7-feast-day" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

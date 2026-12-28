@@ -152,7 +152,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Do Sundays count? And other honest questions",
       paragraphs: [
         "The forty days of Lent are counted without the Sundays: from Ash Wednesday to Holy Saturday there are forty-six days, and six of them are Sundays. Sundays are never days of fasting, because every Sunday is a little Easter. The Church, however, has no rule about the personal sacrifice you chose. You may keep it on Sundays or relax it; decide before Lent begins, so you are not deciding with a chocolate bar in your hand. The same goes for solemnities such as Saint Joseph on March 19, 2027.",
-        "If you break your promise, you have not sinned: a Lenten resolution is a voluntary offering, not a vow or a law of the Church. Start again the next morning. Breaking the required fast or abstinence without a good reason is a different matter; the rules are on our [[/blog/ash-wednesday-2026/|fasting and abstinence]] page.",
+        "If you break your promise, you have not sinned: a Lenten resolution is a voluntary offering, not a vow or a law of the Church. Start again the next morning. Breaking the required fast or abstinence without a good reason is a different matter; the rules are on our [[/blog/ash-wednesday-fasting-rules/|fasting and abstinence]] page.",
         "Lent itself ends on the evening of Holy Thursday, March 25, 2027, but most people keep their sacrifice through Good Friday and Holy Saturday, the days of the Paschal fast, and end it at the Easter Vigil or on Easter morning.",
       ],
     },
@@ -160,9 +160,9 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer at the start of Lent",
   prayer: "Lord Jesus, you fasted forty days in the desert and were tempted as we are. I offer you this small sacrifice for Lent. When I miss what I have given up, let me turn to you instead, and let what I save go to those in need. Give me the grace to begin again each time I fail, and bring me with a clean heart to the joy of Easter. Amen.",
   related: [
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027 (February 10)" },
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
-    { href: "/blog/ash-wednesday-2026/", label: "Fasting and abstinence rules" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
+    { href: "/blog/ash-wednesday-fasting-rules/", label: "Fasting and abstinence rules" },
     { href: "/blog/how-to-live-lent/", label: "How to live Lent" },
     { href: "/blog/stations-of-the-cross/", label: "The Stations of the Cross" },
     { href: "/blog/lent-prayers/", label: "Prayers for Lent" },

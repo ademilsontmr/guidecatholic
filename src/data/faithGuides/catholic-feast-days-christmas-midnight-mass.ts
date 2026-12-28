@@ -68,7 +68,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Misa de Gallo, Missa do Galo: the \"Mass of the Rooster\"",
       paragraphs: [
         "In Spain, Portugal, Latin America and Brazil, Midnight Mass is called the Mass of the Rooster: Misa de Gallo in Spanish, Missa do Galo in Portuguese. The name is usually explained by a popular legend that a rooster was the first creature to announce the birth of Christ, crowing at midnight over Bethlehem. Some medieval liturgical books also speak of the night Mass as said \"at cockcrow\" (ad galli cantum), the last watch of the night.",
-        "The name travels with different customs. In Mexico, the Misa de Gallo closes the nine nights of [[/blog/las-posadas-2026/|Las Posadas]]. In the Philippines, \"Misa de Gallo\" usually means the nine dawn Masses before Christmas, also called [[/blog/simbang-gabi-2026/|Simbang Gabi]], while the Christmas night Mass itself is the Noche Buena Mass. In Poland it is the Pasterka, the Shepherds' Mass; in Germany and Austria, the Christmette.",
+        "The name travels with different customs. In Mexico, the Misa de Gallo closes the nine nights of [[/blog/las-posadas/|Las Posadas]]. In the Philippines, \"Misa de Gallo\" usually means the nine dawn Masses before Christmas, also called [[/blog/simbang-gabi/|Simbang Gabi]], while the Christmas night Mass itself is the Noche Buena Mass. In Poland it is the Pasterka, the Shepherds' Mass; in Germany and Austria, the Christmette.",
       ],
     },
     {
@@ -187,7 +187,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Does Midnight Mass fulfill the Christmas obligation?",
       paragraphs: [
         "Yes. Christmas is a holy day of obligation every year in the United States, and the obligation is satisfied by taking part in Mass on the day itself or on the evening before (Code of Canon Law, canon 1248 §1). In 2026 any Christmas Mass from the evening of Thursday, December 24, through Friday, December 25, counts: the Vigil, the Mass during the Night, the Mass at Dawn or the Mass during the Day.",
-        "Two points cause confusion. A Mass on the morning of December 24 is still an Advent weekday Mass and does not count for Christmas. And Christmas does not count for the Sunday after it: Sunday, December 27, 2026, is the [[/blog/holy-family-sunday-prayer-feast-guide/|Feast of the Holy Family]], with its own Sunday obligation. See [[/blog/holy-days-of-obligation-2026-usa/|holy days of obligation in 2026]].",
+        "Two points cause confusion. A Mass on the morning of December 24 is still an Advent weekday Mass and does not count for Christmas. And Christmas does not count for the Sunday after it: Sunday, December 27, 2026, is the [[/blog/holy-family-sunday-prayer-feast-guide/|Feast of the Holy Family]], with its own Sunday obligation. See [[/blog/holy-days-of-obligation-usa/|holy days of obligation]].",
       ],
     },
     {
@@ -196,7 +196,7 @@ const guide: LiturgicalFeastGuide = {
       list: [
         "Arrive early. Midnight Mass is usually less crowded than the early evening family Masses, but the best seats near the crib still go fast, and carols often start well before the hour.",
         "Mind the Eucharistic fast. The fast is one hour before Communion, not before Mass (canon 919). For a midnight Mass, finish eating by about 11:00 p.m.; water and medicine do not break it. See [[/blog/catholic-eucharistic-fast/|the Eucharistic fast]].",
-        "Christmas 2026 is a Friday. Once midnight passes it is the Solemnity of Christmas, and Friday abstinence does not apply on a solemnity (canon 1251). A late Christmas meal with meat after Mass is fine; see [[/blog/can-catholics-eat-meat-on-christmas-2026/|can Catholics eat meat on Christmas 2026]].",
+        "Christmas 2026 is a Friday. Once midnight passes it is the Solemnity of Christmas, and Friday abstinence does not apply on a solemnity (canon 1251). A late Christmas meal with meat after Mass is fine; see [[/blog/can-catholics-eat-meat-on-christmas/|can Catholics eat meat on Christmas 2026]].",
         "Go to confession first. Most parishes add confession times in the last week of Advent, and many people want to receive Communion at Christmas with a clear conscience.",
         "Bringing children. A midnight Mass is late for small children; an evening Vigil Mass is often the better choice. Older children often remember the candles, the dark church and the bells for the rest of their lives.",
         "Coming back after years away? You are welcome. Follow the people around you, use the worship aid, and see [[/blog/who-can-receive-holy-communion/|who can receive Holy Communion]].",
@@ -242,8 +242,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/confession-times-near-me/", label: "Confession times near me before Christmas" },
     { href: "/blog/o-emmanuel-antiphon/", label: "O Emmanuel: the last O Antiphon (December 23)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
-    { href: "/blog/can-catholics-eat-meat-on-christmas-2026/", label: "Can Catholics eat meat on Christmas 2026?" },
-    { href: "/blog/simbang-gabi-2026/", label: "Simbang Gabi: the nine dawn Masses" },
+    { href: "/blog/can-catholics-eat-meat-on-christmas/", label: "Can Catholics eat meat on Christmas?" },
+    { href: "/blog/simbang-gabi/", label: "Simbang Gabi: the nine dawn Masses" },
   ],
   faqs: [
     {

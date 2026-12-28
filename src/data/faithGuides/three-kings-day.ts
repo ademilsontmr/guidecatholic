@@ -156,11 +156,11 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A family prayer for Three Kings Day",
   prayer: "Lord Jesus, the Kings followed your star from far away and knelt before you with Mary your mother. Bless our family on this Three Kings Day. Thank you for the gifts we have received; make us generous to those who have little. Receive the gold of our love, the incense of our prayer and the myrrh of our sacrifices, and guide us always by your light. Holy Kings, Caspar, Melchior and Balthasar, pray for us. Amen.",
   related: [
-    { href: "/blog/epiphany/", label: "Epiphany 2027: date, meaning and Mass" },
+    { href: "/blog/epiphany/", label: "Epiphany: date, meaning and Mass" },
     { href: "/blog/three-wise-men/", label: "The Three Wise Men and the Star" },
     { href: "/blog/epiphany-prayer-three-kings-house-blessing/", label: "Epiphany prayer and chalk blessing" },
     { href: "/blog/12-days-of-christmas/", label: "The 12 Days of Christmas" },
-    { href: "/blog/las-posadas-2026/", label: "Las Posadas" },
+    { href: "/blog/las-posadas/", label: "Las Posadas" },
     { href: "/blog/presentation-of-the-lord-prayer-catholic-guide/", label: "The Presentation of the Lord (Candlemas), February 2" },
   ],
   faqs: [

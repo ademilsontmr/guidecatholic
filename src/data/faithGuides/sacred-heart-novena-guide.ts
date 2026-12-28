@@ -131,7 +131,7 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/litany-of-the-sacred-heart/", label: "Litany of the Sacred Heart" },
     { href: "/blog/sacred-heart-promises/", label: "The promises of the Sacred Heart" },
-    { href: "/blog/catholic-feast-days/sacred-heart/", label: "Sacred Heart 2027 (June 4)" },
+    { href: "/blog/catholic-feast-days/sacred-heart/", label: "Sacred Heart" },
     { href: "/blog/catholic-feast-days/sacred-heart-first-friday/", label: "The First Friday devotion" },
     { href: "/blog/st-padre-pio-novena-healing/", label: "St. Padre Pio novena" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },

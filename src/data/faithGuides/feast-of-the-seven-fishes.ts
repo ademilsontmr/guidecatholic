@@ -127,7 +127,7 @@ const guide: LiturgicalFeastGuide = {
       id: "friday",
       heading: "What about meat on Christmas Day?",
       paragraphs: [
-        `Christmas Day is a solemnity and a holy day of obligation, so meat is always allowed, even when December 25 is a Friday. St. Paul VI's norms ask for abstinence on Fridays that do "not fall on a day of obligation" ({{${PAENITEMINI}|Paenitemini, norm II}}). For the details, see [[/blog/can-catholics-eat-meat-on-christmas-2026/|can Catholics eat meat on Christmas?]]`,
+        `Christmas Day is a solemnity and a holy day of obligation, so meat is always allowed, even when December 25 is a Friday. St. Paul VI's norms ask for abstinence on Fridays that do "not fall on a day of obligation" ({{${PAENITEMINI}|Paenitemini, norm II}}). For the details, see [[/blog/can-catholics-eat-meat-on-christmas/|can Catholics eat meat on Christmas?]]`,
       ],
     },
     {
@@ -145,7 +145,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/christmas-eve-prayer-vigil-creche-guide/", label: "Christmas Eve prayer at the crib" },
     { href: "/blog/catholic-feast-days/christmas-midnight-mass/", label: "Midnight Mass: meaning and what to expect" },
     { href: "/blog/prayer-before-christmas-dinner-catholic-grace/", label: "Prayer before Christmas dinner" },
-    { href: "/blog/can-catholics-eat-meat-on-christmas-2026/", label: "Can Catholics eat meat on Christmas?" },
+    { href: "/blog/can-catholics-eat-meat-on-christmas/", label: "Can Catholics eat meat on Christmas?" },
     { href: "/blog/catholic-christmas-traditions/", label: "Catholic Christmas traditions" },
     { href: "/blog/malocchio-prayer-evil-eye-catholic/", label: "The malocchio prayer and Christmas Eve" },
     { href: `${CBO_BLOG}christmas-eve-prayer-vigil-creche-guide/`, label: "Christmas Eve vigil prayers on Catholic Bible Online" },

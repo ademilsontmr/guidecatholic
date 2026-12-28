@@ -27,20 +27,20 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
           name="keywords"
           content="month of the holy rosary, october rosary catholic, our lady of the rosary 2026, feast of our lady of the rosary, how to pray the rosary october, rosary october devotion"
         />
-        <link rel="canonical" href="https://guidecatholic.com/blog/october-month-of-the-holy-rosary-2026/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/october-month-of-the-holy-rosary/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title="October Month of the Holy Rosary 2026: Feast & How to Pray"
         description="October is the Month of the Holy Rosary, with Our Lady of the Rosary on October 7, 2026: history, daily prayer, mysteries schedule, and family devotion."
-        url="https://guidecatholic.com/blog/october-month-of-the-holy-rosary-2026/"
+        url="https://guidecatholic.com/blog/october-month-of-the-holy-rosary/"
         datePublished="2026-07-30"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "Month of the Holy Rosary", url: "https://guidecatholic.com/blog/october-month-of-the-holy-rosary-2026/" },
+          { name: "Month of the Holy Rosary", url: "https://guidecatholic.com/blog/october-month-of-the-holy-rosary/" },
         ]}
       />
 
@@ -92,20 +92,20 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
               </div>
               <BlogArticleAd slot="1906776249" />
 
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 Search interest in the Rosary rises every fall in the United States as parishes promote October devotion, schools begin Rosary clubs, and families return to a school-year rhythm of prayer. This guide explains why October belongs to the Rosary, what happens on October 7, and how to pray it well — whether you are a beginner or returning after years away.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Why October Is the Month of the Holy Rosary</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 Pope Leo XIII repeatedly urged October Rosary devotion in the late nineteenth century, calling the Rosary a weapon of prayer for the Church. The feast itself commemorates the Christian victory at Lepanto (October 7, 1571), which Pope St. Pius V attributed to the Rosary prayed across Europe. Over time, the feast — once called Our Lady of Victory — became Our Lady of the Rosary, and the whole month took on Marian character.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 The Church does not treat the Rosary as magic. It is vocal prayer joined to meditation on the life of Christ through Mary&apos;s eyes. St. John Paul II called it his favorite prayer and added the Luminous Mysteries in 2002 so the Rosary would include Christ&apos;s public ministry.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Our Lady of the Rosary — October 7, 2026</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 In 2026, the Memorial of Our Lady of the Rosary is Wednesday, October 7. It is not a holy day of obligation in the United States, but many parishes offer special Masses, public Rosaries, and processions. Mark it on your calendar: attend Mass if you can, pray a full five decades, and invite one person who has never prayed the Rosary with you.
               </LinkedText>
 
@@ -150,7 +150,7 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
                   </tbody>
                 </table>
               </div>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 This schedule is customary, not obligatory. You may pray any set of mysteries any day. Beginners often start with one decade after dinner; the habit matters more than perfection.
               </LinkedText>
 
@@ -170,12 +170,12 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
                 <li>Repeat for five decades.</li>
                 <li>Conclude with Hail, Holy Queen and the optional St. Michael prayer.</li>
               </ol>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 For a full mystery-by-mystery guide with every prayer text, see our complete Rosary guide on Guide Catholic. October is the ideal month to move from &quot;I should pray the Rosary&quot; to &quot;I pray the Rosary.&quot;
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Family &amp; Parish Ideas for October</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="october-month-of-the-holy-rosary">
                 Pray one decade in the car on the way to school. Place a Rosary and small Marian image on the dinner table. Join a parish living Rosary or October Wednesday devotion. Men&apos;s groups, moms&apos; groups, and RCIA classes often adopt the Rosary in October — invite someone new. Pope Francis has repeatedly asked for the Rosary for peace; offer yours for that intention throughout the month.
               </LinkedText>
 
@@ -189,7 +189,7 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
               </div>
 
             <BlogFAQ
-              linkAnswersSlug="october-month-of-the-holy-rosary-2026"
+              linkAnswersSlug="october-month-of-the-holy-rosary"
               faqs={[
                 {
                   question: "Why is October the Month of the Holy Rosary?",
@@ -218,7 +218,7 @@ export default function OctoberMonthOfTheHolyRosaryGuide() {
               ]}
             />
 
-            <RelatedArticles currentSlug="october-month-of-the-holy-rosary-2026" />
+            <RelatedArticles currentSlug="october-month-of-the-holy-rosary" />
 
             <ArticleBottomCTA
               title="Ready to deepen your prayer life this October?"

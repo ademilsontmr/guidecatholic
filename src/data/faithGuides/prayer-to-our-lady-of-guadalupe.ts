@@ -140,7 +140,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "Prayer to Our Lady of Guadalupe",
   prayer: "Holy Mary of Guadalupe, Mother of the true God and our Mother, you came to Tepeyac to show your love to all who seek you. Like Juan Diego, I come to you small and in need. Take into your hands my family, my sorrows and my hopes. Teach me to trust as he trusted and to do whatever your Son tells me. Bring all of us, under your mantle, to Jesus, who lives and reigns for ever and ever. Amen.",
   related: [
-    { href: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe 2026: story and feast" },
+    { href: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe: story and feast" },
     { href: "/blog/our-lady-of-guadalupe-novena-guide/", label: "Our Lady of Guadalupe novena" },
     { href: "/blog/our-lady-of-guadalupe-patroness-americas/", label: "Patroness of the Americas" },
     { href: "/blog/miracle-of-guadalupe-science/", label: "The tilma and science" },

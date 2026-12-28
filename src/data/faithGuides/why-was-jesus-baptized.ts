@@ -91,7 +91,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer at the Jordan",
   prayer: "Lord Jesus, you went down into the Jordan though you had no sin, and stood in line with sinners to carry our burden. Thank you for making the waters holy and for the day of my baptism, when the Father called me his child. Pour out your Holy Spirit on me again, so that I may live as a beloved son or daughter of God and follow you to the end. Amen.",
   related: [
-    { href: "/blog/baptism-of-the-lord-prayer-feast-guide/", label: "The Baptism of the Lord (January 10, 2027)" },
+    { href: "/blog/baptism-of-the-lord-prayer-feast-guide/", label: "The Baptism of the Lord" },
     { href: "/blog/catholic-baptism-explained/", label: "Catholic baptism explained" },
     { href: "/blog/luminous-mysteries-of-the-rosary/", label: "The Luminous Mysteries" },
     { href: "/blog/what-is-the-holy-trinity/", label: "What is the Holy Trinity?" },

@@ -95,7 +95,7 @@ const guide: LiturgicalFeastGuide = {
       id: "feast",
       heading: "The Ascension in the Church year",
       paragraphs: [
-        "The Church celebrates the Ascension as a solemnity on the fortieth day of Easter, a Thursday. In 2027 that is May 6. Most U.S. dioceses move it to the following Sunday, May 9, with the bishops' permission; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation in either case. Our [[/blog/catholic-feast-days/ascension/|Ascension feast day guide]] covers the Mass, the readings and the customs, and [[/blog/holy-days-of-obligation-2027-usa/|Holy Days of Obligation 2027]] lists the other dates.",
+        "The Church celebrates the Ascension as a solemnity on the fortieth day of Easter, a Thursday. In 2027 that is May 6. Most U.S. dioceses move it to the following Sunday, May 9, with the bishops' permission; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation in either case. Our [[/blog/catholic-feast-days/ascension/|Ascension feast day guide]] covers the Mass, the readings and the customs, and [[/blog/holy-days-of-obligation-usa/|Holy Days of Obligation 2027]] lists the other dates.",
         "In Year B, as in 2027, the readings are Acts 1:1–11, Psalm 47 (\"God mounts his throne amid shouts of joy\"), Ephesians 1:17–23 or 4:1–13, and Mark 16:15–20. Year A reads Matthew 28:16–20 and Year C reads Luke 24:46–53.",
         "The Ascension is also the second of the [[/blog/glorious-mysteries-of-the-rosary/|Glorious Mysteries of the Rosary]], prayed on Wednesdays and Sundays, with the fruit of hope and the desire for heaven.",
       ],
@@ -124,12 +124,12 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer on the Ascension",
   prayer: "Lord Jesus Christ, you went up to the Father in glory and took our human nature with you. Do not let us stand looking at the sky, but send us your Holy Spirit, so that we may be your witnesses at home, at work and to the ends of the earth. Keep our hearts where you are, at the right hand of the Father, until you come again. Amen.",
   related: [
-    { href: "/blog/catholic-feast-days/ascension/", label: "Ascension of the Lord 2027: Mass, readings and traditions" },
-    { href: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy Days of Obligation 2027 (USA)" },
+    { href: "/blog/catholic-feast-days/ascension/", label: "Ascension of the Lord: Mass, readings and traditions" },
+    { href: "/blog/holy-days-of-obligation-usa/", label: "Holy Days of Obligation (USA)" },
     { href: "/blog/catholic-feast-days/pentecost-novena/", label: "Novena to the Holy Spirit" },
     { href: "/blog/pentecost-sunday/", label: "Pentecost Sunday" },
     { href: "/blog/glorious-mysteries-of-the-rosary/", label: "The Glorious Mysteries of the Rosary" },
-    { href: "/blog/catholic-easter/", label: "Easter 2027" },
+    { href: "/blog/catholic-easter/", label: "Easter" },
   ],
   faqs: [
     { question: "Where is the Ascension of Jesus in the Bible?", answer: "Luke 24:50–53, Acts 1:1–11 and Mark 16:19–20. John 20:17 announces it, and Ephesians 4:8–10, 1 Timothy 3:16 and Hebrews 9:24 refer to it." },

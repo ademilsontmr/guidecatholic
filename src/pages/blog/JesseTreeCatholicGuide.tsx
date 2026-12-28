@@ -191,7 +191,7 @@ export default function JesseTreeCatholicGuide() {
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
                 See the{" "}
-                <Link to="/blog/immaculate-conception/" className={linkClass}>Immaculate Conception 2026 guide</Link>
+                <Link to="/blog/immaculate-conception/" className={linkClass}>Immaculate Conception guide</Link>
                 {", "}
                 <Link to="/blog/our-lady-of-guadalupe/" className={linkClass}>Our Lady of Guadalupe on December 12</Link>
                 {" and "}
@@ -265,7 +265,7 @@ export default function JesseTreeCatholicGuide() {
                 For the wreath itself, including the blessing and weekly prayers, see{" "}
                 <Link to="/blog/advent-wreath-prayers-blessing-catholic-guide/" className={linkClass}>Advent wreath prayers and blessing</Link>
                 {", and for the whole season, our "}
-                <Link to="/blog/advent/" className={linkClass}>Advent 2026 guide</Link>.
+                <Link to="/blog/advent/" className={linkClass}>Advent guide</Link>.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">After Christmas</h2>

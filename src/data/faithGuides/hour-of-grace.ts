@@ -134,7 +134,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer to close the Hour of Grace",
   prayer: "Mary, Mystical Rose, conceived without sin, on this day of your Immaculate Conception I give this hour to God. Obtain for me true sorrow for my sins and a heart that prays. I place before you those I love who are far from your Son. Bring them home to him, as you brought the servants at Cana to listen to him. Do not let me ask for graces and forget the Giver. Lead me always to Jesus, who alone saves. Amen.",
   related: [
-    { href: "/blog/immaculate-conception/", label: "The Immaculate Conception 2026" },
+    { href: "/blog/immaculate-conception/", label: "The Immaculate Conception" },
     { href: "/blog/psalm-51/", label: "Psalm 51 (the Miserere): text and meaning" },
     { href: READINGS, label: "Mass readings for December 8, 2026" },
     { href: "/blog/apparitions-of-our-lady/", label: "Apparitions of Our Lady" },

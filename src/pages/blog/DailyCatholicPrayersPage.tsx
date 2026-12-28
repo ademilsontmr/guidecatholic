@@ -309,7 +309,7 @@ export default function DailyCatholicPrayersPage() {
                 Attend{" "}
                 <Link to="/blog/sunday-mass/" className="text-accent font-semibold underline underline-offset-2">Mass on Sundays</Link>{" "}
                 and on{" "}
-                <Link to="/blog/holy-days-of-obligation-2026-usa/" className="text-accent font-semibold underline underline-offset-2">holy days of obligation</Link>,
+                <Link to="/blog/holy-days-of-obligation-usa/" className="text-accent font-semibold underline underline-offset-2">holy days of obligation</Link>,
                 and rest from work that gets in the way of worship. A serious reason, such as illness or the care of an infant, can excuse. Convenience does not.
               </li>
               <li>

@@ -28,20 +28,20 @@ export default function Michaelmas2026WhenIsIt() {
           name="keywords"
           content="michaelmas 2026, when is michaelmas 2026, michaelmas date 2026, what is michaelmas, feast of st michael 2026, september 29 2026 catholic"
         />
-        <link rel="canonical" href="https://guidecatholic.com/blog/michaelmas-2026-when-is-it/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/michaelmas-when-is-it/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title="Michaelmas 2026: When Is It? (September 29 Date)"
         description="Michaelmas 2026 is Tuesday, September 29 — the Feast of St. Michael, Gabriel & Raphael. Date, meaning, Mass, and how American Catholics celebrate Michaelmas."
-        url="https://guidecatholic.com/blog/michaelmas-2026-when-is-it/"
+        url="https://guidecatholic.com/blog/michaelmas-when-is-it/"
         datePublished="2026-08-06"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "Michaelmas 2026", url: "https://guidecatholic.com/blog/michaelmas-2026-when-is-it/" },
+          { name: "Michaelmas 2026", url: "https://guidecatholic.com/blog/michaelmas-when-is-it/" },
         ]}
       />
 
@@ -96,12 +96,12 @@ export default function Michaelmas2026WhenIsIt() {
               <StMichaelCboCTA />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When Is Michaelmas 2026?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-when-is-it">
                 <strong>Tuesday, September 29, 2026.</strong> The date is fixed every year on the Roman calendar — unlike Easter, Michaelmas does not move. In 2026 it falls on a weekday, so many American Catholics will celebrate at a weekday Mass or with private prayer at home if they cannot attend.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What Does &quot;Michaelmas&quot; Mean?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-when-is-it">
                 &quot;Michaelmas&quot; (pronounced MIC-uhl-mus) combines <em>Michael</em> + <em>mass</em> — the Mass of St. Michael — similar to how Christmas names Christ&apos;s Mass. In medieval England and Ireland it was one of the four quarter days when rents were paid and harvest accounts settled. American Catholics today use the term mainly in parish bulletins, school calendars, and traditional devotions.
               </LinkedText>
 
@@ -109,8 +109,8 @@ export default function Michaelmas2026WhenIsIt() {
               <p className="text-text leading-relaxed mb-6">
                 They are the same liturgical feast. The Church&apos;s official name is the{" "}
                 <strong>Feast of Saints Michael, Gabriel, and Raphael, Archangels</strong>. &quot;Michaelmas&quot; emphasizes St. Michael; the full feast honors all three archangels named in Scripture. For a complete 2026 guide with prayers and Scripture, see our{" "}
-                <Link to="/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" className="text-accent underline underline-offset-2">
-                  Feast of the Archangels 2026 guide
+                <Link to="/blog/feast-of-archangels-michaelmas-september-29-guide/" className="text-accent underline underline-offset-2">
+                  Feast of the Archangels guide
                 </Link>
                 .
               </p>
@@ -134,14 +134,14 @@ export default function Michaelmas2026WhenIsIt() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Michaelmas 2026 and St. Michael&apos;s Lent</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-when-is-it">
                 For many U.S. Catholics, Michaelmas 2026 is the finish line of St. Michael&apos;s Lent (August 15–September 29). If you have been praying the seasonal novena, plan Mass on September 29 and thank God for grace received. New to the season? Start with our{" "}
-                <Link to="/blog/st-michael-lent-guide/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent 2026 hub</Link>
+                <Link to="/blog/st-michael-lent-guide/" className="text-accent underline underline-offset-2">St Michael&apos;s Lent hub</Link>
                 {" "}and the daily prayer pages on <StMichaelCboLink />.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Customs: food, schools, and quarter days</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-when-is-it">
                 Historically Michaelmas marked harvest accounts in Britain and Ireland. Some families still serve roast goose or blackberry desserts (folk tales say blackberries go bitter after Michaelmas). American Catholic schools may note the feast in September calendars. Keep customs light; prioritize Mass and the St. Michael Prayer over food nostalgia.
               </LinkedText>
 
@@ -154,14 +154,14 @@ export default function Michaelmas2026WhenIsIt() {
               </ul>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">After Michaelmas: Guardian Angels</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-2026-when-is-it">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="michaelmas-when-is-it">
                 Three days later, October 2 honors Guardian Angels. A simple September 29–October 2 trilogy — Archangels, then personal guardian — forms a short angelic devotion for families after St. Michael&apos;s Lent ends.
               </LinkedText>
 
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="michaelmas-2026-when-is-it"
+              linkAnswersSlug="michaelmas-when-is-it"
               faqs={[
                 { question: "When is Michaelmas 2026?", answer: "Tuesday, September 29, 2026 — the Feast of Saints Michael, Gabriel, and Raphael." },
                 { question: "Is Michaelmas a holy day of obligation?", answer: "No, not in U.S. Latin Rite dioceses. Catholics are encouraged to attend Mass but are not bound under sin if they miss it without serious reason." },
@@ -170,7 +170,7 @@ export default function Michaelmas2026WhenIsIt() {
                 { question: "Is Michaelmas the same as St. Michael's Lent?", answer: "No. St. Michael's Lent is a 40-day devotion from August 15 to September 29. Michaelmas is the feast day that closes that season." },
               ]}
             />
-            <RelatedArticles currentSlug="michaelmas-2026-when-is-it" />
+            <RelatedArticles currentSlug="michaelmas-when-is-it" />
             <ArticleBottomCTA title="Live the Church calendar in 2026" description="Take our free quiz for a personalized plan to grow in prayer, Mass, and Catholic devotion." />
           </div>
         </article>

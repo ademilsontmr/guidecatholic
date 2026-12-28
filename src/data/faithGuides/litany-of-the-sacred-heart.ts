@@ -149,7 +149,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/sacred-heart-devotion-complete-guide/", label: "Sacred Heart devotion: complete guide" },
     { href: "/blog/sacred-heart-promises/", label: "The 12 promises of the Sacred Heart" },
     { href: "/blog/sacred-heart-novena-guide/", label: "Sacred Heart novena" },
-    { href: "/blog/catholic-feast-days/sacred-heart/", label: "Sacred Heart 2027 (June 4)" },
+    { href: "/blog/catholic-feast-days/sacred-heart/", label: "Sacred Heart" },
     { href: "/blog/litany-of-loreto-catholic/", label: "The Litany of Loreto" },
     { href: "/blog/litany-of-the-saints-catholic/", label: "The Litany of the Saints" },
   ],

@@ -91,7 +91,7 @@ export default function SaintAndreBessette() {
             </p>
             <p className="text-text leading-relaxed mb-6">
               Search results mix him up with two other Andrews. Saint Andrew the Apostle is the brother of Peter, the fisherman of the Gospels, whose feast is November 30. The{" "}
-              <Link to="/blog/st-andrew-christmas-novena-2026/" className="text-accent font-semibold underline underline-offset-2">Saint Andrew Christmas novena</Link>{" "}
+              <Link to="/blog/st-andrew-christmas-novena/" className="text-accent font-semibold underline underline-offset-2">Saint Andrew Christmas novena</Link>{" "}
               belongs to that apostle and to Advent. André Bessette is the Quebec brother of the twentieth century. If you came here for the Christmas prayer, use that other page. If you came for the porter of Montreal, stay.
             </p>
 

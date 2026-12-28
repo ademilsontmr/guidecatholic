@@ -103,10 +103,10 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the Easter Vigil",
   prayer: "Lord God, on this most sacred night you brought your people out of darkness into your wonderful light. As we see the new fire and hear your word, renew in us the grace of our baptism. Strengthen those who are baptized tonight, and let us all rise with Christ to walk in newness of life. Alleluia. Through Christ our Lord. Amen.",
   related: [
-    { href: "/blog/what-is-holy-week-catholic/", label: "Holy Week 2027, day by day" },
-    { href: "/blog/catholic-easter/", label: "Easter 2027" },
-    { href: "/blog/good-friday-prayers/", label: "Good Friday 2027 prayers" },
-    { href: "/blog/palm-sunday-catholic-guide/", label: "Palm Sunday 2027" },
+    { href: "/blog/what-is-holy-week-catholic/", label: "Holy Week, day by day" },
+    { href: "/blog/catholic-easter/", label: "Easter" },
+    { href: "/blog/good-friday-prayers/", label: "Good Friday prayers" },
+    { href: "/blog/palm-sunday-catholic-guide/", label: "Palm Sunday" },
     { href: "/blog/catholic-baptism-explained/", label: "Catholic baptism explained" },
   ],
   faqs: [

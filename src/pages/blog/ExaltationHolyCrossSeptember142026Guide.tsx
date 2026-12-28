@@ -21,20 +21,20 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
         <title>{"Holy Cross Day 2026 (Sept 14): Exaltation of the Cross Guide | Guide Catholic"}</title>
         <meta name="description" content={"Holy Cross Day / Exaltation of the Holy Cross 2026 — September 14 date, meaning, Mass, veneration, and how U.S. Catholics keep the feast."} />
         <meta name="keywords" content={"holy cross day 2026, exaltation of the holy cross 2026, feast of the holy cross 2026, exaltation of the cross 2026, holy cross feast 2026"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-2026-guide/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Exaltation of the Holy Cross (September 14, 2026): Catholic Feast Guide"}
         description={"Exaltation of the Holy Cross on September 14, 2026 — history of the feast, veneration, Mass, and what U.S. Catholics do on this solemnity."}
-        url="https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-2026-guide/"
+        url="https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-guide/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "exaltation of the holy cross 2026", url: "https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-2026-guide/" },
+          { name: "exaltation of the holy cross 2026", url: "https://guidecatholic.com/blog/exaltation-of-holy-cross-september-14-guide/" },
         ]}
       />
 
@@ -114,7 +114,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Tradition holds that Emperor Constantine's mother, St. Helena, found the True Cross in the 4th century. The Church dedicated September 14 to both the discovery and the dedication of the Church of the Holy Sepulcher. American Catholics need not treat the story as archaeology alone — it is a feast of <em>triumph</em>: what looked like defeat became victory." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Theology of the Cross in one paragraph</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="exaltation-of-holy-cross-september-14-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="exaltation-of-holy-cross-september-14-guide">
                 The Cross is not merely a symbol of suffering but the tree of life restored. Galatians 6:14, 1 Corinthians 1:18, and John 3:14–15 frame the day's readings. Christ's exaltation on the Cross exalts mercy: God enters our death to destroy death.
               </LinkedText>
 
@@ -148,7 +148,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="exaltation-of-holy-cross-september-14-2026-guide"
+              linkAnswersSlug="exaltation-of-holy-cross-september-14-guide"
               faqs={[
                 { question: "When is Exaltation of the Holy Cross 2026?", answer: "Sunday, September 14, 2026." },
                 { question: "Is it a Holy Day of Obligation?", answer: "When it falls on Sunday, you fulfill obligation through Sunday Mass." },
@@ -157,7 +157,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
                 { question: "Where is a full feast guide with prayers?", answer: "Catholic Bible Online publishes a September 14, 2026 Holy Cross guide." }
               ]}
             />
-            <RelatedArticles currentSlug="exaltation-of-holy-cross-september-14-2026-guide" />
+            <RelatedArticles currentSlug="exaltation-of-holy-cross-september-14-guide" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

@@ -24,7 +24,7 @@ const guide: LiturgicalFeastGuide = {
   timeline: [
     { when: "Sunday, November 29", what: "First Sunday of Advent. Bless the wreath and light the first violet candle." },
     { when: "Sunday, December 6", what: "[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]. Light the first candle and the second violet one." },
-    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday-2026/|Gaudete Sunday]]. Add the pink candle, so three are burning." },
+    { when: "Sunday, December 13", what: "[[/blog/gaudete-sunday/|Gaudete Sunday]]. Add the pink candle, so three are burning." },
     { when: "Sunday, December 20", what: "[[/blog/fourth-sunday-of-advent/|Fourth Sunday of Advent]]. Light the last violet candle; all four burn." },
     { when: "Thursday, December 24", what: "Christmas Eve. Where the custom is kept, the white Christ candle in the center is lit." },
   ],
@@ -63,7 +63,7 @@ const guide: LiturgicalFeastGuide = {
       id: "pink",
       heading: "Why one Advent candle is pink",
       paragraphs: [
-        `The pink candle belongs to the Third Sunday of Advent, [[/blog/gaudete-sunday-2026/|Gaudete Sunday]], named for the first word of its entrance antiphon: "Rejoice in the Lord always... the Lord is near" ({{${CBO}philippians/4/|Philippians 4:4–5}}). On that day the priest may wear rose instead of violet. The violet of Advent lightens, halfway through the season, because Christmas is close.`,
+        `The pink candle belongs to the Third Sunday of Advent, [[/blog/gaudete-sunday/|Gaudete Sunday]], named for the first word of its entrance antiphon: "Rejoice in the Lord always... the Lord is near" ({{${CBO}philippians/4/|Philippians 4:4–5}}). On that day the priest may wear rose instead of violet. The violet of Advent lightens, halfway through the season, because Christmas is close.`,
         "Rose is used only twice a year, on Gaudete Sunday and on Laetare Sunday in Lent. Strictly, the color is rose, a muted pink. In everyday speech nearly everyone says pink, and that is what most candle sellers call it.",
       ],
     },
@@ -133,10 +133,10 @@ const guide: LiturgicalFeastGuide = {
   prayer: "Lord Jesus, light of the world, as we light these candles week by week, let your light grow in our home. In the violet of waiting, make us patient. In the rose of Gaudete, make us glad. When all the candles burn, find us ready to welcome you at Christmas. Come, Lord Jesus. Amen.",
   related: [
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath blessing and prayers" },
-    { href: "/blog/advent/", label: "Advent 2026: calendar and how to prepare" },
-    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent 2026 (December 6)" },
-    { href: "/blog/gaudete-sunday-2026/", label: "Gaudete Sunday 2026: the pink candle" },
-    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent 2026 (December 20)" },
+    { href: "/blog/advent/", label: "Advent: calendar and how to prepare" },
+    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent" },
+    { href: "/blog/gaudete-sunday/", label: "Gaudete Sunday: the pink candle" },
+    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent" },
     { href: "/blog/advent-prayers/", label: "Advent prayers for each week" },
   ],
   faqs: [

@@ -131,7 +131,7 @@ const guide: LiturgicalFeastGuide = {
       id: "other-novenas",
       heading: "How this novena relates to other Christmas prayers",
       paragraphs: [
-        "Several devotions share these days, and they combine well. The [[/blog/st-andrew-christmas-novena-2026/|St. Andrew Christmas prayer]] is said fifteen times a day from November 30 to Christmas; if you have been praying it, simply add it to the evening novena. The Novena of Trust to the Divine Infant Jesus is also prayed from December 16 to 24, and families devoted to the Child Jesus often pray its short prayer after the antiphon.",
+        "Several devotions share these days, and they combine well. The [[/blog/st-andrew-christmas-novena/|St. Andrew Christmas prayer]] is said fifteen times a day from November 30 to Christmas; if you have been praying it, simply add it to the evening novena. The Novena of Trust to the Divine Infant Jesus is also prayed from December 16 to 24, and families devoted to the Child Jesus often pray its short prayer after the antiphon.",
         "For a prayer composed for each of the nine days, and the history of Simbang Gabi, Las Posadas and the Novena de Aguinaldos, see our complete [[/blog/christmas-novena/|Christmas Novena guide]]. To pray with a different text each day on your phone, use the " + `{{${CBO_CHRISTMAS_NOVENA}|Christmas Novena on Catholic Bible Online}}` + ".",
       ],
     },
@@ -140,7 +140,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "Where the novena leads",
       paragraphs: [
         "The novena is not an end in itself: it leads to the altar. It ends at Mass on Christmas Eve or Christmas Day, and many parishes add confession times this week, which makes confession part of the novena's preparation. Find a schedule with [[/blog/christmas-mass-near-me/|Christmas Mass near me]] and see the [[/blog/catholic-christmas/|Catholic Christmas 2026 guide]].",
-        "Christmas 2026 falls on a Friday, but [[/blog/can-catholics-eat-meat-on-christmas-2026/|meat is allowed on Christmas]] because it is a solemnity. And the prayer does not stop on December 25: the feast continues through the [[/blog/12-days-of-christmas/|Twelve Days of Christmas]], so the candle you lit for the novena can keep burning until the Epiphany.",
+        "Christmas 2026 falls on a Friday, but [[/blog/can-catholics-eat-meat-on-christmas/|meat is allowed on Christmas]] because it is a solemnity. And the prayer does not stop on December 25: the feast continues through the [[/blog/12-days-of-christmas/|Twelve Days of Christmas]], so the candle you lit for the novena can keep burning until the Epiphany.",
       ],
     },
   ],
@@ -152,7 +152,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/novena-de-aguinaldos/", label: "Novena de Aguinaldos in English" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath prayers" },
-    { href: "/blog/catholic-christmas/", label: "Catholic Christmas 2026" },
+    { href: "/blog/catholic-christmas/", label: "Catholic Christmas" },
     { href: "/blog/christmas-mass-near-me/", label: "Christmas Mass near me" },
     { href: "/blog/12-days-of-christmas/", label: "The 12 Days of Christmas" },
   ],

@@ -136,7 +136,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/christmas-novena/", label: "The Christmas Novena: a prayer for each day" },
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath prayers" },
     { href: "/blog/fourth-sunday-of-advent/", label: "The Fourth Sunday of Advent" },
-    { href: "/blog/catholic-christmas/", label: "Catholic Christmas 2026" },
+    { href: "/blog/catholic-christmas/", label: "Catholic Christmas" },
   ],
   faqs: [
     { question: "What is O Sapientia?", answer: "The first of the seven O Antiphons, sung on December 17 at Evening Prayer before the Magnificat. It calls Christ \"O Wisdom\" and asks him to come and teach us the way of prudence." },

@@ -277,7 +277,7 @@ export default function PatronSaintOfAnimals() {
               <ul className="list-disc pl-6 text-text space-y-3 mb-6">
                 <li>
                   <strong>Look for a Blessing of Animals around October 4.</strong> Many US parishes, Franciscan friaries and Catholic schools hold one on or near the feast of St. Francis, often on the weekend closest to it, outdoors on the church lawn or in the parking lot. Check your parish bulletin in late September. Our{" "}
-                  <Link to="/blog/st-francis-blessing-of-animals-october-4-2026/" className={linkClass}>Blessing of the Animals guide</Link>{" "}
+                  <Link to="/blog/st-francis-blessing-of-animals-october-4/" className={linkClass}>Blessing of the Animals guide</Link>{" "}
                   explains what to expect.
                 </li>
                 <li>

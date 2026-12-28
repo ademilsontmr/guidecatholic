@@ -96,11 +96,11 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for Christian unity in Lent",
   prayer: "Lord Jesus, you fasted forty days for us and prayed that all your disciples may be one. As Christians of many traditions walk toward Easter, gather us around your Cross. Teach us to pray, to fast and to give, and bring us one day to share one table at the feast of your Resurrection. Amen.",
   related: [
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
     { href: "/blog/difference-between-catholic-and-christian/", label: "Difference between Catholic and Christian" },
     { href: "/blog/catholic-vs-protestant-differences/", label: "Catholic vs. Protestant differences" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
   ],
   faqs: [
     { question: "Is Lent only for Catholics?", answer: "No. Orthodox Christians, Anglicans, Lutherans, Methodists and many other Christians keep Lent too." },

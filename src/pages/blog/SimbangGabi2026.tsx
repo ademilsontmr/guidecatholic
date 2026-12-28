@@ -14,7 +14,7 @@ import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
-const SLUG = "simbang-gabi-2026";
+const SLUG = "simbang-gabi";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
 const TITLE = "Simbang Gabi 2026 (Dec 16–24): 9-Day Mass Schedule & Gospels";
 const DESCRIPTION =
@@ -257,7 +257,7 @@ export default function SimbangGabi2026() {
               </div>
               <p className="text-text leading-relaxed mb-6">
                 If you want a second novena to carry through Advent, the{" "}
-                <Link to="/blog/st-andrew-christmas-novena-2026/" className={linkClass}>St. Andrew Christmas Novena</Link>
+                <Link to="/blog/st-andrew-christmas-novena/" className={linkClass}>St. Andrew Christmas Novena</Link>
                 {" runs from November 30 to Christmas Eve, and our guide on "}
                 <Link to="/blog/how-to-pray-a-novena-guide/" className={linkClass}>how to pray a novena</Link>
                 {" explains why nine days became the Church’s pattern for waiting in prayer."}

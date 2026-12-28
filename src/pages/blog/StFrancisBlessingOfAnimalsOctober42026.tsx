@@ -21,20 +21,20 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
         <title>{"Blessing of Animals 2026 — St. Francis Oct 4 | Guide Catholic"}</title>
         <meta name="description" content={"St. Francis feast & blessing of animals 2026 is Sunday, Oct 4. Etiquette, Canticle of the Sun, creation care, and U.S. parish tips beyond the photo op."} />
         <meta name="keywords" content={"blessing of the animals 2026, st francis feast day 2026, october 4 st francis, st francis blessing pets"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4-2026/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"St. Francis Feast Day 2026 (Oct 4): Blessing of Animals & How to Keep It"}
         description={"St. Francis feast and blessing of animals 2026 is Sunday, Oct 4. Etiquette, Canticle of the Sun, creation care, and U.S. parish tips beyond the photo op."}
-        url="https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4-2026/"
+        url="https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4/"
         datePublished="2026-09-22"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "blessing of the animals 2026", url: "https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4-2026/" },
+          { name: "blessing of the animals 2026", url: "https://guidecatholic.com/blog/st-francis-blessing-of-animals-october-4/" },
         ]}
       />
 
@@ -113,26 +113,26 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When is St. Francis feast day in 2026?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 St. Francis of Assisi is honored on October 4 every year. In 2026 the memorial falls on a Sunday, so it coincides with the Sunday Mass cycle — the priest may celebrate the Sunday or the optional memorial depending on pastoral judgment and the Ordo. Either way, October 4 remains the day Americans associate with Francis. Parishes often schedule animal blessings after the last Sunday Mass to maximize attendance.
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
                 For full biography and feast theology, read our{" "}
-                <Link to="/blog/st-francis-feast-day-october-4-2026-guide/" className="text-accent underline underline-offset-2">St. Francis Feast Day October 4, 2026 guide</Link>.
+                <Link to="/blog/st-francis-feast-day-october-4-guide/" className="text-accent underline underline-offset-2">St. Francis Feast Day October 4 guide</Link>.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Who was Francis beyond the birdbath?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Francis (1181/2–1226) renounced wealth, rebuilt San Damiano chapel, received the stigmata, and founded the Friars Minor. He kissed lepers, crossed Crusade lines to meet the Sultan, and wrote the first Franciscan Rule approved by the Pope. Creation poetry flows from his poverty and praise of God — not from sentimental nature worship. Teaching kids the real Francis prevents the feast from becoming only pet cosplay.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What is the Blessing of Animals?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 The blessing is a sacramental: the Church asks God to sanctify creatures that serve human good and witness to divine wisdom. Book of Blessings provides formulas for pets and working animals. The rite does not make animals Christian members of the Church; it acknowledges them as good gifts of the Creator. Farmers, police K-9 units, and therapy dogs belong alongside household cats and dogs.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Etiquette for owners at parish blessings</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Leash dogs; carry cats in secure carriers; leave aggressive or unvaccinated animals home. Bring waste bags and clean up immediately. Keep children from running between animals. Arrive early, line up calmly, and follow ushers — chaos disrespects the sacramental and stresses pets. Photos are fine after the prayer, not during the priest&apos;s words. Respect that some parishioners fear dogs; stay to the side.
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-2 mb-6">
@@ -142,7 +142,7 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
               </ul>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Canticle of the Sun and creation praise</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Francis composed the Canticle of Brother Sun and Sister Moon — praising God through creatures. Catholics recite it on October 4 to orient animal blessings toward worship, not nature as idol. Brother Sun and Sister Water language fits Pope Francis&apos;s encyclical Laudato si&apos; on care for our common home. American parishes sometimes read the canticle before sprinkling holy water on pets.
               </LinkedText>
 
@@ -152,163 +152,163 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
               />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Creation care that outlasts October 4</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Catholic ecology means responsible stewardship: adopt don&apos;t shop when possible, spay and neuter, avoid cruelty, reduce waste, and support farmers who honor land and livestock. Francis&apos;s poverty challenges American excess. One concrete pledge — monthly donation to an animal shelter or parish garden — beats a yearly selfie alone.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Mass on Sunday, October 4, 2026</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Sunday obligation applies. If the memorial of Francis is celebrated, readings may highlight poverty and mission. If the Sunday takes precedence, Francis devotions move to the blessing after Mass or to household prayer. Either choice is valid; complain less about the Ordo and participate more fully.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Prayer of St. Francis — what Francis actually wrote</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 The famous Peace Prayer (&quot;Lord, make me an instrument of your peace…&quot;) mirrors Franciscan spirit but appears centuries after his death. Francis did write the Canticle and passionate love of Christ in the Eucharist. Use our{" "}
                 <Link to="/blog/prayer-of-st-francis-catholic/" className="text-accent underline underline-offset-2">Prayer of St. Francis Catholic guide</Link>
                 {" "}to sort authorship without snobbery — both prayers form disciples when prayed sincerely.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Schools, Franciscan parishes, and colleges</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Franciscan universities and high schools often host multi-day celebrations: service projects, Taizé prayer, and ecology fairs. Secular media covers animal blessings; catechists should supply the missing half — Francis&apos;s conversion, stigmata, and loyalty to the Magisterium. Invite a Franciscan friar to preach if your diocese has a community.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When pets die: Catholic funeral customs</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 The Church does not offer Mass for animals, but grieving owners may pray at home, bury remains respectfully, and thank God for years of companionship. October 4 blessings can include prayer for deceased pets by name in private after the rite — ask the priest privately, not during the public formula.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Avoiding superstition and sentimentality</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 A blessing does not guarantee health or behavior miracles. It asks God&apos;s favor on creatures already loved. Treating pets as human souls reincarnated or equal to children distorts Catholic anthropology. Honor animals as good creatures; center salvation on Christ and the dignity of human persons made in God&apos;s image.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">If your parish has no blessing this year</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Pray the Canticle at home, sprinkle holy water from the Easter font if you kept it, and ask your pastor for a simple blessing at another time. Support a neighbor&apos;s parish event. Francis rebuilt the Church with stones and obedience when institutions failed — creativity within orthodoxy is Franciscan too.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Stigmata, poverty, and why Francis matters in 2026</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Two years before his death Francis received the stigmata on Mount La Verna — wounds mirroring Christ out of love, not performance. His poverty was voluntary, not romanticized homelessness. American Catholics facing economic stress can learn from Francis: detachment from stuff, not detachment from responsibility. Blessing pets while ignoring the poor Francis served would miss the saint entirely.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Franciscan religious life today in the U.S.</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 OFM, Capuchin, and Conventual friars staff parishes, universities, and soup kitchens nationwide. Third Order Secular Franciscans live the rule in family life. Invite a friar to preach on October 4 about creation and poverty. Vocation awareness fits the feast: some teens meet Francis first through animals, then discover the crucified Christ he loved.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Weather, safety, and outdoor logistics</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 October 4 can be hot in Florida or chilly in Minnesota. Provide shade and water in heat; shorten the line in cold. Rain plans should move under a pavilion, not cancel without notice on social media. Safety volunteers prevent dog fights — Franciscan peace begins with organizers planning well.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Horses, livestock, and rural parishes</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Rural American parishes bless horses, cattle, and working dogs that sustain farms. Formulas differ from pet blessings but share the same theology: God&apos;s goodness through creatures that labor with humans. Urban parishes can partner with 4-H or FFA groups for educational booths on ethical animal care.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Children, catechesis, and the wolf of Gubbio story</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 The tale of Francis taming the wolf of Gubbio illustrates reconciliation — the wolf symbolizes fear and conflict pacified through Christ-like trust. Tell it as legend that teaches virtue, not as historical science. Pair with a challenge to befriend someone excluded at school.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Ecology projects beyond the blessing line</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Plant native species in parish gardens, clean a riverbank, or reduce single-use plastics in the church hall. Laudato si&apos; calls for integral ecology — animals, land, and poor neighborhoods together. October 4 kicks off a season of action lasting until St. Francis&apos;s Transitus on October 3 the following year in some Franciscan communities.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Sunday October 4 and the Ordo — what laity should know</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 When memorials fall on Sunday, the Sunday of God&apos;s Word often takes precedence. Do not pout if the homily is not about Francis — listen for Christ, then honor Francis after Mass at the blessing. Trust pastors following the Ordo; educate gently if social media spreads confusion.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Transitus of St. Francis — October 3 vigil tradition</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Many Franciscan communities pray the Transitus on the evening of October 3, remembering Francis&apos;s death as birth to eternal life. If your parish skips it, read aloud a short biography passage at home on October 3, then attend Sunday Mass and the animal blessing. The vigil plus feast keeps joy and penance together — central to Franciscan spirituality.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Canticle excerpt for family prayer</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Most high, all-powerful, good Lord, yours are the praises, the glory, and the honor and all blessing. To you alone, Most High, do they belong, and no human is worthy to mention your name. Families can read the full Canticle from a breviary or Catholic Bible Online resources after blessing pets. It reframes animals as fellow creatures praising God alongside you.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Pair the Canticle with silent time outdoors — a Franciscan minute without phones. October weather in much of the U.S. still permits evening walks; treat them as prayer, not only exercise.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Blessing of animals vs full St. Francis feast guide</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Searchers often land on blessing of animals pages without knowing the wider feast. St. Francis feast day 2026 is Sunday, October 4 — the memorial of the poor man of Assisi who rebuilt the Church through poverty and joy. The animal blessing is a popular American parish custom, not the only way to honor Francis. Compare it to reading only Christmas carols while skipping the Nativity Mass: beautiful, but incomplete. Use Guide Catholic&apos;s full St. Francis feast guide for biography, stigmata history, and Franciscan orders; use this page for pet etiquette, Canticle prayer, and Sunday Ordo questions when October 4 falls on Sunday.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">October 2026: Francis, Michaelmas, and Guardian Angels</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 In 2026, Michaelmas was September 29, Guardian Angels October 2, and Francis October 4 — three autumn feasts in one week for Americans tracking the liturgical calendar. Francis loved creation because Christ became flesh; he did not worship animals. When blessing pets on Sunday, mention that angels and saints point to the same Lord Francis imitated. Related search intent includes st francis blessing of animals 2026 date — always October 4 on the Roman calendar, which this year is Sunday.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Mistakes at parish pet blessings</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Common errors include unleashed aggressive dogs, expecting the sacramental to cure illness without veterinary care, treating Francis as a cartoon eco-mascot without the Cross, or skipping Sunday Mass because the blessing felt sufficient. Do not bring exotic animals without pastor approval. Do not let children tease nervous pets in long lines. Avoid the Peace Prayer attribution error in bulletins — Francis did not write that text historically, though it reflects his spirit. Laudato si&apos; calls for justice for the poor, not only cute photos.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Home blessings without clergy should stay simple — lay people ask God&apos;s care; priests and deacons use official formulas. Holy water is a sacramental, not pet medicine.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Scripture for creation stewardship on October 4</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Genesis 1 praises God for sea, sky, and creatures; Genesis 2 places Adam as gardener, not exploiter. Job 38–39 humbles human pride before wild animals God tends. Matthew 6:26 echoes Francis&apos;s trust in Providence. Colossians 1:16 names Christ holding all creation together — the theological anchor if someone says animal blessings are pagan. Read one passage before leaving for the parish lawn so the rite connects to Bible, not only sentiment.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Parish and family checklist for Sunday, October 4, 2026</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Attend Sunday Mass first; arrive early for the blessing with leashes and waste bags. Bring donation for St. Vincent de Paul if the parish pairs ecology with poverty relief. At home, plant native species or reduce plastic use as a concrete Francis act. Teach one true biography fact — his stigmata, his love for lepers, his obedience to the Pope — so children know a saint, not only a bird bath statue. Searchers asking st francis feast day 2026 blessing time should check the bulletin; most U.S. parishes schedule after last Mass or early afternoon.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Service animals, livestock, and parish logistics</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Blessings on Sunday, October 4, 2026 should accommodate wheelchairs and service dogs without separating handlers from animals. Rural missions may bless horses in fields when parking cannot fit trailers — call the parish office. Therapy pets visiting nursing homes deserve blessing too when pastors visit facilities near the feast. St. Francis blessing of animals is inclusion with safety, not chaos in the sanctuary.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Volunteers need water bowls, shade tents for hot climates, and a plan for aggressive animals turned away kindly. Photography policies should respect families who decline photos for privacy.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Franciscan orders and your parish</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 OFM, Capuchin, and Poor Clare communities often lead October 4 events — invite them for authentic biography talks, not only pet lines. Secular Franciscans in your parish may organize litter pickup the same weekend. The blessing of animals should introduce deeper Franciscan vocation inquiry for young adults. Real Francis embraced Lady Poverty; tie pet sweetness to solidarity with humans who lack housing — Laudato si&apos; demands both.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When pets die: grief and Catholic funeral customs</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Families grieving pets blessed on St. Francis feast day 2026 need pastoral sensitivity — animals are not baptized persons, but love is real. Prayers of thanksgiving for years shared fit Catholic faith; avoid implying pet heaven as doctrine. Bless graves in backyard with simple words and trust in God&apos;s goodness. Children learn death and hope when parents cry honestly and still attend Sunday Mass on October 4 after the morning blessing.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Humane societies near parishes sometimes co-host adoption drives after blessings — channel Francis devotion toward creatures without homes, not only pampered pets.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Weather, rain plans, and indoor blessings</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 October 4, 2026 may bring rain in many U.S. regions — parishes should plan indoor gym blessings with ventilation and floor protection. St. Francis blessing of animals still works in a hall when priests sprinkle holy water toward leashed pets in orderly rows. Announce rain location in the bulletin the week before so families do not skip Sunday Mass assuming cancellation. Cold climates need shorter lines and heated spaces for elderly owners.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Photographers should ask consent; some cultures treat animal photos as private. Follow up the event with a collection for homeless shelters — Francis loved animals and poor humans with one heart enlightened by Christ.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 School religion classes the week of October 4, 2026 can assign one saint fact and one creation care act — st francis blessing of animals connects catechesis to parish event attendance Sunday. Boy Scout and Girl Scout troops earning badges may attend blessings in uniform with leader permission. End the day reading Pope Francis encyclical excerpt on creatures as sisters, not commodities, so pet culture stays Catholic.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Veterinarians and vet techs deserve thanks on St. Francis feast day 2026 — they practice mercy Francis admired. Parish bulletins can list local clinics for low-income pet care when blessing lines end. Sunday October 4 remains Lord&apos;s Day first; pet joy follows worship, not replaces it.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Deacons assisting outdoor blessings should brief safety volunteers the week before — st francis blessing of animals 2026 draws crowds unfamiliar with church property. Mark exits, water stations, and first-aid kits. Thank knights of Columbus or youth group servers who scrub paw prints from floors after the event; Francis loved cleanliness in poor chapels too.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-blessing-of-animals-october-4">
                 Post blessing photos on parish social media only with owner permission — st francis feast day 2026 evangelizes when captions quote the Canticle and link Sunday Mass times, not only cute dogs.
               </LinkedText>
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <h3 className="font-display text-lg font-bold text-text mb-3">Quick links</h3>
                 <ul className="text-text space-y-2 text-sm">
-                  <li>• <Link to="/blog/st-francis-feast-day-october-4-2026-guide/" className="text-accent underline underline-offset-2">Full St. Francis feast guide</Link></li>
+                  <li>• <Link to="/blog/st-francis-feast-day-october-4-guide/" className="text-accent underline underline-offset-2">Full St. Francis feast guide</Link></li>
                   <li>• <Link to="/blog/prayer-of-st-francis-catholic/" className="text-accent underline underline-offset-2">Prayer of St. Francis</Link></li>
                   <li>• <strong>Date:</strong> Sunday, October 4, 2026</li>
                 </ul>
@@ -316,7 +316,7 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="st-francis-blessing-of-animals-october-4-2026"
+              linkAnswersSlug="st-francis-blessing-of-animals-october-4"
               faqs={[
                 {
                   question: "When is the blessing of animals in 2026?",
@@ -360,7 +360,7 @@ export default function StFrancisBlessingOfAnimalsOctober42026() {
                 },
               ]}
             />
-            <RelatedArticles currentSlug="st-francis-blessing-of-animals-october-4-2026" />
+            <RelatedArticles currentSlug="st-francis-blessing-of-animals-october-4" />
             <ArticleBottomCTA />
           </div>
         </article>

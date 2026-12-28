@@ -4,7 +4,7 @@ const CBO = "https://catholicbibleonline.com/bible/";
 const READINGS = "/daily-mass-readings/december-13-2026/";
 
 const guide: LiturgicalFeastGuide = {
-  slug: "gaudete-sunday-2026",
+  slug: "gaudete-sunday",
   title: "Gaudete Sunday 2026 (Dec 13): Third Sunday of Advent & Pink Candle",
   h1: "Gaudete Sunday 2026: Sunday, December 13",
   description: "Gaudete Sunday is December 13, 2026, the Third Sunday of Advent. Why the third candle and the vestments are pink (rose), the readings, and Saint Lucy this year.",
@@ -106,13 +106,13 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for Gaudete Sunday",
   prayer: "Lord Jesus, you are near. As we light the candle of joy, fill our hearts with the gladness that no one can take from us. Like John the Baptist, let us point not to ourselves but to you. Make straight the way of our hearts, so that when you come at Christmas you find us watching and rejoicing. Mary, cause of our joy, pray for us. Amen.",
   related: [
-    { href: "/blog/advent/", label: "Advent 2026: calendar and how to prepare" },
-    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent 2026 (December 6)" },
+    { href: "/blog/advent/", label: "Advent: calendar and how to prepare" },
+    { href: "/blog/second-sunday-of-advent/", label: "Second Sunday of Advent" },
     { href: "/blog/advent-wreath-prayers-blessing-catholic-guide/", label: "Advent wreath blessing and prayers" },
     { href: READINGS, label: "Mass readings for December 13, 2026" },
     { href: "/blog/saint-lucy/", label: "Saint Lucy" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
-    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent 2026 (December 20)" },
+    { href: "/blog/fourth-sunday-of-advent/", label: "Fourth Sunday of Advent" },
   ],
   faqs: [
     { question: "When is Gaudete Sunday 2026?", answer: "Sunday, December 13, 2026, the Third Sunday of Advent." },

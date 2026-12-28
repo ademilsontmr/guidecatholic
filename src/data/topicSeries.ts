@@ -115,8 +115,8 @@ export const TOPIC_SERIES: TopicSeries[] = [
     title: "Ash Wednesday: the series",
     items: [
       { slug: "ash-wednesday-guide", label: "What Ash Wednesday means", note: "The ashes, repentance, and the start of Lent, for any year.", hub: true },
-      { slug: "ash-wednesday", label: "Ash Wednesday 2027: date, Mass, and rules", note: "This year’s practical guide." },
-      { slug: "ash-wednesday-2026", label: "Fasting and abstinence rules in detail", note: "Who must fast, who is exempt, and what counts as a meal." },
+      { slug: "ash-wednesday", label: "Ash Wednesday: date, Mass, and rules", note: "This year’s practical guide." },
+      { slug: "ash-wednesday-fasting-rules", label: "Fasting and abstinence rules in detail", note: "Who must fast, who is exempt, and what counts as a meal." },
     ],
   },
   {

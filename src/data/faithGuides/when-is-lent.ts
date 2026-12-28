@@ -3,7 +3,7 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 const CBO = "https://catholicbibleonline.com/bible/";
 
 const guide: LiturgicalFeastGuide = {
-  slug: "lent-2027",
+  slug: "when-is-lent",
   title: "Lent 2027 Dates: When Does Lent Start and End?",
   h1: "Lent 2027: When It Starts, When It Ends, and Every Date in Between",
   description: "Lent 2027 starts on Ash Wednesday, February 10, and ends on Holy Thursday, March 25, before Easter on March 28. Every date, the 40 days, and Orthodox Lent 2027.",
@@ -149,13 +149,13 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer to begin Lent",
   prayer: "Lord Jesus, you went into the desert for forty days to fast and pray. Lead me with you this Lent. Teach me to pray with a faithful heart, to fast with a free heart and to give with an open hand. Turn me away from sin and back to you, so that I may rise with you at Easter in newness of life. Amen.",
   related: [
-    { href: "/blog/ash-wednesday/", label: "Ash Wednesday 2027 (February 10)" },
+    { href: "/blog/ash-wednesday/", label: "Ash Wednesday" },
     { href: "/blog/complete-catholic-lent-guide/", label: "The complete Catholic Lent guide" },
     { href: "/blog/catholic-fasting-rules/", label: "Catholic fasting rules" },
     { href: "/blog/lent-prayers/", label: "Prayers for Lent" },
-    { href: "/blog/catholic-easter/", label: "Catholic Easter 2027" },
-    { href: "/blog/lent-calendar/", label: "Lent 2027 calendar, day by day" },
-    { href: "/blog/fat-tuesday/", label: "Fat Tuesday 2027 (February 9)" },
+    { href: "/blog/catholic-easter/", label: "Catholic Easter" },
+    { href: "/blog/lent-calendar/", label: "Lent calendar, day by day" },
+    { href: "/blog/fat-tuesday/", label: "Fat Tuesday" },
     { href: "/blog/can-you-eat-chicken-during-lent/", label: "Can you eat chicken during Lent?" },
     { href: "/blog/is-lent-only-catholic/", label: "Is Lent only Catholic?" },
     { href: "/blog/almsgiving-catholic-meaning/", label: "Almsgiving: meaning and ideas" },

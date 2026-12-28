@@ -22,18 +22,18 @@ export default function PrayersOfHope2026() {
                 <title>Prayers of Hope for Times of Crisis in 2026 | Guide Catholic</title>
                 <meta name="description" content="Find consolation and strength in traditional and contemporary Catholic prayers focused on the virtue of hope to face the challenges of 2026." />
                 <meta name="keywords" content="prayers of hope, prayer for difficult times, prayer of abandonment, psalm 23, saint teresa of avila nothing disturb you, prayer in times of crisis, how to have hope, Catholic prayer, trust in God, pope francis prayer" />
-                <link rel="canonical" href="https://guidecatholic.com/blog/prayers-of-hope-2026/" />
+                <link rel="canonical" href="https://guidecatholic.com/blog/prayers-of-hope/" />
             </Helmet>
         <ArticleSchema
           title="Prayers of Hope for Times of Crisis in 2026"
           description="Find consolation and strength in traditional and contemporary Catholic prayers focused on the virtue of hope to face the challenges of 2026."
-          url="https://guidecatholic.com/blog/prayers-of-hope-2026/"
+          url="https://guidecatholic.com/blog/prayers-of-hope/"
         />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "Prayers of Hope", url: "https://guidecatholic.com/blog/prayers-of-hope-2026/" },
+          { name: "Prayers of Hope", url: "https://guidecatholic.com/blog/prayers-of-hope/" },
         ]}
       />
 
@@ -93,7 +93,7 @@ export default function PrayersOfHope2026() {
               </div>
               <BlogArticleAd slot="1906776249" />
 
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 Hope is a theological virtue, which means it is a gift from God. In times of personal, family, or social crisis, hope prevents us from falling into despair. Praying does not necessarily change the external situation immediately, but it changes our heart to face the storm with serenity.
                             </LinkedText>
 
@@ -103,10 +103,10 @@ export default function PrayersOfHope2026() {
                             />
 
                             <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What is Christian Hope?</h2>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 Christian hope is not optimism — it is not the belief that things will necessarily get better in this life. It is the theological virtue by which we desire the Kingdom of Heaven and eternal life as our happiness, placing our trust in Christ's promises and relying not on our own strength, but on the help of the Holy Spirit (CCC 1817).
                             </LinkedText>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 St. Paul wrote: "Hope does not disappoint, because God's love has been poured into our hearts through the Holy Spirit who has been given to us" (Romans 5:5). This hope is anchored not in circumstances but in the Resurrection of Christ — the definitive proof that God's love is stronger than death, suffering, and evil.
                             </LinkedText>
 
@@ -114,7 +114,7 @@ export default function PrayersOfHope2026() {
                             <p className="text-text leading-relaxed mb-4 italic bg-surface p-6 rounded-xl border border-border">
                                 "Father, I abandon myself into Your hands; do with me what You will. Whatever You may do, I thank You: I am ready for all, I accept all. Let only Your will be done in me, and in all Your creatures. I wish no more than this, O Lord. Into Your hands I commend my soul: I offer it to You with all the love of my heart, for I love You, Lord, and so need to give myself, to surrender myself into Your hands without reserve, and with boundless confidence, for You are my Father. Amen."
                             </p>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 This prayer, composed by Blessed Charles de Foucauld (1858-1916), is one of the most powerful prayers of surrender in the Catholic tradition. It expresses total trust in God's providence — not passive resignation, but active, loving abandonment to the Father's will.
                             </LinkedText>
 
@@ -122,7 +122,7 @@ export default function PrayersOfHope2026() {
                             <p className="text-text leading-relaxed mb-4 italic bg-surface p-6 rounded-xl border border-border">
                                 "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thine intercession was left unaided. Inspired by this confidence, I fly unto thee, O Virgin of virgins, my mother; to thee do I come, before thee I stand, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen."
                             </p>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 The Memorare, attributed to St. Bernard of Clairvaux, is a prayer of confident intercession to Our Lady. It has been prayed by countless Catholics in moments of crisis, and its bold confidence — "never was it known that anyone... was left unaided" — is a powerful expression of hope through Mary's intercession.
                             </LinkedText>
 
@@ -130,15 +130,15 @@ export default function PrayersOfHope2026() {
                             <p className="text-text leading-relaxed mb-4 italic bg-surface p-6 rounded-xl border border-border">
                                 "The Lord is my shepherd; I shall not want. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He leads me in paths of righteousness for his name's sake. Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me."
                             </p>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 Psalm 23 is perhaps the most beloved prayer in all of Scripture. It has comforted the dying, the grieving, the imprisoned, and the suffering throughout human history. Praying it slowly, meditating on each image — the green pastures, the still waters, the valley of the shadow of death — brings profound peace.
                             </LinkedText>
 
                             <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Divine Mercy Chaplet</h2>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 Revealed by Jesus to St. Faustina Kowalska in the 1930s, the Divine Mercy Chaplet is prayed on rosary beads and focuses on God's infinite mercy. Jesus promised: "Whoever will recite it will receive great mercy at the hour of death." It is especially powerful when prayed at 3 PM — the "Hour of Mercy" — the hour of Christ's death on the cross.
                             </LinkedText>
-                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope-2026">
+                            <LinkedText className="text-text leading-relaxed mb-6" currentSlug="prayers-of-hope">
                                 The chaplet begins: "You expired, Jesus, but the source of life gushed forth for souls, and the ocean of mercy opened up for the whole world. O Fount of Life, unfathomable Divine Mercy, envelop the whole world and empty Yourself out upon us."
                             </LinkedText>
 
@@ -189,7 +189,7 @@ export default function PrayersOfHope2026() {
                           }
                         ]} />
 
-<RelatedArticles currentSlug="prayers-of-hope-2026" />
+<RelatedArticles currentSlug="prayers-of-hope" />
 
                         <ArticleBottomCTA title="How is your dialogue with God?" description="Take our quiz and discover which prayer method best suits your current life moment and how to strengthen your intimacy with the Father." />
                     </div>

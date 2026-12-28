@@ -233,7 +233,7 @@ export const DAYS_36_46: MichaelLentDay[] = [
     saint: [
       "September 24 has no universal memorial in the U.S. calendar, so the Mass is of the Thursday of the Twenty-Fifth Week in Ordinary Time. The day makes room for preparation: the feast of the Holy Guardian Angels follows soon after Michaelmas, on October 2.",
       "The feast of the guardian angels spread in Spain and France in the sixteenth century and was extended to the whole Church in 1670 by Pope Clement X. Placing it just after the feast of the archangels shows the two belong together: the great archangels who serve the whole Church, and the angels who serve each soul.",
-      "If you want to continue praying after St. Michael's Lent ends, a [[/blog/guardian-angel-novena-guide/|guardian angel novena]] from September 23 to October 1 ends on the eve of the feast, and the [[/blog/guardian-angels-feast-day-october-2-2026/|October 2 feast]] gives you a natural next step.",
+      "If you want to continue praying after St. Michael's Lent ends, a [[/blog/guardian-angel-novena-guide/|guardian angel novena]] from September 23 to October 1 ends on the eve of the feast, and the [[/blog/guardian-angels-feast-day-october-2/|October 2 feast]] gives you a natural next step.",
     ],
     angelsHeading: "What the Church teaches about guardian angels",
     angels: [
@@ -443,7 +443,7 @@ export const DAYS_36_46: MichaelLentDay[] = [
     saint: [
       "September 29 was for centuries the feast of St. Michael alone, the anniversary of the dedication of a basilica in his honor on the Via Salaria near Rome. In the 1969 reform of the Roman calendar, Gabriel (formerly March 24) and Raphael (formerly October 24) were joined to it, so today the Church honors together the three angels Scripture names: Michael, who defends; Gabriel, who announces; Raphael, who heals.",
       "In England and Ireland Michaelmas was also one of the 'quarter days' when rents were due and terms began, and it gave its name to the autumn term at some old universities. Traditions such as eating goose on Michaelmas grew up around it. The feast was woven into ordinary life because the protection of St. Michael was felt to be part of ordinary life.",
-      "For the history and customs of the day, see our guide to [[/blog/feast-of-archangels-michaelmas-september-29-2026-guide/|the Feast of the Archangels]], and for the dates, [[/blog/michaelmas-2026-when-is-it/|when Michaelmas is]]. For the story of where this 46-day season comes from, see [[/blog/st-michael-lent-guide/|St. Francis at La Verna]].",
+      "For the history and customs of the day, see our guide to [[/blog/feast-of-archangels-michaelmas-september-29-guide/|the Feast of the Archangels]], and for the dates, [[/blog/michaelmas-when-is-it/|when Michaelmas is]]. For the story of where this 46-day season comes from, see [[/blog/st-michael-lent-guide/|St. Francis at La Verna]].",
     ],
     angelsHeading: "The Church celebrates the angels",
     angels: [

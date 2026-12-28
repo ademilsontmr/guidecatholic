@@ -128,7 +128,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/epiphany-prayer-three-kings-house-blessing/", label: "Epiphany prayer and chalk blessing" },
     { href: "/blog/three-wise-men/", label: "The Three Wise Men and the Star" },
     { href: "/blog/12-days-of-christmas/", label: "The 12 Days of Christmas" },
-    { href: "/blog/baptism-of-the-lord-prayer-feast-guide/", label: "The Baptism of the Lord (January 10, 2027)" },
+    { href: "/blog/baptism-of-the-lord-prayer-feast-guide/", label: "The Baptism of the Lord" },
   ],
   faqs: [
     { question: "When is Epiphany 2027?", answer: "Sunday, January 3, 2027, in the United States. Where it keeps its traditional date, as in Ireland, Italy and Spain, it is Wednesday, January 6, 2027." },

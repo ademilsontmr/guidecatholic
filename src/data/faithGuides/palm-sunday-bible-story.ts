@@ -99,11 +99,11 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for Palm Sunday",
   prayer: "Lord Jesus, you came into Jerusalem humble and riding on a donkey, to bring peace and not war. I welcome you as my King. Save me, I pray: Hosanna! Do not let my praise fade when the week grows hard, but keep me with you at the Supper, at the Cross and at the empty tomb. Blessed are you who come in the name of the Lord. Amen.",
   related: [
-    { href: "/blog/palm-sunday-catholic-guide/", label: "Palm Sunday 2027 (March 21): Mass, palms and Holy Week" },
+    { href: "/blog/palm-sunday-catholic-guide/", label: "Palm Sunday: Mass, palms and Holy Week" },
     { href: "/blog/what-is-holy-week-catholic/", label: "What is Holy Week?" },
     { href: "/blog/stations-of-the-cross/", label: "The Stations of the Cross" },
-    { href: "/blog/lent-2027/", label: "Lent 2027 dates" },
-    { href: "/blog/catholic-easter/", label: "Easter 2027" },
+    { href: "/blog/when-is-lent/", label: "Lent dates" },
+    { href: "/blog/catholic-easter/", label: "Easter" },
   ],
   faqs: [
     { question: "Where is the Palm Sunday story in the Bible?", answer: "In all four Gospels: Matthew 21:1–11, Mark 11:1–11, Luke 19:28–44 and John 12:12–19. The prophecy it fulfills is Zechariah 9:9." },

@@ -10,13 +10,13 @@ import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
  */
 export interface MichaelLentDay {
   day: number;
-  /** ISO date in 2026, e.g. "2026-08-31". */
+  /** ISO date in the year the text is about, e.g. "2026-08-31". */
   date: string;
-  /** The day in the General Roman Calendar (U.S.) in 2026, e.g. "St. Bernard, abbot and Doctor (memorial)". */
+  /** The day in the General Roman Calendar (U.S.) in that year, e.g. "St. Bernard, abbot and Doctor (memorial)". */
   observance: string;
   /** Short theme of the day, e.g. "Gratitude against self-pity". */
   theme: string;
-  /** Text after "Day N of St. Michael's Lent (Month D, 2026): " in the <title>. */
+  /** Text after "Day N of St. Michael's Lent (Month D, YYYY): " in the <title>. */
   titleTail: string;
   /** Meta description, at most ~160 characters. */
   description: string;
@@ -59,14 +59,14 @@ export function weekday(iso: string): string {
   return WEEKDAYS[parts(iso).date.getUTCDay()];
 }
 
-function weekday2027(iso: string): string {
-  const { m, d } = parts(iso);
-  return WEEKDAYS[new Date(Date.UTC(2027, m - 1, d)).getUTCDay()];
+function weekdayNextYear(iso: string): string {
+  const { y, m, d } = parts(iso);
+  return WEEKDAYS[new Date(Date.UTC(y + 1, m - 1, d)).getUTCDay()];
 }
 
 export function michaelLentDaySlug(day: number, iso: string): string {
   const { m, d } = parts(iso);
-  return `st-michaels-lent-novena-day-${day}-${MONTHS[m - 1].toLowerCase()}-${d}-2026`;
+  return `st-michaels-lent-novena-day-${day}-${MONTHS[m - 1].toLowerCase()}-${d}`;
 }
 
 const CBO_BIBLE = "https://catholicbibleonline.com/bible/";
@@ -75,7 +75,8 @@ const CBO_DAY = (n: number) => `https://catholicbibleonline.com/novenas/st-micha
 export function buildMichaelLentDay(d: MichaelLentDay, prev?: MichaelLentDay, next?: MichaelLentDay): LiturgicalFeastGuide {
   const slug = michaelLentDaySlug(d.day, d.date);
   const when = longDate(d.date);
-  const shortWhen = when.replace(", 2026", "");
+  const { y: year } = parts(d.date);
+  const shortWhen = when.replace(`, ${year}`, "");
   const wd = weekday(d.date);
   const left = 46 - d.day;
   const cboDay = `{{${CBO_DAY(d.day)}|Day ${d.day} on Catholic Bible Online}}`;
@@ -146,8 +147,8 @@ export function buildMichaelLentDay(d: MichaelLentDay, prev?: MichaelLentDay, ne
         ],
         table: {
           caption: `Day ${d.day} of St. Michael's Lent`,
-          headers: ["Day", "Date", "Weekday in 2026", "Weekday in 2027", "Days to Michaelmas"],
-          rows: [[String(d.day), shortWhen, wd, weekday2027(d.date), String(left)]],
+          headers: ["Day", "Date", `Weekday in ${year}`, `Weekday in ${year + 1}`, "Days to Michaelmas"],
+          rows: [[String(d.day), shortWhen, wd, weekdayNextYear(d.date), String(left)]],
         },
       },
     ],

@@ -21,20 +21,20 @@ export default function NativityOfMarySeptember82026FeastGuide() {
         <title>{"Nativity of Mary September 8, 2026: Feast Day Guide | Guide Catholic"}</title>
         <meta name="description" content={"Nativity of the Blessed Virgin Mary on September 8, 2026 — meaning, Mass, traditions, prayers, and how U.S. Catholics celebrate Mary's birthday."} />
         <meta name="keywords" content={"nativity of mary 2026, nativity of the blessed virgin mary september 8, mary birthday feast, september 8 catholic feast 2026, nativity of mary feast day"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/nativity-of-mary-september-8-2026-feast-day-guide/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/nativity-of-mary-september-8-feast-day-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Nativity of Mary (September 8, 2026): Feast Day Guide for U.S. Catholics"}
         description={"Nativity of the Blessed Virgin Mary on September 8, 2026 — meaning, Mass, traditions, prayers, and how U.S. Catholics celebrate Mary's birthday."}
-        url="https://guidecatholic.com/blog/nativity-of-mary-september-8-2026-feast-day-guide/"
+        url="https://guidecatholic.com/blog/nativity-of-mary-september-8-feast-day-guide/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "nativity of mary 2026", url: "https://guidecatholic.com/blog/nativity-of-mary-september-8-2026-feast-day-guide/" },
+          { name: "nativity of mary 2026", url: "https://guidecatholic.com/blog/nativity-of-mary-september-8-feast-day-guide/" },
         ]}
       />
 
@@ -111,17 +111,17 @@ export default function NativityOfMarySeptember82026FeastGuide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<strong>September 8, 2026</strong> falls on a Monday. The Church celebrates the birth of the Virgin Mary — not Jesus' birth (Christmas), but the day Mary was born to Saints Anne and Joachim. In the United States this is a <em>feast</em>, not a Holy Day of Obligation unless your bishop transfers another solemnity; check your diocesan calendar." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What the feast means theologically</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-2026-feast-day-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-feast-day-guide">
                 Mary's Nativity is the dawn of redemption. Because she was preserved from original sin (Immaculate Conception), her birth announces that God is already preparing a sinless Ark for the Word. The Catechism (CCC 484–486) teaches that Mary is "full of grace" from the first instant of her existence. Celebrating September 8 keeps Advent and Christmas from feeling disconnected from Marian hope.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Scripture and tradition behind September 8</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-2026-feast-day-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-feast-day-guide">
                 The Gospels do not narrate Mary's birth, but the Church receives the story through Sacred Tradition — especially the Protoevangelium of James and centuries of liturgical memory. Key Marian texts for the day include Luke 1:26–38 (Annunciation), Luke 1:46–55 (Magnificat), and Isaiah 7:14. Read them slowly after Mass or during family prayer.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How U.S. parishes celebrate</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-2026-feast-day-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-feast-day-guide">
                 Expect Marian hymns ("Hail Holy Queen," "Immaculate Mary"), white or blue vestments, and sometimes a parish potluck or school blessing. Hispanic parishes may mark the day with flowers for Our Lady; Polish-American communities sometimes connect it with harvest customs. If your parish offers a Marian procession, bring children — formation happens in motion.
               </LinkedText>
 
@@ -155,7 +155,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="nativity-of-mary-september-8-2026-feast-day-guide"
+              linkAnswersSlug="nativity-of-mary-september-8-feast-day-guide"
               faqs={[
                 { question: "When is the Nativity of Mary 2026?", answer: "Monday, September 8, 2026." },
                 { question: "Is September 8 a Holy Day of Obligation in the USA?", answer: "Generally no — it is a feast. Always confirm with your diocese." },
@@ -164,7 +164,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
                 { question: "Where can I find prayers for this feast?", answer: "Catholic Bible Online hosts free prayers and a Nativity of Mary 2026 feast guide." }
               ]}
             />
-            <RelatedArticles currentSlug="nativity-of-mary-september-8-2026-feast-day-guide" />
+            <RelatedArticles currentSlug="nativity-of-mary-september-8-feast-day-guide" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

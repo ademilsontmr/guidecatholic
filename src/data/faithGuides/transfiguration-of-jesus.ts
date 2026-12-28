@@ -86,7 +86,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer on the Transfiguration",
   prayer: "Lord Jesus, you let your disciples see your glory so that they would not lose heart at the Cross. When my faith is weak and the road is hard, let me remember the light on the mountain. Help me to listen to you as the Father commands, to rise when you touch me and not be afraid, and to see no one but you. Transform me by your grace until I see you face to face. Amen.",
   related: [
-    { href: "/blog/catholic-feast-days/transfiguration/", label: "Feast of the Transfiguration 2027 (August 6)" },
+    { href: "/blog/catholic-feast-days/transfiguration/", label: "Feast of the Transfiguration" },
     { href: "/blog/luminous-mysteries-of-the-rosary/", label: "The Luminous Mysteries" },
     { href: "/blog/saint-peter-apostle/", label: "Saint Peter the Apostle" },
     { href: "/blog/saint-john-the-apostle/", label: "Saint John the Apostle" },

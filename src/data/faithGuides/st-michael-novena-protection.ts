@@ -112,7 +112,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "The St. Michael novena in 2027",
       paragraphs: [
         "In 2027 the novena before the feast runs from Monday, September 20, to Tuesday, September 28. The feast of Saints Michael, Gabriel and Raphael, Archangels, falls on Wednesday, September 29, and the memorial of the Guardian Angels follows on Saturday, October 2. Some families pray the [[/blog/guardian-angel-novena-guide/|Guardian Angel novena]] right after, from September 23 to October 1, so the two overlap for a week.",
-        "Pray the novena day by day with the {{" + CBO_NOVENA + "|St. Michael novena on Catholic Bible Online}}. For the feast see our [[/blog/feast-of-archangels-michaelmas-september-29-2026-guide/|Michaelmas guide]], and for every other novena of the year the [[/blog/catholic-novena-calendar/|Catholic novena calendar]].",
+        "Pray the novena day by day with the {{" + CBO_NOVENA + "|St. Michael novena on Catholic Bible Online}}. For the feast see our [[/blog/feast-of-archangels-michaelmas-september-29-guide/|Michaelmas guide]], and for every other novena of the year the [[/blog/catholic-novena-calendar/|Catholic novena calendar]].",
       ],
     },
   ],

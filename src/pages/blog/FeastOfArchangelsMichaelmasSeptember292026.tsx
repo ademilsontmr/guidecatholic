@@ -21,20 +21,20 @@ export default function FeastOfArchangelsMichaelmasSeptember292026() {
         <title>{"When Is Michaelmas 2026? Sept 29 — Archangels Feast Guide | Guide Catholic"}</title>
         <meta name="description" content={"Michaelmas 2026 is Tuesday, September 29 — Feast of Saints Michael, Gabriel, and Raphael. Date, Mass, St. Michael Prayer, and U.S. customs."} />
         <meta name="keywords" content={"when is michaelmas 2026, michaelmas 2026, feast of the archangels 2026, september 29 st michael, st michael feast day 2026, feast of st michael the archangel 2026"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Feast of the Archangels (September 29, 2026): Michaelmas Guide for U.S. Catholics"}
         description={"Feast of Saints Michael, Gabriel, and Raphael on September 29, 2026 — Michaelmas traditions, St. Michael Prayer, and how Americans celebrate."}
-        url="https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-2026-guide/"
+        url="https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-guide/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "feast of the archangels 2026", url: "https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-2026-guide/" },
+          { name: "feast of the archangels 2026", url: "https://guidecatholic.com/blog/feast-of-archangels-michaelmas-september-29-guide/" },
         ]}
       />
 
@@ -111,7 +111,7 @@ export default function FeastOfArchangelsMichaelmasSeptember292026() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<strong>Michael</strong> (\"Who is like God?\") — defender against evil (Daniel, Jude, Revelation). <strong>Gabriel</strong> — messenger of the Annunciation (Luke 1). <strong>Raphael</strong> — healer and guide (Tobit). The Church names only these three archangels in the Roman liturgy." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Michaelmas in American Catholic life</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="feast-of-archangels-michaelmas-september-29-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="feast-of-archangels-michaelmas-september-29-guide">
                 Michaelmas once marked quarter days in Anglo culture; Catholics still use it for parish patron celebrations, police/firefighter blessings, and school year consecrations. Fall parish dinners on the last weekend of September remain common in the Midwest and South.
               </LinkedText>
 
@@ -145,7 +145,7 @@ export default function FeastOfArchangelsMichaelmasSeptember292026() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="feast-of-archangels-michaelmas-september-29-2026-guide"
+              linkAnswersSlug="feast-of-archangels-michaelmas-september-29-guide"
               faqs={[
                 { question: "When is Michaelmas 2026?", answer: "Tuesday, September 29, 2026." },
                 { question: "Which archangels are celebrated?", answer: "Saints Michael, Gabriel, and Raphael." },
@@ -154,7 +154,7 @@ export default function FeastOfArchangelsMichaelmasSeptember292026() {
                 { question: "Where is the St. Michael Prayer online?", answer: "Free on Catholic Bible Online's St. Michael Prayer page." }
               ]}
             />
-            <RelatedArticles currentSlug="feast-of-archangels-michaelmas-september-29-2026-guide" />
+            <RelatedArticles currentSlug="feast-of-archangels-michaelmas-september-29-guide" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

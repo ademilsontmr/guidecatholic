@@ -21,20 +21,20 @@ export default function StFrancisFeastDayOctober42026Guide() {
         <title>{"St. Francis Feast Day 2026 (Oct 4): Blessing of Animals | Guide Catholic"}</title>
         <meta name="description" content={"St. Francis of Assisi on October 4, 2026 — blessing of pets, Franciscan spirituality, and how U.S. Catholics celebrate the feast."} />
         <meta name="keywords" content={"st francis feast day 2026, blessing of the animals 2026, october 4 st francis, st francis of assisi feast"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/st-francis-feast-day-october-4-2026-guide/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/st-francis-feast-day-october-4-guide/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"St. Francis Feast Day (October 4, 2026): Blessing of Animals & Catholic Guide"}
         description={"St. Francis of Assisi on October 4, 2026 — blessing of pets, Franciscan spirituality, and how U.S. Catholics celebrate the feast."}
-        url="https://guidecatholic.com/blog/st-francis-feast-day-october-4-2026-guide/"
+        url="https://guidecatholic.com/blog/st-francis-feast-day-october-4-guide/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "st francis feast day 2026", url: "https://guidecatholic.com/blog/st-francis-feast-day-october-4-2026-guide/" },
+          { name: "st francis feast day 2026", url: "https://guidecatholic.com/blog/st-francis-feast-day-october-4-guide/" },
         ]}
       />
 
@@ -108,17 +108,17 @@ export default function StFrancisFeastDayOctober42026Guide() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Who was Francis of Assisi?</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-guide">
                 Born in 1181/1182, Francis renounced wealth, rebuilt San Damiano, received the stigmata at La Verna, and founded the Franciscan order. He sang the Canticle of the Sun and bore the wounds of Christ. Pope Francis took his name for a reason: the saint models evangelical poverty and care for the marginalized.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Blessing of the Animals in American parishes</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-guide">
                 Expect outdoor services with dogs, cats, horses, and occasionally chickens. Parishes read Genesis 1 or Francis' canticle, sprinkle holy water, and remind owners that stewardship is ongoing — not a photo op alone.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Franciscan spirituality in five minutes</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-guide">
                 Poverty, peace, and praise. Pray the Peace Prayer attributed to Franciscan tradition ("Lord, make me an instrument of your peace…"). Serve the poor on October 4 instead of only posting nature photos.
               </LinkedText>
 
@@ -126,7 +126,7 @@ export default function StFrancisFeastDayOctober42026Guide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Psalm 148 and Job 38–39 praise God through creation. Read them on <a href=\"https://catholicbibleonline.com/bible/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a>. Learn more about Francis on the <a href=\"https://catholicbibleonline.com/saints/st-francis-of-assisi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">St. Francis saint page</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">St. Francis and St. Michael&apos;s Lent</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-2026-guide">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-francis-feast-day-october-4-guide">
                 Franciscan memory links penitential seasons to Michael and the Cross. If you prayed St. Michael's Lent this year, let Francis teach gratitude on October 4 — another form of combat against pride.
               </LinkedText>
 
@@ -148,7 +148,7 @@ export default function StFrancisFeastDayOctober42026Guide() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="st-francis-feast-day-october-4-2026-guide"
+              linkAnswersSlug="st-francis-feast-day-october-4-guide"
               faqs={[
                 { question: "When is St. Francis feast day 2026?", answer: "Sunday, October 4, 2026." },
                 { question: "Why bless animals?", answer: "Honoring St. Francis' love for creation and God's dominion entrusted to humans." },
@@ -156,7 +156,7 @@ export default function StFrancisFeastDayOctober42026Guide() {
                 { question: "What is St. Francis the patron of?", answer: "Animals, ecology, merchants, and San Francisco, among others." }
               ]}
             />
-            <RelatedArticles currentSlug="st-francis-feast-day-october-4-2026-guide" />
+            <RelatedArticles currentSlug="st-francis-feast-day-october-4-guide" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

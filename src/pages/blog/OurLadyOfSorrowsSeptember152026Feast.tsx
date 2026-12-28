@@ -21,20 +21,20 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
         <title>{"Our Lady of Sorrows September 15, 2026: Feast Guide | Guide Catholic"}</title>
         <meta name="description" content={"Our Lady of Sorrows on September 15, 2026 — the Seven Sorrows of Mary, devotions, Mass, and comfort for grieving U.S. Catholics."} />
         <meta name="keywords" content={"our lady of sorrows 2026, seven sorrows of mary, september 15 feast day, mater dolorosa, our lady of sorrows feast"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-2026-feast-day/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-feast-day/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Our Lady of Sorrows (September 15, 2026): Seven Sorrows & Feast Day Guide"}
         description={"Our Lady of Sorrows on September 15, 2026 — the Seven Sorrows of Mary, devotions, Mass, and comfort for grieving U.S. Catholics."}
-        url="https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-2026-feast-day/"
+        url="https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-feast-day/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "our lady of sorrows 2026", url: "https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-2026-feast-day/" },
+          { name: "our lady of sorrows 2026", url: "https://guidecatholic.com/blog/our-lady-of-sorrows-september-15-feast-day/" },
         ]}
       />
 
@@ -111,7 +111,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<ol class=\"list-decimal list-inside text-text space-y-2 mb-6\"><li>Prophecy of Simeon (Luke 2:34–35)</li><li>Flight into Egypt (Matthew 2:13–15)</li><li>Loss of the Child Jesus for three days (Luke 2:41–50)</li><li>Meeting Jesus on the way to Calvary</li><li>Crucifixion and Death of Our Lord</li><li>Receiving Jesus' body (Pieta)</li><li>Burial of Jesus</li></ol> Pray one sorrow per day the week before September 15 if you are new to the devotion." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Why the feast follows the Holy Cross</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-feast-day">
                 Liturgically, September 15 sits beside the Cross because Mary stood beneath it. John 19:25–27 is the heart of the day: the Beloved Disciple receives Mary as mother. American Catholics who feel orphaned — by divorce, death, or distance — find a mother who stayed when others fled.
               </LinkedText>
 
@@ -119,12 +119,12 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "The <strong>Servite Rosary of the Seven Sorrows</strong> (seven groups of seven Hail Marys) is the classic devotion. Simpler options: one Our Father and seven Hail Marys for the seven sorrows, or the Stabat Mater hymn after dinner. Full texts live on <a href=\"https://catholicbibleonline.com/prayers/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a>." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Pastoral word for the grieving</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-feast-day">
                 This feast does not romanticize pain. Mary validates sorrow while pointing to resurrection. If you are mourning, bring the name of the deceased to Mass on September 15, light a candle, and ask Mary to stand with you as she stood at the tomb.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Parish and school ideas</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-2026-feast-day">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="our-lady-of-sorrows-september-15-feast-day">
                 Blue or sorrowful-Marian hymns, exposition of the Blessed Sacrament for intentions of the suffering, and service projects for bereaved families. Schools can teach the Seven Sorrows with one image per sorrow — children remember stories.
               </LinkedText>
 
@@ -149,7 +149,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="our-lady-of-sorrows-september-15-2026-feast-day"
+              linkAnswersSlug="our-lady-of-sorrows-september-15-feast-day"
               faqs={[
                 { question: "When is Our Lady of Sorrows 2026?", answer: "Monday, September 15, 2026." },
                 { question: "What are the Seven Sorrows?", answer: "Seven key sufferings of Mary from prophecy to burial — see list above." },
@@ -158,7 +158,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
                 { question: "Where can I read more?", answer: "Catholic Bible Online's Our Lady of Sorrows September 15, 2026 guide." }
               ]}
             />
-            <RelatedArticles currentSlug="our-lady-of-sorrows-september-15-2026-feast-day" />
+            <RelatedArticles currentSlug="our-lady-of-sorrows-september-15-feast-day" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

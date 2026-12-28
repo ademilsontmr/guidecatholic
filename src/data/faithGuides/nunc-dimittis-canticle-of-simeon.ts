@@ -104,7 +104,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer with Simeon",
   prayer: "Lord God, you kept your promise to Simeon and let him see your salvation before he died. Give me his faith and patience, so that I may recognize your Son in the Eucharist, in your word and in the people you send me. At the end of this day, and at the end of my life, let me rest in your peace, because my eyes have seen your salvation, Jesus Christ our Lord. Amen.",
   related: [
-    { href: "/blog/presentation-of-the-lord-prayer-catholic-guide/", label: "Candlemas: the Presentation of the Lord (February 2, 2027)" },
+    { href: "/blog/presentation-of-the-lord-prayer-catholic-guide/", label: "Candlemas: the Presentation of the Lord" },
     { href: "/blog/night-prayer-catholic/", label: "Catholic Night Prayer (Compline)" },
     { href: "/blog/magnificat-prayer-catholic/", label: "The Magnificat" },
     { href: "/blog/liturgy-of-the-hours-guide/", label: "The Liturgy of the Hours" },

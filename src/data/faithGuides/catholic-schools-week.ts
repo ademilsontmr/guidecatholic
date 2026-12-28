@@ -86,10 +86,10 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for Catholic schools",
   prayer: "Lord Jesus, Teacher and Friend, bless our Catholic schools. Give our students curious minds and good hearts, our teachers patience and wisdom, and our families joy in handing on the faith. Let every classroom be a place where truth is loved and every child is known. Saint Thomas Aquinas and Saint John Bosco, pray for us. Amen.",
   related: [
-    { href: "/blog/catholic-liturgical-calendar/", label: "Catholic liturgical calendar 2027" },
+    { href: "/blog/catholic-liturgical-calendar/", label: "Catholic liturgical calendar" },
     { href: "/blog/presentation-of-the-lord-prayer-catholic-guide/", label: "The Presentation of the Lord, February 2" },
-    { href: "/blog/our-lady-of-lourdes-novena/", label: "Our Lady of Lourdes novena 2027" },
-    { href: "/blog/fat-tuesday/", label: "Fat Tuesday 2027" },
+    { href: "/blog/our-lady-of-lourdes-novena/", label: "Our Lady of Lourdes novena" },
+    { href: "/blog/fat-tuesday/", label: "Fat Tuesday" },
   ],
   faqs: [
     { question: "When is Catholic Schools Week 2027?", answer: "Sunday, January 31, to Saturday, February 6, 2027." },

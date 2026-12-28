@@ -101,7 +101,7 @@ const guide: LiturgicalFeastGuide = {
       id: "january-1",
       heading: "January 1, 2027: Mass, abstinence and peace",
       paragraphs: [
-        "The Solemnity of Mary, the Holy Mother of God, is a holy day of obligation. In the United States the obligation is lifted only when January 1 falls on a Saturday or a Monday. In 2027 it is a Friday, so the obligation applies; many parishes offer a vigil Mass on the evening of Thursday, December 31. See [[/blog/holy-days-of-obligation-2027-usa/|holy days of obligation in 2027]].",
+        "The Solemnity of Mary, the Holy Mother of God, is a holy day of obligation. In the United States the obligation is lifted only when January 1 falls on a Saturday or a Monday. In 2027 it is a Friday, so the obligation applies; many parishes offer a vigil Mass on the evening of Thursday, December 31. See [[/blog/holy-days-of-obligation-usa/|holy days of obligation in 2027]].",
         "January 1, 2027, is also a Friday, but Friday abstinence does not bind when a solemnity falls on a Friday (canon 1251). You may eat meat on New Year's Day.",
         `The readings of the day are the priestly blessing of {{${CBO}numbers/6/|Numbers 6:22–27}}, {{${CBO}galatians/4/|Galatians 4:4–7}} (\"God sent his Son, made of a woman\") and the shepherds at the manger and the naming of Jesus in {{${CBO}luke/2/|Luke 2:16–21}}. See the [[/daily-mass-readings/january-1-2027/|Mass readings for January 1, 2027]].`,
         "Since 1968 January 1 has also been the World Day of Peace, for which the Pope publishes a message each year. Day 8 of the novena prays for that intention.",
@@ -135,7 +135,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/holy-family-novena/", label: "The Holy Family Novena (December 17–25)" },
     { href: "/blog/te-deum-prayer-catholic/", label: "The Te Deum prayer" },
     { href: "/blog/veni-creator-spiritus/", label: "Veni Creator Spiritus" },
-    { href: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy days of obligation 2027 (USA)" },
+    { href: "/blog/holy-days-of-obligation-usa/", label: "Holy days of obligation (USA)" },
     { href: "/blog/catholic-prayers-january-new-year-epiphany-guide/", label: "Catholic prayers for January and the New Year" },
   ],
   faqs: [

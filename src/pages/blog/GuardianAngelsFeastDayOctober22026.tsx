@@ -21,20 +21,20 @@ export default function GuardianAngelsFeastDayOctober22026() {
         <title>{"Guardian Angels Feast Day October 2, 2026 | Guide Catholic"}</title>
         <meta name="description" content={"Guardian Angels feast on October 2, 2026 — Catholic teaching, Guardian Angel prayer, children's traditions, and U.S. parish customs."} />
         <meta name="keywords" content={"guardian angels feast day 2026, guardian angel prayer, october 2 feast, feast of guardian angels catholic"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/guardian-angels-feast-day-october-2-2026/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/guardian-angels-feast-day-october-2/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"Guardian Angels Feast Day (October 2, 2026): Prayer & Catholic Guide"}
         description={"Guardian Angels feast on October 2, 2026 — Catholic teaching, Guardian Angel prayer, children's traditions, and U.S. parish customs."}
-        url="https://guidecatholic.com/blog/guardian-angels-feast-day-october-2-2026/"
+        url="https://guidecatholic.com/blog/guardian-angels-feast-day-october-2/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "guardian angels feast day 2026", url: "https://guidecatholic.com/blog/guardian-angels-feast-day-october-2-2026/" },
+          { name: "guardian angels feast day 2026", url: "https://guidecatholic.com/blog/guardian-angels-feast-day-october-2/" },
         ]}
       />
 
@@ -108,12 +108,12 @@ export default function GuardianAngelsFeastDayOctober22026() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What the Church teaches about guardian angels</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2">
                 The Catechism (CCC 336) teaches that angels are spiritual creatures who glorify God and serve His saving plans. From infancy to death, human life is surrounded by their watchful care. This is not folklore — it is ordinary Catholic cosmology.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Matthew 18:10 — the biblical anchor</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2">
                 "See that you do not despise one of these little ones. For I tell you that in heaven their angels always see the face of my Father." Jesus links dignity of children with angelic guardianship — reason enough to teach the feast in Catholic schools.
               </LinkedText>
 
@@ -121,12 +121,12 @@ export default function GuardianAngelsFeastDayOctober22026() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Tradition encourages the prayer at waking, before travel, and at bedtime — especially for children. The classic text begins \"Angel of God, my guardian dear…\" Read the full version on <a href=\"https://catholicbibleonline.com/prayers/guardian-angel-prayer/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">Catholic Bible Online</a> and print it for bedroom doors." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">October 2 customs in U.S. parishes</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2">
                 Blessing of children after Mass, first-grade catechism on angels, and all-school Guardian Angel prayer over the PA system. Hispanic communities often mark the day with modest celebrations tying angels to protection during migration and family separation.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Avoiding superstition</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="guardian-angels-feast-day-october-2">
                 Guardian angels are not pets, horoscopes, or guarantees against suffering. They guide us toward salvation. Teach kids to thank their angel and to obey God — the angel's mission is holiness, not comfort alone.
               </LinkedText>
 
@@ -148,7 +148,7 @@ export default function GuardianAngelsFeastDayOctober22026() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="guardian-angels-feast-day-october-2-2026"
+              linkAnswersSlug="guardian-angels-feast-day-october-2"
               faqs={[
                 { question: "When is Guardian Angels feast 2026?", answer: "Friday, October 2, 2026." },
                 { question: "Does everyone have a guardian angel?", answer: "Yes — the Church holds that each person receives a guardian angel." },
@@ -156,7 +156,7 @@ export default function GuardianAngelsFeastDayOctober22026() {
                 { question: "Is October 2 a Holy Day?", answer: "No — it is an optional memorial (celebrated as a feast in many U.S. parishes)." }
               ]}
             />
-            <RelatedArticles currentSlug="guardian-angels-feast-day-october-2-2026" />
+            <RelatedArticles currentSlug="guardian-angels-feast-day-october-2" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

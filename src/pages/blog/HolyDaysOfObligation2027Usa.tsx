@@ -14,7 +14,7 @@ import { ArticleDates } from "@/components/blog/ArticleDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
 
-const SLUG = "holy-days-of-obligation-2027-usa";
+const SLUG = "holy-days-of-obligation-usa";
 const PAGE_URL = `https://guidecatholic.com/blog/${SLUG}/`;
 const TITLE = "Holy Days of Obligation 2027 in the US";
 const DESCRIPTION =
@@ -169,9 +169,7 @@ export default function HolyDaysOfObligation2027Usa() {
                 Put another way: if you live in a diocese that moves the Ascension to Sunday, 2027 asks you to be at Mass on three days that are not Sundays. They are New Year’s Day, December 8 and Christmas Day. If you live in one of the six provinces that keep the Ascension on Thursday, add Thursday, May 6 for a total of four. That is one of the lighter years on the calendar, mostly because the Assumption sits on a Sunday and All Saints on a Monday.
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
-                For how the 2026 dates fell, see our{" "}
-                <Link to="/blog/holy-days-of-obligation-2026-usa/" className={linkClass}>holy days of obligation 2026 guide</Link>
-                {", and for the background on each solemnity, the "}
+                For the background on each solemnity, see the{" "}
                 <Link to="/blog/catholic-holy-days-of-obligation-usa/" className={linkClass}>complete guide to US holy days of obligation</Link>.
               </p>
 

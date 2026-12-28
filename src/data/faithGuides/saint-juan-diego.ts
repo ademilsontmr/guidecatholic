@@ -122,7 +122,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "Prayer to Saint Juan Diego",
   prayer: "Saint Juan Diego, humble messenger of the Mother of God, you thought yourself the least of all, and she chose you. Pray for me when I feel small, ashamed or in a hurry to avoid God. Teach me to listen to her voice, to trust her promise, \"Am I not here, I who am your mother?\", and to carry her Son to others as you carried the roses. Pray for the peoples of the Americas and for all who are forgotten. Amen.",
   related: [
-    { href: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe 2026: story and feast" },
+    { href: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe: story and feast" },
     { href: "/blog/prayer-to-our-lady-of-guadalupe/", label: "Prayer to Our Lady of Guadalupe" },
     { href: "/blog/miracle-of-guadalupe-science/", label: "The tilma and science" },
     { href: "/blog/our-lady-of-guadalupe-novena-guide/", label: "Our Lady of Guadalupe novena" },

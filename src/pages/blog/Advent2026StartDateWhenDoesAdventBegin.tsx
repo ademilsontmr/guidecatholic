@@ -21,20 +21,20 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
         <title>{"When Does Advent Start in 2026? Sunday, November 29 | Guide Catholic"}</title>
         <meta name="description" content={"Advent 2026 begins Sunday, November 29 and ends Thursday, December 24. All four Sunday dates, the wreath candles and Gaudete Sunday on December 13."} />
         <meta name="keywords" content={"when does advent start 2026, advent 2026 dates, first sunday of advent 2026, advent calendar catholic, advent begins 2026"} />
-        <link rel="canonical" href="https://guidecatholic.com/blog/advent-2026-start-date-when-does-advent-begin/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/when-does-advent-begin/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title={"When Does Advent 2026 Start? Dates, Calendar & Catholic Guide"}
         description={"Advent 2026 begins Sunday, November 29 and ends Thursday, December 24. All four Sunday dates, the wreath candles and Gaudete Sunday on December 13."}
-        url="https://guidecatholic.com/blog/advent-2026-start-date-when-does-advent-begin/"
+        url="https://guidecatholic.com/blog/when-does-advent-begin/"
         datePublished="2026-08-31"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "when does advent start 2026", url: "https://guidecatholic.com/blog/advent-2026-start-date-when-does-advent-begin/" },
+          { name: "when does advent start 2026", url: "https://guidecatholic.com/blog/when-does-advent-begin/" },
         ]}
       />
 
@@ -82,7 +82,7 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "Advent 2026 begins on <strong>Sunday, November 29, 2026</strong> (First Sunday of Advent) and ends on <strong>Thursday, December 24, 2026</strong>, before the Mass of the Lord's Nativity at night." }} />
                 <p className="text-text leading-relaxed mt-4 mb-0">For the wreath, a Catholic Advent calendar, Gaudete Sunday, and the O Antiphons, see the{" "}
-                  <Link to="/blog/advent/" className="text-accent font-semibold underline underline-offset-2">full Advent 2026 guide</Link>.</p>
+                  <Link to="/blog/advent/" className="text-accent font-semibold underline underline-offset-2">full Advent guide</Link>.</p>
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -116,7 +116,7 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Advent is a season of <em>waiting</em>, not early Christmas. Violet vestments, restrained decor, and penitential fasting (especially Ember Days where observed) train desire for Christ. U.S. culture rushes Christmas music; Catholics can keep Advent Advent." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Advent wreath: bless it the first Sunday</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="advent-2026-start-date-when-does-advent-begin">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="when-does-advent-begin">
                 Four candles — three violet, one rose for Gaudete. Light one more each week with a short prayer. Children respond well to a visible countdown that is not Santa-centric.
               </LinkedText>
 
@@ -144,7 +144,7 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
             </div>
 
             <BlogFAQ
-              linkAnswersSlug="advent-2026-start-date-when-does-advent-begin"
+              linkAnswersSlug="when-does-advent-begin"
               faqs={[
                 { question: "When does Advent 2026 start?", answer: "Sunday, November 29, 2026." },
                 { question: "When does Advent 2026 end?", answer: "At the Christmas Vigil on December 24, 2026." },
@@ -153,7 +153,7 @@ export default function Advent2026StartDateWhenDoesAdventBegin() {
                 { question: "Where is a full Advent 2026 prayer guide?", answer: "Catholic Bible Online's Advent 2026 novena and Catholic guide." }
               ]}
             />
-            <RelatedArticles currentSlug="advent-2026-start-date-when-does-advent-begin" />
+            <RelatedArticles currentSlug="when-does-advent-begin" />
             <ArticleBottomCTA
               title={"Live the feasts — not only read about them"}
               description={"Build Catholic habits that last through Advent, Christmas, and the whole liturgical year."}

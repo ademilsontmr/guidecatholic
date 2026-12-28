@@ -79,7 +79,7 @@ const guide: LiturgicalFeastGuide = {
       id: "feast-and-relics",
       heading: "Feast day and relics",
       paragraphs: [
-        "The Church celebrates Saints Simon and Jude together on October 28, a feast kept in the Roman calendar for many centuries. The Mass prayers ask that the Church may grow through the preaching of the apostles. For dates, readings and prayers for this year, see our guide to the [[/blog/st-simon-and-jude-feast-day-october-28-2026/|feast of Saints Simon and Jude]].",
+        "The Church celebrates Saints Simon and Jude together on October 28, a feast kept in the Roman calendar for many centuries. The Mass prayers ask that the Church may grow through the preaching of the apostles. For dates, readings and prayers for this year, see our guide to the [[/blog/st-simon-and-jude-feast-day-october-28/|feast of Saints Simon and Jude]].",
         "According to tradition, relics of Simon and Jude were brought to Rome and are now kept beneath the altar of Saint Joseph in the left transept of Saint Peter's Basilica. Other churches, such as the Basilica of Saint-Sernin in Toulouse, have also claimed relics of the two apostles. As with most first century relics, their history rests on long devotion rather than documentary proof.",
       ],
     },
@@ -115,7 +115,7 @@ const guide: LiturgicalFeastGuide = {
   related: [
     { href: "/blog/twelve-apostles/", label: "The Twelve Apostles: names, lives and feast days" },
     { href: "/blog/saint-jude-thaddeus/", label: "Saint Jude Thaddeus" },
-    { href: "/blog/st-simon-and-jude-feast-day-october-28-2026/", label: "Feast of Saints Simon and Jude, October 28" },
+    { href: "/blog/st-simon-and-jude-feast-day-october-28/", label: "Feast of Saints Simon and Jude, October 28" },
     { href: "/blog/saint-matthew-apostle/", label: "Saint Matthew the Apostle" },
     { href: "/blog/saint-james-the-less/", label: "Saint James the Less" },
     { href: "/blog/list-of-saints-and-what-they-protect/", label: "List of saints and what they protect" },

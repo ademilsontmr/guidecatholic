@@ -44,7 +44,7 @@ const guide: LiturgicalFeastGuide = {
       ],
       callout: {
         label: "Different from the November novena",
-        text: "This guide is for praying for one person you have lost. For the novena many parishes pray for all the holy souls before All Souls' Day on November 2, see our [[/blog/holy-souls-novena-all-souls-2026/|Holy Souls novena guide]]. Both can be prayed with the {{" + CBO_HOLY_SOULS + "|nine-day Novena for the Holy Souls on Catholic Bible Online}}.",
+        text: "This guide is for praying for one person you have lost. For the novena many parishes pray for all the holy souls before All Souls' Day on November 2, see our [[/blog/holy-souls-novena-all-souls/|Holy Souls novena guide]]. Both can be prayed with the {{" + CBO_HOLY_SOULS + "|nine-day Novena for the Holy Souls on Catholic Bible Online}}.",
       },
     },
     {
@@ -137,7 +137,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer to begin a novena for someone who has died",
   prayer: "Lord Jesus, you wept at the tomb of your friend Lazarus, and you know the weight of this loss. I entrust to you (name), whom I loved and whom you love more. Forgive what needs forgiving, finish what is unfinished, and bring them into the light of your face. For nine days I will remember them before you; let my prayer be joined to your sacrifice on the altar. Comfort all who mourn them, and keep alive in us the hope of the resurrection, when we will see one another again in you. Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. Amen.",
   related: [
-    { href: "/blog/holy-souls-novena-all-souls-2026/", label: "Holy Souls novena for All Souls' Day" },
+    { href: "/blog/holy-souls-novena-all-souls/", label: "Holy Souls novena for All Souls' Day" },
     { href: "/blog/what-is-purgatory/", label: "What is purgatory?" },
     { href: "/blog/catholic-prayers-for-the-dead/", label: "Catholic prayers for the dead" },
     { href: "/blog/eternal-rest-prayer-catholic/", label: "The Eternal Rest prayer" },

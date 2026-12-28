@@ -37,12 +37,12 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
   {
     title: "Church Year",
     links: [
-      { to: "/blog/advent/", label: "Advent 2026" },
+      { to: "/blog/advent/", label: "Advent" },
       { to: "/blog/immaculate-conception/", label: "Immaculate Conception" },
       { to: "/blog/our-lady-of-guadalupe/", label: "Our Lady of Guadalupe" },
       { to: "/blog/catholic-christmas/", label: "Catholic Christmas" },
-      { to: "/blog/holy-days-of-obligation-2027-usa/", label: "Holy Days of Obligation 2027" },
-      { to: "/blog/ash-wednesday/", label: "Ash Wednesday 2027" },
+      { to: "/blog/holy-days-of-obligation-usa/", label: "Holy Days of Obligation" },
+      { to: "/blog/ash-wednesday/", label: "Ash Wednesday" },
       { to: "/blog/catholic-feast-days/", label: "Feast Days Calendar" },
     ],
   },

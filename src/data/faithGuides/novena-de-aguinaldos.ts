@@ -155,7 +155,7 @@ const guide: LiturgicalFeastGuide = {
       heading: "December 24: the last night",
       paragraphs: [
         "The ninth night falls on Christmas Eve. Many families pray it early, before going to Mass, and place the Child Jesus in the manger when they come home. In 2026 December 24 is a Thursday; see [[/blog/catholic-feast-days/christmas-midnight-mass/|Christmas Midnight Mass]] and [[/blog/christmas-mass-near-me/|Christmas Mass near me]] for the Masses of the night, and [[/blog/christmas-eve-prayer-vigil-creche-guide/|Christmas Eve prayer and the crib]] for blessing the manger.",
-        "Similar traditions in other countries keep the same nine days: [[/blog/las-posadas-2026/|Las Posadas]] in Mexico and Central America, and [[/blog/simbang-gabi-2026/|Simbang Gabi]] in the Philippines.",
+        "Similar traditions in other countries keep the same nine days: [[/blog/las-posadas/|Las Posadas]] in Mexico and Central America, and [[/blog/simbang-gabi/|Simbang Gabi]] in the Philippines.",
       ],
     },
   ],
@@ -167,8 +167,8 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/christmas-novena/", label: "The Christmas novena (December 16–24)" },
     { href: "/blog/how-to-pray-the-christmas-novena/", label: "How to pray the Christmas Novena" },
     { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons (December 17–23)" },
-    { href: "/blog/las-posadas-2026/", label: "Las Posadas" },
-    { href: "/blog/simbang-gabi-2026/", label: "Simbang Gabi" },
+    { href: "/blog/las-posadas/", label: "Las Posadas" },
+    { href: "/blog/simbang-gabi/", label: "Simbang Gabi" },
     { href: "/blog/catholic-feast-days/christmas-midnight-mass/", label: "Christmas Midnight Mass" },
   ],
   faqs: [

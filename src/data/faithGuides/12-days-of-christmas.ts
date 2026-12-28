@@ -113,10 +113,10 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer for the Twelve Days of Christmas",
   prayer: "Lord Jesus, born for us in Bethlehem, do not let the joy of your coming end with one day. In these twelve days keep our hearts at the crib with Mary and Joseph. With Stephen give us courage, with John love, with the Innocents a pure heart, and with the Magi the gift of seeking you until we find you. Make our home a little Bethlehem, where you are welcome all year. Amen.",
   related: [
-    { href: "/blog/catholic-christmas/", label: "Catholic Christmas 2026" },
+    { href: "/blog/catholic-christmas/", label: "Catholic Christmas" },
     { href: "/blog/christmas-novena/", label: "The Christmas Novena (December 16–24)" },
     { href: "/blog/mary-mother-of-god-prayer-feast-guide/", label: "Mary, Mother of God (January 1)" },
-    { href: "/blog/epiphany/", label: "Epiphany 2027: January 3 or 6?" },
+    { href: "/blog/epiphany/", label: "Epiphany: the Sunday or January 6?" },
     { href: "/blog/three-kings-day/", label: "Three Kings Day (January 6)" },
     { href: "/blog/baptism-of-the-lord-prayer-feast-guide/", label: "The Baptism of the Lord" },
     { href: "/blog/catholic-christmas-traditions/", label: "Catholic Christmas traditions" },

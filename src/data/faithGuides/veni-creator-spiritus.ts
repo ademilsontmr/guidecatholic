@@ -144,7 +144,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer with the Veni Creator",
   prayer: "Come, Creator Spirit. You made me; now make me new. Visit my mind when it is clouded, kindle your light where I am blind, and pour your love into a heart that grows cold. Give me your sevenfold gifts, keep me from what would harm me, and lead me to know the Father and the Son. As you came upon the apostles at Pentecost, come upon your Church today. Amen.",
   related: [
-    { href: "/blog/pentecost-sunday/", label: "Pentecost 2027 (May 16)" },
+    { href: "/blog/pentecost-sunday/", label: "Pentecost" },
     { href: "/blog/come-holy-spirit-prayer/", label: "The Come, Holy Spirit prayer" },
     { href: "/blog/new-year-novena/", label: "New Year Novena (December 23–31)" },
     { href: "/blog/catholic-feast-days/pentecost-novena/", label: "Novena to the Holy Spirit" },

@@ -203,7 +203,7 @@ export default function StJudeNovenaPrayer9DaysGuide() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Related links</h2>
               <p className="text-text leading-relaxed mb-6">
                 <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena guide</Link> ·{" "}
-                <Link to="/blog/st-simon-and-jude-feast-day-october-28-2026/" className="text-accent underline underline-offset-2">St. Simon and Jude feast 2026</Link> ·{" "}
+                <Link to="/blog/st-simon-and-jude-feast-day-october-28/" className="text-accent underline underline-offset-2">St. Simon and Jude feast</Link> ·{" "}
                 <Link to="/blog/list-of-saints-and-what-they-protect/" className="text-accent underline underline-offset-2">Saints and what they protect</Link> ·{" "}
                 <Link to="/blog/st-rita-novena-impossible-causes/" className="text-accent underline underline-offset-2">St. Rita novena</Link>
               </p>

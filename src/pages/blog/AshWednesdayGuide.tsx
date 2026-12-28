@@ -176,7 +176,7 @@ export default function AshWednesdayGuide() {
                 Ash Wednesday is not one of the U.S. Holy Days of Obligation, so missing Mass that day is not a sin. What does bind is penance. In the Latin Church it is one of two days of fasting and abstinence each year, the other being Good Friday. In brief: Catholics from 18 through 59 fast, and those 14 and older abstain from meat, unless excused by illness, pregnancy, or another serious reason.
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
-                That summary is deliberately short. The <Link to="/blog/ash-wednesday-2026/" className="text-accent underline underline-offset-2">detailed fasting and abstinence rules</Link> explain what a &quot;smaller meal&quot; is, what counts as meat, and who is exempt, and the <Link to="/blog/ash-wednesday/" className="text-accent underline underline-offset-2">Ash Wednesday 2027 guide</Link> covers this year&apos;s date and Mass.
+                That summary is deliberately short. The <Link to="/blog/ash-wednesday-fasting-rules/" className="text-accent underline underline-offset-2">detailed fasting and abstinence rules</Link> explain what a &quot;smaller meal&quot; is, what counts as meat, and who is exempt, and the <Link to="/blog/ash-wednesday/" className="text-accent underline underline-offset-2">Ash Wednesday guide</Link> covers this year&apos;s date and Mass.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">

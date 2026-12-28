@@ -154,7 +154,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/luminous-mysteries-of-the-rosary/", label: "The Luminous Mysteries of the Rosary" },
     { href: "/blog/how-to-pray-the-rosary-step-by-step/", label: "How to pray the Rosary step by step" },
     { href: "/blog/magnificat-prayer-catholic/", label: "The Magnificat: Mary's song" },
-    { href: "/blog/advent/", label: "Advent 2026: how to keep the season" },
+    { href: "/blog/advent/", label: "Advent: how to keep the season" },
   ],
   faqs: [
     {

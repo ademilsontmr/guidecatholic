@@ -23,19 +23,19 @@ export default function AshWednesday2026() {
         <title>Ash Wednesday Fasting Rules: Who Must Fast & Abstain | Guide Catholic</title>
         <meta name="description" content="Ash Wednesday fasting and abstinence rules in full: ages 18 to 59 and 14+, what a smaller meal is, what counts as meat, who is exempt, and Lent Fridays." />
         <meta name="keywords" content="ash wednesday fasting rules 2027, ash wednesday fasting rules, catholic fasting age, can you eat chicken broth on ash wednesday, who is exempt from fasting catholic, fridays of lent abstinence rules" />
-        <link rel="canonical" href="https://guidecatholic.com/blog/ash-wednesday-2026/" />
+        <link rel="canonical" href="https://guidecatholic.com/blog/ash-wednesday-fasting-rules/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
         title="Ash Wednesday Fasting and Abstinence Rules, Explained in Full"
         description="Ash Wednesday fasting and abstinence rules in full: ages 18 to 59 and 14+, what a smaller meal is, what counts as meat, who is exempt, and Lent Fridays."
-        url="https://guidecatholic.com/blog/ash-wednesday-2026/"
+        url="https://guidecatholic.com/blog/ash-wednesday-fasting-rules/"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://guidecatholic.com/" },
           { name: "Blog", url: "https://guidecatholic.com/blog/" },
-          { name: "Ash Wednesday Fasting Rules", url: "https://guidecatholic.com/blog/ash-wednesday-2026/" },
+          { name: "Ash Wednesday Fasting Rules", url: "https://guidecatholic.com/blog/ash-wednesday-fasting-rules/" },
         ]}
       />
 
@@ -89,15 +89,15 @@ export default function AshWednesday2026() {
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <h3 className="font-display text-lg font-bold text-text mb-3">Looking for the date?</h3>
                 <p className="text-text leading-relaxed">
-                  Ash Wednesday 2026 was February 18. The next Ash Wednesday is <strong>Wednesday, February 10, 2027</strong>, with Easter on March 28, 2027. For that date, the Mass, and the full Lent 2027 calendar, see the <Link to="/blog/ash-wednesday/" className="text-accent underline underline-offset-2">Ash Wednesday 2027 guide</Link>. This page stays on one question: what the fast and abstinence actually require.
+                  Ash Wednesday 2026 was February 18. The next Ash Wednesday is <strong>Wednesday, February 10, 2027</strong>, with Easter on March 28, 2027. For that date, the Mass, and the full Lent 2027 calendar, see the <Link to="/blog/ash-wednesday/" className="text-accent underline underline-offset-2">Ash Wednesday guide</Link>. This page stays on one question: what the fast and abstinence actually require.
                 </p>
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Where the rules come from</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The Code of Canon Law sets the Church&apos;s penitential discipline in canons 1250 to 1253. Every Friday of the year and the whole season of Lent are penitential times. Ash Wednesday and Good Friday are days of both fasting and abstinence. The law of abstinence binds from age 14; the law of fasting binds adults until the beginning of their sixtieth year. The final canon lets each conference of bishops apply these norms more precisely, and the United States Conference of Catholic Bishops has done so.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Two different practices are involved, and they are easy to blur. Fasting is about how much you eat. Abstinence is about what you eat, namely meat. On Ash Wednesday and Good Friday both apply. On the other Fridays of Lent only abstinence applies. Keeping the two apart answers most of the questions people ask.
               </LinkedText>
 
@@ -119,12 +119,12 @@ export default function AshWednesday2026() {
                   </tbody>
                 </table>
               </div>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The age limits are about obligation, not permission. A healthy 16-year-old or a healthy 65-year-old may fast if they wish, and many do. Parents of younger children are asked to form them in the spirit of the day rather than impose the adult rule: a smaller dessert, no snacks after school, a coin in the poor box. The goal at that age is to learn why the Church fasts, not to go hungry.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What &quot;one full meal and two smaller meals&quot; means</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The U.S. norm allows one full meal and two smaller meals that, added together, do not equal a full meal. There is no official calorie count or ounce limit. The measure is your own normal meal: if a usual dinner is your full meal, breakfast and lunch together should come in under that dinner. Eating between meals is not permitted.
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-2 mb-6">
@@ -133,23 +133,23 @@ export default function AshWednesday2026() {
                 <li><strong>Liquids:</strong> water, coffee, tea, and juice do not break the fast. A milkshake or meal-replacement drink taken to avoid hunger works against its spirit.</li>
                 <li><strong>Medicine:</strong> always allowed, with whatever food it must be taken with.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The fast runs from midnight to midnight. It is meant to be felt, but not to put anyone in danger. If you drive for a living, operate machinery, or care for small children alone, arrange the full meal for the hours when you need your strength most.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What counts as meat</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The U.S. bishops explain that, for abstinence, meat means the flesh of land animals and birds: beef, pork, lamb, venison, chicken, turkey, duck. Fish are a different category. Saltwater and freshwater fish, shellfish, and other cold-blooded animals such as amphibians and reptiles are permitted, as are eggs, milk, butter, and cheese.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Foods made from meat but not themselves meat are a gray zone. The bishops note that broths, soups flavored with meat, gravies, and seasonings made from animal fat are technically not forbidden, while adding that it is better to avoid them if you can. The same spirit applies to the opposite case: a lobster dinner may be within the letter of the law on a Friday of Lent, but it misses the point of a day of penance.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Who is excused</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The Church does not ask anyone to fast at the cost of health. Those generally excused include people with physical or mental illness, including chronic conditions such as diabetes; pregnant and nursing women; in the guidance of many dioceses, people whose work demands heavy physical labor; and anyone for whom fasting would be dangerous, such as people recovering from an eating disorder. In every case, common sense and a doctor&apos;s advice come first.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 If you are unsure, ask your pastor. Canon 1245 allows a pastor, for a just cause, to dispense an individual or a family from a day of penance or to change it into another pious work. People who are excused from food penance are still invited to mark the day another way: extra prayer, a work of mercy, or a gift to the poor.
               </LinkedText>
 
@@ -159,38 +159,38 @@ export default function AshWednesday2026() {
               />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Fridays of Lent, and Fridays all year</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Every Friday of Lent is a day of abstinence from meat for those 14 and older, but not a day of fasting. When a solemnity falls on a Friday, such as Saint Joseph on March 19 or the Annunciation on March 25 in some years, abstinence is lifted for that day under canon 1251. The Ash Wednesday 2027 guide lists the actual Friday dates for the coming Lent.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Fridays outside Lent remain penitential days in Church law. In the United States, the bishops allow Catholics to replace meatless Fridays during the rest of the year with another act of penance or charity, though abstaining from meat is still recommended. The substitution does not apply in Lent: the Fridays of Lent are meatless.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Good Friday and the paschal fast</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Good Friday carries the same fast and abstinence as Ash Wednesday. The Second Vatican Council&apos;s constitution on the liturgy adds a recommendation that the Good Friday fast be continued, where possible, through Holy Saturday until the Easter Vigil (Sacrosanctum Concilium 110). This &quot;paschal fast&quot; is encouraged rather than required, and it has a joyful purpose: to arrive at Easter hungry for the feast.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Not the same as the Eucharistic fast</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The one-hour fast before Holy Communion is a separate rule, found in canon 919. It applies every time you receive, all year, and allows water and medicine. Keeping the Ash Wednesday fast does not replace it. The same canon excuses the elderly, the sick, and those caring for them from the hour, which is a separate question from whether they must fast that day.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">If you forget or break the fast</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 Forgetting is not a sin. If you eat a ham sandwich at noon and remember at one o&apos;clock, stop there and keep the rest of the day. The Church does treat the penitential days as a serious obligation, so deliberately ignoring them without a reason is something to bring to confession. Between those two cases lies the ordinary struggle of hunger, and that struggle is exactly what the day is meant to offer to God.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Eastern Catholics and going beyond the minimum</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The rules on this page are those of the Latin Church in the United States. Eastern Catholic Churches, such as the Byzantine, Maronite, and Ukrainian Catholic Churches, have their own fasting traditions, often stricter, set by their own law. Members of those Churches should follow their own eparchy&apos;s norms.
               </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-2026">
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="ash-wednesday-fasting-rules">
                 The law describes a floor, not a ceiling. Many Catholics add a voluntary fast on Wednesdays or Fridays through Lent, or give up a specific food for the whole season. These are good, provided they are chosen with prudence and do not make you harder to live with. Fasting is joined to prayer and almsgiving for a reason: the money and time saved belong to God and the poor.
               </LinkedText>
             </div>
 
-            <TopicSeriesNav currentSlug="ash-wednesday-2026" />
+            <TopicSeriesNav currentSlug="ash-wednesday-fasting-rules" />
             <BlogFAQ faqs={[
               { question: "At what age do Catholics have to fast?", answer: "In the United States, from age 18 through 59. Those younger or older are not bound to fast, though they may. Abstinence from meat begins at 14 and has no upper age limit." },
               { question: "Can I snack between meals on Ash Wednesday?", answer: "No. The fast allows one full meal and two smaller meals that together are less than a full meal, and nothing in between. Water, coffee, tea, and juice are allowed." },
@@ -200,7 +200,7 @@ export default function AshWednesday2026() {
               { question: "Is it a sin to eat meat on Ash Wednesday by accident?", answer: "No. Forgetting is not a sin. Stop when you remember and keep the rest of the day. Deliberately ignoring the law without a reason is different and belongs in confession." },
             ]} />
 
-            <RelatedArticles currentSlug="ash-wednesday-2026" />
+            <RelatedArticles currentSlug="ash-wednesday-fasting-rules" />
 
             <ArticleBottomCTA title="How Is Your Catholic Faith This Lent?" description="Take our assessment and receive a personalized guide to making the most of the Lenten season." />
           </div>

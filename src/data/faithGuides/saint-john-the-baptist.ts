@@ -108,7 +108,7 @@ const guide: LiturgicalFeastGuide = {
   prayerHeading: "A prayer to St. John the Baptist",
   prayer: "Saint John the Baptist, you leapt for joy before the hidden Christ and spent your life preparing his way. Help me to make room for him in my heart, to turn from my sins and to speak the truth with courage and with love. Teach me to point others to the Lamb of God and not to myself, so that he may increase and I may decrease. Pray for me. Amen.",
   related: [
-    { href: "/blog/catholic-feast-days/nativity-of-john-baptist/", label: "Nativity of St. John the Baptist 2027 (June 24)" },
+    { href: "/blog/catholic-feast-days/nativity-of-john-baptist/", label: "Nativity of St. John the Baptist" },
     { href: "/blog/morning-prayer-catholic/", label: "Morning Prayer and the Benedictus" },
     { href: "/blog/magnificat-prayer-catholic/", label: "The Magnificat" },
     { href: "/blog/agnus-dei-prayer-catholic/", label: "The Agnus Dei" },

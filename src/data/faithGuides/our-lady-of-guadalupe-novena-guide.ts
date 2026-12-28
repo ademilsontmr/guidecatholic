@@ -114,7 +114,7 @@ const guide: LiturgicalFeastGuide = {
       paragraphs: [
         "In Mexico and in Mexican-American parishes, the nine days lead up to a night and dawn of celebration. Parishioners gather before sunrise on December 12 to sing Las Mañanitas, the traditional birthday song, to Our Lady. Matachines dancers, processions with her image, roses, tamales and hot chocolate are common. Many parishes hold a rosary or novena each evening from December 3, and the feast-day Mass is often celebrated in Spanish and English.",
         "At home, families set up a small altar with an image of Guadalupe, roses and candles, and pray the novena together after dinner. Children can take turns reading the part of the story for that day. Pilgrims in Mexico walk to the Basilica, some for days, in what has become one of the largest pilgrimages in the world.",
-        "The Guadalupe novena overlaps with Advent and with the [[/blog/st-andrew-christmas-novena-2026/|St. Andrew Christmas Novena]], and it ends just before [[/blog/las-posadas-2026/|Las Posadas]] and the [[/blog/christmas-novena/|Christmas novena]] begin on December 16. It is natural to pray them together.",
+        "The Guadalupe novena overlaps with Advent and with the [[/blog/st-andrew-christmas-novena/|St. Andrew Christmas Novena]], and it ends just before [[/blog/las-posadas/|Las Posadas]] and the [[/blog/christmas-novena/|Christmas novena]] begin on December 16. It is natural to pray them together.",
       ],
     },
     {
@@ -137,7 +137,7 @@ const guide: LiturgicalFeastGuide = {
     { href: "/blog/prayer-to-our-lady-of-guadalupe/", label: "Prayers to Our Lady of Guadalupe" },
     { href: "/blog/saint-juan-diego/", label: "St. Juan Diego" },
     { href: "/blog/catholic-novena-calendar/", label: "Catholic novena calendar" },
-    { href: "/blog/st-andrew-christmas-novena-2026/", label: "St. Andrew Christmas Novena" },
+    { href: "/blog/st-andrew-christmas-novena/", label: "St. Andrew Christmas Novena" },
     { href: "/blog/christmas-novena/", label: "The Christmas novena" },
   ],
   faqs: [
