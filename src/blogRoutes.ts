@@ -556,6 +556,7 @@ export const GUIDE_TEMPLATES: { page: PageLoader; slugs: string[] }[] = [
   {
     page: () => import("./pages/blog/LiturgicalFeastGuidePage"),
     slugs: [
+      "holy-name-of-jesus",
       "why-catholics-kneel-during-the-creed-at-christmas",
       "consecration-to-the-holy-family",
       "12-days-of-christmas",

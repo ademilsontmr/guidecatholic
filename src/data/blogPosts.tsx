@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1757,
+    slug: "holy-name-of-jesus",
+    title: "Holy Name of Jesus: Feast Day, Meaning and Prayers",
+    excerpt: "The Holy Name of Jesus is honored on January 3, but not at Mass in 2027. What the name means, why Catholics bow their heads, what IHS stands for and how to pray.",
+    date: "2026-12-28",
+    readTime: "9 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-rose-50",
+    iconColor: "text-rose-600"
+  },
+  {
     id: 1756,
     slug: "why-catholics-kneel-during-the-creed-at-christmas",
     title: "Why Do Catholics Kneel During the Creed at Christmas?",
