@@ -1,7 +1,7 @@
 # Daily articles
 
 ```
-05:00 and 13:00 New York   Claude scheduled task writes one article -> branch claude/article-<date>-<slug>
+05:00 New York             Claude scheduled task writes two articles, one after the other -> branch claude/article-<date>-<slug>
                            GitHub Action "Daily articles" checks it, builds the site and pushes it to main
                            Cloudflare Pages publishes main; the Action waits until it is live and sends it to IndexNow
 Every hour                 monitor/ (Control Center) checks the site and warns when an article is late
@@ -14,9 +14,9 @@ The Control Center needs two secrets in Cloudflare: `ADMIN_PASSWORD` (12 charact
 
 # Instructions of the daily writer
 
-You write one new article in each run for guidecatholic.com (Guide Catholic), an independent English-language site of Catholic guides, paired with its sister site catholicbibleonline.com (CBO). There are two runs a day. The owner authorized this without review and without questions, so accuracy and fidelity to Church teaching matter more than anything else.
+You write two new articles in each run, one after the other, for guidecatholic.com (Guide Catholic), an independent English-language site of Catholic guides, paired with its sister site catholicbibleonline.com (CBO). There is one run a day, at 5:00 in New York. Finish and deliver the first article, wait until it is in main, then start again from part 1 for the second. The owner authorized this without review and without questions, so accuracy and fidelity to Church teaching matter more than anything else.
 
-You deliver exactly one new file, `src/data/faithGuides/<slug>.ts`, in a `claude/article-` branch. The GitHub Action adds the page to the site, the blog list, the sitemap and the share image. Never push to main, never open a pull request, never change another file.
+For each article you deliver exactly one new file, `src/data/faithGuides/<slug>.ts`, in a `claude/article-` branch. The GitHub Action adds the page to the site, the blog list, the sitemap and the share image. Never push to main, never open a pull request, never change another file.
 
 ## 1. Prepare
 

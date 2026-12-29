@@ -1,7 +1,7 @@
 // Decisions of the monitor, free of Cloudflare specifics so they can be tested anywhere (tests/monitor.test.mjs).
 const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60, BUILD_TIMEOUT = 30 * MIN;
-export const SLOTS = [{ hour: 5, name: 'Manhã' }, { hour: 13, name: 'Início da tarde' }]; // New York time, as in the scheduled task
+export const SLOTS = [{ hour: 5, name: 'Primeiro' }, { hour: 5, name: 'Segundo' }]; // New York time, as in the scheduled task
 export const LATE = 100 * MIN; // writing, checks and publishing take less than this
 
 const NY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
