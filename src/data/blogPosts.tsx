@@ -5710,8 +5710,8 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1127,
     slug: "lent-prayers",
-    title: "Lent Prayers 2026: Best Catholic Prayers for the Lenten Season",
-    excerpt: "The best Catholic prayers for Lent 2026 — the Stations of the Cross, Lenten prayers of repentance, the Miserere (Psalm 51), prayers for each week of Lent, and more.",
+    title: "Lent Prayers 2027: Catholic Prayers for Every Week of Lent",
+    excerpt: "Catholic prayers for Lent 2027, February 10 to March 25: Psalm 51, the Stations of the Cross, penitential psalms and each Sunday Gospel, week by week.",
     date: "2026-04-24",
     readTime: "16 min",
     category: "Liturgical Year",

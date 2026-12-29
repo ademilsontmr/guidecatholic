@@ -19,15 +19,15 @@ export default function LentPrayers() {
   return (
     <>
       <Helmet>
-        <title>Lent Prayers 2026: Best Catholic Prayers for the Lenten Season | Guide Catholic</title>
-        <meta name="description" content="Catholic prayers for Lent 2026: the Stations of the Cross, prayers of repentance, the Miserere (Psalm 51), and prayers for each week of Lent." />
-        <meta name="keywords" content="lent prayers, lenten prayers catholic, prayers for lent, lent 2026 prayers, stations of the cross prayer, psalm 51 lent, catholic lent prayer" />
+        <title>Lent Prayers 2027: Catholic Prayers for Every Week of Lent | Guide Catholic</title>
+        <meta name="description" content="Catholic prayers for Lent 2027, February 10 to March 25: Psalm 51, the Stations of the Cross, penitential psalms and each Sunday Gospel, week by week." />
+        <meta name="keywords" content="lent prayers, lenten prayers catholic, prayers for lent, lent 2027 prayers, stations of the cross prayer, psalm 51 lent, catholic lent prayer" />
         <link rel="canonical" href="https://guidecatholic.com/blog/lent-prayers/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="Lent Prayers 2026: Best Catholic Prayers for the Lenten Season"
-        description="Catholic prayers for Lent 2026: the Stations of the Cross, prayers of repentance, the Miserere (Psalm 51), and prayers for each week of Lent."
+        title="Lent Prayers 2027: Catholic Prayers for Every Week of Lent"
+        description="Catholic prayers for Lent 2027, February 10 to March 25: Psalm 51, the Stations of the Cross, penitential psalms and each Sunday Gospel, week by week."
         url="https://guidecatholic.com/blog/lent-prayers/"
       />
       <BreadcrumbSchema
@@ -67,10 +67,10 @@ export default function LentPrayers() {
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4" />16 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                Lent Prayers 2026: Best Catholic Prayers for the Lenten Season
+                Lent Prayers 2027: Catholic Prayers for Every Week of Lent
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                Lent is the Church's great season of prayer, fasting, and conversion. These prayers — from the ancient Miserere to the Stations of the Cross — will help you enter more deeply into the mystery of Christ's Passion and prepare your heart for Easter.
+                Lent is the Church's great season of prayer, fasting, and conversion. These prayers, from the ancient Miserere to the Stations of the Cross, can help you stay close to Christ in his Passion and get your heart ready for Easter.
               </p>
             </header>
 
@@ -81,36 +81,96 @@ export default function LentPrayers() {
             <div className="prose prose-lg max-w-none">
 
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium">Lent prayers include the Stations of the Cross, Lenten antiphons, Psalm 51, and penitential litanies — added to daily Rosary and Scripture. Ash Wednesday through Holy Saturday focuses on repentance, almsgiving, and preparation for Easter.</p>
+                <p className="text-lg text-text leading-relaxed font-medium">Lent 2027 runs from Ash Wednesday, February 10, to Holy Thursday, March 25, and Easter is March 28. Good Lent prayers are Psalm 51, the Stations of the Cross, the seven penitential psalms, the Sorrowful Mysteries of the Rosary and a nightly examination of conscience. Choose one and pray it every day, or every Friday.</p>
               </div>
               <BlogArticleAd slot="1906776249" />
 
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-5 mb-8">
-                <p className="text-text font-semibold mb-1">📅 Lent 2026</p>
-                <p className="text-text text-sm">Ash Wednesday: <strong>February 18, 2026</strong> → Easter Sunday: <strong>April 5, 2026</strong></p>
+                <p className="text-text font-semibold mb-1">📅 Lent 2027</p>
+                <p className="text-text text-sm">Ash Wednesday: <strong>Wednesday, February 10, 2027</strong> → Easter Sunday: <strong>March 28, 2027</strong></p>
               </div>
 
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                Lent is not primarily about giving things up — it is about drawing closer to God. The prayers of Lent are the heart of the season: they express our sorrow for sin, our longing for God, our solidarity with Christ in His suffering, and our hope in the Resurrection.
+                Lent is about more than giving things up: it is a time to draw closer to God. The <a href="https://www.vatican.va/archive/ENG0015/__P4A.HTM" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Catechism, nos. 1434 and 1438</a>, names prayer, fasting and almsgiving as the three main forms of interior penance, and calls Lent and each Friday intense moments of the Church's penitential practice.
               </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Miserere — Psalm 51: The Great Lenten Psalm</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                Psalm 51 — the Miserere — is the greatest prayer of repentance in the entire Bible. Traditionally attributed to King David after his sin with Bathsheba, it has been the Church's primary Lenten prayer for centuries. It is prayed at Lauds (Morning Prayer) on Fridays throughout the year and is especially associated with Lent.
+                According to the <a href="https://www.usccb.org/resources/2027cal.pdf" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">USCCB liturgical calendar for 2027</a>, Ash Wednesday is February 10, Palm Sunday March 21, Holy Thursday March 25, Good Friday March 26 and Easter March 28. Lent itself ends just before the evening Mass of the Lord's Supper on Holy Thursday (<a href="https://www.catholicculture.org/culture/library/view.cfm?id=10842" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Universal Norms on the Liturgical Year, no. 28</a>). For every day of the season, see the <Link to="/blog/lent-calendar/" className="text-accent hover:underline">Lent calendar</Link>.
+              </LinkedText>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Lent 2027 Prayers Week by Week: Sunday Gospels and Psalms</h2>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
+                Sundays in 2027 follow Year B of the Lectionary. One simple plan is to reread the Sunday Gospel during the week and pray one of the seven penitential psalms with it. The pairing of psalm and week below is only a suggestion of this page. Catholic Bible Online follows the older Douay-Rheims numbering, so a psalm link may open a chapter one number lower.
+              </LinkedText>
+              <div className="overflow-x-auto mb-4">
+                <table className="w-full text-sm text-text text-left">
+                  <thead>
+                    <tr className="border-b border-accent/30">
+                      <th className="py-2 pr-3">2027</th>
+                      <th className="py-2 pr-3">Sunday or day Gospel</th>
+                      <th className="py-2">Psalm for the week</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Feb 10, Ash Wednesday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/matthew/6/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Matthew 6:1-6, 16-18</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/6/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 6</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Feb 14, 1st Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/mark/1/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Mark 1:12-15</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/31/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 32</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Feb 21, 2nd Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/mark/9/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Mark 9:2-10</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/37/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 38</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Feb 28, 3rd Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/john/2/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">John 2:13-25</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/50/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 51</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Mar 7, 4th Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/john/3/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">John 3:14-21</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/101/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 102</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Mar 14, 5th Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/john/12/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">John 12:20-33</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/129/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 130</a></td>
+                    </tr>
+                    <tr className="border-b border-accent/10">
+                      <td className="py-2 pr-3 font-medium">Mar 21, Palm Sunday</td>
+                      <td className="py-2 pr-3"><a href="https://catholicbibleonline.com/bible/mark/14/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Mark 14:1 to 15:47</a></td>
+                      <td className="py-2"><a href="https://catholicbibleonline.com/bible/psalms/142/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 143</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
+                On the third, fourth and fifth Sundays, the calendar also allows the Year A readings, so your parish may proclaim the Gospel of the Samaritan woman, the man born blind or the raising of Lazarus instead.
+              </LinkedText>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Psalm 51, the Miserere: The Great Lenten Psalm</h2>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
+                Psalm 51, called the Miserere after its first word in Latin, is the Church's best known prayer of repentance. Its heading places it after David's sin with Bathsheba. It returns every week at Morning Prayer on Friday, as <a href="https://www.vatican.va/content/john-paul-ii/en/audiences/2002/documents/hf_jp-ii_aud_20020508.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">St. John Paul II reminded pilgrims in 2002</a>. Older Catholic Bibles number it <a href="https://catholicbibleonline.com/bible/psalms/50/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Psalm 50</a>.
               </LinkedText>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
-                <p className="text-text font-semibold text-center mb-3">Psalm 51 — Miserere (selected verses)</p>
+                <p className="text-text font-semibold text-center mb-3">Psalm 51, Miserere (selected verses, Douay-Rheims)</p>
                 <p className="text-text italic leading-relaxed text-sm">
-                  Have mercy on me, O God, according to your steadfast love; according to your abundant mercy blot out my transgressions. Wash me thoroughly from my iniquity, and cleanse me from my sin!<br /><br />
-                  For I know my transgressions, and my sin is ever before me. Against you, you only, have I sinned and done what is evil in your sight...<br /><br />
-                  Create in me a clean heart, O God, and renew a right spirit within me. Cast me not away from your presence, and take not your Holy Spirit from me. Restore to me the joy of your salvation, and uphold me with a willing spirit.<br /><br />
-                  The sacrifices of God are a broken spirit; a broken and contrite heart, O God, you will not despise.
+                  Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity. Wash me yet more from my iniquity, and cleanse me from my sin.<br /><br />
+                  For I know my iniquity, and my sin is always before me. To thee only have I sinned, and have done evil before thee...<br /><br />
+                  Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit.<br /><br />
+                  A sacrifice to God is an afflicted spirit: a contrite and humbled heart, O God, thou wilt not despise.
                 </p>
               </div>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Stations of the Cross</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Stations of the Cross on Lenten Fridays</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                The Stations of the Cross (Via Crucis) is the most distinctively Lenten devotion — a meditation on the 14 (or 15) stages of Christ's Passion, from His condemnation to His burial (and Resurrection). It is traditionally prayed on Fridays during Lent, often in a church where images of the stations are displayed.
+                The Stations of the Cross (Via Crucis) follow Christ from his condemnation to his burial. Catholics pray them especially on the Fridays of Lent, often walking from image to image in church. The Vatican's <a href="https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Directory on Popular Piety, nos. 131 to 135</a>, keeps the fourteen stations as the typical form. Our guide to the <Link to="/blog/stations-of-the-cross/" className="text-accent hover:underline">Stations of the Cross</Link> goes through them one at a time.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
                 The 14 traditional stations:
@@ -132,15 +192,16 @@ export default function LentPrayers() {
                 <li>Jesus is laid in the tomb</li>
               </ol>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                A 15th station — the Resurrection — is sometimes added to emphasize that the Stations do not end in death but in new life.
+                The Stations should leave us waiting for the Resurrection. The same Directory, no. 134, says they may end with a commemoration of the Lord's rising, which some booklets present as a fifteenth station.
               </LinkedText>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-5 mb-8">
-                <p className="text-text font-semibold mb-2">Prayer at Each Station</p>
+                <p className="text-text font-semibold mb-2">Opening Prayer and Versicle</p>
                 <p className="text-text italic text-sm leading-relaxed">
+                  Opening prayer, <a href="https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=1009" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">adapted from St. Alphonsus Liguori</a>:<br />
+                  My Lord Jesus Christ, Thou hast made this journey to die for me with love unutterable, and I have so many times unworthily abandoned Thee; but now I love Thee with my whole heart, and because I love Thee I repent sincerely for having ever offended Thee. Pardon me, my God, and permit me to accompany Thee on this journey. Thou goest to die for love of me; I wish also, my beloved Redeemer, to die for love of Thee. My Jesus, I will live and die always united to Thee.<br /><br />
+                  At each station:<br />
                   V. We adore You, O Christ, and we bless You.<br />
-                  R. Because by Your holy cross You have redeemed the world.<br /><br />
-                  [Brief meditation on the station]<br /><br />
-                  My Lord Jesus Christ, You have made this journey to die for me with love unutterable, and I have so many times unworthily abandoned You; but now I love You with my whole heart, and because I love You I am sincerely sorry for ever having offended You. Pardon me, my God, and permit me to accompany You on this journey. You go to die for love of me; I wish, my beloved Redeemer, to die for love of You. My Jesus, I will live and die always united to You. Amen.
+                  R. Because by Your holy cross You have redeemed the world.
                 </p>
               </div>
 
@@ -161,31 +222,39 @@ export default function LentPrayers() {
                 <li>The Crucifixion and Death of Jesus</li>
               </ol>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                The Sorrowful Mysteries are traditionally prayed on Tuesdays and Fridays. During Lent, many Catholics pray them daily.
+                In the weekly order, the <Link to="/blog/sorrowful-mysteries-of-the-rosary/" className="text-accent hover:underline">Sorrowful Mysteries</Link> fall on Tuesday and Friday, as St. John Paul II records in <a href="https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Rosarium Virginis Mariae, no. 38</a>. You may also choose them on other days of Lent.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">A Lenten Prayer of Repentance</h2>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <p className="text-text italic leading-relaxed text-sm">
-                  Lord Jesus Christ, I come before You this Lent with a humble and contrite heart. I know that I have sinned — in thought, word, and deed, in what I have done and in what I have failed to do. I am sorry for every sin, great and small, known and unknown.<br /><br />
-                  During these 40 days, I ask You to do in me what I cannot do for myself: break what needs to be broken, heal what needs to be healed, and transform what needs to be transformed. Strip away my pride, my selfishness, my attachments to sin. Give me a new heart — a heart that loves You above all things and loves my neighbor as myself.<br /><br />
+                  Lord Jesus Christ, I come before You this Lent with a humble and contrite heart. I know that I have sinned, in thought, word, and deed, in what I have done and in what I have failed to do. I am sorry for every sin, great and small, known and unknown.<br /><br />
+                  During these 40 days, I ask You to do in me what I cannot do for myself: break what needs to be broken, heal what needs to be healed, and transform what needs to be transformed. Strip away my pride, my selfishness, my attachments to sin. Give me a new heart, a heart that loves You above all things and loves my neighbor as myself.<br /><br />
                   I unite my small sacrifices to Your great sacrifice on the cross. May this Lent not be a season of mere external observance but of genuine interior conversion. Lead me through the desert of Lent to the joy of Easter. Amen.
                 </p>
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">The Seven Penitential Psalms</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                The Church has traditionally designated seven psalms as "penitential psalms" — especially suited for expressing sorrow for sin and seeking God's mercy. They are Psalms 6, 32, 38, 51, 102, 130, and 143. Praying one penitential psalm each week of Lent is a beautiful practice.
+                The seven penitential psalms are Psalms 6, 32, 38, 51, 102, 130 and 143. The <a href="https://www.usccb.org/prayer-and-worship/liturgical-year/lent/seven-penitential-psalms-songs-of-suffering-servant" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">U.S. bishops</a> date the name to the seventh century and note that these psalms are often prayed in Lent. The table above links to each of them.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
-                The most famous is Psalm 51 (the Miserere, above). Another beloved penitential psalm is Psalm 130 — the De Profundis:
+                Next to the Miserere, a much loved one is Psalm 130, the De Profundis. Many know it from funerals and prayers for the dead, yet Pope Benedict XVI called it <a href="https://www.vatican.va/content/benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20051019.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">first of all a hymn to divine mercy</a>.
               </LinkedText>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-5 mb-8">
-                <p className="text-text font-semibold mb-2">Psalm 130 — De Profundis</p>
+                <p className="text-text font-semibold mb-2">Psalm 130, De Profundis (Psalm 129 in the Douay-Rheims)</p>
                 <p className="text-text italic text-sm leading-relaxed">
-                  Out of the depths I cry to you, O Lord! Lord, hear my voice! Let your ears be attentive to the voice of my pleas for mercy! If you, O Lord, should mark iniquities, O Lord, who could stand? But with you there is forgiveness, that you may be feared. I wait for the Lord, my soul waits, and in his word I hope; my soul waits for the Lord more than watchmen for the morning... For with the Lord there is steadfast love, and with him is plentiful redemption. And he will redeem Israel from all his iniquities.
+                  Out of the depths I have cried to thee, O Lord: Lord, hear my voice. Let thy ears be attentive to the voice of my supplication. If thou, O Lord, wilt mark iniquities: Lord, who shall stand it. For with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord. My soul hath relied on his word: my soul hath hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Because with the Lord there is mercy: and with him plentiful redemption. And he shall redeem Israel from all his iniquities.
                 </p>
               </div>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Fasting and Friday Abstinence in Lent 2027</h2>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
+                Prayer in Lent goes with penance. <a href="https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Canons 1251 and 1252</a> require fasting and abstinence on Ash Wednesday (February 10) and Good Friday (March 26), and abstinence from meat on Fridays. Abstinence binds from age 14. Fasting binds adults from 18 until they begin their sixtieth year.
+              </LinkedText>
+              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
+                Friday, March 19, 2027, is the Solemnity of St. Joseph. Canon 1251 lifts abstinence when a solemnity falls on a Friday, so meat is allowed that day. If you are unsure what counts, read <Link to="/blog/can-you-eat-chicken-during-lent/" className="text-accent hover:underline">whether you can eat chicken during Lent</Link>.
+              </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Daily Lenten Prayer Schedule</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="lent-prayers">
@@ -193,18 +262,18 @@ export default function LentPrayers() {
               </LinkedText>
               <ul className="list-disc list-inside text-text space-y-3 mb-6">
                 <li><strong>Morning:</strong> Morning Offering + daily Mass readings + brief meditation</li>
-                <li><strong>Noon:</strong> Angelus + brief prayer of intention</li>
-                <li><strong>3pm (Hour of Mercy):</strong> Divine Mercy Chaplet — especially powerful during Lent</li>
+                <li><strong>Noon:</strong> <Link to="/blog/how-to-pray-the-angelus/" className="text-accent hover:underline">The Angelus</Link> + brief prayer of intention</li>
+                <li><strong>3pm (Hour of Mercy):</strong> <Link to="/blog/divine-mercy-chaplet/" className="text-accent hover:underline">Divine Mercy Chaplet</Link>, a private devotion that recalls the Passion</li>
                 <li><strong>Evening:</strong> Rosary (Sorrowful Mysteries on Tuesdays and Fridays)</li>
                 <li><strong>Friday:</strong> Stations of the Cross</li>
-                <li><strong>Night:</strong> Examination of conscience + Act of Contrition</li>
-                <li><strong>Weekly:</strong> Confession (especially during Lent)</li>
+                <li><strong>Night:</strong> <Link to="/blog/examination-of-conscience-before-confession/" className="text-accent hover:underline">Examination of conscience</Link> + Act of Contrition</li>
+                <li><strong>Before Easter:</strong> Confession, more than once if you can</li>
               </ul>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Prayer for a Holy Lent</h2>
               <div className="bg-accent/5 border border-accent/20 rounded-xl p-6 mb-8">
                 <p className="text-text italic leading-relaxed text-sm">
-                  Lord, grant me a holy Lent. Help me to fast with sincerity, to pray with attention, and to give with generosity. May these 40 days not be a burden but a gift — a time of grace, conversion, and deeper union with You. When I fail, help me to begin again without discouragement. When I succeed, keep me humble. Lead me through the cross to the Resurrection. Amen.
+                  Lord, grant me a holy Lent. Help me to fast with sincerity, to pray with attention, and to give with generosity. May these 40 days not be a burden but a gift: a time of grace, conversion, and deeper union with You. When I fail, help me to begin again without discouragement. When I succeed, keep me humble. Lead me through the cross to the Resurrection. Amen.
                 </p>
               </div>
 
@@ -212,16 +281,17 @@ export default function LentPrayers() {
                 <p className="text-text italic text-center">
                   "Lent is a favorable time for letting Christ serve us so that we in turn may become more like him."
                 </p>
-                <p className="text-text-muted text-center mt-2">— Pope Francis</p>
+                <p className="text-text-muted text-center mt-2">Pope Francis, <a href="https://www.vatican.va/content/francesco/en/messages/lent/documents/papa-francesco_20141004_messaggio-quaresima2015.html" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Message for Lent 2015</a></p>
               </div>
             </div>
 
             <BlogFAQ faqs={[
-              { question: "When is Lent 2026?", answer: "Lent 2026 begins on Ash Wednesday, February 18, 2026, and ends on Holy Thursday, April 2, 2026. Easter Sunday 2026 is April 5, 2026." },
-              { question: "What are the best prayers for Lent?", answer: "The best Lenten prayers include: Psalm 51 (the Miserere) — the great prayer of repentance; the Stations of the Cross — a meditation on Christ's Passion; the Sorrowful Mysteries of the Rosary; the Divine Mercy Chaplet (especially at 3pm); and the De Profundis (Psalm 130) — traditionally prayed for the dead." },
-              { question: "What are the Stations of the Cross?", answer: "The Stations of the Cross (Via Crucis) is a devotion that meditates on 14 stages of Christ's Passion, from His condemnation to His burial. It is traditionally prayed on Fridays during Lent, often in a church where images of the stations are displayed. It takes about 20-30 minutes." },
+              { question: "When is Lent 2027?", answer: "Lent 2027 begins on Ash Wednesday, February 10, and ends on Holy Thursday, March 25, before the evening Mass of the Lord's Supper. Easter Sunday is March 28, 2027." },
+              { question: "What are the best prayers for Lent?", answer: "Good Lenten prayers include: Psalm 51 (the Miserere), the great prayer of repentance; the Stations of the Cross, a meditation on Christ's Passion; the Sorrowful Mysteries of the Rosary; the Divine Mercy Chaplet (especially at 3pm); and the De Profundis (Psalm 130), often prayed for the dead." },
+              { question: "What are the Stations of the Cross?", answer: "The Stations of the Cross (Via Crucis) is a devotion that meditates on 14 stages of Christ's Passion, from His condemnation to His burial. It is traditionally prayed on Fridays during Lent, often in a church where images of the stations are displayed." },
               { question: "What are the Sorrowful Mysteries of the Rosary?", answer: "The Sorrowful Mysteries are: (1) The Agony in the Garden, (2) The Scourging at the Pillar, (3) The Crowning with Thorns, (4) The Carrying of the Cross, (5) The Crucifixion and Death of Jesus. They are traditionally prayed on Tuesdays and Fridays, and are especially suited for Lent." },
-              { question: "How can I make Lent more meaningful?", answer: "Choose specific, concrete practices: one thing to give up (fasting), one thing to take on (prayer), and one thing to give away (almsgiving). Attend Mass more frequently. Go to Confession. Pray the Stations of the Cross on Fridays. Read the daily Mass readings. Make a Holy Hour. The key is intentionality — Lent is most meaningful when it is lived deliberately." },
+              { question: "Can Catholics eat meat on Friday, March 19, 2027?", answer: "Yes. March 19 is the Solemnity of St. Joseph, and canon 1251 lifts Friday abstinence on a solemnity. The other Fridays of Lent 2027, including Good Friday on March 26, are days without meat." },
+              { question: "How can I make Lent more meaningful?", answer: "Choose concrete practices: something to give up (fasting), a prayer to take on, and something to give away (almsgiving). Attend Mass more frequently. Go to Confession. Pray the Stations of the Cross on Fridays. Read the daily Mass readings. Make a Holy Hour. A small practice kept for the whole season does more than a long list dropped in the second week." },
             ]} />
 
             <RelatedArticles currentSlug="lent-prayers" />
