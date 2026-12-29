@@ -80,7 +80,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
 
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "Our Lady of Sorrows is celebrated on <strong>Monday, September 15, 2026</strong>, the day after the Exaltation of the Holy Cross. Catholics meditate on Mary's Seven Sorrows — from Simeon's prophecy to the burial of Jesus." }} />
+                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "Our Lady of Sorrows is celebrated on <strong>Tuesday, September 15, 2026</strong>, the day after the Exaltation of the Holy Cross. Catholics meditate on Mary's Seven Sorrows — from Simeon's prophecy to the burial of Jesus." }} />
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -151,7 +151,7 @@ export default function OurLadyOfSorrowsSeptember152026Feast() {
             <BlogFAQ
               linkAnswersSlug="our-lady-of-sorrows-september-15-feast-day"
               faqs={[
-                { question: "When is Our Lady of Sorrows 2026?", answer: "Monday, September 15, 2026." },
+                { question: "When is Our Lady of Sorrows 2026?", answer: "Tuesday, September 15, 2026." },
                 { question: "What are the Seven Sorrows?", answer: "Seven key sufferings of Mary from prophecy to burial — see list above." },
                 { question: "Is there a special rosary?", answer: "Yes — the Servite Seven Sorrows Rosary (seven sets of seven Hail Marys)." },
                 { question: "What color is used liturgically?", answer: "White or Marian blue in devotions; liturgical color is white for the feast." },

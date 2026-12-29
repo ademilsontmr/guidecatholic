@@ -95,7 +95,7 @@ const guide: LiturgicalFeastGuide = {
       id: "feast",
       heading: "The Ascension in the Church year",
       paragraphs: [
-        "The Church celebrates the Ascension as a solemnity on the fortieth day of Easter, a Thursday. In 2027 that is May 6. Most U.S. dioceses move it to the following Sunday, May 9, with the bishops' permission; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation in either case. Our [[/blog/catholic-feast-days/ascension/|Ascension feast day guide]] covers the Mass, the readings and the customs, and [[/blog/holy-days-of-obligation-usa/|Holy Days of Obligation 2027]] lists the other dates.",
+        "The Church celebrates the Ascension as a solemnity on the fortieth day of Easter, a Thursday. In 2027 that is May 6. Most U.S. dioceses move it to the following Sunday, May 9, with the bishops' permission; the provinces of Boston, Hartford, New York, Omaha and Philadelphia keep Thursday. It is a holy day of obligation in either case. Our [[/blog/catholic-feast-days/ascension/|Ascension feast day guide]] covers the Mass, the readings and the customs, and [[/blog/holy-days-of-obligation-usa/|Holy Days of Obligation 2027]] lists the other dates.",
         "In Year B, as in 2027, the readings are Acts 1:1–11, Psalm 47 (\"God mounts his throne amid shouts of joy\"), Ephesians 1:17–23 or 4:1–13, and Mark 16:15–20. Year A reads Matthew 28:16–20 and Year C reads Luke 24:46–53.",
         "The Ascension is also the second of the [[/blog/glorious-mysteries-of-the-rosary/|Glorious Mysteries of the Rosary]], prayed on Wednesdays and Sundays, with the fruit of hope and the desire for heaven.",
       ],
@@ -139,7 +139,7 @@ const guide: LiturgicalFeastGuide = {
     { question: "Why did Jesus have to ascend into heaven?", answer: "So that the Holy Spirit could come (John 16:7), so that our human nature would enter God's glory in him, and so that he could reign and intercede for us at the Father's right hand until he returns. The Catechism treats this in paragraphs 659–667." },
     { question: "What is the difference between the Ascension and the Assumption?", answer: "Jesus ascended into heaven by his own power. Mary was assumed, taken up body and soul by God's power at the end of her earthly life. The Ascension is celebrated forty days after Easter; the Assumption on August 15." },
     { question: "Who saw Jesus ascend?", answer: "The apostles, who had been with him since his baptism. Acts 1:13 names the Eleven who returned to the upper room afterward, and Acts 1:21–22 makes witnessing the Ascension a qualification for the apostle chosen to replace Judas." },
-    { question: "When is the Ascension in 2027?", answer: "Thursday, May 6, 2027. Most U.S. dioceses celebrate it on Sunday, May 9; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation wherever it is celebrated." },
+    { question: "When is the Ascension in 2027?", answer: "Thursday, May 6, 2027. Most U.S. dioceses celebrate it on Sunday, May 9; the provinces of Boston, Hartford, New York, Omaha and Philadelphia keep Thursday. It is a holy day of obligation wherever it is celebrated." },
   ],
 };
 

@@ -63,6 +63,8 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
   const slots = status ? today(status.daily, now) : [], done = slots.filter((s) => s.article).length;
   const pages = status && pagesSection({ changes: status.changes, site, now });
   const left = status ? Math.round((noon(status.readingsUntil) - now) / DAY) : null;
+  const cal = status?.calendar, wrong = [...(cal?.diff ?? []), ...(cal?.weekdays ?? [])];
+  const old = status && now - Date.parse(status.built) > 2 * DAY;
   const outcome = runs.find((r) => r.result && r.result !== 'publicando');
   const alerts = [
     error && `Não consegui ler o site: ${e(error)}`,
@@ -72,6 +74,9 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
     last?.errors.length > 0 && `A última verificação encontrou: ${e(last.errors.join('; '))}`,
     outcome?.result === 'falhou' && `A publicação pedida em ${when(outcome.t)} não chegou ao site. Veja o erro no Cloudflare Pages.`,
     !ready && 'O botão "Publicar de novo" não está ligado: falta o segredo DEPLOY_HOOK_URL.',
+    old && `O site não é publicado desde ${when(Date.parse(status.built))}. ${link(ACTIONS, 'Ver o robô no GitHub')}`,
+    cal?.diff.length > 0 && `${plural(cal.diff.length, 'dia das leituras difere', 'dias das leituras diferem')} do calendário oficial dos bispos dos EUA. <a href="#calendario">Ver</a>`,
+    cal?.weekdays.length > 0 && `${plural(cal.weekdays.length, 'data está', 'datas estão')} com o dia da semana errado. <a href="#calendario">Ver</a>`,
     left != null && left < 45 && `As leituras da missa terminam em ${fullDay(noon(status.readingsUntil))}. É hora de criar o próximo ano litúrgico.`,
   ].filter(Boolean);
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ''}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
@@ -89,6 +94,7 @@ ${msg ? `<p class="info" role="status">${e(msg)}</p>` : ''}${off ? `<p class="in
 ${pages?.html ?? ''}
 <h2>Conteúdo do site</h2><p class="sub">${n(status?.pages)} páginas no mapa do site. Última publicação: ${when(status && Date.parse(status.built))}.</p>${table(['Seção', 'Páginas', 'Validade'], (content ?? []).map(([a, b, c]) => [`<b>${a}</b>`, n(b), c]), 'Aparece quando o site responder.')}
 <div style="margin-top:.8rem">${button('Publicar de novo', { build: true, off: off || !ready })}</div>
+${cal ? `<h2 id="calendario">Conferência com o calendário oficial</h2><p class="sub">Leituras, cor e grau de ${plural(cal.compared, 'dia comparado', 'dias comparados')} com o calendário dos bispos dos EUA (USCCB): ${cal.diff.length ? plural(cal.diff.length, 'diferença', 'diferenças') : 'nenhuma diferença'}. Datas com dia da semana errado: ${cal.weekdays.length || 'nenhuma'}.${cal.uncovered ? ` ${plural(cal.uncovered, 'dia ainda sem', 'dias ainda sem')} calendário oficial.` : ''}</p>${wrong.length ? table(['O que conferir'], wrong.slice(0, 60).map((x) => [e(x)])) : ''}` : ''}
 ${fold(`Artigos diários publicados (${status?.daily.length ?? 0})`, table(['Quando', 'Artigo'], (status?.daily ?? []).map((a) => [when(Date.parse(a.t)), link(`${site}/blog/${a.slug}/`, a.title)]), 'Nenhum ainda.'))}
 ${fold(`Últimas verificações (${Math.min(runs.length, 25)})`, table(['Quando', 'Tipo', 'Resultado', 'Erros'], runs.slice(0, 25).map((r) => [when(r.t), r.kind === 'manual' ? 'Manual' : 'De hora em hora', `${r.result ? `<span class="tag ${{ ok: 'new', falhou: 'red' }[r.result] ?? 'upd'}">${e(r.result === 'ok' ? 'publicado' : r.result)}</span> ` : ''}${e(r.action)}`, e(r.errors.join('; ') || '–')]), 'Ainda não rodou.'))}
 <footer>Verificação automática de hora em hora.</footer></main></body></html>`;

@@ -27,10 +27,11 @@ The site opens at http://localhost:8080. If `npm ci` fails while downloading a b
 | `npm run preview` | Serves the last build |
 | `npm run lint` | ESLint |
 | `npx tsc --noEmit -p tsconfig.app.json` | Type check |
-| `node --test tests/monitor.test.mjs` | Tests of the Control Center |
+| `node --test tests/*.test.mjs` | Tests of the Control Center and of the calendar check |
 | `npm run generate:sitemap` | Rebuilds the sitemap and the article dates (needs the full git history) |
 | `npm run generate:og` | Share images of new or changed titles; run it after a build, then build again |
 | `npm run generate:og:fixed` | Share images of the home page, the rosary and the Mass readings |
+| `node scripts/check-calendar.mjs` | Compares the Mass readings with the official U.S. calendar, and every written weekday with the real one |
 | `npm run indexnow` | Sends every sitemap URL to IndexNow; run it only after the deploy |
 
 ## Where things are
@@ -73,7 +74,9 @@ To stop them, pause the tasks at claude.ai/code/routines. To undo an article, `g
 
 A push to `main` starts the Cloudflare Pages build and publishes the site.
 
-The same push also deploys the Control Center, a separate Worker configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc), through Cloudflare Workers Builds. Every hour it checks that the site is online and that the daily articles arrived.
+The same push also deploys the Control Center, a separate Worker configured in [monitor/wrangler.jsonc](monitor/wrangler.jsonc), through Cloudflare Workers Builds. Every hour it checks that the site is online, that the page of today's Mass readings shows the right Gospel and that the daily articles arrived.
+
+Every build compares the 364 days of Mass readings (citations, color and rank) with the Liturgical Calendar of the U.S. bishops, kept as plain facts in `scripts/usccb-calendar.json`, and checks the weekday of every full date in the texts. A difference does not stop the build: it turns the Control Center red. A daily article with a wrong weekday is refused. For the next liturgical year, add its days to that file from the bishops' new PDF.
 
 Every published or updated page is sent to IndexNow once it is live: the daily articles by their own workflow, and texts pushed by hand by [indexnow.yml](.github/workflows/indexnow.yml). Changes of design send nothing.
 

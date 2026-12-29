@@ -80,7 +80,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
 
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "The Exaltation of the Holy Cross is celebrated on <strong>Sunday, September 14, 2026</strong>. Catholics honor the Cross on which Christ redeemed the world — a solemnity rooted in the discovery of the True Cross in Jerusalem (tradition of St. Helena)." }} />
+                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "The Exaltation of the Holy Cross is celebrated on <strong>Monday, September 14, 2026</strong>. Catholics honor the Cross on which Christ redeemed the world — a feast rooted in the discovery of the True Cross in Jerusalem (tradition of St. Helena)." }} />
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -108,7 +108,7 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Date and rank of the feast in 2026</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "September 14, 2026 is a <strong>Sunday</strong>, so the solemnity of the Exaltation of the Holy Cross coincides with the Lord's Day — a powerful liturgical combination. The feast ranks as a solemnity; red vestments proclaim the love that spilled from the Cross." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "September 14, 2026 is a <strong>Monday</strong>, the day before Our Lady of Sorrows. The Exaltation of the Holy Cross ranks as a feast of the Lord, so in years when it falls on a Sunday it replaces the Sunday Mass; red vestments proclaim the love that spilled from the Cross." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">History: Helena, Jerusalem, and the True Cross</h2>
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Tradition holds that Emperor Constantine's mother, St. Helena, found the True Cross in the 4th century. The Church dedicated September 14 to both the discovery and the dedication of the Church of the Holy Sepulcher. American Catholics need not treat the story as archaeology alone — it is a feast of <em>triumph</em>: what looked like defeat became victory." }} />
@@ -150,8 +150,8 @@ export default function ExaltationHolyCrossSeptember142026Guide() {
             <BlogFAQ
               linkAnswersSlug="exaltation-of-holy-cross-september-14-guide"
               faqs={[
-                { question: "When is Exaltation of the Holy Cross 2026?", answer: "Sunday, September 14, 2026." },
-                { question: "Is it a Holy Day of Obligation?", answer: "When it falls on Sunday, you fulfill obligation through Sunday Mass." },
+                { question: "When is Exaltation of the Holy Cross 2026?", answer: "Monday, September 14, 2026." },
+                { question: "Is it a Holy Day of Obligation?", answer: "No. In 2026 it falls on a Monday, so Mass is encouraged but not required. When it falls on a Sunday, the Sunday obligation applies." },
                 { question: "Why red vestments?", answer: "Red signifies the love and blood of martyrs and the Passion of Christ." },
                 { question: "Can Catholics venerate the Cross?", answer: "Yes — with a kiss, touch, or bow, honoring Christ's sacrifice." },
                 { question: "Where is a full feast guide with prayers?", answer: "Catholic Bible Online publishes a September 14, 2026 Holy Cross guide." }

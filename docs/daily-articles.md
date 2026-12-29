@@ -48,7 +48,7 @@ The test: `node scripts/new-article.mjs list` shows every article. Search it, an
 - Give each teaching its true weight: dogma, common teaching, discipline that can change, pious custom or private revelation.
 - Use WebSearch and WebFetch. Prefer vatican.va, usccb.org, the Catechism, the General Instruction of the Roman Missal, the General Norms for the Liturgical Year, and dioceses. Then established Catholic reference works and media. No forums, no wikis, no social networks.
 - Open every page you cite in this run. If a site refuses automated reading, do not work around it; use another source.
-- Dates of feasts: check the year and the country. The United States moves Epiphany, Ascension (in most dioceses) and Corpus Christi to Sunday. 2027 is liturgical Year B on Sundays and Year I on weekdays, from November 29, 2026.
+- Dates of feasts: check the year and the country. `scripts/usccb-calendar.json` has the rank, colors and readings of each day in the official U.S. calendar. A wrong weekday ("Monday, September 8, 2026") makes the check fail. The United States moves Epiphany, Ascension (in most dioceses) and Corpus Christi to Sunday. 2027 is liturgical Year B on Sundays and Year I on weekdays, from November 29, 2026.
 - Separate clearly: what the Church teaches or commands, what is custom, and what is legend.
 - Quote exactly and briefly. Do not copy whole modern texts (the Missal, the NABRE Bible, modern prayers), which have copyright. Traditional prayers in the public domain are fine. For Scripture use the Douay-Rheims or your own summary.
 - If you cannot confirm something, leave it out. Never invent a quote, a saint's words, a miracle, a statistic or a source.

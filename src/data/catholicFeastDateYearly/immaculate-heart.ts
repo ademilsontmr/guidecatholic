@@ -18,7 +18,7 @@ const guide: CatholicFeastDateArticleContent = {
   "metaDescription": "The memorial of the Immaculate Heart of Mary is Saturday, June 5, 2027, the day after the Sacred Heart. What it celebrates, the readings, its history from 1944 to today, Fatima and the First Saturdays, and how to keep the day.",
   "excerpt": "The Immaculate Heart of Mary 2027 is Saturday, June 5, the day after the Sacred Heart and also a First Saturday. Readings, meaning, history and traditions.",
   "readTime": "7 min",
-  "directAnswer": "The memorial of the Immaculate Heart of Mary is kept on the Saturday after the Solemnity of the Sacred Heart of Jesus: in 2027, Saturday, June 5, which is also a First Saturday. It honors Mary's heart as the place where she kept and pondered the mysteries of her Son. Pius XII extended the feast to the whole Church in 1944 on August 22; the 1969 calendar reform moved it to its present date, and John Paul II made it an obligatory memorial in 1996. It is not a holy day of obligation.",
+  "directAnswer": "The memorial of the Immaculate Heart of Mary is kept on the Saturday after the Solemnity of the Sacred Heart of Jesus: in 2027, Saturday, June 5, which is also a First Saturday. It honors Mary's heart as the place where she kept and pondered the mysteries of her Son. Pius XII extended the feast to the whole Church in 1944 on August 22; the 1969 calendar reform moved it to its present date, and John Paul II made it an obligatory memorial in 1996. In 2027 it is an optional memorial, because June 5 is also the memorial of St. Boniface. It is not a holy day of obligation.",
   "intro": "The day after the Church honors the Heart of Jesus, it turns to the heart of his Mother. Luke twice says that Mary kept the events of her Son's life and pondered them in her heart (Luke 2:19, 51). The memorial celebrates that heart: free from sin, wholly given to God, pierced by sorrow at the Cross and open to all her children.",
   "scriptureAndTradition": "Devotion to the heart of Mary grew alongside devotion to the Heart of Jesus. In the seventeenth century St. John Eudes composed Masses and offices in honor of the Hearts of Jesus and Mary. At Fatima in 1917 Our Lady asked for devotion to her Immaculate Heart, and on October 31, 1942, Pius XII consecrated the world to it. In 1944 he extended the feast to the whole Church on August 22, the octave day of the Assumption. After the 1969 reform it was placed on the Saturday after the Sacred Heart, at first as an optional memorial; in 1996 John Paul II made it obligatory. Later consecrations to the Immaculate Heart were made by John Paul II in 1984 and by Pope Francis, for Russia and Ukraine, in 2022.",
   "biblicalRoots": "The Gospel of the memorial is Luke 2:41–51, the finding of the twelve-year-old Jesus in the Temple, which ends: \"his mother kept all these things in her heart.\" Simeon's prophecy that a sword would pierce her soul (Luke 2:35) and Mary standing at the foot of the Cross (John 19:25–27) show the sorrow of that heart. The first reading, Isaiah 61:9–11, rejoices: \"I rejoice heartily in the Lord,\" and the responsorial is Hannah's song from 1 Samuel 2, an echo of the Magnificat.",
@@ -31,7 +31,7 @@ const guide: CatholicFeastDateArticleContent = {
   "highlights": [
     "Date: Saturday, June 5, 2027 (the day after the Sacred Heart)",
     "Also a First Saturday in 2027",
-    "Rank: obligatory memorial since 1996",
+    "Rank: obligatory memorial since 1996, but optional in 2027, when it meets the memorial of St. Boniface",
     "Liturgical color: white",
     "Gospel: Luke 2:41–51, \"his mother kept all these things in her heart\"",
     "Extended to the whole Church by Pius XII in 1944, on August 22; moved to its present date in 1969",
@@ -40,7 +40,7 @@ const guide: CatholicFeastDateArticleContent = {
   "faqs": [
     {
       "question": "When is the Immaculate Heart of Mary in 2027?",
-      "answer": "Saturday, June 5, 2027, the day after the Solemnity of the Sacred Heart of Jesus (Friday, June 4). It is also a First Saturday."
+      "answer": "Saturday, June 5, 2027, the day after the Solemnity of the Sacred Heart of Jesus (Friday, June 4). It is also a First Saturday. This year it is an optional memorial, because June 5 is also the memorial of St. Boniface."
     },
     {
       "question": "Is the Immaculate Heart of Mary a holy day of obligation?",

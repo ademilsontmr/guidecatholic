@@ -35,7 +35,7 @@ const HOLY_DAYS: { feast: string; date: string; weekday: string; obligatory: str
     date: "May 6, 2027 or May 9, 2027",
     weekday: "Thursday or Sunday",
     obligatory: "Yes, on the day your province keeps it",
-    note: "Sunday, May 9 in most of the US. Thursday, May 6 in the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia.",
+    note: "Sunday, May 9 in most of the US. Thursday, May 6 in the provinces of Boston, Hartford, New York, Omaha and Philadelphia.",
   },
   {
     feast: "Assumption of Mary",
@@ -132,7 +132,7 @@ export default function HolyDaysOfObligation2027Usa() {
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium mb-0">
-                  In 2027, Catholics of the Latin Church in the United States must attend Mass on every Sunday and on these holy days: Mary, Mother of God (Friday, January 1), the Immaculate Conception (Wednesday, December 8) and Christmas (Saturday, December 25). The Ascension is kept on Sunday, May 9 in most dioceses, or on Thursday, May 6 in six provinces. The Assumption falls on Sunday, August 15. All Saints falls on Monday, November 1, so the Mass obligation is lifted that day.
+                  In 2027, Catholics of the Latin Church in the United States must attend Mass on every Sunday and on these holy days: Mary, Mother of God (Friday, January 1), the Immaculate Conception (Wednesday, December 8) and Christmas (Saturday, December 25). The Ascension is kept on Sunday, May 9 in most dioceses, or on Thursday, May 6 in five provinces. The Assumption falls on Sunday, August 15. All Saints falls on Monday, November 1, so the Mass obligation is lifted that day.
                 </p>
               </div>
               <BlogArticleAd slot="1906776249" />
@@ -166,7 +166,7 @@ export default function HolyDaysOfObligation2027Usa() {
                 </table>
               </div>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>
-                Put another way: if you live in a diocese that moves the Ascension to Sunday, 2027 asks you to be at Mass on three days that are not Sundays. They are New Year’s Day, December 8 and Christmas Day. If you live in one of the six provinces that keep the Ascension on Thursday, add Thursday, May 6 for a total of four. That is one of the lighter years on the calendar, mostly because the Assumption sits on a Sunday and All Saints on a Monday.
+                Put another way: if you live in a diocese that moves the Ascension to Sunday, 2027 asks you to be at Mass on three days that are not Sundays. They are New Year’s Day, December 8 and Christmas Day. If you live in one of the five provinces that keep the Ascension on Thursday, add Thursday, May 6 for a total of four. That is one of the lighter years on the calendar, mostly because the Assumption sits on a Sunday and All Saints on a Monday.
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
                 For the background on each solemnity, see the{" "}
@@ -200,7 +200,7 @@ export default function HolyDaysOfObligation2027Usa() {
                 Easter falls on March 28 in 2027, which puts the fortieth day, Ascension Thursday, on May 6. Most US dioceses transfer the solemnity to the following Sunday, May 9, which then replaces the Seventh Sunday of Easter. In those places the Sunday Mass you would attend anyway is the Ascension Mass, and nothing extra is required.
               </LinkedText>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={SLUG} scripture>
-                In recent years the ecclesiastical provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept the Ascension on Thursday. A province includes every diocese under that archdiocese, not just the see city, so a Catholic in Connecticut, New Jersey, Pennsylvania, Nebraska, upstate New York or much of New England may be in one of them. Because the bishops of each province decide this and can revise it, check your diocesan website or parish bulletin in the spring. If yours keeps Thursday, plan for Mass on May 6 or at a vigil Mass on the evening of Wednesday, May 5.
+                The U.S. bishops’ calendar for 2027 lists five ecclesiastical provinces that keep the Ascension on Thursday: Boston, Hartford, New York, Omaha and Philadelphia. Newark, which used to be on that list, is not on it for 2027. A province includes every diocese under that archdiocese, not just the see city, so a Catholic in Connecticut, Pennsylvania, Nebraska, upstate New York or much of New England may be in one of them. Because the bishops of each province decide this and can revise it, check your diocesan website or parish bulletin in the spring. If yours keeps Thursday, plan for Mass on May 6 or at a vigil Mass on the evening of Wednesday, May 5.
               </LinkedText>
               <p className="text-text leading-relaxed mb-6">
                 For what the feast celebrates, see the{" "}
@@ -315,7 +315,7 @@ export default function HolyDaysOfObligation2027Usa() {
                 <h3 className="font-display text-lg font-bold text-text mb-3">Quick checklist for 2027</h3>
                 <ul className="list-disc pl-6 text-text space-y-2 mb-0">
                   <li>Friday, January 1: Mass required (vigil Thursday evening counts).</li>
-                  <li>Ascension: Sunday, May 9 in most dioceses; Thursday, May 6 in six provinces. Check yours.</li>
+                  <li>Ascension: Sunday, May 9 in most dioceses; Thursday, May 6 in five provinces. Check yours.</li>
                   <li>Sunday, August 15: one Mass covers the Assumption and Sunday.</li>
                   <li>Monday, November 1: All Saints celebrated, no obligation in the US.</li>
                   <li>Wednesday, December 8: Mass required.</li>
@@ -334,7 +334,7 @@ export default function HolyDaysOfObligation2027Usa() {
               faqs={[
                 {
                   question: "What are the holy days of obligation in 2027 in the United States?",
-                  answer: "Mary, Mother of God (Friday, January 1), the Ascension (Sunday, May 9 in most dioceses, or Thursday, May 6 in six provinces), the Assumption (Sunday, August 15), the Immaculate Conception (Wednesday, December 8) and Christmas (Saturday, December 25). All Saints falls on Monday, November 1, so its obligation is abrogated in 2027.",
+                  answer: "Mary, Mother of God (Friday, January 1), the Ascension (Sunday, May 9 in most dioceses, or Thursday, May 6 in five provinces), the Assumption (Sunday, August 15), the Immaculate Conception (Wednesday, December 8) and Christmas (Saturday, December 25). All Saints falls on Monday, November 1, so its obligation is abrogated in 2027.",
                 },
                 {
                   question: "Is All Saints Day a holy day of obligation in 2027?",
@@ -346,7 +346,7 @@ export default function HolyDaysOfObligation2027Usa() {
                 },
                 {
                   question: "When is Ascension Thursday in 2027?",
-                  answer: "Thursday, May 6, 2027, forty days after Easter on March 28. Most US dioceses transfer it to Sunday, May 9. The provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept it on Thursday in recent years, so confirm with your diocese.",
+                  answer: "Thursday, May 6, 2027, forty days after Easter on March 28. Most US dioceses transfer it to Sunday, May 9. The provinces of Boston, Hartford, New York, Omaha and Philadelphia keep it on Thursday, so confirm with your diocese.",
                 },
                 {
                   question: "Is January 1, 2027 a holy day of obligation?",

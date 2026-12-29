@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { wrongWeekdays } from "./check-calendar.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const MIN_WORDS = 1000, MIN_INTERNAL = 5, MIN_OUTSIDE = 3;
@@ -14,13 +15,14 @@ export const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(vatican\.va|usccb\.org)\/./;
 /** Phrases that sound like a machine and say nothing. */
 const STOCK = /\b(delves?|delving|tapestry|(is|as) a testament to|in today's (fast-paced |modern |busy )?world|it(?: is|'s) (important|worth) (to note|noting)|embark(s|ing)? on|a beacon of|nestled|in conclusion|in summary|whether you(?: are|'re) a|let's (explore|dive)|dive into|unlock the|rich tapestry)\b/i;
 
-/** Problems of style in new text: dashes used as punctuation, and stock phrases. "March 10–18" is fine. */
+/** Problems in new text: dates with the wrong weekday, dashes used as punctuation, and stock phrases. "March 10–18" is fine. */
 export function styleProblems(texts) {
   const problems = [];
   for (const text of texts) {
     const dash = text.match(/.{0,30}(?:—|―|\s–\s|\s--\s).{0,30}/);
     if (dash) problems.push(`Dash in the text; use a comma, a colon, parentheses or a new sentence: "${dash[0].trim()}"`);
     const stock = text.replace(/’/g, "'").match(STOCK);
+    for (const date of wrongWeekdays(text)) problems.push(`Wrong weekday: ${date}`);
     if (stock) problems.push(`Stock phrase; say it plainly: "${stock[0]}"`);
   }
   return problems;

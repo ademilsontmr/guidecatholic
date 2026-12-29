@@ -80,7 +80,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
 
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
-                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "The Nativity of the Blessed Virgin Mary is celebrated on <strong>Monday, September 8, 2026</strong>. It is a feast (not a Holy Day of Obligation in most U.S. dioceses) honoring Mary's birth — nine months after the Immaculate Conception on December 8." }} />
+                <p className="text-lg text-text leading-relaxed font-medium" dangerouslySetInnerHTML={{ __html: "The Nativity of the Blessed Virgin Mary is celebrated on <strong>Tuesday, September 8, 2026</strong>. It is a feast (not a Holy Day of Obligation in most U.S. dioceses) honoring Mary's birth — nine months after the Immaculate Conception on December 8." }} />
               </div>
               <BlogArticleAd slot="1906776249" />
 
@@ -108,7 +108,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
               </div>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When is the Nativity of Mary in 2026?</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<strong>September 8, 2026</strong> falls on a Monday. The Church celebrates the birth of the Virgin Mary — not Jesus' birth (Christmas), but the day Mary was born to Saints Anne and Joachim. In the United States this is a <em>feast</em>, not a Holy Day of Obligation unless your bishop transfers another solemnity; check your diocesan calendar." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "<strong>September 8, 2026</strong> falls on a Tuesday. The Church celebrates the birth of the Virgin Mary — not Jesus' birth (Christmas), but the day Mary was born to Saints Anne and Joachim. In the United States this is a <em>feast</em>, not a Holy Day of Obligation unless your bishop transfers another solemnity; check your diocesan calendar." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">What the feast means theologically</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="nativity-of-mary-september-8-feast-day-guide">
@@ -135,7 +135,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
               <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "December 8 celebrates Mary conceived without sin; September 8 celebrates her <em>birth</em>. Both are Marian pillars. Confusing them is common — clarify it when teaching RCIA or family catechism." }} />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Connect the feast to your week</h2>
-              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Monday feasts can be missed because of work. If you cannot attend a weekday Mass, pray Morning Prayer from the Liturgy of the Hours, read the Gospel of the day, and make an act of spiritual communion. Pair Scripture with a <a href=\"https://catholicbibleonline.com/daily-verses/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">daily Bible verse</a> routine on Catholic Bible Online." }} />
+              <div className="text-text leading-relaxed mb-6" dangerouslySetInnerHTML={{ __html: "Weekday feasts can be missed because of work. If you cannot attend a weekday Mass, pray Morning Prayer from the Liturgy of the Hours, read the Gospel of the day, and make an act of spiritual communion. Pair Scripture with a <a href=\"https://catholicbibleonline.com/daily-verses/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent font-semibold underline underline-offset-2 hover:text-accent/80\">daily Bible verse</a> routine on Catholic Bible Online." }} />
 
               <QuizCTA
                 title={"How is your liturgical year going?"}
@@ -157,7 +157,7 @@ export default function NativityOfMarySeptember82026FeastGuide() {
             <BlogFAQ
               linkAnswersSlug="nativity-of-mary-september-8-feast-day-guide"
               faqs={[
-                { question: "When is the Nativity of Mary 2026?", answer: "Monday, September 8, 2026." },
+                { question: "When is the Nativity of Mary 2026?", answer: "Tuesday, September 8, 2026." },
                 { question: "Is September 8 a Holy Day of Obligation in the USA?", answer: "Generally no — it is a feast. Always confirm with your diocese." },
                 { question: "What color vestments are used?", answer: "White or festive Marian colors; blue is common in devotions." },
                 { question: "What is the difference between Nativity of Mary and Immaculate Conception?", answer: "Immaculate Conception (Dec 8) is Mary's conception without sin; Nativity (Sep 8) is her birth." },

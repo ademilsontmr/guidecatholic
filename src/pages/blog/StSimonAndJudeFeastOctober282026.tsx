@@ -81,7 +81,7 @@ export default function StSimonAndJudeFeastOctober282026() {
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium">
-                  <strong>The Feast of Saints Simon and Jude is Wednesday, October 28, 2026.</strong> To finish a classic nine-day St. Jude novena on the feast, begin praying on <strong>Monday, October 20, 2026</strong>.
+                  <strong>The Feast of Saints Simon and Jude is Wednesday, October 28, 2026.</strong> To finish a classic nine-day St. Jude novena on the feast, begin praying on <strong>Tuesday, October 20, 2026</strong>.
                 </p>
               </div>
               <BlogArticleAd slot="1906776249" />
@@ -236,7 +236,7 @@ export default function StSimonAndJudeFeastOctober282026() {
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">October 2026 timeline: novena through All Souls</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="st-simon-and-jude-feast-day-october-28">
-                Mark these dates on one page: St. Jude novena begins Monday, October 20, 2026; feast of Saints Simon and Jude is Wednesday, October 28; All Saints Sunday follows November 1; All Souls is November 2. That sequence moves from apostolic intercession to communion with the whole Church in glory and purgatory. Families finishing a Jude novena can carry one intention to cemetery prayers on All Souls without starting a brand-new devotion overnight. Christ the King Sunday on November 22 closes the month before Thanksgiving and Advent.
+                Mark these dates on one page: St. Jude novena begins Tuesday, October 20, 2026; feast of Saints Simon and Jude is Wednesday, October 28; All Saints Sunday follows November 1; All Souls is November 2. That sequence moves from apostolic intercession to communion with the whole Church in glory and purgatory. Families finishing a Jude novena can carry one intention to cemetery prayers on All Souls without starting a brand-new devotion overnight. Christ the King Sunday on November 22 closes the month before Thanksgiving and Advent.
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Mistakes in St. Jude feast-day devotion</h2>
@@ -291,7 +291,7 @@ export default function StSimonAndJudeFeastOctober282026() {
                 },
                 {
                   question: "When do I start the St. Jude novena for the October 28 feast?",
-                  answer: "Begin Monday, October 20, 2026, and pray nine consecutive days through October 28. You can pray a St. Jude novena any time of year for urgent needs.",
+                  answer: "Begin Tuesday, October 20, 2026, and pray nine consecutive days through October 28. You can pray a St. Jude novena any time of year for urgent needs.",
                 },
                 {
                   question: "Is St. Jude the same person as Judas Iscariot?",

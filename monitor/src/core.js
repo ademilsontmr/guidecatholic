@@ -32,6 +32,10 @@ export async function run({ kv, site, hook, t = Date.now(), fetcher = fetch, kin
   ]);
   const newest = status?.changes.find((c) => c.new);
   if (newest) await attempt(newest.title, async () => { await (await open(newest.path)).body?.cancel?.(); });
+  // The readings of today, on the page a visitor opens.
+  const { date } = ny(t), [slug, gospel] = status?.calendar?.pages?.[date] ?? [];
+  if (slug) await attempt('Leituras de hoje', async () => { if (!(await (await open(`/daily-mass-readings/${slug}/`)).text()).includes(gospel)) throw new Error(`a página de ${date} não mostra o Evangelho certo (${gospel})`); });
+  else if (status?.calendar) log.errors.push(`Leituras de hoje: não há página para ${date}`);
   if (S.pending) {
     const r = S.runs.find((x) => x.t === S.pending), ok = Date.parse(status?.built) > S.pending;
     if (ok || t - S.pending > BUILD_TIMEOUT) { if (r) r.result = ok ? 'ok' : 'falhou'; S.pending = null; }

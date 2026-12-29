@@ -18,7 +18,7 @@ const guide: CatholicFeastDateArticleContent = {
   "metaDescription": "The Ascension of the Lord in 2027: Thursday, May 6, or Sunday, May 9, in most U.S. dioceses. Whether it is a holy day of obligation, the Year B readings, what the feast celebrates, and Catholic traditions.",
   "excerpt": "Ascension of the Lord 2027: Thursday, May 6, or Sunday, May 9, in most U.S. dioceses. The holy day obligation, the readings and the traditions of the feast.",
   "readTime": "8 min",
-  "directAnswer": "The Ascension of the Lord is a solemnity celebrated forty days after Easter, on Thursday, May 6, 2027. Most U.S. dioceses transfer it to the following Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday. It is a holy day of obligation in the United States either way: where it stays on Thursday, Catholics must attend Mass that day (or at a vigil Mass on Wednesday evening), and where it moves to Sunday, the Sunday Mass fulfills it.",
+  "directAnswer": "The Ascension of the Lord is a solemnity celebrated forty days after Easter, on Thursday, May 6, 2027. Most U.S. dioceses transfer it to the following Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Omaha and Philadelphia keep Thursday. It is a holy day of obligation in the United States either way: where it stays on Thursday, Catholics must attend Mass that day (or at a vigil Mass on Wednesday evening), and where it moves to Sunday, the Sunday Mass fulfills it.",
   "intro": "The Ascension celebrates the day Jesus, forty days after rising from the dead, blessed his apostles on the Mount of Olives and was taken up into heaven (Acts 1:3–11). It closes the time of the Resurrection appearances and opens the nine days of prayer that lead to Pentecost. The Church does not mark it as a farewell: the Creed's \"he ascended into heaven and is seated at the right hand of the Father\" means that Christ reigns, intercedes for us and has taken our human nature into God's glory. For the story itself, verse by verse, see the Ascension of Jesus guide.",
   "scriptureAndTradition": "Luke tells the story twice, at the end of his Gospel (Luke 24:50–53) and at the start of Acts (Acts 1:1–11); Mark adds that Jesus \"took his seat at the right hand of God\" (Mark 16:19). The two men in white ask the apostles why they stand looking at the sky and promise that Jesus will return the same way. Saint Augustine, preaching on the feast, urged his people to let their hearts ascend with Christ, so that while he is in heaven he is still with us and we are already with him. The feast is attested across the Church by the late fourth century; before then the Ascension was often celebrated together with Pentecost.",
   "biblicalRoots": "Forty days in the Bible mark a time of preparation: the flood, Moses on Sinai, Elijah on the way to Horeb, Jesus in the desert. The cloud that takes Jesus from sight is the cloud of God's presence that led Israel and filled the Temple, and it recalls Daniel's vision of the Son of Man coming on the clouds to receive an everlasting kingdom (Daniel 7:13–14). In Jerusalem, a round church stood on the summit of the Mount of Olives by the end of the fourth century, and the pilgrim Egeria described the liturgy kept there.",
@@ -34,14 +34,14 @@ const guide: CatholicFeastDateArticleContent = {
     "Rank: solemnity",
     "Liturgical color: white",
     "A U.S. holy day of obligation, whether kept on Thursday or on Sunday",
-    "Thursday is kept in the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia",
+    "Thursday is kept in the provinces of Boston, Hartford, New York, Omaha and Philadelphia",
     "Year B Gospel (2027): Mark 16:15–20",
     "Novena to the Holy Spirit: May 7–15, 2027, before Pentecost on May 16"
   ],
   "faqs": [
     {
       "question": "When is the Ascension in 2027?",
-      "answer": "Thursday, May 6, 2027, forty days after Easter (March 28). Most U.S. dioceses celebrate it on Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia have kept Thursday."
+      "answer": "Thursday, May 6, 2027, forty days after Easter (March 28). Most U.S. dioceses celebrate it on Sunday, May 9, 2027; the provinces of Boston, Hartford, New York, Omaha and Philadelphia keep Thursday."
     },
     {
       "question": "Is Ascension Thursday a holy day of obligation?",
@@ -49,7 +49,7 @@ const guide: CatholicFeastDateArticleContent = {
     },
     {
       "question": "Which U.S. dioceses celebrate the Ascension on Thursday?",
-      "answer": "In recent years, every diocese in the ecclesiastical provinces of Boston, Hartford, New York, Newark, Omaha and Philadelphia: roughly New England, New York, New Jersey, Pennsylvania and Nebraska. All other U.S. provinces transfer it to Sunday. Confirm with your diocese, since each province decides."
+      "answer": "In 2027, every diocese in the ecclesiastical provinces of Boston, Hartford, New York, Omaha and Philadelphia: roughly New England, New York, Pennsylvania and Nebraska. New Jersey, in the province of Newark, is no longer on the U.S. bishops' list. All other U.S. provinces transfer it to Sunday. Confirm with your diocese, since each province decides."
     },
     {
       "question": "What are the Ascension readings in 2027?",

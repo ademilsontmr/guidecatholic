@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { checkCalendar } from "./check-calendar.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
@@ -41,15 +42,19 @@ const sections = {
   articles: count(/^\/blog\/[^/]+\/$/),
 };
 
+const calendar = checkCalendar();
 const status = {
   built: new Date().toISOString(),
   sha: process.env.CF_PAGES_COMMIT_SHA ?? null,
   pages: paths.length,
   sections,
   readingsUntil: readings.at(-1),
+  calendar,
   changes,
   daily: JSON.parse(read("src/data/autoArticles.json")).slice(0, 40),
 };
 fs.mkdirSync(path.join(root, "dist/data"), { recursive: true });
 fs.writeFileSync(path.join(root, "dist/data/status.json"), JSON.stringify(status));
+for (const x of [...calendar.diff, ...calendar.weekdays]) console.warn(`CALENDAR: ${x}`);
+console.log(`Calendar: ${calendar.compared} days compared, ${calendar.diff.length} different, ${calendar.weekdays.length} wrong weekdays`);
 console.log(`Wrote dist/data/status.json: ${paths.length} pages, ${changes.length} new or changed since ${since}`);

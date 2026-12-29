@@ -95,6 +95,7 @@ export const COLOR_DOT: Record<string, string> = {
   Violet: "bg-purple-700",
   Red: "bg-red-600",
   Rose: "bg-pink-400",
+  "White or Violet": "bg-gradient-to-r from-white from-50% to-purple-700 to-50% border border-border",
 };
 
 export const COLOR_MEANING: Record<string, string> = {
@@ -103,6 +104,7 @@ export const COLOR_MEANING: Record<string, string> = {
   Violet: "the color of penance and preparation used in Advent and Lent",
   Red: "the color of the Holy Spirit and of the martyrs' blood",
   Rose: "the color of joy breaking through a penitential season, worn on Gaudete and Laetare Sundays",
+  "White or Violet": "the two colors the U.S. calendar allows on this Day of Prayer",
 };
 
 const readingLoaders = import.meta.glob<{ default: MassReadingsDay[] }>("../data/massReadings/readings/*.json");
