@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1759,
+    slug: "why-was-jesus-circumcised",
+    title: "Why Was Jesus Circumcised? The Eighth Day Explained",
+    excerpt: "Why was Jesus circumcised? The Catholic answer from Luke 2:21, the Catechism and St. Thomas: the covenant, the Law, Baptism, and the Gospel of January 1.",
+    date: "2026-12-29",
+    readTime: "9 min",
+    category: "Catholic Doctrine",
+    icon: BookOpen,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1758,
     slug: "octave-of-christmas",
     title: "What Is the Octave of Christmas? The Eight Days Explained",
