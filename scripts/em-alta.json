@@ -1,0 +1,35 @@
+{
+  "lang": "en",
+  "geo": [
+    "US"
+  ],
+  "about": "catholics?|catholic church|mass|saints?|st|novenas?|rosary|pope|lent|advent|easter|christmas|epiphany|ash wednesday|holy (week|day|days|water|spirit|family|hour)|eucharist|communion|confession|baptism|confirmation|sacraments?|prayers?|pray|bible|gospel|psalms?|our lady|virgin mary|feast|solemnity|liturg\\w+|catechism|purgatory|priests?|deacons?|nuns?",
+  "out": "football|basketball|baseball|scores?|game|games|movie|film|cast|song|songs|lyrics|chords|cookies|recipes?|near me|school|schools|university|college|hospital|st (louis|paul|petersburg|john s|jude)|sale|market|shop|store|buy|amazon|images?|clip ?art|wallpaper|coloring|memes?|jokes?|crossword|quiz|jobs?|salary|scandal|abuse|trump|biden|vance|election|pdf|reddit|tattoo|shooting|killed|gift|gifts|tree|lights|mass (shooting|effect|deportation\\w*)|critical mass|muscle mass|body mass|download|app|tagalog|in (spanish|hindi|tamil)|critical|wild built|tabernacles|seven fishes",
+  "seeds": [
+    "catholic {month}",
+    "catholic holy days {year}",
+    "is it a sin catholic",
+    "can catholics",
+    "do catholics",
+    "why do catholics",
+    "what do catholics believe about",
+    "when is catholic",
+    "how to catholic",
+    "catholic church teaching on",
+    "catholic mass",
+    "catholic prayer for",
+    "catholic saint of",
+    "feast of",
+    "solemnity of",
+    "lent {year}",
+    "ash wednesday {year}",
+    "epiphany {year}",
+    "easter {year} catholic",
+    "confession catholic",
+    "rosary how to",
+    "novena to",
+    "what is a catholic",
+    "catholic vs",
+    "pope leo"
+  ]
+}
