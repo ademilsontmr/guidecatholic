@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1760,
+    slug: "st-basil-and-st-gregory-friendship",
+    title: "St. Basil and St. Gregory: A Friendship That Led to God",
+    excerpt: "How St. Basil and St. Gregory Nazianzen became friends in Athens, weathered a quarrel and defended the Holy Spirit. Their shared memorial is January 2.",
+    date: "2026-12-29",
+    readTime: "8 min",
+    category: "Saints & Intercession",
+    icon: Star,
+    bgColor: "bg-amber-50",
+    iconColor: "text-amber-600"
+  },
+  {
     id: 1759,
     slug: "why-was-jesus-circumcised",
     title: "Why Was Jesus Circumcised? The Eighth Day Explained",
