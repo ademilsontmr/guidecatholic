@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1762,
+    slug: "why-does-the-date-of-easter-change",
+    title: "Why Does the Date of Easter Change Every Year?",
+    excerpt: "Easter follows the Sunday after the spring full moon. See what Nicaea decided, what the Catechism teaches, why Orthodox dates differ and the years to 2030.",
+    date: "2026-12-30",
+    readTime: "8 min",
+    category: "Liturgy & Worship",
+    icon: Church,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1761,
     slug: "can-catholics-read-horoscopes",
     title: "Can Catholics Read Horoscopes? What the Church Teaches",
