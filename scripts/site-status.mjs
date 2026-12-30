@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { checkCalendar } from "./check-calendar.mjs";
+import { skipped } from "./skipped.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
@@ -52,6 +53,7 @@ const status = {
   calendar,
   changes,
   daily: JSON.parse(read("src/data/autoArticles.json")).slice(0, 40),
+  skipped: skipped().filter((s) => s.date >= since),
 };
 fs.mkdirSync(path.join(root, "dist/data"), { recursive: true });
 fs.writeFileSync(path.join(root, "dist/data/status.json"), JSON.stringify(status));

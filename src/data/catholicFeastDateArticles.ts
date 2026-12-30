@@ -427,54 +427,49 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     "liturgicalColor": "white",
     "season": "Christmas",
     "titleHook": "Jesus, Mary & Joseph—Model for Every Home",
-    "title": "Feast of the Holy Family: Catholic Meaning & Traditions",
-    "metaDescription": "Feast of the Holy Family explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Feast of the Holy Family — Jesus, Mary & Joseph—Model for Every Home. Instituted for the universal Church by Pope Leo XIII in 1893, originally on...",
-    "readTime": "9 min",
-    "directAnswer": "Feast of the Holy Family is a feast of the Lord or the Blessed Virgin Mary celebrated on Sunday within the Octave of Christmas (moveable). Instituted for the universal Church by Pope Leo XIII in 1893, originally on Sunday after Epiphany. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Jesus, Mary & Joseph—Model for Every Home — that is the spiritual key Catholics reach for when Holy Family arrives in Christmas. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Holy Family. Moved to the Sunday within the Christmas Octave by Pope Paul VI in 1969. That detail is what most Catholics actually search when they type “Holy Family” into a browser.",
-    "scriptureAndTradition": "Holy Family is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. Honors the hidden years of Jesus' life in Nazareth under Joseph and Mary's care. That detail is what most Catholics actually search when they type “Holy Family” into a browser. Pope St. John Paul II wrote extensively on the Holy Family as a model for domestic church life. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The Roman Missal's collects and prefaces for Holy Family already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Christmas preaching from St. Leo and St. Augustine still shapes how the West names the Incarnation. You are not inventing piety on Holy Family; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Holy Family, they are invited to believe more deeply — liturgy and doctrine refuse to split. Instituted for the universal Church by Pope Leo XIII in 1893, originally on Sunday after Epiphany. Homilists and parents can build an entire short talk from this single concrete point about Holy Family. Feasts of the Lord or Mary spotlight particular facets of salvation without diluting the Sunday mystery. Jesus, Mary & Joseph—Model for Every Home is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Feast of the Holy Family is celebrated in the Christmas season with white vestments unless rubrics direct otherwise. White vestments; readings from Luke 2:41–52 or Matthew 2:13–15. Collect emphasizes family life as a path to holiness. Optional votive Mass of the Holy Family may be used on other days. Proper collects and prefaces belong to Holy Family — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Holy Family extend worship into kitchens and sidewalks without replacing the Eucharist. Renewal of marriage vows or family consecration prayers at Mass; Blessing of families at the end of parish liturgy; and Family rosary or Scripture reading on Sunday within the Octave. Immigrant communities frequently keep Holy Family with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Holy Family beats a cluttered checklist.",
-    "howToCelebrate": "Holy Family is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Renewal of marriage vows or family consecration prayers at Mass. Extend Christmas joy beyond one meal — keep the crèche through Epiphany and leave Christmas hymns in family prayer. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Feast of the Holy Family is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Christmas. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Holy Family reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Retail Christmas ends on December 26; the Church insists incarnation deserves an octave and more. Jesus, Mary & Joseph—Model for Every Home names gratitude when abundance makes prayer feel optional. Returning to Holy Family each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
+    "title": "Feast of the Holy Family: Date, History and Meaning",
+    "metaDescription": "The Feast of the Holy Family is kept on the Sunday after Christmas: December 26 in 2027. Its history from Leo XIII to Benedict XV, the readings and the Mass.",
+    "excerpt": "The Feast of the Holy Family honors Jesus, Mary and Joseph at Nazareth. Leo XIII approved it in 1893 for dioceses that asked; Benedict XV gave it to the whole Church in 1921.",
+    "readTime": "6 min",
+    "directAnswer": "The Feast of the Holy Family honors Jesus, Mary and Joseph and the years they lived together at Nazareth. It is kept on the Sunday between Christmas and January 1, or on December 30 when no Sunday falls between them. In 2026 it was December 27, and in 2027 it is Sunday, December 26.",
+    "intro": "On this day the Church looks at the home in which the Son of God grew up. The Gospels say little about those years. Luke tells us that Jesus went back to Nazareth with Mary and Joseph after they found him in the Temple, that he was subject to them, and that he advanced in wisdom, age and grace (Luke 2:51-52). The feast comes a few days after Christmas because it belongs to the same mystery: God became man, and he did it inside a family.",
+    "scriptureAndTradition": "The Gospel changes with the three-year cycle of Sunday readings. In Year A it is the flight into Egypt and the return to Nazareth (Matthew 2:13-15, 19-23). In Year B it is the Presentation in the Temple, with Simeon and Anna (Luke 2:22-40), which was read in 2026. In Year C it is the finding of the boy Jesus among the teachers in the Temple (Luke 2:41-52), the Gospel for December 26, 2027. Sirach 3 and Colossians 3, which may be read before the Gospel in any of the three years, speak about honoring parents and about patience and forgiveness at home.",
+    "biblicalRoots": "Devotion to the Holy Family spread in the 1600s, especially in French Canada, where Bishop François de Laval gave Quebec its own feast. Two popes brought it to the rest of the Church, in two steps that are often confused. In 1893 Leo XIII approved a feast on the third Sunday after Epiphany, for the dioceses that asked for it. It became a feast of the universal Church only under Benedict XV: a decree of the Congregation of Rites dated October 26, 1921 placed it on the Sunday within the octave of Epiphany. The calendar that Paul VI approved in 1969 moved it to the Sunday within the octave of Christmas. Communities that celebrate Mass with the 1962 Missal still keep it on the Sunday after Epiphany.",
+    "theologicalMeaning": "The Catechism explains why the hidden years at Nazareth matter: they let everyone share in the life of Jesus through the most ordinary events of the day (no. 533). It quotes St. Paul VI, who went to Nazareth in January 1964 and spoke of three lessons he found there, about silence, family life and work. The Catechism also says that Christ chose to be born and grow up in the family of Joseph and Mary, and that the Second Vatican Council calls the Christian family the \"domestic church\" (nos. 1655-1656), because parents are the first to tell their children about the faith.",
+    "liturgicalCelebration": "The feast is a feast of the Lord, so it takes the place of the Sunday Mass. The vestments are white and the Gloria is sung. Because it falls on a Sunday, it also replaces the saint of that date: in 2026 the feast of St. John, December 27, was not celebrated at Mass, and in 2027 the same happens to St. Stephen, December 26. When Christmas itself is a Sunday, there is no other Sunday before January 1 and the Holy Family is kept on Friday, December 30.",
+    "traditionsAndDevotions": "Many parishes bless families at the end of Mass, and some invite married couples to renew their promises. At home, some families pray the consecration to the Holy Family in front of the Nativity scene, or a novena that ends on the feast. These are customs, and no one is obliged to keep them.",
+    "howToCelebrate": "Go to Sunday Mass together if you can, and read the Gospel of the day at home before you leave. It is short enough for a child to retell. Afterward you could write down the names of relatives who need prayer and pray for them at supper. If your family is separated or grieving this year, the Gospel has something for you too: Mary and Joseph fled their country at night to save their child, and later spent three days looking for him.",
+    "holyDayAndMassObligation": "In almost every year the feast falls on a Sunday, so Catholics are bound to go to Mass as on any Sunday. An evening Mass on Saturday also fulfills the obligation (canon 1248). When the feast is moved to December 30, a weekday, there is no obligation to attend, though everyone is welcome.",
+    "whyItMatters": "St. John Paul II ended his 1981 letter on the family, Familiaris Consortio, by entrusting every family to the Holy Family of Nazareth. He recalled that they knew poverty, persecution and exile, and that they spent long years in a small town where nobody noticed them. That is the reason the feast is easy to pray with. Most of family life is work, meals, worry and forgiveness, and the Son of God lived that life for some thirty years before he began to preach.",
     "highlights": [
-      "Date: Sunday within the Octave of Christmas (moveable)",
-      "Liturgical season: Christmas",
-      "Rank: feast",
+      "Date: the Sunday between Christmas and January 1; December 30 when there is none",
+      "2027: Sunday, December 26",
+      "Rank: feast of the Lord",
       "Liturgical color: white",
-      "Instituted for the universal Church by Pope Leo XIII in 1893, originally on Sunday after Epiphany.",
-      "Moved to the Sunday within the Christmas Octave by Pope Paul VI in 1969.",
-      "Honors the hidden years of Jesus' life in Nazareth under Joseph and Mary's care.",
-      "Pope St. John Paul II wrote extensively on the Holy Family as a model for domestic church life."
+      "1893: Leo XIII approves the feast for the dioceses that ask for it, on the third Sunday after Epiphany",
+      "1921: Benedict XV extends it to the universal Church, on the Sunday within the octave of Epiphany",
+      "1969: Paul VI's calendar moves it to the Sunday within the octave of Christmas"
     ],
     "faqs": [
       {
-        "question": "What is Feast of the Holy Family in the Catholic Church?",
-        "answer": "Feast of the Holy Family is a feast of the Lord or the Blessed Virgin Mary. It is celebrated on Sunday within the Octave of Christmas (moveable). Instituted for the universal Church by Pope Leo XIII in 1893, originally on Sunday after Epiphany. Catholics honor it through Mass, prayer, and customs such as: Renewal of marriage vows or family consecration prayers at Mass; Blessing of families at the end of parish liturgy; and Family rosary or Scripture reading on Sunday within the Octave."
+        "question": "When is the Feast of the Holy Family in 2027?",
+        "answer": "Sunday, December 26, 2027. The feast is kept on the Sunday between Christmas and January 1. When Christmas falls on a Sunday, it is kept on Friday, December 30."
       },
       {
-        "question": "When is Holy Family celebrated?",
-        "answer": "Holy Family follows a moveable schedule: Sunday within the Octave of Christmas (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
+        "question": "Who instituted the Feast of the Holy Family?",
+        "answer": "Leo XIII approved it in 1893 for the dioceses that asked for it. Benedict XV extended it to the universal Church in 1921. Before them, Bishop Laval had given Quebec its own feast in the seventeenth century."
       },
       {
-        "question": "Is Holy Family a Holy Day of Obligation in the United States?",
-        "answer": "No. Feast of the Holy Family is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Christmas, and Catholics are encouraged to attend Mass when available."
+        "question": "Is the Holy Family a Holy Day of Obligation?",
+        "answer": "It is not on the list of holy days, but it is almost always a Sunday, and Catholics are bound to attend Mass on Sundays. When it moves to December 30 there is no obligation."
       },
       {
-        "question": "How do Catholics celebrate Holy Family?",
-        "answer": "Renewal of marriage vows or family consecration prayers at Mass; Blessing of families at the end of parish liturgy; and Family rosary or Scripture reading on Sunday within the Octave. At Mass, White vestments; readings from Luke 2:41–52 or Matthew 2:13–15. Collect emphasizes family life as a path to holiness. Optional votive Mass of the Holy Family may be used on other days."
+        "question": "What is the Gospel for the Feast of the Holy Family?",
+        "answer": "It depends on the year. Year A has the flight into Egypt (Matthew 2:13-15, 19-23), Year B the Presentation in the Temple (Luke 2:22-40), and Year C the finding of Jesus in the Temple (Luke 2:41-52)."
       },
       {
-        "question": "Why is Holy Family important for Catholic faith?",
-        "answer": "Moved to the Sunday within the Christmas Octave by Pope Paul VI in 1969. Honors the hidden years of Jesus' life in Nazareth under Joseph and Mary's care. Jesus, Mary & Joseph—Model for Every Home summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Holy Family in the liturgical year?",
-        "answer": "Midnight Mass (Night of December 24–25) precedes Holy Family in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
+        "question": "Why is the Holy Family celebrated in January in some places?",
+        "answer": "The calendar of the 1962 Missal, used at the traditional Latin Mass, keeps the feast on the Sunday after Epiphany, where Benedict XV had placed it. The current Roman calendar has it on the Sunday after Christmas."
       }
     ]
   },

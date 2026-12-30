@@ -14,6 +14,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ts from "typescript";
 import { parseBlogRoutes } from "./blog-routes.mjs";
+import { factProblems, withoutFacts } from "./facts.mjs";
+import { languageProblems } from "./natural-language.mjs";
 import { checkPage, MIN_INTERNAL, MIN_OUTSIDE, MIN_WORDS, OFFICIAL, styleProblems } from "./page-quality.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -40,7 +42,7 @@ const auto = () => JSON.parse(read(AUTO));
 const file = (slug) => `src/data/faithGuides/${slug}.ts`;
 
 async function load(slug) {
-  const source = read(file(slug));
+  const source = withoutFacts(read(file(slug)));
   if (/\b(import\s*\(|require\s*\(|process\b|globalThis|fetch\s*\(|eval\b)/.test(source.replace(/"(?:[^"\\\n]|\\.)*"/g, '""')))
     throw new Error("The file may only hold the text of the guide, no other code");
   const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } });
@@ -89,6 +91,12 @@ async function check(slug) {
 
   const all = strings(g);
   problems.push(...styleProblems(all));
+  // the prayer is a prayer, and may be terse
+  problems.push(...languageProblems(strings({ lede: g.lede, answer: g.answer, facts: g.facts, timeline: g.timeline, sections: g.sections, faqs: g.faqs })));
+  const source = read(file(slug));
+  const facts = await factProblems(source, file(slug));
+  problems.push(...facts.problems);
+  warnings.push(...(facts.warnings ?? []));
   const internal = new Set([...all.flatMap((s) => [...s.matchAll(/\[\[([^|\]]+)\|[^\]]+\]\]/g)].map((m) => m[1])), ...(g.related ?? []).map((r) => r.href).filter((h) => h.startsWith("/"))]);
   const outside = new Set([...all.flatMap((s) => [...s.matchAll(/\{\{([^|}]+)\|[^}]+\}\}/g)].map((m) => m[1])), ...(g.related ?? []).map((r) => r.href).filter((h) => !h.startsWith("/"))]);
   const pages = new Set([...read("public/sitemap.xml").matchAll(/<loc>https:\/\/guidecatholic\.com([^<]+)<\/loc>/g)].map((m) => m[1]));

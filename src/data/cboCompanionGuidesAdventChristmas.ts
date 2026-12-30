@@ -577,100 +577,114 @@ adventWreathPrayersBlessingCatholicGuide,
 adventBibleVersesCatholicScriptureGuide,
 {
     "slug": "catholic-christmas-prayers-complete-guide",
-    "title": "Catholic Christmas Prayers: Complete Guide",
-    "h1": "Catholic Christmas Prayers for Vigil, Day, and the Octave",
-    "description": "Christmas prayers for Catholics: Vigil, Midnight, Day Mass collects, home prayer after Nativity, and octave saints without replacing liturgy.",
+    "title": "Catholic Christmas Prayers for the Day and the Octave",
+    "h1": "Catholic Christmas Prayers for Christmas Eve, Christmas Day and the Octave",
+    "description": "Catholic Christmas prayers with their full text: the song of the angels, Simeon's prayer, the Angelus prayer, and one simple prayer for each day of the octave.",
     "keywords": "catholic christmas prayers, christmas day prayer catholic, christmas octave prayers, nativity prayers catholic",
-    "readTime": "17 min",
+    "readTime": "10 min",
     "datePublished": "2026-11-07",
     "crumb": "Christmas Prayers",
     "category": "Prayers & Devotions",
-    "lede": "The Church keeps Christmas solemnity and octave home prayer within Advent and Christmas so families do not pray at random. Liturgy sets the dates; homes extend the same mysteries with brevity and honesty. This guide separates doctrine, devotion, and legend so prayer stays orthodox.",
-    "answer": "Friday, December 25, 2026 (solemnity) Catholics use Christmas solemnity and octave home prayer to keep prayer ordered through December and the Christmas octave. See {{https://catholicbibleonline.com/blog/catholic-christmas-prayers-complete-guide/|Catholic Bible Online's Christmas prayers guide}}. {{https://catholicbibleonline.com/bible/luke/2/|Luke 2}} and the prologue of {{https://catholicbibleonline.com/bible/john/1/|John 1}} anchor belief. Christmas solemnity and octave home prayer is devotion and worship, not a charm for outcomes.",
+    "lede": "The oldest Christmas prayers are in the Gospel itself: the angels sang one over Bethlehem and old Simeon said another in the Temple. Here they are with their text, along with the Masses of Christmas and a way to pray at home through January 1.",
+    "answer": "The best known Catholic Christmas prayers are the song of the angels, \"Glory to God in the highest\" ({{https://catholicbibleonline.com/bible/luke/2/|Luke 2:14}}), Simeon's prayer when he held the child (Luke 2:29-32), and the Angelus, which recalls the Annunciation and the birth of Christ. You can pray any of them at the Nativity scene on Christmas Eve, on Christmas Day, and on the seven days that follow.",
     "facts": [
       {
         "label": "Christmas 2026",
-        "value": "Friday, December 25, 2026 (solemnity)"
+        "value": "Friday, December 25, a holy day of obligation"
       },
       {
-        "label": "Octave",
-        "value": "December 25–January 1, 2027 carries solemn dignity"
+        "label": "Octave of Christmas",
+        "value": "Eight days, December 25 to January 1"
       },
       {
-        "label": "Topic focus",
-        "value": "Christmas solemnity and octave home prayer"
+        "label": "Masses of Christmas",
+        "value": "Four: Vigil, Night, Dawn and Day"
       },
       {
-        "label": "Liturgy",
-        "value": "Mass remains source and summit (CCC 1324)"
+        "label": "Prayers from the Gospel",
+        "value": "Luke 2:14 and Luke 2:29-32"
       },
       {
-        "label": "Home",
-        "value": "Domestic prayer extends, never replaces, Eucharist"
-      },
-      {
-        "label": "CBO twin",
-        "value": "https://catholicbibleonline.com/blog/catholic-christmas-prayers-complete-guide/"
-      },
-      {
-        "label": "Series",
-        "value": "Advent–Christmas companion set, 13 guides"
+        "label": "More prayers",
+        "value": "{{https://catholicbibleonline.com/blog/catholic-christmas-prayers-complete-guide/|Christmas prayers at Catholic Bible Online}}"
       }
     ],
     "timeline": [
       {
         "when": "December 24, 2026",
-        "what": "Vigil of the Nativity; fasting gives way to feast at Mass."
+        "what": "Christmas Eve. The Vigil Mass is celebrated in the evening."
       },
       {
         "when": "December 25, 2026",
-        "what": "Christmas Day; white vestments; solemnity."
+        "what": "Christmas Day, a solemnity, with white or gold vestments."
       },
       {
         "when": "December 26–28, 2026",
-        "what": "Octave feasts: Stephen (Sat.), Holy Innocents (Mon.); St. John yields to Holy Family Sunday on Dec. 27."
-      },
-      {
-        "when": "December 27–28, 2026",
-        "what": "Holy Family Sunday and the Holy Innocents frame joy and grief on consecutive days."
-      },
-      {
-        "when": "Sunday in octave",
-        "what": "Holy Family Sunday falls on December 27, 2026."
+        "what": "St. Stephen on Saturday, the Holy Family on Sunday and the Holy Innocents on Monday."
       },
       {
         "when": "January 1, 2027",
-        "what": "Mary Mother of God closes octave in United States calendar."
+        "what": "Mary, the Holy Mother of God, the last day of the octave."
       }
     ],
     "sections": [
       {
         "id": "meaning",
-        "heading": "What Christmas solemnity and octave home prayer means in Catholic faith",
+        "heading": "What we thank God for at Christmas",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Joy and suffering intertwine in the octave; Christmas solemnity and octave home prayer keeps Christ at the center. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Liturgical prayer already names the mystery."
+          "At Christmas the Church prays about one event: the Son of God was born of the Virgin Mary, in poverty, and shepherds were the first to come and see him ({{https://www.vatican.va/archive/ENG0015/__P1L.HTM|Catechism, no. 525}}). The Catechism calls it a \"marvellous exchange\", because God took on our human life so that we could share in his (no. 526). A Christmas prayer can be as simple as thanking him for that in your own words. When you do not know where to begin, use the words the Gospel gives you."
         ]
       },
       {
         "id": "scripture",
-        "heading": "Scripture and the liturgical texts",
+        "heading": "Christmas prayers taken from the Gospel",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. {{https://catholicbibleonline.com/bible/luke/2/|Luke 2}} and the prologue of {{https://catholicbibleonline.com/bible/john/1/|John 1}} anchor belief. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. The Missal collect is the best short prayer."
+          "These texts are from the Douay-Rheims Bible. They are short, and children can learn them by heart."
+        ],
+        "list": [
+          "The song of the angels ({{https://catholicbibleonline.com/bible/luke/2/|Luke 2:14}}): \"Glory to God in the highest: and on earth peace to men of good will.\" The Gloria of the Mass begins with these words.",
+          "The prayer of Simeon (Luke 2:29-32): \"Now thou dost dismiss thy servant, O Lord, according to thy word in peace: Because my eyes have seen thy salvation, Which thou hast prepared before the face of all peoples: A light to the revelation of the Gentiles and the glory of thy people Israel.\" The Church says it every night at Compline, the last prayer of the day.",
+          "The faith of Christmas in one line ({{https://catholicbibleonline.com/bible/john/1/|John 1:14}}): \"And the Word was made flesh and dwelt among us.\" It is also the third verse of the {{https://catholicbibleonline.com/prayers/angelus/|Angelus}}."
         ]
       },
       {
         "id": "practice",
-        "heading": "How to practice Christmas solemnity and octave home prayer at home",
+        "heading": "How to pray at home on Christmas Eve and Christmas Day",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Keep prayers brief on crowded days. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Sing one carol with theological substance."
-        ]
+          "You do not need a long ceremony. Choose the moments that suit your family and leave the others for another year."
+        ],
+        "table": {
+          "caption": "Simple times to pray at Christmas",
+          "headers": [
+            "When",
+            "What to pray"
+          ],
+          "rows": [
+            [
+              "Christmas Eve, before bed or before Mass",
+              "Read Luke 2:1-14 aloud, put the child Jesus in the manger, and say the song of the angels together."
+            ],
+            [
+              "Christmas morning",
+              "The Angelus, or one Our Father in thanks for the birth of Jesus."
+            ],
+            [
+              "Before the meal",
+              "Grace, with the names of those who are absent or have died."
+            ],
+            [
+              "The evening of December 31",
+              "Thank God for something from each season of the year, and pray the Te Deum if you know it."
+            ]
+          ]
+        }
       },
       {
         "id": "four-masses",
         "heading": "The four Masses of Christmas and their Gospels",
         "paragraphs": [
           "The Roman Missal gives Christmas four distinct sets of prayers and readings. The Vigil Mass, celebrated on the evening of December 24, proclaims the genealogy and Joseph's dream in {{https://catholicbibleonline.com/bible/matthew/1/|Matthew 1:1–25}}. The Mass during the Night reads {{https://catholicbibleonline.com/bible/isaiah/9/|Isaiah 9}}, Titus 2, and {{https://catholicbibleonline.com/bible/luke/2/|Luke 2:1–14}}, ending with the angels' song. The Mass at Dawn follows the shepherds hurrying to Bethlehem in Luke 2:15–20, and the Mass during the Day turns to the prologue of {{https://catholicbibleonline.com/bible/john/1/|John 1:1–18}}, with Isaiah 52 and Hebrews 1 beside it.",
-          "Rome already celebrated more than one Christmas Mass by the time of Pope Gregory the Great around the year 600, and the sequence still teaches: night, dawn, and day move from the hidden birth to the shepherds' witness to the eternal Word made flesh. Any one of these Masses fulfills the obligation, including the Vigil on Christmas Eve. A family that attended the Vigil can still read the Day Gospel together on December 25 so that children hear the whole arc."
+          "Rome already celebrated more than one Christmas Mass by the time of Pope Gregory the Great around the year 600, and each of them tells a different part of the story: the birth at night, the visit of the shepherds at dawn, and by day the beginning of St. John's Gospel. Any one of these Masses fulfills the obligation, including the Vigil on Christmas Eve. A family that attended the Vigil can still read the Day Gospel together on December 25 so that the children hear that part too."
         ]
       },
       {
@@ -692,49 +706,48 @@ adventBibleVersesCatholicScriptureGuide,
         "id": "season-length",
         "heading": "Christmas does not end on December 26",
         "paragraphs": [
-          "The liturgical Christmas season runs well past New Year's Day. In the United States the Epiphany is transferred to Sunday, January 3, 2027, and the season closes with the Baptism of the Lord on Sunday, January 10, 2027. The Marian antiphon Alma Redemptoris Mater, sung at the end of Night Prayer since Advent, continues until the Presentation on February 2. Leaving the creche and lights up until the Baptism of the Lord, or by an older custom until Candlemas, lets the home keep pace with the Church rather than with store shelves that have already moved on to Valentine's Day."
+          "The liturgical Christmas season runs well past New Year's Day. In the United States the Epiphany is transferred to Sunday, January 3, 2027, and the season closes with the Baptism of the Lord on Sunday, January 10, 2027. The Marian antiphon Alma Redemptoris Mater, sung at the end of Night Prayer since Advent, continues until the Presentation on February 2. You can leave the crèche and the lights up until the Baptism of the Lord. An older custom keeps them until Candlemas, on February 2."
         ]
       },
       {
         "id": "doctrine",
-        "heading": "Doctrine, devotion, and legend",
+        "heading": "What the Gospel says and what tradition added",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Distinguish what the Church defines from what culture adds. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Legends may instruct if labeled stories.",
-          "Christology remains Nicene; manger piety serves it. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Keep Christmas solemnity and octave home prayer Christ-centered when children or guests are watching."
+          "Some details of our Nativity scenes come from later tradition. Luke says that Mary laid her son in a manger, but he mentions no ox and no donkey. Christians added them early, thinking of {{https://catholicbibleonline.com/bible/isaiah/1/|Isaiah 1:3}}: \"The ox knoweth his owner, and the ass his master's crib.\" Matthew speaks of wise men from the East without saying how many there were. We usually count three because they brought three gifts. The Gospels do not give the date of the birth either.",
+          "You can keep the ox, the donkey and the three kings in your crèche. It helps children, though, to know which parts of the story they will hear in the Gospel."
         ]
       },
       {
         "id": "octave",
-        "heading": "Octave flow with sibling feasts",
+        "heading": "Why St. Stephen's Day comes right after Christmas",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Stephen's blood follows Bethlehem's song. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. John's love follows Stephen's courage."
+          "The day after Christmas the vestments are red, because December 26 is the feast of St. Stephen, the first Christian to be killed for his faith. He was one of the seven men chosen to help the apostles care for widows in Jerusalem. As he was being stoned he prayed for the men who were killing him ({{https://catholicbibleonline.com/bible/acts/7/|Acts 7}}), as Jesus had done on the cross. St. John the Evangelist follows on December 27, and on December 28 the Church remembers the boys of Bethlehem whom Herod had killed when he was looking for Jesus ({{https://catholicbibleonline.com/bible/matthew/2/|Matthew 2:16-18}}).",
+          "Praying with these saints during Christmas week reminds a family that some Christians still suffer for their faith today. A good prayer for December 26 is to name one person who has hurt you and ask God to bless them, as Stephen did."
         ]
       },
       {
         "id": "mass",
-        "heading": "Mass times and holy days in the U.S.",
+        "heading": "Do Catholics have to go to Mass on Christmas?",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Christmas is obligation when it falls on Friday in 2026; abstinence is lifted. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Check parish bulletins for vigil overload.",
-          "Eucharist is thanksgiving before turkey or tamales. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Keep Christmas solemnity and octave home prayer Christ-centered when children or guests are watching."
+          "Yes. Christmas is a holy day of obligation in the whole Church ({{https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html|canon 1246}}), and a Mass on the evening of December 24 also counts (canon 1248). When Christmas is a Friday, as in 2026, Catholics may eat meat, because the law of Friday abstinence does not apply on a solemnity (canon 1251). Parishes often change their usual hours for Christmas, so check the bulletin or the website a few days ahead."
         ]
       },
       {
         "id": "pastoral",
-        "heading": "Pastoral realism for 2026",
+        "heading": "A Christmas prayer when the day is hard",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Grief, deployment, and divorce reshape tables. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Pray truthfully."
+          "Christmas can be painful after a death or a divorce, or when someone you love is far away. You do not have to feel cheerful in order to pray. Sit for a minute in front of the crèche and tell God what is missing this year. If you have no words, repeat one line: \"Lord Jesus, you came to us in the cold and the dark. Stay with me tonight.\" If you are alone, call your parish. Many of them know of a family or a meal where you would be welcome."
         ]
       },
       {
         "id": "series",
-        "heading": "Cross-links in this companion set",
+        "heading": "More prayers for the Christmas season",
         "paragraphs": [
-          "Catholics approaching Christmas solemnity and octave home prayer need clarity before sentiment. Wreath and Advent Scripture prepared this moment. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Christmas prayers hub gathers vigil and day.",
-          "[[/blog/christmas-eve-prayer-vigil-creche-guide/|Christmas Eve]] One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when Christmas solemnity and octave home prayer surfaces sin you have avoided naming."
+          "For the evening of December 24, see our guide to [[/blog/christmas-eve-prayer-vigil-creche-guide/|Christmas Eve prayer at the crèche]]. The [[/blog/christmas-novena/|Christmas novena]] covers the nine days before Christmas, and the page on [[/blog/octave-of-christmas/|the octave of Christmas]] explains the eight days that begin on December 25. For the Sunday after Christmas there is a [[/blog/consecration-to-the-holy-family/|consecration to the Holy Family]] to pray at home."
         ]
       }    ],
-    "prayer": "Lord Jesus, as we keep Christmas solemnity and octave home prayer,\nkeep us honest before your manger and your cross.\nTurn our meals, carols, and quiet into worship that serves the poor.\nProtect the innocent, console the grieving, and unite our homes to your Church.\nThrough Christ our Lord. Amen.",
-    "prayerHeading": "Prayer for Christmas Prayers",
+    "prayer": "Lord Jesus, you were born for us in Bethlehem and laid in a manger.\nThank you for coming to live our life.\nBless this family, those who are with us and those who are far away.\nGive rest to our dead, and help to those who have no home tonight.\nMary and Joseph, pray for us.\nAmen.",
+    "prayerHeading": "A Christmas prayer for the family",
     "related": [
       {
         "href": "/blog/christmas-day/",
@@ -764,10 +777,8 @@ adventBibleVersesCatholicScriptureGuide,
     "faqs": [
       {"question":"Is Christmas a holy day of obligation in 2026?","answer":"Yes. Christmas, Friday, December 25, 2026, is a holy day of obligation. Catholics fulfill it by attending Mass on Christmas Day or a Christmas Mass on the evening of December 24 (can. 1248)."},
       {"question":"Which Christmas Mass should I attend?","answer":"Any of them. The Vigil Mass, the Mass during the Night, the Mass at Dawn, and the Mass during the Day each fulfill the obligation, and each has its own readings."},
-      {
-        "question": "Where is the twin article?",
-        "answer": "https://catholicbibleonline.com/blog/catholic-christmas-prayers-complete-guide/"
-      }
+      {"question":"What is the prayer of the angels at Christmas?","answer":"It is Luke 2:14: \"Glory to God in the highest: and on earth peace to men of good will.\" The Gloria sung at Mass begins with these words."},
+      {"question":"Can we still say Christmas prayers after December 25?","answer":"Yes. The octave lasts until January 1, and the Christmas season continues until the feast of the Baptism of the Lord, which is Sunday, January 10, in 2027."}
       ]
   },
 christmasEvePrayerVigilCrecheGuide,

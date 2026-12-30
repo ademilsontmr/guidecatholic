@@ -22,7 +22,7 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 - `git fetch origin main && git checkout -B work origin/main && npm ci --no-audit --no-fund`. If it fails while downloading a browser, run it again with `PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true`.
 - `node scripts/improve-article.mjs next` gives the page, its file, the searches and what to look at. If it prints DONE or EMPTY, stop and say so. If it prints `RENEW FOR <year>`, follow part 3b in place of parts 2 and 3.
 - If a branch `origin/claude/improve-*` for this page exists, its change was refused or is being published. If it is not in main after 30 minutes, you may fix it and deliver again under a new branch name.
-- Read the whole page file, and part 3 (facts) and part 4 (writing and links) of `docs/daily-articles.md`. The same rules apply here.
+- Read the whole page file, all of `docs/writing-and-facts.md`, and part 3 (facts) and part 4 (writing and links) of `docs/daily-articles.md`. The same rules apply here.
 
 ## 2. Find what is missing
 
@@ -35,7 +35,9 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 - **First answer**: direct, 40 to 80 words.
 - **Every improved page** ends with at least 1,000 words, 5 internal links and 3 links to other sites (official Church sources and CBO first, at least one of them on vatican.va or usccb.org), 4 headings and, where it helps, a list or a table. If it has less, add what is missing, always useful and with sources you opened. Do not remove good links to balance them. In a `.tsx` page write links and lists as the file already does.
 - **Doctrine and sources**: explain what the Church teaches and why, naming and linking the document (Catechism, canon law, council, papal text, liturgical book). No guesses: if an existing statement has no source, find one, or correct or remove the statement.
-- **Language**: natural and plain, as in part 4 of `docs/daily-articles.md`. No dashes as punctuation and no stock phrases in any line you write or change. If you change a paragraph that has a dash, take the dash out too.
+- **Empty text**: many old pages were filled in from a mold and say nothing ("X is anchored in Scripture", "clarity before sentiment", "echo the altar"). `check` lists the sentences of the page that sound like that. Replace each one with a fact, an explanation or something to do, or take it out. They are not "good paragraphs", and the page may get shorter by them.
+- **Old facts**: the page may be wrong already. Check its dates, popes, documents and rules too, and correct them.
+- **Language**: natural and plain, as in part 1 of `docs/writing-and-facts.md`. It applies to the whole page, old paragraphs too, and `check` reads them all. No dashes as punctuation and no stock phrases in any line you write or change. If you change a paragraph that has a dash, take the dash out too.
 - **SEO**: the main search of the queue is in the title, the first answer and one heading, in natural English. The secondary searches become headings or questions.
 - **Text**: correct errors, update dates, add the one to three questions that are missing, each with a source you opened in this run. Usually 100 to 400 new words. Do not rewrite good paragraphs, do not pad, do not remove sections, prayers, tables or links to CBO.
 - Never change the address, the publish date, the category, the code or the layout. In a `.tsx` page change only text, following the way the file writes it.
@@ -57,14 +59,14 @@ You improve one existing page in each run for guidecatholic.com, an independent 
 
 ## 4. Check
 
-- Compare every new or changed fact with the page you opened. Remove what does not match.
+- Compare every new or changed fact with its source, as a separate job after the writing, and write the FACTS comment at the end of the page's file (`docs/writing-and-facts.md`, parts 2 and 3). Remove what you cannot prove. If the page does not pass, part 4 of that file says what to do.
 - `node scripts/improve-article.mjs check <slug>` until it prints OK, then `npx tsc --noEmit -p tsconfig.app.json`, which must print nothing.
 - `npm run build && node scripts/improve-article.mjs built <slug>` until it prints OK: it counts the words, the links and the headings of the finished page. Never edit the checker or the queue.
 
 ## 5. Deliver
 
 - Branch `claude/improve-<date>-<slug>` from origin/main, one commit with only the page and, if changed, `src/data/blogPosts.tsx`. Message: `[CF-Pages-Skip] Improve: <title>`. Push it. Never push to main, never open a pull request.
-- Every 60 seconds, up to 25 times: `git fetch -q origin main && git grep -q '"slug": "<slug>"' origin/main -- src/data/improvedArticles.json`. If it does not arrive, say so clearly.
+- Every 60 seconds, up to 25 times: `git fetch -q origin main && git grep -q '"slug": "<slug>"' origin/main -- src/data/improvedArticles.json`. If it does not arrive, follow part 4 of `docs/writing-and-facts.md`, and say so clearly.
 - Finish with a short report in Brazilian Portuguese: the page, the title before and after, what changed and why, the sources, and whether it reached main.
 
 ---

@@ -102,10 +102,10 @@ export const CATHOLIC_FEAST_DATE_BLOG_POSTS: CatholicFeastDateBlogPostEntry[] = 
   {
     "id": 5008,
     "slug": "catholic-feast-days/holy-family-sunday",
-    "title": "Feast of the Holy Family: Catholic Meaning & Traditions",
-    "excerpt": "Feast of the Holy Family — Jesus, Mary & Joseph—Model for Every Home. Instituted for the universal Church by Pope Leo XIII in 1893, originally on...",
+    "title": "Feast of the Holy Family: Date, History and Meaning",
+    "excerpt": "The Feast of the Holy Family honors Jesus, Mary and Joseph at Nazareth. Leo XIII approved it in 1893 for dioceses that asked; Benedict XV gave it to the whole Church in 1921.",
     "date": "2026-05-30",
-    "readTime": "9 min",
+    "readTime": "6 min",
     "category": "Catholic Feast Days",
     "icon": Calendar as LucideIcon,
     "bgColor": "bg-violet-50",

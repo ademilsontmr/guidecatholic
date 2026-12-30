@@ -61,10 +61,13 @@ The site opens at http://localhost:8080. If `npm ci` fails while downloading a b
 
 ## Automatic articles
 
-Scheduled Claude tasks write two new articles a day and improve one older page a day. Each pushes a `claude/article-*` or `claude/improve-*` branch. The [Daily articles](.github/workflows/daily-articles.yml) workflow checks the branch, builds the site and pushes the result to `main` without human review. If a check fails, `main` does not change.
+Scheduled Claude tasks write two new articles a day and improve one older page a day. Each pushes a `claude/article-*` or `claude/improve-*` branch. The [Daily articles](.github/workflows/daily-articles.yml) workflow checks the branch, builds the site and pushes the result to `main` without human review. If a check fails, `main` does not change: the writer corrects the text, takes another subject or leaves it out, and the Control Center shows the reason.
 
 Every new or improved article must have at least 1,000 words, an official Church source, balanced internal and outside links, no dashes as punctuation, and complete headings and search data; `scripts/page-quality.mjs` checks the finished page.
 
+Three checks run by themselves on every text: `scripts/natural-language.mjs` refuses writing that sounds like a machine, `scripts/facts.mjs` opens the source of each date, pope, document, rule and quotation again, and `page-quality.mjs` looks at the finished page. `node scripts/audit-language.mjs`, after a build, measures the whole site.
+
+- [Writing and facts](docs/writing-and-facts.md): how the text must sound and how each fact is proven
 - [New articles](docs/daily-articles.md): schedule, rules and topics
 - [Improved articles](docs/improve-articles.md): rules and queue
 

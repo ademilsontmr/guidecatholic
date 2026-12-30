@@ -17,7 +17,10 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { parseBlogRoutes } from "./blog-routes.mjs";
+import { factProblems, paragraphsOf, withoutFacts } from "./facts.mjs";
+import { findHabits, languageProblems } from "./natural-language.mjs";
 import { checkPage, styleProblems } from "./page-quality.mjs";
+import { isPaused, skipped } from "./skipped.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
@@ -110,8 +113,11 @@ async function check(slug) {
   for (const f of changed) need(f === file || (f === LIST && !renewal), renewal ? `Only ${file} may change, not ${f}: the Action updates the card` : `Only ${file} and ${LIST} may change, not ${f}`);
   need(changed.includes(file), `${file} did not change`);
 
-  const before = git("show", `HEAD:${file}`), after = read(file);
-  need(after.length >= before.length * 0.9, `The page lost ${Math.round(100 - (after.length / before.length) * 100)}% of its text; keep what is good`);
+  const before = withoutFacts(git("show", `HEAD:${file}`)), source = read(file), after = withoutFacts(source);
+  // empty sentences may go; the rest of the page may not shrink
+  const was = paragraphsOf(before, file), is = paragraphsOf(after, file), hollow = new Set(findHabits(was).map((h) => h.text));
+  const good = before.length - [...hollow].reduce((n, s) => n + s.length, 0);
+  need(after.length >= good * 0.9, `The page lost ${Math.round(100 - (after.length / good) * 100)}% of its text; keep what is good`);
   for (const name of ["slug", "datePublished", "category"]) need(field(before, name) === field(after, name), `${name} must not change`);
   if (renewal) {
     const { year } = renewal, old = String(year - 1);
@@ -134,6 +140,15 @@ async function check(slug) {
 
   const oldLines = new Set([...before.split("\n"), ...git("show", `HEAD:${LIST}`).split("\n")]);
   problems.push(...styleProblems([...after.split("\n"), ...card(read(LIST), slug).entry.split("\n")].filter((l) => !oldLines.has(l) && !/^\s*(\/\/|\/?\*|\{\/\*)/.test(l))));
+
+  // the language of the whole page, old paragraphs too; a yearly page answers only for what is new in it
+  const oldText = new Set(was), written = is.filter((p) => !oldText.has(p));
+  problems.push(...languageProblems(renewal ? written : is, { page: !renewal }));
+  const facts = await factProblems(source, file, before);
+  problems.push(...facts.problems);
+  warnings.push(...(facts.warnings ?? []));
+  const left = findHabits(is.filter((p) => oldText.has(p))).filter((h) => h.kind !== "pair");
+  if (renewal && left.length) warnings.push(`${left.length} old sentences of this page sound empty or made for effect; rewrite or remove them:\n${[...new Set(left.map((h) => h.text))].slice(0, 40).map((t) => `  ${t.slice(0, 200)}`).join("\n")}`);
 
   const a = card(git("show", `HEAD:${LIST}`), slug), b = card(read(LIST), slug);
   need(a.rest === b.rest, `In ${LIST} only the entry of ${slug} may change`);
@@ -161,7 +176,7 @@ const [command, slug] = process.argv.slice(2);
 if (command === "next") {
   if (done().some((a) => a.date === today())) console.log("DONE: an article was already improved today");
   else {
-    const y = renewals()[0], q = queue().find((x) => !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
+    const left = skipped(), y = renewals().find((x) => !isPaused(x.slug, today(), left)), q = queue().find((x) => !isPaused(x.slug, today(), left) && !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
     if (y) console.log(`RENEW FOR ${y.year} (part 3b)\nslug: ${y.slug}\nbranch: claude/improve-${today()}-${y.slug.replace(/\//g, "-")}\nfile: ${y.file}\nlook at: ${y.note}`);
     else console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${LIST}\nsearches: ${q.searches}\nlook at: ${q.note}` : "EMPTY: the queue needs new pages from Search Console");
   }

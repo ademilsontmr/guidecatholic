@@ -10,10 +10,14 @@ export function ny(t) { const p = Object.fromEntries(NY.formatToParts(new Date(t
 /** The moment of an hour of the day in New York, on the New York day of t. No clock change happens between midnight and the slots after 03:00. */
 export function at(t, hour) { const base = Math.floor(t / MIN) * MIN, x = base + (hour * 60 - ny(base).minute) * MIN; return x + (hour * 60 - ny(x).minute) * MIN; }
 
-/** Today's two articles: published, writing (the hour has come), late or waiting. */
-export function today(daily, t) {
+/** Today's two articles: published, skipped (the writer left it out and said why), writing (the hour has come), late or waiting. */
+export function today(daily, t, skipped = []) {
   const { date } = ny(t), done = daily.filter((a) => a.date === date).sort((a, b) => a.t.localeCompare(b.t));
-  return SLOTS.map((s, i) => { const start = at(t, s.hour), article = done[i] ?? null; return { ...s, start, article, state: article ? 'published' : t < start ? 'waiting' : t < start + LATE ? 'writing' : 'late' }; });
+  return SLOTS.map((s, i) => {
+    const start = at(t, s.hour), end = SLOTS[i + 1] ? at(t, SLOTS[i + 1].hour) : Infinity;
+    const skip = skipped.find((x) => x.kind === 'new' && x.date === date && Date.parse(x.t) >= start && Date.parse(x.t) < end) ?? null, article = skip ? null : done.shift() ?? null;
+    return { ...s, start, article, skip, state: article ? 'published' : skip ? 'skipped' : t < start ? 'waiting' : t < start + LATE ? 'writing' : 'late' };
+  });
 }
 /** The next slot; tomorrow's first one when today's articles are already out (the writer stops at two a day). */
 export function nextArticle(t, daily = []) { const full = today(daily, t).every((x) => x.article); for (const d of full ? [1] : [0, 1]) for (const s of SLOTS) { const x = at(t + d * 24 * H, s.hour); if (x > t) return x; } }
