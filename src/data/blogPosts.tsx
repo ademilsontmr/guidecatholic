@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1761,
+    slug: "can-catholics-read-horoscopes",
+    title: "Can Catholics Read Horoscopes? What the Church Teaches",
+    excerpt: "The Catechism rejects consulting horoscopes and astrology. See why, what Augustine and Aquinas argued, what the Magi's star means and what to do instead.",
+    date: "2026-12-30",
+    readTime: "8 min",
+    category: "Catholic Doctrine",
+    icon: BookOpen,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1760,
     slug: "st-basil-and-st-gregory-friendship",
     title: "St. Basil and St. Gregory: A Friendship That Led to God",
