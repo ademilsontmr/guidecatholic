@@ -45,12 +45,22 @@ const isDays = (file) => file?.startsWith(`${LENT_DAYS}/`) ?? false;
 const DAYS_MAY = /^(title|description) has|links to other sites|official source/;
 const dayOf = (slug) => Number(slug.match(/^st-michaels-lent-novena-day-(\d+)-/)?.[1]);
 
+/** The days of "Saint of the Day": 365 pages written from one mold. Each one is written again in a file of its own, which does not exist yet the first time. */
+const SAINTS = "src/data/saintOfDay";
+const saintDay = (slug) => slug.match(/^saint-of-the-day\/([a-z]+-\d+)$/)?.[1];
+const isSaint = (file) => file?.startsWith(`${SAINTS}/`) ?? false;
+const SAINTS_PUBLISHED = "2026-05-30";
+/** A page of the queue that came from a mold: it is written again from the start, so it may lose the old text. */
+const isOld = (q) => /^Old page/.test(q?.note ?? "");
+const published = (file) => { try { return execFileSync("git", ["show", `HEAD:${file}`], { cwd: root, encoding: "utf8", maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] }); } catch { return ""; } };
+
 /** The file that belongs only to this page, or null when several pages share it. */
 function pageFile(slug) {
   if (dayOf(slug)) {
     const days = fs.readdirSync(path.join(root, LENT_DAYS)).find((f) => { const [, a, b] = f.match(/^days-(\d+)-(\d+)\.ts$/) ?? []; return a <= dayOf(slug) && dayOf(slug) <= b; });
     return days ? `${LENT_DAYS}/${days}` : null;
   }
+  if (saintDay(slug)) return JSON.parse(read(`${SAINTS}/index.json`)).some((s) => s.dateSlug === saintDay(slug)) ? `${SAINTS}/guides/${saintDay(slug)}.ts` : null;
   const guides = [`faithGuides/${slug.replace(/\//g, "-")}`, `yearlyGuides/${slug}`, `catholicFeastDateYearly/${slug.replace(/^catholic-feast-days\//, "")}`].map((f) => `src/data/${f}.ts`);
   const guide = guides.find((f, i) => (i < 2 || slug.includes("/")) && fs.existsSync(path.join(root, f)));
   if (guide) return guide;
@@ -106,19 +116,26 @@ async function check(slug) {
   const file = pageFile(slug);
   if (!file) return { problems: [`${slug} has no file of its own: do not improve it here`], warnings };
   const renewal = renewals().find((x) => x.slug === slug);
-  need(renewal || queue().some((q) => q.slug === slug), `${slug} is not in the queue of ${DOC}, nor a yearly page that is due`);
+  const item = queue().find((q) => q.slug === slug);
+  need(renewal || item, `${slug} is not in the queue of ${DOC}, nor a yearly page that is due`);
   need(renewal || !recent(slug), `${slug} was already improved in the last ${REST} days`);
 
   const changed = git("status", "--porcelain", "--untracked-files=all", "--", "src", "scripts", "public", "docs", ".github", "monitor", "tests", "package.json", "package-lock.json", "index.html").split("\n").filter(Boolean).map((l) => l.slice(3));
   for (const f of changed) need(f === file || (f === LIST && !renewal), renewal ? `Only ${file} may change, not ${f}: the Action updates the card` : `Only ${file} and ${LIST} may change, not ${f}`);
   need(changed.includes(file), `${file} did not change`);
 
-  const before = withoutFacts(git("show", `HEAD:${file}`)), source = read(file), after = withoutFacts(source);
+  if (!fs.existsSync(path.join(root, file))) return { problems: [`${file} does not exist yet: write it (part 3c)`], warnings };
+  const before = withoutFacts(published(file)), first = isSaint(file) && !before.trim(), source = read(file), after = withoutFacts(source);
   // empty sentences may go; the rest of the page may not shrink
   const was = paragraphsOf(before, file), is = paragraphsOf(after, file), hollow = new Set(findHabits(was).map((h) => h.text));
   const good = before.length - [...hollow].reduce((n, s) => n + s.length, 0);
-  need(after.length >= good * 0.9, `The page lost ${Math.round(100 - (after.length / good) * 100)}% of its text; keep what is good`);
-  for (const name of ["slug", "datePublished", "category"]) need(field(before, name) === field(after, name), `${name} must not change`);
+  need((!renewal && isOld(item)) || after.length >= good * 0.9, `The page lost ${Math.round(100 - (after.length / good) * 100)}% of its text; keep what is good`);
+  if (first) {
+    need(field(after, "slug") === JSON.stringify(slug), `slug must be "${slug}"`);
+    need(field(after, "datePublished") === JSON.stringify(SAINTS_PUBLISHED), `datePublished must be "${SAINTS_PUBLISHED}", the day the page first went live`);
+    need(field(after, "category") === '"Saint of the Day"', 'category must be "Saint of the Day"');
+    need(links(after).has("/blog/saint-of-the-day/"), "related must have the calendar, /blog/saint-of-the-day/");
+  } else for (const name of ["slug", "datePublished", "category"]) need(field(before, name) === field(after, name), `${name} must not change`);
   if (renewal) {
     const { year } = renewal, old = String(year - 1);
     if (isDays(file)) {
@@ -134,7 +151,7 @@ async function check(slug) {
     const past = after.split("\n").filter((l) => l.includes(old) && !/datePublished|dateModified|https:\/\/\S*\d{4}/.test(l));
     if (past.length) warnings.push(`${past.length} lines still speak of ${old}; make sure each one is meant:\n${past.map((l) => `  ${l.trim().slice(0, 160)}`).join("\n")}`);
   }
-  const known = new Set(imports(before));
+  const known = new Set(first ? ["../../liturgicalFeastGuides"] : imports(before));
   for (const i of imports(after)) need(known.has(i), `New import ${i}: change the text, not the code`);
   need((after.match(CODE) ?? []).length <= (before.match(CODE) ?? []).length, "New code in the page: change only the text");
 
@@ -178,7 +195,7 @@ if (command === "next") {
   else {
     const left = skipped(), y = renewals().find((x) => !isPaused(x.slug, today(), left)), q = queue().find((x) => !isPaused(x.slug, today(), left) && !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
     if (y) console.log(`RENEW FOR ${y.year} (part 3b)\nslug: ${y.slug}\nbranch: claude/improve-${today()}-${y.slug.replace(/\//g, "-")}\nfile: ${y.file}\nlook at: ${y.note}`);
-    else console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${LIST}\nsearches: ${q.searches}\nlook at: ${q.note}` : "EMPTY: the queue needs new pages from Search Console");
+    else console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${card(read(LIST), q.slug).entry ? LIST : "none to change, the Action updates it"}\nsearches: ${q.searches}\nlook at: ${q.note}${isSaint(pageFile(q.slug)) && !published(pageFile(q.slug)) ? `\nold text: the entry "${saintDay(q.slug)}" of ${SAINTS}/months/, only as a list of things to verify. Write the file above (part 3c)` : ""}` : "EMPTY: the queue needs new pages from Search Console");
   }
 } else if ((command === "check" || command === "built") && slug) {
   const pages = pageFile(slug) ? await pagesOf(slug) : [{ slug }];
@@ -190,9 +207,9 @@ if (command === "next") {
   console.log(title ? `OK: ${title} (${summary})` : "OK");
 } else if (command === "register" && slug) {
   const renewal = renewals().find((x) => x.slug === slug), pages = await pagesOf(slug);
-  if (renewal) for (const p of pages) { // the card on the blog list says the new year too
+  if (renewal || !card(read(LIST), slug).entry) for (const p of pages) { // the card on the blog list says the same
     const slugAt = new RegExp(`^(?: {4}| {2}\\{ .*?)"?slug"?: ${JSON.stringify(p.slug)},`, "m"); // some cards are written in one line
-    const file = [LIST, "src/data/catholicFeastDateBlogPosts.ts"].find((f) => slugAt.test(read(f)));
+    const file = [LIST, "src/data/catholicFeastDateBlogPosts.ts", "src/data/saintOfDayBlogPosts.ts"].find((f) => slugAt.test(read(f)));
     if (!file) throw new Error(`${p.slug} has no card on the blog list`);
     const source = read(file), at = source.search(slugAt), end = source.slice(at).search(source.startsWith("  {", at) ? /$/m : /\n {2}\}/) + at;
     let entry = source.slice(at, end);

@@ -1,3 +1,6 @@
+import christmasEmojisForCatholicPosts from "./yearlyGuides/christmas-emojis-for-catholic-posts";
+import easterEmojisForCatholics from "./yearlyGuides/easter-emojis-for-catholics";
+
 export type Inline =
   | { t: "text"; v: string }
   | { t: "ext"; href: string; label: string }
@@ -328,105 +331,7 @@ export const catholicEmojiGuides: EmojiGuide[] = [
       },
     ],
   },
-  {
-    slug: "christmas-emojis-for-catholic-posts",
-    h1: "Christmas Emojis for Catholic Posts: Advent, Nativity, and Epiphany",
-    title: "Christmas Emojis for Catholic Posts (Advent to Epiphany) | Guide Catholic",
-    description: "Which emojis fit Advent, Christmas, and Epiphany: candle, star, church, and cross — plus the Nativity chapters on Catholic Bible Online.",
-    excerpt: "Catholic Christmas emoji choices for Advent, the Nativity, and Epiphany, with the star and the church ahead of the shopping icons.",
-    category: "Catholic Living",
-    dateLabel: "October 4, 2026",
-    readTime: "12 min",
-    answer: "In Advent, use a candle and a purple heart, not a pile of gifts. On Christmas, lead with the star, the church, and the cross. The tree can come second. Read the Nativity in Luke 2 and the magi in Matthew 2 on Catholic Bible Online.",
-    sections: [
-      {
-        h2: "Advent is not Christmas morning",
-        paragraphs: [
-          [
-            { t: "text", v: "Advent is waiting. A parish Advent post should look like a wreath, not a sale. Use " },
-            { t: "ext", href: `${A}/emoji/candle/`, label: "the candle" },
-            { t: "text", v: " and, if you need a color, " },
-            { t: "ext", href: `${A}/emoji/purple-heart/`, label: "the purple heart" },
-            { t: "text", v: " with the word Advent in the caption. Rose Sunday can use a rose. Wrapped gifts, a party popper, and a countdown of shopping days bury the season the Church is actually keeping." },
-          ],
-          [
-            { t: "text", v: "The prophecy the Church reads toward Christmas is in " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/isaiah/9", label: "Isaiah 9 on Catholic Bible Online" },
-            { t: "text", v: ". Link it when your post quotes “a child is born.” Do not drop the line with no chapter." },
-          ],
-        ],
-      },
-      {
-        h2: "Christmas Day and the twelve days",
-        paragraphs: [
-          [
-            { t: "text", v: "On Christmas, the first emoji should be the " },
-            { t: "ext", href: `${A}/emoji/glowing-star/`, label: "glowing star" },
-            { t: "text", v: ", the " },
-            { t: "ext", href: `${A}/emoji/church/`, label: "church" },
-            { t: "text", v: ", or the Latin cross — not the tree. The " },
-            { t: "ext", href: `${A}/emoji/baby/`, label: "baby" },
-            { t: "text", v: " can sit beside a Nativity line if the caption says Christ, not a generic birth announcement. The " },
-            { t: "ext", href: `${A}/emoji/christmas-tree/`, label: "Christmas tree" },
-            { t: "text", v: " is fine for a family greeting after the religious mark is there. Allemojipedia’s " },
-            { t: "ext", href: `${A}/blog/christmas-emojis-meaning/`, label: "Christmas emoji meanings" },
-            { t: "text", v: " and " },
-            { t: "ext", href: `${A}/emoji-combos/christmas-combo/`, label: "Christmas combo" },
-            { t: "text", v: " show how the seasonal set is usually read online. A Catholic account should still put the Nativity in the sentence." },
-          ],
-          [
-            { t: "text", v: "The birth is " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/luke/2", label: "Luke 2" },
-            { t: "text", v: ". The magi are " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/matthew/2", label: "Matthew 2" },
-            { t: "text", v: ". Epiphany posts can keep the star and drop the tree. Gifts in Matthew are gold, frankincense, and myrrh. A " },
-            { t: "ext", href: `${A}/emoji/wrapped-gift/`, label: "wrapped gift" },
-            { t: "text", v: " only fits if you are actually talking about those gifts or about charity, not as a substitute for the Gospel." },
-          ],
-        ],
-      },
-      {
-        h2: "Snow and sparkle, used lightly",
-        paragraphs: [
-          [
-            { t: "text", v: "A " },
-            { t: "ext", href: `${A}/emoji/snowflake/`, label: "snowflake" },
-            { t: "text", v: " and " },
-            { t: "ext", href: `${A}/emoji/sparkles/`, label: "sparkles" },
-            { t: "text", v: " decorate a greeting. They do not say Incarnation. One of them at the end of a line that already names Jesus is enough. The index for any other winter glyph is " },
-            { t: "ext", href: `${A}/`, label: "Allemojipedia" },
-            { t: "text", v: "." },
-          ],
-        ],
-      },
-    ],
-    rows: [
-      { emoji: "🕯️", name: "Candle", use: "Advent, one week at a time", href: `${A}/emoji/candle/` },
-      { emoji: "💜", name: "Purple heart", use: "Advent, with the word Advent", href: `${A}/emoji/purple-heart/` },
-      { emoji: "⭐", name: "Glowing star", use: "Christmas and Epiphany", href: `${A}/emoji/glowing-star/` },
-      { emoji: "⛪", name: "Church", use: "Christmas Mass", href: `${A}/emoji/church/` },
-      { emoji: "🎄", name: "Christmas tree", use: "A family greeting, after the star or cross", href: `${A}/emoji/christmas-tree/` },
-      { emoji: "👶", name: "Baby", use: "The Nativity, if the caption names Christ", href: `${A}/emoji/baby/` },
-    ],
-    faqs: [
-      {
-        question: "What emoji should an Advent post use?",
-        answer: "Use a candle. A purple heart is acceptable if the caption says Advent. Wait on gifts, trees, and party marks until Christmas.",
-      },
-      {
-        question: "What emoji fits Christmas Mass?",
-        answer: "Use the star or the church, and the Latin cross. The Christmas tree can follow in a family line. The Mass is not a tree.",
-      },
-      {
-        question: "Where do I read the Nativity?",
-        answer: "Luke 2 is the birth at Bethlehem. Matthew 2 is the magi. Both chapters are on Catholic Bible Online. Link the one your post is actually about.",
-      },
-      {
-        question: "Are Christmas tree emojis wrong for Catholics?",
-        answer: "No. They are cultural. They become a problem when they replace the star, the church, and the name of Christ in a parish post.",
-      },
-    ],
-  },
+  christmasEmojisForCatholicPosts,
   {
     slug: "lent-and-holy-week-emojis",
     h1: "Lent and Holy Week Emojis: What to Use, and What to Leave Off",
@@ -518,96 +423,7 @@ export const catholicEmojiGuides: EmojiGuide[] = [
       },
     ],
   },
-  {
-    slug: "easter-emojis-for-catholics",
-    h1: "Easter Emojis for Catholics: Resurrection First, Eggs Second",
-    title: "Easter Emojis for Catholic Posts | Guide Catholic",
-    description: "Which emojis belong on a Catholic Easter post: cross, dove, white heart, and sunrise — and when eggs and rabbits are only the cultural layer.",
-    excerpt: "Easter emoji choices that keep the Resurrection first: cross, dove, light, and the Gospel chapters, with eggs only as a second note.",
-    category: "Catholic Living",
-    dateLabel: "October 4, 2026",
-    readTime: "11 min",
-    answer: "Lead an Easter post with the Latin cross, the dove, or a white heart, and say that Christ is risen. Eggs and rabbits can follow on a family line. They should not be the only religious mark. Read John 20 and Luke 24 on Catholic Bible Online.",
-    sections: [
-      {
-        h2: "The post has to say risen",
-        paragraphs: [
-          [
-            { t: "text", v: "Easter is the Resurrection, not a pastel theme. Start with " },
-            { t: "ext", href: `${A}/emoji/latin-cross/`, label: "the Latin cross" },
-            { t: "text", v: ", " },
-            { t: "ext", href: `${A}/emoji/dove/`, label: "the dove" },
-            { t: "text", v: ", or " },
-            { t: "ext", href: `${A}/emoji/white-heart/`, label: "a white heart" },
-            { t: "text", v: ", and write “Christ is risen” or “Easter Mass” in the same line. " },
-            { t: "ext", href: `${A}/emoji/sunrise/`, label: "Sunrise" },
-            { t: "text", v: " fits the morning liturgy. " },
-            { t: "ext", href: `${A}/emoji/sparkles/`, label: "Sparkles" },
-            { t: "text", v: " are decoration. On Allemojipedia they mean emphasis or celebration, not the empty tomb. Use one, after the sentence is already clear." },
-          ],
-          [
-            { t: "text", v: "The morning at the tomb is " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/john/20", label: "John 20 on Catholic Bible Online" },
-            { t: "text", v: ". The road and the table at Emmaus are " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/luke/24", label: "Luke 24" },
-            { t: "text", v: ". Paul’s account of the Resurrection is " },
-            { t: "ext", href: "https://catholicbibleonline.com/bible/1-corinthians/15", label: "1 Corinthians 15" },
-            { t: "text", v: ". Link the chapter you are quoting. A white heart is not a citation." },
-          ],
-        ],
-      },
-      {
-        h2: "Eggs and rabbits, in their place",
-        paragraphs: [
-          [
-            { t: "text", v: "The " },
-            { t: "ext", href: `${A}/emoji/egg/`, label: "egg" },
-            { t: "text", v: " and the " },
-            { t: "ext", href: `${A}/emoji/rabbit/`, label: "rabbit" },
-            { t: "text", v: " are spring culture. A family account can use them after the cross. A parish Mass time should not be only a rabbit. People need the hour and the church emoji more than they need a basket. Copy seasonal characters from " },
-            { t: "ext", href: `${A}/`, label: "Allemojipedia" },
-            { t: "text", v: " if you want the name beside the glyph before you publish." },
-          ],
-        ],
-      },
-      {
-        h2: "The Vigil and Easter Week",
-        paragraphs: [
-          [
-            { t: "text", v: "The Easter Vigil is fire and candle in the liturgy. On a phone, the candle emoji is safer than the fire emoji, because fire is read as slang. Use " },
-            { t: "ext", href: `${A}/emoji/candle/`, label: "the candle" },
-            { t: "text", v: " and the word Vigil. Through the octave, keep the cross in the caption. The feast is eight days, not one breakfast." },
-          ],
-        ],
-      },
-    ],
-    rows: [
-      { emoji: "✝️", name: "Latin cross", use: "The Resurrection post", href: `${A}/emoji/latin-cross/` },
-      { emoji: "🕊️", name: "Dove", use: "Peace and the Easter greeting", href: `${A}/emoji/dove/` },
-      { emoji: "🤍", name: "White heart", use: "Easter joy, with words", href: `${A}/emoji/white-heart/` },
-      { emoji: "🌅", name: "Sunrise", use: "Morning Mass", href: `${A}/emoji/sunrise/` },
-      { emoji: "🕯️", name: "Candle", use: "The Vigil", href: `${A}/emoji/candle/` },
-      { emoji: "🥚", name: "Egg", use: "A family note, after the cross", href: `${A}/emoji/egg/` },
-    ],
-    faqs: [
-      {
-        question: "What emoji should a Catholic Easter post use first?",
-        answer: "The Latin cross, the dove, or a white heart, together with the words “Christ is risen” or the Mass time. Do not lead with a rabbit.",
-      },
-      {
-        question: "Are Easter egg emojis acceptable?",
-        answer: "Yes, on a family greeting, after the religious line. A parish announcement of Easter Mass should prefer the church, the cross, and the hour.",
-      },
-      {
-        question: "Which Bible chapter is Easter morning?",
-        answer: "John 20 tells the empty tomb and Mary Magdalene. Luke 24 includes Emmaus. Both are on Catholic Bible Online. First Corinthians 15 is Paul’s longer witness to the Resurrection.",
-      },
-      {
-        question: "Why avoid the fire emoji at the Vigil?",
-        answer: "In ordinary posts, fire means something is impressive or popular. The candle says light without that slang. Write “Easter Vigil” in the caption.",
-      },
-    ],
-  },
+  easterEmojisForCatholics,
   {
     slug: "bible-verse-post-emojis",
     h1: "Bible Verse Post Emojis: How to Share Scripture Without a Meme",

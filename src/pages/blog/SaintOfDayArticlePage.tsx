@@ -11,6 +11,7 @@ import { ArticleBottomCTA } from "@/components/blog/ArticleBottomCTA";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/blog/ArticleSchema";
 import { LinkedText } from "@/components/blog/LinkedText";
 import { RelatedArticles } from "@/components/blog/RelatedArticles";
+import { hasSaintGuide } from "@/lib/feastGuides";
 import { SAINT_OF_DAY_INDEX, loadSaintMonth } from "@/lib/saintOfDay";
 import { formatFeastDate, parseDateSlug, saintOfDayArticlePath, type SaintOfDayArticleContent } from "@/lib/saintOfDaySlugs";
 import NotFound from "@/pages/NotFound";
@@ -20,6 +21,9 @@ import { SAINT_DATES } from "@/data/seriesDates";
 import { datesInSeries } from "@/lib/pageDates";
 import { BlogArticleAd } from "@/components/blog/BlogArticleAd";
 import { BlogMain } from "@/components/blog/BlogMain";
+
+/** The rewritten days are drawn like the other guides. */
+const GuidePage = lazy(() => import("@/pages/blog/LiturgicalFeastGuidePage"));
 
 type SaintViewProps = { dateSlug: string };
 
@@ -47,6 +51,8 @@ export default function SaintOfDayArticlePage() {
   const { dateSlug } = useParams<{ dateSlug: string }>();
   const parsed = parseDateSlug(dateSlug);
   if (!parsed || !dateSlug) return <NotFound />;
+
+  if (hasSaintGuide(dateSlug)) return <Suspense fallback={<div className="min-h-screen bg-background" />}><GuidePage /></Suspense>;
 
   const View = monthView(parsed.month);
   return (
@@ -136,28 +142,28 @@ function SaintView({ article }: { article: SaintOfDayArticleContent }) {
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                {liturgical ? "Sacred History &amp; Calendar" : "Early Life &amp; Background"}
+                {liturgical ? "Sacred History & Calendar" : "Early Life & Background"}
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={blogSlug}>
                 {article.earlyLife}
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                {liturgical ? "Theological Meaning" : "Vocation &amp; Ministry"}
+                {liturgical ? "Theological Meaning" : "Vocation & Ministry"}
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={blogSlug}>
                 {article.vocationAndMinistry}
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                {liturgical ? "Mass &amp; Liturgy" : "Historical Context"}
+                {liturgical ? "Mass & Liturgy" : "Historical Context"}
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={blogSlug}>
                 {article.historicalContext}
               </LinkedText>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                {liturgical ? "Traditions &amp; Devotions" : "Miracles, Devotion &amp; Popular Piety"}
+                {liturgical ? "Traditions & Devotions" : "Miracles, Devotion & Popular Piety"}
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={blogSlug}>
                 {article.miraclesAndDevotion}
@@ -166,7 +172,7 @@ function SaintView({ article }: { article: SaintOfDayArticleContent }) {
               <QuizCTA title="Grow in Catholic devotion" description="Take the Catholic life assessment for personalized guidance on prayer, saints, and spiritual growth." />
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                {liturgical ? "Prayer &amp; Family Observance" : "Patronages &amp; How to Pray"}
+                {liturgical ? "Prayer & Family Observance" : "Patronages & How to Pray"}
               </h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug={blogSlug}>
                 {article.patronages}

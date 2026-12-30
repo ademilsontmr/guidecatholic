@@ -71,7 +71,7 @@ jobs:
           [ -n "$slug" ] || { echo "The branch must be claude/improve-<date>-<slug>"; exit 1; }
           base=$(git merge-base HEAD "$SHA")
           # only texts: the branch may not touch the checker or this workflow
-          if git diff --name-only "$base" "$SHA" | grep -vE '^src/(pages/blog|data/(faithGuides|yearlyGuides|catholicFeastDateYearly))/[A-Za-z0-9-]+\.tsx?$|^src/data/stMichaelsLentDays/days-[0-9-]+\.ts$|^src/data/blogPosts\.tsx$'; then echo "The files above may not change"; exit 1; fi
+          if git diff --name-only "$base" "$SHA" | grep -vE '^src/(pages/blog|data/(faithGuides|yearlyGuides|catholicFeastDateYearly|saintOfDay/guides))/[A-Za-z0-9-]+\.tsx?$|^src/data/stMichaelsLentDays/days-[0-9-]+\.ts$|^src/data/blogPosts\.tsx$'; then echo "The files above may not change"; exit 1; fi
           git diff --binary "$base" "$SHA" | git apply --3way # keeps what main received meanwhile
           git reset -q
           slug=$(node scripts/improve-article.mjs slug "$slug") # a feast page has "/" in its address

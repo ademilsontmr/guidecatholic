@@ -527,6 +527,8 @@ function buildSaintInterlinks(articles) {
 }
 
 const calendarPath = path.join(__dirname, "saints-of-day-calendar.json");
+if (fs.existsSync(path.join(root, "src/data/saintOfDay/guides"))) throw new Error("Do not run this again: days are being rewritten by hand in src/data/saintOfDay/guides, and it would undo their cards");
+
 const saints = JSON.parse(fs.readFileSync(calendarPath, "utf8"));
 if (saints.length !== 365) throw new Error(`Expected 365 saints, got ${saints.length}`);
 

@@ -20,6 +20,17 @@ import sacredHeartFirstFriday from "./catholicFeastDateYearly/sacred-heart-first
 import saintsPeterAndPaul from "./catholicFeastDateYearly/saints-peter-and-paul";
 import transfiguration from "./catholicFeastDateYearly/transfiguration";
 import trinitySunday from "./catholicFeastDateYearly/trinity-sunday";
+import gaudeteSunday from "./catholicFeastDateYearly/gaudete-sunday";
+import epiphanyChalkBlessing from "./catholicFeastDateYearly/epiphany-chalk-blessing";
+import annunciation from "./catholicFeastDateYearly/annunciation";
+import lentFastingRules from "./catholicFeastDateYearly/lent-fasting-rules";
+import laetareSunday from "./catholicFeastDateYearly/laetare-sunday";
+import chrismMass from "./catholicFeastDateYearly/chrism-mass";
+import queenshipOfMary from "./catholicFeastDateYearly/queenship-of-mary";
+import nativityOfMary from "./catholicFeastDateYearly/nativity-of-mary";
+import exaltationOfHolyCross from "./catholicFeastDateYearly/exaltation-of-holy-cross";
+import guardianAngels from "./catholicFeastDateYearly/guardian-angels";
+import dedicationOfLateran from "./catholicFeastDateYearly/dedication-of-lateran";
 
 export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
   {
@@ -88,71 +99,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     ]
   },
   adventWreath,
-  {
-    "sortOrder": 3,
-    "slug": "gaudete-sunday",
-    "name": "Gaudete Sunday",
-    "shortName": "Gaudete Sunday",
-    "dateLabel": "Third Sunday of Advent (moveable)",
-    "month": null,
-    "day": null,
-    "isMoveable": true,
-    "rank": "season",
-    "holyDayUS": false,
-    "liturgicalColor": "rose",
-    "season": "Advent",
-    "titleHook": "Rejoice—Christmas Is Near",
-    "title": "Gaudete Sunday: Catholic Meaning & Traditions",
-    "metaDescription": "Gaudete Sunday explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Gaudete Sunday — Rejoice—Christmas Is Near. Gaudete means 'Rejoice' in Latin, taken from the entrance antiphon of the Mass.",
-    "readTime": "9 min",
-    "directAnswer": "Gaudete Sunday is a seasonal milestone in the liturgical year celebrated on Third Sunday of Advent (moveable). Gaudete means 'Rejoice' in Latin, taken from the entrance antiphon of the Mass. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Rejoice—Christmas Is Near — that is the spiritual key Catholics reach for when Gaudete Sunday arrives in Advent. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Gaudete Sunday. Rose vestments signal a brief break from Advent penance, similar to Laetare Sunday in Lent. Homilists and parents can build an entire short talk from this single concrete point about Gaudete Sunday.",
-    "scriptureAndTradition": "Gaudete Sunday is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. The third Advent candle on home wreaths is traditionally pink or rose-colored. Keep this fact in view when explaining Gaudete Sunday to children or RCIA candidates — specificity beats slogans. St. Paul’s letter to the Philippians ('Rejoice in the Lord always') is central to this day's readings. Keep this fact in view when explaining Gaudete Sunday to children or RCIA candidates — specificity beats slogans. The Roman Missal's collects and prefaces for Gaudete Sunday already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Fourth-century Advent preaching already stressed watchfulness — the same chord modern parishes still strike. You are not inventing piety on Gaudete Sunday; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Gaudete Sunday, they are invited to believe more deeply — liturgy and doctrine refuse to split. Gaudete means 'Rejoice' in Latin, taken from the entrance antiphon of the Mass. Homilists and parents can build an entire short talk from this single concrete point about Gaudete Sunday. Seasonal milestones teach Catholics how to wait, rejoice, repent, or persevere across months. Rejoice—Christmas Is Near is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Gaudete Sunday is celebrated in the Advent season with rose vestments unless rubrics direct otherwise. Rose vestments and the third candle on the parish Advent wreath. Entrance antiphon: Gaudete in Domino semper. Readings shift toward John the Baptist's joy at the coming of Christ. Proper collects and prefaces belong to Gaudete Sunday — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Gaudete Sunday extend worship into kitchens and sidewalks without replacing the Eucharist. Lighting the rose candle on the Advent wreath at home; Sending cheerful Advent cards noting that Christmas is approaching; and Some parishes host 'Blue Mass' or outreach events paired with Gaudete joy. Immigrant communities frequently keep Gaudete Sunday with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Gaudete Sunday beats a cluttered checklist.",
-    "howToCelebrate": "Gaudete Sunday is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Lighting the rose candle on the Advent wreath at home. Keep Advent penitential unless the day is Gaudete Sunday; violet tones and restrained festivity help children feel the arc toward Christmas. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Gaudete Sunday is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Advent. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Gaudete Sunday reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Advent interrupts consumption culture with prophecy, silence, and holy longing. Rejoice—Christmas Is Near speaks into fear without pretending the calendar erases it. Keep Gaudete Sunday on your household calendar the way you keep birthdays — as a date that forms identity.",
-    "highlights": [
-      "Date: Third Sunday of Advent (moveable)",
-      "Liturgical season: Advent",
-      "Rank: season",
-      "Liturgical color: rose",
-      "Gaudete means 'Rejoice' in Latin, taken from the entrance antiphon of the Mass.",
-      "Rose vestments signal a brief break from Advent penance, similar to Laetare Sunday in Lent.",
-      "The third Advent candle on home wreaths is traditionally pink or rose-colored.",
-      "St. Paul’s letter to the Philippians ('Rejoice in the Lord always') is central to this day's readings."
-    ],
-    "faqs": [
-      {
-        "question": "What is Gaudete Sunday in the Catholic Church?",
-        "answer": "Gaudete Sunday is a seasonal milestone in the liturgical year. It is celebrated on Third Sunday of Advent (moveable). Gaudete means 'Rejoice' in Latin, taken from the entrance antiphon of the Mass. Catholics honor it through Mass, prayer, and customs such as: Lighting the rose candle on the Advent wreath at home; Sending cheerful Advent cards noting that Christmas is approaching; and Some parishes host 'Blue Mass' or outreach events paired with Gaudete joy."
-      },
-      {
-        "question": "When is Gaudete Sunday celebrated?",
-        "answer": "Gaudete Sunday follows a moveable schedule: Third Sunday of Advent (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
-      },
-      {
-        "question": "Is Gaudete Sunday a Holy Day of Obligation in the United States?",
-        "answer": "No. Gaudete Sunday is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Advent, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Gaudete Sunday?",
-        "answer": "Lighting the rose candle on the Advent wreath at home; Sending cheerful Advent cards noting that Christmas is approaching; and Some parishes host 'Blue Mass' or outreach events paired with Gaudete joy. At Mass, Rose vestments and the third candle on the parish Advent wreath. Entrance antiphon: Gaudete in Domino semper. Readings shift toward John the Baptist's joy at the coming of Christ."
-      },
-      {
-        "question": "Why is Gaudete Sunday important for Catholic faith?",
-        "answer": "Rose vestments signal a brief break from Advent penance, similar to Laetare Sunday in Lent. The third Advent candle on home wreaths is traditionally pink or rose-colored. Rejoice—Christmas Is Near summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Gaudete Sunday in the liturgical year?",
-        "answer": "Advent Wreath (Used throughout Advent (four Sundays before Christmas)) precedes Gaudete Sunday in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  gaudeteSunday,
   {
     "sortOrder": 4,
     "slug": "immaculate-conception",
@@ -475,71 +422,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
   },
   maryMotherOfGod,
   epiphany,
-  {
-    "sortOrder": 11,
-    "slug": "epiphany-chalk-blessing",
-    "name": "Epiphany Chalk Blessing",
-    "shortName": "Chalk Blessing",
-    "dateLabel": "Epiphany season (around January 6 or transferred Sunday)",
-    "month": 1,
-    "day": 6,
-    "isMoveable": false,
-    "rank": "devotion",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Christmas",
-    "titleHook": "Mark Your Home with the Magi's Blessing",
-    "title": "Epiphany Chalk Blessing: Catholic Meaning & Traditions",
-    "metaDescription": "Epiphany Chalk Blessing explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Epiphany Chalk Blessing — Mark Your Home with the Magi's Blessing. The letters C+M+B stand for Christus mansionem benedicat ('May Christ bless this...",
-    "readTime": "9 min",
-    "directAnswer": "Epiphany Chalk Blessing is a widely practiced Catholic devotion tied to the calendar observed each year on Epiphany season (around January 6 or transferred Sunday). The letters C+M+B stand for Christus mansionem benedicat ('May Christ bless this house') and the traditional names Caspar, Melchior, and Balthasar. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Mark Your Home with the Magi's Blessing — that is the spiritual key Catholics reach for when Chalk Blessing arrives in Christmas. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Chalk Blessing. Numbers flanking the letters indicate the civil year (e.g., 20+26 for 2026). Keep this fact in view when explaining Chalk Blessing to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "Chalk Blessing is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. The custom is German in origin and spread to English-speaking Catholic homes in the 20th century. Homilists and parents can build an entire short talk from this single concrete point about Chalk Blessing. Chalk is blessed by a priest or deacon, then used by families to inscribe above the front door. That detail is what most Catholics actually search when they type “Chalk Blessing” into a browser. The Roman Missal's collects and prefaces for Chalk Blessing already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Christmas preaching from St. Leo and St. Augustine still shapes how the West names the Incarnation. You are not inventing piety on Chalk Blessing; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Chalk Blessing, they are invited to believe more deeply — liturgy and doctrine refuse to split. The letters C+M+B stand for Christus mansionem benedicat ('May Christ bless this house') and the traditional names Caspar, Melchior, and Balthasar. That detail is what most Catholics actually search when they type “Chalk Blessing” into a browser. Calendar devotions make doctrine tactile — candles, processions, and novenas children can remember. Mark Your Home with the Magi's Blessing is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Epiphany Chalk Blessing is celebrated in the Christmas season with white vestments unless rubrics direct otherwise. Blessing of chalk may appear in the Book of Blessings. Connects domestic church to the Epiphany Gospel of the Magi. Often done after Epiphany Mass or on the transferred Sunday. Proper collects and prefaces belong to Chalk Blessing — worth reading aloud at home before Mass. The fixed date (Epiphany season (around January 6 or transferred Sunday)) lets parishes publish music and minister schedules early. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Chalk Blessing extend worship into kitchens and sidewalks without replacing the Eucharist. Family gathers at the front door for the blessing ritual; Incense or holy water may accompany the inscription; and Some parishes distribute blessed chalk after Epiphany Mass. Immigrant communities frequently keep Chalk Blessing with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Chalk Blessing beats a cluttered checklist.",
-    "howToCelebrate": "Chalk Blessing is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Family gathers at the front door for the blessing ritual. Extend Christmas joy beyond one meal — keep the crèche through Epiphany and leave Christmas hymns in family prayer. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Epiphany Chalk Blessing is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Christmas. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark Epiphany season (around January 6 or transferred Sunday) on household calendars the way you mark a baptism anniversary. Participating in Chalk Blessing reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Retail Christmas ends on December 26; the Church insists incarnation deserves an octave and more. Mark Your Home with the Magi's Blessing opens a door to reconciliation that secular “fresh starts” rarely offer. You will meet Chalk Blessing again next year as a different person — that is why repetition is mercy.",
-    "highlights": [
-      "Date: Epiphany season (around January 6 or transferred Sunday)",
-      "Liturgical season: Christmas",
-      "Rank: devotion",
-      "Liturgical color: white",
-      "The letters C+M+B stand for Christus mansionem benedicat ('May Christ bless this house') and the traditional names Caspar, Melchior, and Balthasar.",
-      "Numbers flanking the letters indicate the civil year (e.g., 20+26 for 2026).",
-      "The custom is German in origin and spread to English-speaking Catholic homes in the 20th century.",
-      "Chalk is blessed by a priest or deacon, then used by families to inscribe above the front door."
-    ],
-    "faqs": [
-      {
-        "question": "What is Epiphany Chalk Blessing in the Catholic Church?",
-        "answer": "Epiphany Chalk Blessing is a widely practiced Catholic devotion tied to the calendar. It is observed each year on Epiphany season (around January 6 or transferred Sunday). The letters C+M+B stand for Christus mansionem benedicat ('May Christ bless this house') and the traditional names Caspar, Melchior, and Balthasar. Catholics honor it through Mass, prayer, and customs such as: Family gathers at the front door for the blessing ritual; Incense or holy water may accompany the inscription; and Some parishes distribute blessed chalk after Epiphany Mass."
-      },
-      {
-        "question": "When is Chalk Blessing celebrated?",
-        "answer": "Chalk Blessing is celebrated each year on Epiphany season (around January 6 or transferred Sunday). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Chalk Blessing a Holy Day of Obligation in the United States?",
-        "answer": "No. Epiphany Chalk Blessing is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Christmas, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Chalk Blessing?",
-        "answer": "Family gathers at the front door for the blessing ritual; Incense or holy water may accompany the inscription; and Some parishes distribute blessed chalk after Epiphany Mass. At Mass, Blessing of chalk may appear in the Book of Blessings. Connects domestic church to the Epiphany Gospel of the Magi. Often done after Epiphany Mass or on the transferred Sunday."
-      },
-      {
-        "question": "Why is Chalk Blessing important for Catholic faith?",
-        "answer": "Numbers flanking the letters indicate the civil year (e.g., 20+26 for 2026). The custom is German in origin and spread to English-speaking Catholic homes in the 20th century. Mark Your Home with the Magi's Blessing summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Chalk Blessing in the liturgical year?",
-        "answer": "Epiphany (January 6 (fixed; observed on Sunday in U.S.)) precedes Chalk Blessing in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  epiphanyChalkBlessing,
   baptismOfTheLord,
   presentationCandlemas,
   {
@@ -607,71 +490,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       }
     ]
   },
-  {
-    "sortOrder": 15,
-    "slug": "annunciation",
-    "name": "Solemnity of the Annunciation",
-    "shortName": "Annunciation",
-    "dateLabel": "March 25 (fixed)",
-    "month": 3,
-    "day": 25,
-    "isMoveable": false,
-    "rank": "solemnity",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Ordinary Time",
-    "titleHook": "The Word Takes Flesh at Mary's Yes",
-    "title": "Solemnity of the Annunciation: Catholic Meaning & Traditions",
-    "metaDescription": "Solemnity of the Annunciation explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Solemnity of the Annunciation — The Word Takes Flesh at Mary's Yes. March 25 was anciently believed to be both the date of the Annunciation and the Crucifixion.",
-    "readTime": "9 min",
-    "directAnswer": "Solemnity of the Annunciation is a solemnity — among the highest ranks on the Catholic calendar observed each year on March 25 (fixed). March 25 was anciently believed to be both the date of the Annunciation and the Crucifixion. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Annunciation sits inside Ordinary Time with a clear purpose: The Word Takes Flesh at Mary's Yes. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Annunciation fits the wider liturgical year. Nine months before December 25, it theologically links Incarnation to Nativity. It is the kind of precision that separates a useful feast guide from recycled seasonal filler.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Annunciation collapses into a themed Sunday; with them, it becomes proclamation. The Angelus prayer commemorates this event at 6 a.m., noon, and 6 p.m. Homilists and parents can build an entire short talk from this single concrete point about Annunciation. Transferred if it falls during Holy Week or Easter Week per liturgical calendar rules. Homilists and parents can build an entire short talk from this single concrete point about Annunciation. When a homilist ties the readings of Annunciation to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "The biblical gift of Ordinary Time is patience — Annunciation participates in that long obedience. Celebrating Annunciation places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Annunciation is enacted first at the altar, then explained in classrooms and homes. March 25 was anciently believed to be both the date of the Annunciation and the Crucifixion. That detail is what most Catholics actually search when they type “Annunciation” into a browser. Solemnities carry Creed-level weight — Gloria, Creed, and the Church's fuller ceremonial when rubrics allow. If you need one sentence for children, use The Word Takes Flesh at Mary's Yes and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Solemnity of the Annunciation is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria and Creed. Gospel Luke 1:26–38 (Annunciation narrative). Incense and festive music appropriate for a Marian solemnity. Proper collects and prefaces belong to Annunciation — worth reading aloud at home before Mass. The fixed date (March 25 (fixed)) lets parishes publish music and minister schedules early. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Annunciation customs are repeatable: simple enough for next year, rich enough to form memory. Praying the Angelus daily, especially on this feast; Floral offerings to Mary in parish shrines; and Some pro-life groups hold vigils linking the feast to the sanctity of unborn life. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Annunciation beats a cluttered checklist.",
-    "howToCelebrate": "Annunciation is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Annunciation. Praying the Angelus daily, especially on this feast. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Solemnity of the Annunciation is not among U.S. Holy Days of Obligation, yet it keeps solemnity rank — among the Church's highest ordinary celebrations. Prioritize Mass, unnecessary work rest, and home marking of the day when extra liturgies are offered. The stable date March 25 (fixed) helps families and RCIA teams plan around Annunciation. Your presence encourages pastors who add confessions, novenas, or processions when the faithful ask.",
-    "whyItMatters": "Holiness here is practiced, not performed for holidays. The Word Takes Flesh at Mary's Yes names gratitude when abundance makes prayer feel optional. Returning to Annunciation each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: March 25 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: solemnity",
-      "Liturgical color: white",
-      "March 25 was anciently believed to be both the date of the Annunciation and the Crucifixion.",
-      "Nine months before December 25, it theologically links Incarnation to Nativity.",
-      "The Angelus prayer commemorates this event at 6 a.m., noon, and 6 p.m.",
-      "Transferred if it falls during Holy Week or Easter Week per liturgical calendar rules."
-    ],
-    "faqs": [
-      {
-        "question": "What is Solemnity of the Annunciation in the Catholic Church?",
-        "answer": "Solemnity of the Annunciation is a solemnity — among the highest ranks on the Catholic calendar. It is observed each year on March 25 (fixed). March 25 was anciently believed to be both the date of the Annunciation and the Crucifixion. Catholics honor it through Mass, prayer, and customs such as: Praying the Angelus daily, especially on this feast; Floral offerings to Mary in parish shrines; and Some pro-life groups hold vigils linking the feast to the sanctity of unborn life."
-      },
-      {
-        "question": "When is Annunciation celebrated?",
-        "answer": "Annunciation is celebrated each year on March 25 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Annunciation a Holy Day of Obligation in the United States?",
-        "answer": "No. Solemnity of the Annunciation is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Annunciation?",
-        "answer": "Praying the Angelus daily, especially on this feast; Floral offerings to Mary in parish shrines; and Some pro-life groups hold vigils linking the feast to the sanctity of unborn life. At Mass, White vestments; Gloria and Creed. Gospel Luke 1:26–38 (Annunciation narrative). Incense and festive music appropriate for a Marian solemnity."
-      },
-      {
-        "question": "Why is Annunciation important for Catholic faith?",
-        "answer": "Nine months before December 25, it theologically links Incarnation to Nativity. The Angelus prayer commemorates this event at 6 a.m., noon, and 6 p.m. The Word Takes Flesh at Mary's Yes summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Annunciation in the liturgical year?",
-        "answer": "St. Joseph (March 19 (fixed)) precedes Annunciation in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  annunciation,
   {
     "sortOrder": 16,
     "slug": "ash-wednesday",
@@ -738,136 +557,8 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
     ]
   },
   lentOverview,
-  {
-    "sortOrder": 18,
-    "slug": "lent-fasting-rules",
-    "name": "Lent Fasting & Abstinence",
-    "shortName": "Lent Fasting",
-    "dateLabel": "Ash Wednesday and all Fridays of Lent",
-    "month": null,
-    "day": null,
-    "isMoveable": true,
-    "rank": "discipline",
-    "holyDayUS": false,
-    "liturgicalColor": "violet",
-    "season": "Lent",
-    "titleHook": "The Church's Penitential Discipline in the U.S.",
-    "title": "Lent Fasting & Abstinence: Catholic Meaning & Traditions",
-    "metaDescription": "Lent Fasting & Abstinence explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Lent Fasting & Abstinence — The Church's Penitential Discipline in the U.S.. U.S. bishops require abstinence from meat on Ash Wednesday and all Fridays...",
-    "readTime": "9 min",
-    "directAnswer": "Lent Fasting & Abstinence is an important date on the Catholic liturgical calendar celebrated on Ash Wednesday and all Fridays of Lent. U.S. bishops require abstinence from meat on Ash Wednesday and all Fridays of Lent for Catholics 14 and older. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Lent Fasting sits inside Lent with a clear purpose: The Church's Penitential Discipline in the U.S.. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Lent Fasting fits the wider liturgical year. Fasting (one full meal, two smaller) binds Catholics aged 18–59 on Ash Wednesday and Good Friday. Keep this fact in view when explaining Lent Fasting to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Lent Fasting collapses into a themed Sunday; with them, it becomes proclamation. Canon 1253 allows bishops' conferences to substitute other penances on non-Lent Fridays outside Lent. Keep this fact in view when explaining Lent Fasting to children or RCIA candidates — specificity beats slogans. The discipline unites Catholics with Christ's sacrifice and the poor who go without. That detail is what most Catholics actually search when they type “Lent Fasting” into a browser. When a homilist ties the readings of Lent Fasting to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "The desert, the commandments, and the call to convert form the biblical weather around Lent Fasting. Celebrating Lent Fasting places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Lent Fasting is enacted first at the altar, then explained in classrooms and homes. U.S. bishops require abstinence from meat on Ash Wednesday and all Fridays of Lent for Catholics 14 and older. Homilists and parents can build an entire short talk from this single concrete point about Lent Fasting. If you need one sentence for children, use The Church's Penitential Discipline in the U.S. and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Lent Fasting & Abstinence is celebrated in the Lent season with violet vestments unless rubrics direct otherwise. Penitential rite at Mass may be expanded during Lent. Homilies often explain fasting rules before Ash Wednesday. Confession schedules expand to support the penitential season. Proper collects and prefaces belong to Lent Fasting — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Lent Fasting customs are repeatable: simple enough for next year, rich enough to form memory. Fish fries hosted by Knights of Columbus and parish councils; Simple meatless family meals on Fridays; and Some Catholics add fasting beyond the minimum on Wednesdays. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Lent Fasting beats a cluttered checklist.",
-    "howToCelebrate": "Lent Fasting is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Lent Fasting. Fish fries hosted by Knights of Columbus and parish councils. Honor required fast and abstinence; even festive memorials inside Lent keep a sober tone unless rubrics say otherwise. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Lent Fasting & Abstinence is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Lent. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Lent Fasting reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Lenten days refuse self-improvement theater; they ask for conversion before God. The Church's Penitential Discipline in the U.S. names gratitude when abundance makes prayer feel optional. Returning to Lent Fasting each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: Ash Wednesday and all Fridays of Lent",
-      "Liturgical season: Lent",
-      "Rank: discipline",
-      "Liturgical color: violet",
-      "U.S. bishops require abstinence from meat on Ash Wednesday and all Fridays of Lent for Catholics 14 and older.",
-      "Fasting (one full meal, two smaller) binds Catholics aged 18–59 on Ash Wednesday and Good Friday.",
-      "Canon 1253 allows bishops' conferences to substitute other penances on non-Lent Fridays outside Lent.",
-      "The discipline unites Catholics with Christ's sacrifice and the poor who go without."
-    ],
-    "faqs": [
-      {
-        "question": "What is Lent Fasting & Abstinence in the Catholic Church?",
-        "answer": "Lent Fasting & Abstinence is an important date on the Catholic liturgical calendar. It is celebrated on Ash Wednesday and all Fridays of Lent. U.S. bishops require abstinence from meat on Ash Wednesday and all Fridays of Lent for Catholics 14 and older. Catholics honor it through Mass, prayer, and customs such as: Fish fries hosted by Knights of Columbus and parish councils; Simple meatless family meals on Fridays; and Some Catholics add fasting beyond the minimum on Wednesdays."
-      },
-      {
-        "question": "When is Lent Fasting celebrated?",
-        "answer": "Lent Fasting follows a moveable schedule: Ash Wednesday and all Fridays of Lent. Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
-      },
-      {
-        "question": "Is Lent Fasting a Holy Day of Obligation in the United States?",
-        "answer": "No. Lent Fasting & Abstinence is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Lent, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Lent Fasting?",
-        "answer": "Fish fries hosted by Knights of Columbus and parish councils; Simple meatless family meals on Fridays; and Some Catholics add fasting beyond the minimum on Wednesdays. At Mass, Penitential rite at Mass may be expanded during Lent. Homilies often explain fasting rules before Ash Wednesday. Confession schedules expand to support the penitential season."
-      },
-      {
-        "question": "Why is Lent Fasting important for Catholic faith?",
-        "answer": "Fasting (one full meal, two smaller) binds Catholics aged 18–59 on Ash Wednesday and Good Friday. Canon 1253 allows bishops' conferences to substitute other penances on non-Lent Fridays outside Lent. The Church's Penitential Discipline in the U.S. summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Lent Fasting in the liturgical year?",
-        "answer": "Lent (Ash Wednesday through Holy Thursday (moveable)) precedes Lent Fasting in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
-  {
-    "sortOrder": 19,
-    "slug": "laetare-sunday",
-    "name": "Laetare Sunday",
-    "shortName": "Laetare Sunday",
-    "dateLabel": "Fourth Sunday of Lent (moveable)",
-    "month": null,
-    "day": null,
-    "isMoveable": true,
-    "rank": "season",
-    "holyDayUS": false,
-    "liturgicalColor": "rose",
-    "season": "Lent",
-    "titleHook": "Rejoice—Easter Is Halfway in Sight",
-    "title": "Laetare Sunday: Catholic Meaning & Traditions",
-    "metaDescription": "Laetare Sunday explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Laetare Sunday — Rejoice—Easter Is Halfway in Sight. Laetare ('Rejoice') comes from the entrance antiphon Isaiah 66:10–11, a glimpse of joy mid-Lent.",
-    "readTime": "9 min",
-    "directAnswer": "Laetare Sunday is a seasonal milestone in the liturgical year celebrated on Fourth Sunday of Lent (moveable). Laetare ('Rejoice') comes from the entrance antiphon Isaiah 66:10–11, a glimpse of joy mid-Lent. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Laetare Sunday sits inside Lent with a clear purpose: Rejoice—Easter Is Halfway in Sight. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Laetare Sunday fits the wider liturgical year. Rose vestments mirror Gaudete Sunday in Advent—a pause in penitential austerity. That detail is what most Catholics actually search when they type “Laetare Sunday” into a browser.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Laetare Sunday collapses into a themed Sunday; with them, it becomes proclamation. Historically called 'Mothering Sunday' in England, linked to visiting one's cathedral or mother church. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The midpoint of Lent encourages perseverance before the intensity of Holy Week. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. When a homilist ties the readings of Laetare Sunday to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "The desert, the commandments, and the call to convert form the biblical weather around Laetare Sunday. Celebrating Laetare Sunday places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Laetare Sunday is enacted first at the altar, then explained in classrooms and homes. Laetare ('Rejoice') comes from the entrance antiphon Isaiah 66:10–11, a glimpse of joy mid-Lent. That detail is what most Catholics actually search when they type “Laetare Sunday” into a browser. Seasonal milestones teach Catholics how to wait, rejoice, repent, or persevere across months. If you need one sentence for children, use Rejoice—Easter Is Halfway in Sight and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Laetare Sunday is celebrated in the Lent season with rose vestments unless rubrics direct otherwise. Rose vestments permitted; organ may be used more freely. Entrance antiphon: Laetare Jerusalem. Gospel often John 6 (multiplication of loaves) or John 9 (man born blind). Proper collects and prefaces belong to Laetare Sunday — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Laetare Sunday customs are repeatable: simple enough for next year, rich enough to form memory. Fresh flowers allowed on the altar in some parishes; Simnel cake or rose-themed treats in Anglo-American Catholic homes; and Sending encouragement to godparents and RCIA candidates. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Laetare Sunday beats a cluttered checklist.",
-    "howToCelebrate": "Laetare Sunday is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Laetare Sunday. Fresh flowers allowed on the altar in some parishes. Honor required fast and abstinence; even festive memorials inside Lent keep a sober tone unless rubrics say otherwise. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Laetare Sunday is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Lent. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Laetare Sunday reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Lenten days refuse self-improvement theater; they ask for conversion before God. Rejoice—Easter Is Halfway in Sight names gratitude when abundance makes prayer feel optional. Returning to Laetare Sunday each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: Fourth Sunday of Lent (moveable)",
-      "Liturgical season: Lent",
-      "Rank: season",
-      "Liturgical color: rose",
-      "Laetare ('Rejoice') comes from the entrance antiphon Isaiah 66:10–11, a glimpse of joy mid-Lent.",
-      "Rose vestments mirror Gaudete Sunday in Advent—a pause in penitential austerity.",
-      "Historically called 'Mothering Sunday' in England, linked to visiting one's cathedral or mother church.",
-      "The midpoint of Lent encourages perseverance before the intensity of Holy Week."
-    ],
-    "faqs": [
-      {
-        "question": "What is Laetare Sunday in the Catholic Church?",
-        "answer": "Laetare Sunday is a seasonal milestone in the liturgical year. It is celebrated on Fourth Sunday of Lent (moveable). Laetare ('Rejoice') comes from the entrance antiphon Isaiah 66:10–11, a glimpse of joy mid-Lent. Catholics honor it through Mass, prayer, and customs such as: Fresh flowers allowed on the altar in some parishes; Simnel cake or rose-themed treats in Anglo-American Catholic homes; and Sending encouragement to godparents and RCIA candidates."
-      },
-      {
-        "question": "When is Laetare Sunday celebrated?",
-        "answer": "Laetare Sunday follows a moveable schedule: Fourth Sunday of Lent (moveable). Check your parish bulletin or diocesan Ordo each year for the exact date and Mass times."
-      },
-      {
-        "question": "Is Laetare Sunday a Holy Day of Obligation in the United States?",
-        "answer": "No. Laetare Sunday is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Lent, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Laetare Sunday?",
-        "answer": "Fresh flowers allowed on the altar in some parishes; Simnel cake or rose-themed treats in Anglo-American Catholic homes; and Sending encouragement to godparents and RCIA candidates. At Mass, Rose vestments permitted; organ may be used more freely. Entrance antiphon: Laetare Jerusalem. Gospel often John 6 (multiplication of loaves) or John 9 (man born blind)."
-      },
-      {
-        "question": "Why is Laetare Sunday important for Catholic faith?",
-        "answer": "Rose vestments mirror Gaudete Sunday in Advent—a pause in penitential austerity. Historically called 'Mothering Sunday' in England, linked to visiting one's cathedral or mother church. Rejoice—Easter Is Halfway in Sight summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Laetare Sunday in the liturgical year?",
-        "answer": "Lent Fasting (Ash Wednesday and all Fridays of Lent) precedes Laetare Sunday in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  lentFastingRules,
+  laetareSunday,
   {
     "sortOrder": 20,
     "slug": "palm-sunday",
@@ -1063,71 +754,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       }
     ]
   },
-  {
-    "sortOrder": 23,
-    "slug": "chrism-mass",
-    "name": "Chrism Mass",
-    "shortName": "Chrism Mass",
-    "dateLabel": "Holy Thursday morning, or another day near it (moveable)",
-    "month": null,
-    "day": null,
-    "isMoveable": true,
-    "rank": "feast",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Holy Week",
-    "titleHook": "Bishop, Priests & Oils for the Year's Sacraments",
-    "title": "What Is the Chrism Mass? The Holy Oils and the Renewal of Priestly Promises",
-    "metaDescription": "The Chrism Mass explained: the bishop blesses the oils used in every parish for the year, consecrates Sacred Chrism, and his priests renew their promises. When it is held and who can attend.",
-    "excerpt": "Chrism Mass — Bishop, Priests & Oils for the Year's Sacraments. The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism.",
-    "readTime": "9 min",
-    "directAnswer": "The Chrism Mass is the Mass the bishop celebrates with the priests of his diocese, on the morning of Holy Thursday or, in many U.S. dioceses, on another day of Holy Week. The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Bishop, Priests & Oils for the Year's Sacraments — that is the spiritual key Catholics reach for when Chrism Mass arrives in Holy Week. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Chrism Mass. Priests renew their commitment to priestly service in the presence of the bishop. Keep this fact in view when explaining Chrism Mass to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "Chrism Mass is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. Chrism—olive oil mixed with balsam—is used for Baptism, Confirmation, and Ordination. Keep this fact in view when explaining Chrism Mass to children or RCIA candidates — specificity beats slogans. The Roman Missal encourages celebration during Holy Week, ideally on Holy Thursday morning. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The Roman Missal's collects and prefaces for Chrism Mass already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Holy Week's shape grew from Jerusalem pilgrimage before Rome exported it worldwide — Chrism Mass is part of that inheritance. You are not inventing piety on Chrism Mass; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Chrism Mass, they are invited to believe more deeply — liturgy and doctrine refuse to split. The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism. Homilists and parents can build an entire short talk from this single concrete point about Chrism Mass. Bishop, Priests & Oils for the Year's Sacraments is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Chrism Mass is celebrated in the Holy Week season with white vestments unless rubrics direct otherwise. White vestments; Gloria; large attendance of diocesan clergy. Renewal of priestly promises follows the homily. Blessed oils are distributed to parishes for the year's sacramental ministry. Proper collects and prefaces belong to Chrism Mass — worth reading aloud at home before Mass. Because the date moves, musicians and sacristans should confirm the Ordo before printing worship aids. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Chrism Mass extend worship into kitchens and sidewalks without replacing the Eucharist. Parish representatives bring blessed oils back to their churches in procession; Some dioceses livestream the Chrism Mass for the faithful; and Parishes display the new oils in an ambry near the font. Immigrant communities frequently keep Chrism Mass with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Chrism Mass beats a cluttered checklist.",
-    "howToCelebrate": "The Chrism Mass is not a day of obligation, but any of the faithful may attend; it is usually held at the cathedral, and many dioceses livestream it. Read the day's Gospel the night before and bring one question to church. Parish representatives bring blessed oils back to their churches in procession. Clear nonessential commitments so Triduum liturgies can take priority — they cannot be replaced by private devotion alone. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Chrism Mass is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Holy Week. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Confirm the exact date yearly through your parish or diocesan Ordo. Participating in Chrism Mass reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Holy Week refuses to shrink the Passion into a long weekend brand. Bishop, Priests & Oils for the Year's Sacraments names gratitude when abundance makes prayer feel optional. Returning to Chrism Mass each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: Holy Thursday morning, or another day near it (moveable)",
-      "Liturgical season: Holy Week",
-      "Rank: feast",
-      "Liturgical color: white",
-      "The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism.",
-      "Priests renew their commitment to priestly service in the presence of the bishop.",
-      "Chrism—olive oil mixed with balsam—is used for Baptism, Confirmation, and Ordination.",
-      "The Roman Missal encourages celebration during Holy Week, ideally on Holy Thursday morning."
-    ],
-    "faqs": [
-      {
-        "question": "What is Chrism Mass in the Catholic Church?",
-        "answer": "The Chrism Mass is the Mass at which the bishop, with the priests of his diocese, blesses the Oil of Catechumens and the Oil of the Sick and consecrates Sacred Chrism. It is celebrated on Holy Thursday morning, or another day near it (moveable). The bishop blesses the Oil of Catechumens, Oil of the Sick, and consecrates Sacred Chrism. Catholics honor it through Mass, prayer, and customs such as: Parish representatives bring blessed oils back to their churches in procession; Some dioceses livestream the Chrism Mass for the faithful; and Parishes display the new oils in an ambry near the font."
-      },
-      {
-        "question": "When is Chrism Mass celebrated?",
-        "answer": "The Missal places it on the morning of Holy Thursday, but because priests must return to their parishes for the evening Mass of the Lord's Supper, many dioceses hold it earlier in Holy Week. In 2027 Holy Thursday is March 25; check your diocese for the date."
-      },
-      {
-        "question": "Is Chrism Mass a Holy Day of Obligation in the United States?",
-        "answer": "No. It is not a day of obligation. Anyone may attend, and it is a good way to see the diocese gathered around its bishop."
-      },
-      {
-        "question": "How do Catholics celebrate Chrism Mass?",
-        "answer": "Parish representatives bring blessed oils back to their churches in procession; Some dioceses livestream the Chrism Mass for the faithful; and Parishes display the new oils in an ambry near the font. At Mass, White vestments; Gloria; large attendance of diocesan clergy. Renewal of priestly promises follows the homily. Blessed oils are distributed to parishes for the year's sacramental ministry."
-      },
-      {
-        "question": "Why is Chrism Mass important for Catholic faith?",
-        "answer": "Priests renew their commitment to priestly service in the presence of the bishop. Chrism—olive oil mixed with balsam—is used for Baptism, Confirmation, and Ordination. Bishop, Priests & Oils for the Year's Sacraments summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Chrism Mass in the liturgical year?",
-        "answer": "Palm Sunday, which opens Holy Week, comes before it; in 2027 Palm Sunday is March 21. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  chrismMass,
   {
     "sortOrder": 24,
     "slug": "holy-thursday",
@@ -1857,201 +1484,9 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
   saintsPeterAndPaul,
   transfiguration,
   assumption,
-  {
-    "sortOrder": 46,
-    "slug": "queenship-of-mary",
-    "name": "Memorial of the Queenship of Mary",
-    "shortName": "Queenship of Mary",
-    "dateLabel": "August 22 (fixed)",
-    "month": 8,
-    "day": 22,
-    "isMoveable": false,
-    "rank": "memorial",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Ordinary Time",
-    "titleHook": "Coronation of the Mother of the King",
-    "title": "Memorial of the Queenship of Mary: Catholic Guide",
-    "metaDescription": "Memorial of the Queenship of Mary explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Memorial of the Queenship of Mary — Coronation of the Mother of the King. Instituted by Pope Pius XII in 1954, eight days after the Assumption (octave...",
-    "readTime": "9 min",
-    "directAnswer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Coronation of the Mother of the King — that is the spiritual key Catholics reach for when Queenship of Mary arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Queenship of Mary. Mary's queenship flows from her role as Mother of Christ the King, not from independent power. Homilists and parents can build an entire short talk from this single concrete point about Queenship of Mary.",
-    "scriptureAndTradition": "Queenship of Mary is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. The fifth Glorious Mystery of the rosary meditates on the Coronation. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. Litany of Loreto invokes Mary as Queen of Angels, Patriarchs, Prophets, and Apostles. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. The Roman Missal's collects and prefaces for Queenship of Mary already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Queenship of Mary borrows that steady Gospel weather. You are not inventing piety on Queenship of Mary; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Queenship of Mary, they are invited to believe more deeply — liturgy and doctrine refuse to split. Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. Keep this fact in view when explaining Queenship of Mary to children or RCIA candidates — specificity beats slogans. Memorials insert a saint or mystery into seasonal prayer, proving holiness has names and dates. Coronation of the Mother of the King is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Memorial of the Queenship of Mary is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Marian collect. Gospel may be Luke 1:39–56 (Magnificat). Memorial ranks below Assumption but above optional memorials. Proper collects and prefaces belong to Queenship of Mary — worth reading aloud at home before Mass. The fixed date (August 22 (fixed)) lets parishes publish music and minister schedules early. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Queenship of Mary extend worship into kitchens and sidewalks without replacing the Eucharist. Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts. Immigrant communities frequently keep Queenship of Mary with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Queenship of Mary beats a cluttered checklist.",
-    "howToCelebrate": "Queenship of Mary is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Crowning statue of Mary with a floral wreath in August. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Memorial of the Queenship of Mary is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark August 22 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Queenship of Mary reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Ordinary Time is discipleship without seasonal spotlight — steady fidelity. Coronation of the Mother of the King names gratitude when abundance makes prayer feel optional. Returning to Queenship of Mary each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: August 22 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: memorial",
-      "Liturgical color: white",
-      "Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated.",
-      "Mary's queenship flows from her role as Mother of Christ the King, not from independent power.",
-      "The fifth Glorious Mystery of the rosary meditates on the Coronation.",
-      "Litany of Loreto invokes Mary as Queen of Angels, Patriarchs, Prophets, and Apostles."
-    ],
-    "faqs": [
-      {
-        "question": "What is Memorial of the Queenship of Mary in the Catholic Church?",
-        "answer": "Memorial of the Queenship of Mary is a memorial observed throughout the Church. It is observed each year on August 22 (fixed). Instituted by Pope Pius XII in 1954 on May 31; since 1969 it is kept on August 22, the octave day of the Assumption. In 2027 August 22 is a Sunday, so it is not celebrated. Catholics honor it through Mass, prayer, and customs such as: Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts."
-      },
-      {
-        "question": "When is Queenship of Mary celebrated?",
-        "answer": "Queenship of Mary is celebrated each year on August 22 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Queenship of Mary a Holy Day of Obligation in the United States?",
-        "answer": "No. Memorial of the Queenship of Mary is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Queenship of Mary?",
-        "answer": "Crowning statue of Mary with a floral wreath in August; Rosary processions in honor of Mary Queen; and May crowning sometimes repeated in August Marian feasts. At Mass, White vestments; Marian collect. Gospel may be Luke 1:39–56 (Magnificat). Memorial ranks below Assumption but above optional memorials."
-      },
-      {
-        "question": "Why is Queenship of Mary important for Catholic faith?",
-        "answer": "Mary's queenship flows from her role as Mother of Christ the King, not from independent power. The fifth Glorious Mystery of the rosary meditates on the Coronation. Coronation of the Mother of the King summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Queenship of Mary in the liturgical year?",
-        "answer": "Assumption (August 15 (fixed)) precedes Queenship of Mary in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
-  {
-    "sortOrder": 47,
-    "slug": "nativity-of-mary",
-    "name": "Nativity of the Blessed Virgin Mary",
-    "shortName": "Mary's Birthday",
-    "dateLabel": "September 8 (fixed)",
-    "month": 9,
-    "day": 8,
-    "isMoveable": false,
-    "rank": "feast",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Ordinary Time",
-    "titleHook": "Nine Months After Immaculate Conception",
-    "title": "Nativity of the Blessed Virgin Mary: Catholic Guide",
-    "metaDescription": "Nativity of the Blessed Virgin Mary explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Nativity of the Blessed Virgin Mary — Nine Months After Immaculate Conception. One of the oldest Marian feasts, observed in Jerusalem by the 6th century.",
-    "readTime": "9 min",
-    "directAnswer": "Nativity of the Blessed Virgin Mary is a feast of the Lord or the Blessed Virgin Mary observed each year on September 8 (fixed). One of the oldest Marian feasts, observed in Jerusalem by the 6th century. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Mary's Birthday sits inside Ordinary Time with a clear purpose: Nine Months After Immaculate Conception. This Guide Catholic page focuses on meaning, Mass shape, U.S. family customs, and how Mary's Birthday fits the wider liturgical year. September 8 falls nine months after December 8, linking birth to Immaculate Conception. Homilists and parents can build an entire short talk from this single concrete point about Mary's Birthday.",
-    "scriptureAndTradition": "Remove Scripture and Tradition and Mary's Birthday collapses into a themed Sunday; with them, it becomes proclamation. Scripture does not record Mary's birth; tradition fills the gap with Joachim and Anne. Keep this fact in view when explaining Mary's Birthday to children or RCIA candidates — specificity beats slogans. The feast opens the autumn Marian month in many U.S. parishes. Keep this fact in view when explaining Mary's Birthday to children or RCIA candidates — specificity beats slogans. When a homilist ties the readings of Mary's Birthday to present wounds, that is the patristic habit — Christ proclaimed in the Church he founded.",
-    "biblicalRoots": "The biblical gift of Ordinary Time is patience — Mary's Birthday participates in that long obedience. Celebrating Mary's Birthday places you in continuity with communities that guarded faith through persecution and renewal.",
-    "theologicalMeaning": "The theological claim of Mary's Birthday is enacted first at the altar, then explained in classrooms and homes. One of the oldest Marian feasts, observed in Jerusalem by the 6th century. Keep this fact in view when explaining Mary's Birthday to children or RCIA candidates — specificity beats slogans. Feasts of the Lord or Mary spotlight particular facets of salvation without diluting the Sunday mystery. If you need one sentence for children, use Nine Months After Immaculate Conception and then point to one symbol at Mass.",
-    "liturgicalCelebration": "Nativity of the Blessed Virgin Mary is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria. Gospel Matthew 1:1–16 or 1:18–23 (genealogy or annunciation context). Preface of the Blessed Virgin Mary on feasts. Proper collects and prefaces belong to Mary's Birthday — worth reading aloud at home before Mass. The fixed date (September 8 (fixed)) lets parishes publish music and minister schedules early. Arrive early enough to notice the color, the Gloria (or its absence), and the preface — those cues preach before the sermon starts.",
-    "traditionsAndDevotions": "The best Mary's Birthday customs are repeatable: simple enough for next year, rich enough to form memory. Birthday cake for Mary at parish faith formation events; Blue-themed decorations and Marian hymns; and Praying the rosary with focus on the Joyful Mysteries. Multicultural U.S. parishes often add regional foods, processions, or blessings that confess the same faith in different accents. Choose one or two practices your household can sustain; depth on Mary's Birthday beats a cluttered checklist.",
-    "howToCelebrate": "Mary's Birthday is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Let children hear one Gospel sentence at dinner the evening before Mary's Birthday. Birthday cake for Mary at parish faith formation events. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. If illness or travel blocks church, pray the Mass texts from a trusted Catholic source, offer a decade of the Rosary, and make a spiritual communion — then return in person.",
-    "holyDayAndMassObligation": "Nativity of the Blessed Virgin Mary is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark September 8 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Mary's Birthday reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Holiness here is practiced, not performed for holidays. Nine Months After Immaculate Conception speaks into fear without pretending the calendar erases it. Keep Mary's Birthday on your household calendar the way you keep birthdays — as a date that forms identity.",
-    "highlights": [
-      "Date: September 8 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: feast",
-      "Liturgical color: white",
-      "One of the oldest Marian feasts, observed in Jerusalem by the 6th century.",
-      "September 8 falls nine months after December 8, linking birth to Immaculate Conception.",
-      "Scripture does not record Mary's birth; tradition fills the gap with Joachim and Anne.",
-      "The feast opens the autumn Marian month in many U.S. parishes."
-    ],
-    "faqs": [
-      {
-        "question": "What is Nativity of the Blessed Virgin Mary in the Catholic Church?",
-        "answer": "Nativity of the Blessed Virgin Mary is a feast of the Lord or the Blessed Virgin Mary. It is observed each year on September 8 (fixed). One of the oldest Marian feasts, observed in Jerusalem by the 6th century. Catholics honor it through Mass, prayer, and customs such as: Birthday cake for Mary at parish faith formation events; Blue-themed decorations and Marian hymns; and Praying the rosary with focus on the Joyful Mysteries."
-      },
-      {
-        "question": "When is Mary's Birthday celebrated?",
-        "answer": "Mary's Birthday is celebrated each year on September 8 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Mary's Birthday a Holy Day of Obligation in the United States?",
-        "answer": "No. Nativity of the Blessed Virgin Mary is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Mary's Birthday?",
-        "answer": "Birthday cake for Mary at parish faith formation events; Blue-themed decorations and Marian hymns; and Praying the rosary with focus on the Joyful Mysteries. At Mass, White vestments; Gloria. Gospel Matthew 1:1–16 or 1:18–23 (genealogy or annunciation context). Preface of the Blessed Virgin Mary on feasts."
-      },
-      {
-        "question": "Why is Mary's Birthday important for Catholic faith?",
-        "answer": "September 8 falls nine months after December 8, linking birth to Immaculate Conception. Scripture does not record Mary's birth; tradition fills the gap with Joachim and Anne. Nine Months After Immaculate Conception summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Mary's Birthday in the liturgical year?",
-        "answer": "Queenship of Mary (August 22 (fixed)) precedes Mary's Birthday in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
-  {
-    "sortOrder": 48,
-    "slug": "exaltation-of-holy-cross",
-    "name": "Exaltation of the Holy Cross",
-    "shortName": "Holy Cross",
-    "dateLabel": "September 14 (fixed)",
-    "month": 9,
-    "day": 14,
-    "isMoveable": false,
-    "rank": "feast",
-    "holyDayUS": false,
-    "liturgicalColor": "red",
-    "season": "Ordinary Time",
-    "titleHook": "Victory Banner Raised on Calvary",
-    "title": "Exaltation of the Holy Cross: Catholic Meaning & Traditions",
-    "metaDescription": "Exaltation of the Holy Cross explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Exaltation of the Holy Cross — Victory Banner Raised on Calvary. Commemorates the discovery of the True Cross by St. Helena in Jerusalem (c. 326).",
-    "readTime": "9 min",
-    "directAnswer": "Exaltation of the Holy Cross is a feast of the Lord or the Blessed Virgin Mary observed each year on September 14 (fixed). Commemorates the discovery of the True Cross by St. Helena in Jerusalem (c. 326). It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "When Holy Cross comes around in the Ordinary Time season, Victory Banner Raised on Calvary names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Exaltation of the Holy Cross — its readings, rank, and lived practice. The basilica of the Holy Sepulchre was dedicated on September 13, 335; the feast followed. Keep this fact in view when explaining Holy Cross to children or RCIA candidates — specificity beats slogans.",
-    "scriptureAndTradition": "What Catholics celebrate on Holy Cross is received faith — biblical memory handed on in the Church's worship. Also honors the recovery of the cross from Persian captivity in 628. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The sign of the cross traces its liturgical prominence to this feast's theology. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. Reading the proper orations for Holy Cross before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Without Christmas or Easter fireworks, Holy Cross still asks for discipleship in the semi-continuous readings. Liturgical historians show how local churches kept memory until observances like Holy Cross entered wider calendars.",
-    "theologicalMeaning": "Holy Cross is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Commemorates the discovery of the True Cross by St. Helena in Jerusalem (c. 326). That detail is what most Catholics actually search when they type “Holy Cross” into a browser. Feasts of the Lord or Mary spotlight particular facets of salvation without diluting the Sunday mystery. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Victory Banner Raised on Calvary.",
-    "liturgicalCelebration": "Exaltation of the Holy Cross is celebrated in the Ordinary Time season with red vestments unless rubrics direct otherwise. Red vestments; Gloria. Gospel John 3:13–17 (Son of Man lifted up). Hymn Crux fidelis often sung. Proper collects and prefaces belong to Holy Cross — worth reading aloud at home before Mass. The fixed date (September 14 (fixed)) lets parishes publish music and minister schedules early. Treat the Missal texts of Holy Cross as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Holy Cross should feel like aftershocks of Mass, not competitors to it. Veneration of the cross in parish liturgy; Planting small wooden crosses in home gardens as sacramentals; and Red vestments and crucifix-focused homilies. Ask older parishioners how they kept Holy Cross; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Holy Cross beats a cluttered checklist.",
-    "howToCelebrate": "Holy Cross is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Preview the readings for Holy Cross so the liturgy is recognition, not surprise. Veneration of the cross in parish liturgy. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Holy Cross, then go when you can.",
-    "holyDayAndMassObligation": "Exaltation of the Holy Cross is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark September 14 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Holy Cross reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Holy Cross belongs to that long obedience of Sundays and weekdays. Victory Banner Raised on Calvary speaks into fear without pretending the calendar erases it. Keep Holy Cross on your household calendar the way you keep birthdays — as a date that forms identity.",
-    "highlights": [
-      "Date: September 14 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: feast",
-      "Liturgical color: red",
-      "Commemorates the discovery of the True Cross by St. Helena in Jerusalem (c. 326).",
-      "The basilica of the Holy Sepulchre was dedicated on September 13, 335; the feast followed.",
-      "Also honors the recovery of the cross from Persian captivity in 628.",
-      "The sign of the cross traces its liturgical prominence to this feast's theology."
-    ],
-    "faqs": [
-      {
-        "question": "What is Exaltation of the Holy Cross in the Catholic Church?",
-        "answer": "Exaltation of the Holy Cross is a feast of the Lord or the Blessed Virgin Mary. It is observed each year on September 14 (fixed). Commemorates the discovery of the True Cross by St. Helena in Jerusalem (c. 326). Catholics honor it through Mass, prayer, and customs such as: Veneration of the cross in parish liturgy; Planting small wooden crosses in home gardens as sacramentals; and Red vestments and crucifix-focused homilies."
-      },
-      {
-        "question": "When is Holy Cross celebrated?",
-        "answer": "Holy Cross is celebrated each year on September 14 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Holy Cross a Holy Day of Obligation in the United States?",
-        "answer": "No. Exaltation of the Holy Cross is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Holy Cross?",
-        "answer": "Veneration of the cross in parish liturgy; Planting small wooden crosses in home gardens as sacramentals; and Red vestments and crucifix-focused homilies. At Mass, Red vestments; Gloria. Gospel John 3:13–17 (Son of Man lifted up). Hymn Crux fidelis often sung."
-      },
-      {
-        "question": "Why is Holy Cross important for Catholic faith?",
-        "answer": "The basilica of the Holy Sepulchre was dedicated on September 13, 335; the feast followed. Also honors the recovery of the cross from Persian captivity in 628. Victory Banner Raised on Calvary summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Holy Cross in the liturgical year?",
-        "answer": "Mary's Birthday (September 8 (fixed)) precedes Holy Cross in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  queenshipOfMary,
+  nativityOfMary,
+  exaltationOfHolyCross,
   {
     "sortOrder": 49,
     "slug": "archangels",
@@ -2117,71 +1552,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       }
     ]
   },
-  {
-    "sortOrder": 50,
-    "slug": "guardian-angels",
-    "name": "Memorial of the Guardian Angels",
-    "shortName": "Guardian Angels",
-    "dateLabel": "October 2 (fixed)",
-    "month": 10,
-    "day": 2,
-    "isMoveable": false,
-    "rank": "memorial",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Ordinary Time",
-    "titleHook": "Personal Protectors Assigned by God",
-    "title": "Memorial of the Guardian Angels: Catholic Meaning & Traditions",
-    "metaDescription": "Memorial of the Guardian Angels explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Memorial of the Guardian Angels — Personal Protectors Assigned by God. Jesus said angels always behold the face of the Father (Matthew 18:10), basis...",
-    "readTime": "9 min",
-    "directAnswer": "Memorial of the Guardian Angels is a memorial observed throughout the Church observed each year on October 2 (fixed). Jesus said angels always behold the face of the Father (Matthew 18:10), basis for guardian angel belief. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "When Guardian Angels comes around in the Ordinary Time season, Personal Protectors Assigned by God names what the day is for. Rather than a generic seasonal essay, this guide stays locked on Memorial of the Guardian Angels — its readings, rank, and lived practice. St. Basil taught that each person has an angel guardian; the Catechism affirms this (336). Homilists and parents can build an entire short talk from this single concrete point about Guardian Angels.",
-    "scriptureAndTradition": "What Catholics celebrate on Guardian Angels is received faith — biblical memory handed on in the Church's worship. Memorial fixed on October 2 since the 1600s in the Roman calendar. Homilists and parents can build an entire short talk from this single concrete point about Guardian Angels. Guardian angel prayers are among the first taught to Catholic children in the U.S. Homilists and parents can build an entire short talk from this single concrete point about Guardian Angels. Reading the proper orations for Guardian Angels before Mass is one of the fastest ways to grasp what the Church wants believed that day.",
-    "biblicalRoots": "Without Christmas or Easter fireworks, Guardian Angels still asks for discipleship in the semi-continuous readings. Liturgical historians show how local churches kept memory until observances like Guardian Angels entered wider calendars.",
-    "theologicalMeaning": "Guardian Angels is not seasonal décor; it is an annual invitation to let a revealed mystery reshape conscience. Jesus said angels always behold the face of the Father (Matthew 18:10), basis for guardian angel belief. That detail is what most Catholics actually search when they type “Guardian Angels” into a browser. Memorials insert a saint or mystery into seasonal prayer, proving holiness has names and dates. Catechists can build a session from the collect and Gospel alone; parents can explain the day with Personal Protectors Assigned by God.",
-    "liturgicalCelebration": "Memorial of the Guardian Angels is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; optional memorial collect. Gospel Matthew 18:1–5, 10 on angels and little ones. Suitable for catechesis on invisible guardianship. Proper collects and prefaces belong to Guardian Angels — worth reading aloud at home before Mass. The fixed date (October 2 (fixed)) lets parishes publish music and minister schedules early. Treat the Missal texts of Guardian Angels as the day's syllabus; everything else is enrichment.",
-    "traditionsAndDevotions": "Home and parish traditions around Guardian Angels should feel like aftershocks of Mass, not competitors to it. Children's prayer: 'Angel of God, my guardian dear...'; Guardian angel feast parties in Catholic schools; and Thanksgiving to one's angel on birthdays. Ask older parishioners how they kept Guardian Angels; recovered memory is often better than imported novelty. Choose one or two practices your household can sustain; depth on Guardian Angels beats a cluttered checklist.",
-    "howToCelebrate": "Guardian Angels is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Preview the readings for Guardian Angels so the liturgy is recognition, not surprise. Children's prayer: 'Angel of God, my guardian dear...'. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. Absent from Mass? Keep the bond with Scripture and a simple act of charity tied to Guardian Angels, then go when you can.",
-    "holyDayAndMassObligation": "Memorial of the Guardian Angels is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark October 2 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Guardian Angels reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Guardian Angels belongs to that long obedience of Sundays and weekdays. Personal Protectors Assigned by God names gratitude when abundance makes prayer feel optional. Returning to Guardian Angels each cycle is formation, not redundancy: the mystery is stable; the believer is not.",
-    "highlights": [
-      "Date: October 2 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: memorial",
-      "Liturgical color: white",
-      "Jesus said angels always behold the face of the Father (Matthew 18:10), basis for guardian angel belief.",
-      "St. Basil taught that each person has an angel guardian; the Catechism affirms this (336).",
-      "Memorial fixed on October 2 since the 1600s in the Roman calendar.",
-      "Guardian angel prayers are among the first taught to Catholic children in the U.S."
-    ],
-    "faqs": [
-      {
-        "question": "What is Memorial of the Guardian Angels in the Catholic Church?",
-        "answer": "Memorial of the Guardian Angels is a memorial observed throughout the Church. It is observed each year on October 2 (fixed). Jesus said angels always behold the face of the Father (Matthew 18:10), basis for guardian angel belief. Catholics honor it through Mass, prayer, and customs such as: Children's prayer: 'Angel of God, my guardian dear...'; Guardian angel feast parties in Catholic schools; and Thanksgiving to one's angel on birthdays."
-      },
-      {
-        "question": "When is Guardian Angels celebrated?",
-        "answer": "Guardian Angels is celebrated each year on October 2 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Guardian Angels a Holy Day of Obligation in the United States?",
-        "answer": "No. Memorial of the Guardian Angels is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Guardian Angels?",
-        "answer": "Children's prayer: 'Angel of God, my guardian dear...'; Guardian angel feast parties in Catholic schools; and Thanksgiving to one's angel on birthdays. At Mass, White vestments; optional memorial collect. Gospel Matthew 18:1–5, 10 on angels and little ones. Suitable for catechesis on invisible guardianship."
-      },
-      {
-        "question": "Why is Guardian Angels important for Catholic faith?",
-        "answer": "St. Basil taught that each person has an angel guardian; the Catechism affirms this (336). Memorial fixed on October 2 since the 1600s in the Roman calendar. Personal Protectors Assigned by God summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Guardian Angels in the liturgical year?",
-        "answer": "Archangels (September 29 (fixed)) precedes Guardian Angels in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  guardianAngels,
   {
     "sortOrder": 51,
     "slug": "all-saints",
@@ -2377,71 +1748,7 @@ export const CATHOLIC_FEAST_DATE_ARTICLES: CatholicFeastDateArticleContent[] = [
       }
     ]
   },
-  {
-    "sortOrder": 54,
-    "slug": "dedication-of-lateran",
-    "name": "Dedication of the Lateran Basilica",
-    "shortName": "Lateran Basilica",
-    "dateLabel": "November 9 (fixed)",
-    "month": 11,
-    "day": 9,
-    "isMoveable": false,
-    "rank": "feast",
-    "holyDayUS": false,
-    "liturgicalColor": "white",
-    "season": "Ordinary Time",
-    "titleHook": "Mother Church of Rome & All Christendom",
-    "title": "Dedication of the Lateran Basilica: Catholic Guide",
-    "metaDescription": "Dedication of the Lateran Basilica explained: what it celebrates, Scripture and Mass, Catholic traditions, and whether it is a U.S. Holy Day of Obligation.",
-    "excerpt": "Dedication of the Lateran Basilica — Mother Church of Rome & All Christendom. San Giovanni in Laterano is the cathedral of the Bishop of Rome—the Pope's church.",
-    "readTime": "9 min",
-    "directAnswer": "Dedication of the Lateran Basilica is a feast of the Lord or the Blessed Virgin Mary observed each year on November 9 (fixed). San Giovanni in Laterano is the cathedral of the Bishop of Rome—the Pope's church. It is not a U.S. Holy Day of Obligation, though Catholics are encouraged to attend Mass.",
-    "intro": "Mother Church of Rome & All Christendom — that is the spiritual key Catholics reach for when Lateran Basilica arrives in Ordinary Time. Below you will find Scripture roots, theology, liturgical notes, and practical ways American households keep Lateran Basilica. Dedicated in 324 by Pope Sylvester I after Constantine's legalization of Christianity. That detail is what most Catholics actually search when they type “Lateran Basilica” into a browser.",
-    "scriptureAndTradition": "Lateran Basilica is anchored in Scripture and living Tradition; the Church does not invent feast days as branding exercises. Feast celebrates every church building as a temple of the living God (Ezekiel 47). That detail is what most Catholics actually search when they type “Lateran Basilica” into a browser. The inscription calls it 'Mother and Head of all churches in the city and the world.'. It is the kind of precision that separates a useful feast guide from recycled seasonal filler. The Roman Missal's collects and prefaces for Lateran Basilica already catechize: doctrine prayed aloud by the assembly.",
-    "biblicalRoots": "Ordinary Time unfolds Christ's public ministry Sunday by Sunday; Lateran Basilica borrows that steady Gospel weather. You are not inventing piety on Lateran Basilica; you are entering a stream older than your parish founding date.",
-    "theologicalMeaning": "What Catholics celebrate on Lateran Basilica, they are invited to believe more deeply — liturgy and doctrine refuse to split. San Giovanni in Laterano is the cathedral of the Bishop of Rome—the Pope's church. That detail is what most Catholics actually search when they type “Lateran Basilica” into a browser. Feasts of the Lord or Mary spotlight particular facets of salvation without diluting the Sunday mystery. Mother Church of Rome & All Christendom is already a portable catechesis — unpack it rather than replacing it with vague inspiration.",
-    "liturgicalCelebration": "Dedication of the Lateran Basilica is celebrated in the Ordinary Time season with white vestments unless rubrics direct otherwise. White vestments; Gloria. Gospel John 2:13–22 (temple of Christ's body) or Luke 19:1–10. Preface of the Dedication of a Church when appropriate. Proper collects and prefaces belong to Lateran Basilica — worth reading aloud at home before Mass. The fixed date (November 9 (fixed)) lets parishes publish music and minister schedules early. Conscious participation means following the responses, hearing the homily, and carrying one line from the Eucharistic Prayer into the week.",
-    "traditionsAndDevotions": "Popular customs for Lateran Basilica extend worship into kitchens and sidewalks without replacing the Eucharist. Blessing of new parish buildings or renovations on this feast; Prayers for the Pope and unity of the Church; and Touring one's own cathedral as a pilgrimage. Immigrant communities frequently keep Lateran Basilica with melodies and recipes that catechize as effectively as lectures. Choose one or two practices your household can sustain; depth on Lateran Basilica beats a cluttered checklist.",
-    "howToCelebrate": "Lateran Basilica is not a U.S. Holy Day of Obligation, yet Mass remains the most fitting centerpiece when your parish offers it. Read the day's Gospel the night before and bring one question to church. Blessing of new parish buildings or renovations on this feast. Build one sustainable habit — daily Gospel reading, a weekly holy hour, or regular confession — around days like this. When you cannot attend, do not invent a private replacement liturgy; use the Church's texts and rejoin the assembly ASAP.",
-    "holyDayAndMassObligation": "Dedication of the Lateran Basilica is not a Holy Day of Obligation in the United States, yet it remains spiritually weighty inside Ordinary Time. Many Catholics still attend Mass, keep novenas, or honor local customs without canonical requirement. Mark November 9 (fixed) on household calendars the way you mark a baptism anniversary. Participating in Lateran Basilica reinforces liturgical-year rhythm for children and adults alike.",
-    "whyItMatters": "Ordinary Time is discipleship without seasonal spotlight — steady fidelity. Mother Church of Rome & All Christendom answers grief when families need hope more than decoration. Guide Catholic keeps this feast guide detailed so English-speaking Catholics can prepare Lateran Basilica with substance, not last-minute generic quotes.",
-    "highlights": [
-      "Date: November 9 (fixed)",
-      "Liturgical season: Ordinary Time",
-      "Rank: feast",
-      "Liturgical color: white",
-      "San Giovanni in Laterano is the cathedral of the Bishop of Rome—the Pope's church.",
-      "Dedicated in 324 by Pope Sylvester I after Constantine's legalization of Christianity.",
-      "Feast celebrates every church building as a temple of the living God (Ezekiel 47).",
-      "The inscription calls it 'Mother and Head of all churches in the city and the world.'"
-    ],
-    "faqs": [
-      {
-        "question": "What is Dedication of the Lateran Basilica in the Catholic Church?",
-        "answer": "Dedication of the Lateran Basilica is a feast of the Lord or the Blessed Virgin Mary. It is observed each year on November 9 (fixed). San Giovanni in Laterano is the cathedral of the Bishop of Rome—the Pope's church. Catholics honor it through Mass, prayer, and customs such as: Blessing of new parish buildings or renovations on this feast; Prayers for the Pope and unity of the Church; and Touring one's own cathedral as a pilgrimage."
-      },
-      {
-        "question": "When is Lateran Basilica celebrated?",
-        "answer": "Lateran Basilica is celebrated each year on November 9 (fixed). The fixed date makes it easy to plan travel, choir rehearsals, and family gatherings around parish liturgies."
-      },
-      {
-        "question": "Is Lateran Basilica a Holy Day of Obligation in the United States?",
-        "answer": "No. Dedication of the Lateran Basilica is not currently a Holy Day of Obligation on the U.S. calendar. It remains an important feast within Ordinary Time, and Catholics are encouraged to attend Mass when available."
-      },
-      {
-        "question": "How do Catholics celebrate Lateran Basilica?",
-        "answer": "Blessing of new parish buildings or renovations on this feast; Prayers for the Pope and unity of the Church; and Touring one's own cathedral as a pilgrimage. At Mass, White vestments; Gloria. Gospel John 2:13–22 (temple of Christ's body) or Luke 19:1–10. Preface of the Dedication of a Church when appropriate."
-      },
-      {
-        "question": "Why is Lateran Basilica important for Catholic faith?",
-        "answer": "Dedicated in 324 by Pope Sylvester I after Constantine's legalization of Christianity. Feast celebrates every church building as a temple of the living God (Ezekiel 47). Mother Church of Rome & All Christendom summarizes why the Church keeps returning to this observance in every generation."
-      },
-      {
-        "question": "What Catholic feast comes before Lateran Basilica in the liturgical year?",
-        "answer": "All Souls Indulgences (November 2 and the week of All Souls (Nov 1–8)) precedes Lateran Basilica in the liturgical sequence. See the full calendar at Guide Catholic's Catholic Feast Days hub."
-      }
-    ]
-  },
+  dedicationOfLateran,
   {
     "sortOrder": 55,
     "slug": "christ-the-king",

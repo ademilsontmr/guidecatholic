@@ -4,7 +4,7 @@ const guide: LiturgicalFeastGuide = {
   "slug": "christmas-eve-prayer-vigil-creche-guide",
   "title": "Christmas Eve Prayer at the Crèche and the Vigil Mass",
   "h1": "Christmas Eve Prayer: A Simple Family Service at the Crèche",
-  "description": "A simple Christmas Eve prayer at the crèche: the words, the Gospel of Luke, who places the Child, how to involve children, and what to know about Vigil Mass.",
+  "description": "A simple Christmas Eve 2026 prayer at the crèche: the words, the Gospel of Luke, who places the Child, how to involve children, and the Vigil Mass.",
   "keywords": "christmas eve prayer catholic, vigil mass christmas eve, bless nativity scene catholic, creche blessing",
   "readTime": "7 min",
   "datePublished": "2026-11-07",

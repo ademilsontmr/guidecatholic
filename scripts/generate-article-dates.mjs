@@ -129,7 +129,7 @@ function dataEntries(file, source) {
     if (ts.isObjectLiteralExpression(n)) {
       const props = Object.fromEntries(n.properties.filter(ts.isPropertyAssignment).map((p) => [nameOf(p), literal(p.initializer)]));
       const key = isSaint
-        ? props.dateSlug
+        ? props.dateSlug ?? props.slug?.replace(/^saint-of-the-day\//, "")
         : props.titleTail && props.date
           ? `michael-day-${props.day}`
           : props.slug && nowAt(props.slug);

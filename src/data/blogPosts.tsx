@@ -2051,7 +2051,7 @@ export const blogPosts: BlogPost[] = [
     id: 1594,
     slug: "christmas-eve-prayer-vigil-creche-guide",
     title: "Christmas Eve Prayer at the Crèche and the Vigil Mass",
-    excerpt: "A simple Christmas Eve prayer at the crèche: the words, the Gospel of Luke, who places the Child, how to involve children, and what to know about Vigil Mass.",
+    excerpt: "A simple Christmas Eve 2026 prayer at the crèche: the words, the Gospel of Luke, who places the Child, how to involve children, and the Vigil Mass.",
     date: "2026-11-07",
     readTime: "7 min",
     category: "Prayers & Devotions",
