@@ -1,314 +1,262 @@
 import type { LiturgicalFeastGuide } from "../liturgicalFeastGuides";
 
+const CBO = "https://catholicbibleonline.com/bible/";
+const BLESSINGS = "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729";
+const DIRECTORY = "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html";
+
 const guide: LiturgicalFeastGuide = {
-    "slug": "advent-wreath-prayers-blessing-catholic-guide",
-    "title": "Advent Wreath: Blessing, Prayers & Catholic Custom",
-    "h1": "Advent Wreath Blessing and Prayers for Catholic Homes",
-    "description": "Bless an Advent wreath at home: four candles, rose Sunday, sample prayers, what is Church law versus family custom, and Advent 2026 start November 29.",
-    "keywords": "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, how to bless an advent wreath, advent wreath prayer each sunday, catholic advent wreath, advent wreath meaning",
-    "readTime": "17 min",
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-12-16",
-    "crumb": "Advent Wreath",
-    "category": "Prayers & Devotions",
-    "lede": "The Advent wreath is a household candle custom that grew in German-speaking homes and migrated worldwide. It marks the four Sundays of Advent with evergreens and flame, not a sacrament. Blessing it well keeps Christ before commerce.",
-    "answer": "Advent 2026 begins Sunday, November 29, 2026; many families bless a wreath that evening or on the first Sunday. A priest or deacon may bless the wreath in church; parents may use the Book of Blessings at home. The rose candle marks Gaudete Sunday, December 13, 2026. See {{https://catholicbibleonline.com/blog/advent-wreath-prayers-blessing-catholic-guide/|Catholic Bible Online's Advent wreath blessing guide}}. Readings from {{https://catholicbibleonline.com/bible/isaiah/40/|Isaiah 40}} and {{https://catholicbibleonline.com/bible/luke/1/|Luke 1}} pair naturally with lighting. The wreath does not guarantee a calm house; it trains patience toward the coming Lord.",
-    "facts": [
-      {
-        "label": "Advent 2026 start",
-        "value": "Sunday, November 29, 2026"
+  slug: "advent-wreath-prayers-blessing-catholic-guide",
+  title: "Advent Wreath Blessing and Candle Prayers, Week by Week",
+  h1: "How to Bless an Advent Wreath and What to Say Each Week",
+  description: "Words to bless an Advent wreath at home and light it each of the four weeks, who may give the blessing, the candle colors and the 2026 dates.",
+  keywords: "advent wreath blessing catholic, advent wreath prayers, blessing of advent wreath, how to bless an advent wreath, advent wreath prayer each sunday, catholic advent wreath, advent wreath meaning",
+  readTime: "7 min",
+  datePublished: "2026-11-07",
+  dateModified: "2026-12-30",
+  crumb: "Advent Wreath",
+  category: "Prayers & Devotions",
+  lede: "A parent can bless the family's Advent wreath. Do it on the first Sunday of Advent or the evening before, then light one more candle each week. The words for all of it are below.",
+  answer: "To bless the wreath, make the Sign of the Cross and say: \"Lord God, bless this wreath and all of us who gather around it. As its light grows, make us ready to welcome your Son. Through Christ our Lord. Amen.\" When you have said it, light one of the violet candles. We wrote this short blessing for this page.",
+  facts: [
+    { label: "When to bless", value: "First Sunday of Advent, or the evening before" },
+    { label: "Who", value: "A parent or another member of the family" },
+    { label: "Candles", value: "Three violet and one rose" },
+    { label: "Rose candle", value: "Third Sunday; December 13 in 2026" },
+    { label: "Next Advent", value: "Begins Sunday, November 28, 2027" },
+    { label: "Also at Catholic Bible Online", value: "{{https://catholicbibleonline.com/blog/advent-wreath-prayers-blessing-catholic-guide/|Advent wreath blessing guide}}" },
+  ],
+  timelineHeading: "Lighting days in 2026",
+  timeline: [
+    { when: "Saturday evening, November 28, or Sunday, November 29", what: "Bless the wreath and light the first candle." },
+    { when: "Sunday, December 6", what: "Two candles." },
+    { when: "Sunday, December 13", what: "Three candles, the rose one for the first time." },
+    { when: "Sunday, December 20", what: "All four." },
+  ],
+  sections: [
+    {
+      id: "bless",
+      heading: "Blessing the wreath, step by step",
+      paragraphs: [
+        `The Church has an order for this in the {{${BLESSINGS}|Book of Blessings}}. It says that at home the wreath is suitably blessed by a parent or another member of the family, using the shorter rite. A priest, deacon or lay minister may also bless it. If you have the book or your parish gives you a sheet, use those words. If you do not, this simple order will serve:`,
+      ],
+      list: [
+        "Gather around the table with the candles unlit and make the Sign of the Cross.",
+        `Someone reads: \"The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen\" ({{${CBO}isaiah/9/|Isaiah 9:2}}).`,
+        "Name the people you want to pray for this Advent.",
+        "Pray the Our Father together.",
+        "A parent says the blessing at the top of this page, or one in their own words.",
+        "Light the first candle and sing a verse of an Advent hymn.",
+      ],
+      callout: {
+        label: "You bless it once",
+        text: "The blessing belongs to the first week. On the other Sundays you simply light the candles and pray.",
       },
-      {
-        "label": "Gaudete Sunday 2026",
-        "value": "Sunday, December 13, 2026 (rose candle)"
-      },
-      {
-        "label": "Candle count",
-        "value": "Four Sundays; some add a fifth Christ candle on Christmas Eve"
-      },
-      {
-        "label": "Church law",
-        "value": "Wreath is devotion, not precept"
-      },
-      {
-        "label": "Greens",
-        "value": "Evergreens symbolize enduring life; replace when dry for fire safety"
-      },
-      {
-        "label": "Blessing source",
-        "value": "Book of Blessings and pastoral adaptations"
-      },
-      {
-        "label": "Color",
-        "value": "Three violet or blue candles and one rose on Gaudete week"
-      }
-    ],
-    "timeline": [
-      {
-        "when": "19th century",
-        "what": "Wreath custom spreads among German Lutherans and Catholics; later migrates to Americas."
-      },
-      {
-        "when": "November 29, 2026",
-        "what": "First Advent Sunday; first candle."
-      },
-      {
-        "when": "December 6, 2026",
-        "what": "[[/blog/second-sunday-of-advent/|Second Sunday of Advent]]; second candle."
-      },
-      {
-        "when": "December 13, 2026",
-        "what": "Third Sunday ([[/blog/gaudete-sunday/|Gaudete]]); rose candle."
-      },
-      {
-        "when": "December 20, 2026",
-        "what": "[[/blog/fourth-sunday-of-advent/|Fourth Sunday]]; final violet candle before Vigil."
-      },
-      {
-        "when": "December 24, 2026",
-        "what": "Optional white Christ candle at Vigil."
-      },
-      {
-        "when": "Vatican II era",
-        "what": "Domestic customs encouraged when they support liturgical seasons."
-      }
-    ],
-    "sections": [
-      {
-        "id": "candles-meaning",
-        "heading": "What each Advent candle means",
-        "paragraphs": [
-          "The Advent wreath has four candles, one for each Sunday of Advent. Three are violet (some families use blue) and one is rose, the color most people call pink. You light one more candle each Sunday, so by the fourth week all four are burning. In mid-December 2026 we are in the third week: on Sunday, December 13, Gaudete Sunday, the rose candle joins the first two.",
-          "The Church does not assign an official meaning to each candle. The Book of Blessings, in its Order for the Blessing of an Advent Wreath, explains the whole sign: the circle of the wreath, without beginning or end, recalls God's eternity; the evergreens speak of the life that does not die; and the growing light of the candles marks our waiting for Christ, the Light of the world, as Christmas draws near. The themes and names in the table below are popular devotions that many parishes and families use. They are good aids to prayer, but they are customs, not liturgical law. For the colors in detail, blue and white candles, and the order to light them, see [[/blog/advent-candles-colors-meaning/|the four Advent candles and their colors]].",
-          "The rose candle is the one fixed point. It belongs to the third Sunday, called Gaudete from the first word of the entrance antiphon, \"Rejoice in the Lord always\" ({{https://catholicbibleonline.com/bible/philippians/4/|Philippians 4:4–5}}). The priest may wear rose vestments that day: the season of watchful penance pauses for a moment of joy because the Lord is near. See our [[/blog/gaudete-sunday/|Gaudete Sunday 2026 guide]] for the day itself."
-        ],
-        "table": {
-          "caption": "The four Advent candles in 2026",
-          "headers": [
-            "Week",
-            "Sunday in 2026",
-            "Candle color",
-            "Common theme (popular)",
-            "Traditional name (popular)"
-          ],
-          "rows": [
-            [
-              "First",
-              "November 29",
-              "Violet (purple)",
-              "Hope",
-              "Prophecy candle"
-            ],
-            [
-              "Second",
-              "December 6",
-              "Violet",
-              "Peace",
-              "Bethlehem candle"
-            ],
-            [
-              "Third (Gaudete)",
-              "December 13",
-              "Rose (pink)",
-              "Joy",
-              "Shepherds' candle"
-            ],
-            [
-              "Fourth",
-              "December 20",
-              "Violet",
-              "Love",
-              "Angels' candle"
-            ]
-          ]
-        },
-        "callout": {
-          "label": "The white candle in the middle",
-          "text": "Many families add a white \"Christ candle\" in the center and light it on Christmas Eve or Christmas Day. It is a popular addition, not part of the Book of Blessings, and it is fine to use: when it is lit, violet gives way to the white of Christmas."
-        }
-      },
-      {
-        "id": "history-custom",
-        "heading": "History, symbol, and what the Church does not define",
-        "paragraphs": [
-          "Catholics approaching the Advent wreath need clarity before sentiment. Evergreens suggest life in a dying year. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Flame suggests the light Christ brings in {{https://catholicbibleonline.com/bible/john/1/|John 1}}.",
-          "The Vatican never made the wreath mandatory. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Treat plastic novelty wreaths as décor unless prayer accompanies them.",
-          "Missionaries in the global South adapt materials; holiness is not nordic aesthetics. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when the Advent wreath surfaces sin you have avoided naming."
-        ],
-        "callout": {
-          "label": "Doctrine, devotion, and legend",
-          "text": "Liturgy is public prayer of the Church; household customs are devotion. Legends may adorn culture without becoming articles of faith. St. Nicholas in shoes is another December custom; do not confuse either with doctrine."
-        }
-      },
-      {
-        "id": "blessing-rites",
-        "heading": "Blessing the wreath at church or home",
-        "paragraphs": [
-          "Clergy blessing wreaths after Mass catechize that objects used for prayer should be set apart. At home the presider is usually a parent with the Book of Blessings or a parish handout. Sprinkling holy water and a cross traced in the air suffice. Grandparents leading by phone can pray the words while grandchildren light under supervision.",
-          "Avoid improvising exorcism language from the internet. Blessings are praise and petition, not magic against in-laws. If no holy water, ask at the parish font Sunday and keep a small bottle for the season.",
-          "Fire safety is moral seriousness: dry needles, stable stand, extinguish before bed. LED candles help dormitories and nursing homes where open flame is forbidden. God accepts the desire when prudence demands electric light."
-        ],
-        "list": [
-          "Read the blessing before shopping so you buy the right candle count.",
-          "Involve children in placing greens; teach them the Sign of the Cross.",
-          "Store the wreath flat after Epiphany if you reuse the frame."
-        ]
-      },
-      {
-        "id": "sunday-prayers",
-        "heading": "Prayers each Sunday of Advent 2026",
-        "paragraphs": [
-          "Catholics approaching Sunday wreath lighting need clarity before sentiment. Open with Our Father or the collect of the Sunday Mass. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Read the Gospel of the day from a missal.",
-          "Sing a stanza of O Come, O Come, Emmanuel on evenings near December 17. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Add intercessions for the hungry named in the bulletin.",
-          "Close before phones reclaim the room. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when Sunday wreath lighting surfaces sin you have avoided naming."
-        ],
-        "table": {
-          "caption": "Wreath Sundays 2026",
-          "headers": [
-            "Sunday",
-            "Candle",
-            "Gospel accent"
-          ],
-          "rows": [
-            [
-              "Nov 29",
-              "First (violet)",
-              "{{https://catholicbibleonline.com/bible/mark/13/|Mark 13:33–37 — be watchful}}"
-            ],
-            [
-              "Dec 6",
-              "Second (violet)",
-              "{{https://catholicbibleonline.com/bible/mark/1/|Mark 1:1–8 — prepare the way}}"
-            ],
-            [
-              "Dec 13",
-              "Third (rose)",
-              "{{https://catholicbibleonline.com/bible/john/1/|John 1:6–8, 19–28 — witness to the light}}"
-            ],
-            [
-              "Dec 20",
-              "Fourth (violet)",
-              "{{https://catholicbibleonline.com/bible/luke/1/|Luke 1:26–38 — the Annunciation}}"
-            ]
-          ]
-        }
-      },
-      {
-        "id": "gaudete-rose",
-        "heading": "The pink (rose) candle and Gaudete Sunday",
-        "paragraphs": [
-          "Why is one Advent candle pink? The third candle, lit on [[/blog/gaudete-sunday/|Gaudete Sunday]] (December 13, 2026), is rose, which most people call pink, because the priest may wear rose vestments that day as a sign of joy that Christmas is near. Catholics approaching Gaudete Sunday need clarity before sentiment. Rose vestments at Mass mirror the candle. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. Joy is commanded, not performative.",
-          "Grief at the wreath is allowed; hope is deeper than mood. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Widows and deployed spouses may weep while the candle burns.",
-          "Joy in the Lord can coexist with tears. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when Gaudete Sunday surfaces sin you have avoided naming."
-        ]
-      },
-      {
-        "id": "with-antiphons",
-        "heading": "Pairing the wreath with O Antiphons",
-        "paragraphs": [
-          "Catholics approaching wreath and antiphons need clarity before sentiment. After December 17, sing the evening antiphon when lighting. The Roman Rite already orders the season; home prayer should echo the altar, not compete with it. See the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphons guide]].",
-          "The wreath also makes a natural place for the Christmas Novena, prayed from December 16 to 24. Light the candles, read the antiphon of the day and pray the novena prayer: the {{https://catholicbibleonline.com/novenas/christmas-advent/|Christmas Novena on Catholic Bible Online}} has the prayers for each of the nine days, and our guide to [[/blog/how-to-pray-the-christmas-novena/|how to pray the Christmas Novena]] gives a five-minute form for families.",
-          "Magnificat can follow candle. Popular manuals sometimes treat devotion like a contract for favors; the Catechism refuses that bargain. Intercession is real; outcomes stay divine wisdom (CCC 2739). Teens learn that hymns and antiphons belong to one week.",
-          "Busy households can still keep wreath and antiphons without fifteen apps or guilt spirals. One honest minute beats a theatrical hour performed for Instagram. Resume after missed days; God is Father, not a scorekeeper of consecutive checkboxes. Link this custom to Mass and confession when wreath and antiphons surfaces sin you have avoided naming."
-        ]
-      },
-      {
-        "id": "mass-first",
-        "heading": "Mass first, then wreath",
-        "paragraphs": [
-          "The wreath never satisfies Sunday obligation. Check {{https://catholicbibleonline.com/calendar/advent/|Catholic Bible Online's Advent calendar}} for 2026 Mass times. Christmas on Friday, December 25, 2026 lifts Friday abstinence because of the solemnity.",
-          "Arguments over candle timing are less important than attending vigil or day Mass together. Let the wreath point to the altar, not replace it.",
-          "Hospital chaplains bless battery candles for patients. Domestic church exists in ICU rooms too."
-        ],
-        "callout": {
-          "label": "No guaranteed outcome",
-          "text": "Blessing a wreath does not guarantee obedient children or bonus income. It orders desire toward Christ."
-        }
-      },
-      {
-        "id": "series-links",
-        "heading": "Sibling guides in this Advent series",
-        "paragraphs": [
-          "Andrew's optional prayer chain in late November pairs with first candle. Advent Scripture guide supplies verses beyond the Sunday Gospel. Christmas Eve guide takes over when violet yields to white.",
-          "The winter feast hub lists holy days across months. Keep one bookmark folder for the whole series."
-        ],
-        "list": [
-          "[[/blog/advent-candles-colors-meaning/|Advent candles: colors and meaning]]",
-          "[[/blog/st-andrew-prayer-catholic-guide/|St. Andrew]]",
-          "[[/blog/advent-bible-verses-catholic-scripture-guide/|Advent Scripture]]",
-          "[[/blog/catholic-christmas-prayers-complete-guide/|Christmas prayers]]"
-        ]
-      }    ],
-    "prayer": "Lord God, as these candles burn through Advent,\nburn away our laziness toward your Word and your poor.\nMake our home a place where Christ is expected, welcomed, and obeyed.\nProtect us from fire and pride; lead us to Bethlehem and to your altar.\nThrough Christ our Lord. Amen.",
-    "prayerHeading": "Blessing prayer for the Advent wreath",
-    "related": [
-      {
-        "href": "/blog/advent/",
-        "label": "Advent 2026"
-      },
-      {
-        "href": "/blog/o-antiphons-advent-prayer-guide/",
-        "label": "O Antiphons"
-      },
-      {
-        "href": "/blog/advent-bible-verses-catholic-scripture-guide/",
-        "label": "Advent Bible verses"
-      },
-      {
-        "href": "/blog/catholic-saint-feast-prayers-nov-dec-jan-feb-guide/",
-        "label": "Winter feast hub"
-      },
-      {
-        "href": "/blog/christmas-day/",
-        "label": "Christmas Day"
-      },
-      {
-        "href": "/blog/how-to-pray-a-novena-guide/",
-        "label": "How to pray a novena"
-      },
-      {
-        "href": "/blog/catholic-feast-days/",
-        "label": "Feast days calendar"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "When should we practice this in 2026?",
-        "answer": "Light the first candle on Sunday, November 29, 2026, or at your family's first Advent gathering."
-      },
-      {
-        "question": "What colors should candles be?",
-        "answer": "Three violet or blue and one rose, often called pink, lit on Gaudete Sunday, the third Sunday of Advent; white optional on Christmas Eve."
-      },
-      {
-        "question": "Can a priest bless our wreath?",
-        "answer": "Yes. Many parishes bless wreaths after Advent Mass."
-      },
-      {
-        "question": "What do the four Advent candles mean?",
-        "answer": "Together they mark the four weeks of waiting for Christ, the Light of the world, with the light growing each Sunday. Many families give them the popular themes hope, peace, joy and love, or the names Prophecy, Bethlehem, Shepherds and Angels. These are customs; the Church's Book of Blessings explains the wreath as a whole rather than assigning a meaning to each candle."
-      },
-      {
-        "question": "Why is one Advent candle pink?",
-        "answer": "The pink candle is really rose. It is lit on the third Sunday of Advent, Gaudete Sunday, named for the entrance antiphon \"Rejoice in the Lord always\" from Philippians 4:4–5. Rose marks a moment of joy in the middle of a season of watchful preparation, and the priest may wear rose vestments that day."
-      },
-      {
-        "question": "Which candle do you light on the third Sunday of Advent?",
-        "answer": "Light the rose (pink) candle, together with the two violet candles from the first and second Sundays. In 2026 the third Sunday of Advent is December 13."
-      },
-      {
-        "question": "Do Catholics use a white candle in the middle?",
-        "answer": "Some do. A white Christ candle in the center, lit on Christmas Eve or Christmas Day, is a popular addition. It is not part of the Book of Blessings, but there is nothing wrong with it."
-      },
-      {
-        "question": "Is this required by Church law?",
-        "answer": "The wreath is an optional domestic custom, not a precept of the Church."
-      },
-      {
-        "question": "Where is the twin article?",
-        "answer": "https://catholicbibleonline.com/blog/advent-wreath-prayers-blessing-catholic-guide/"
-      }
-      ]
-  };
+    },
+    {
+      id: "weekly",
+      heading: "Words for lighting, week by week",
+      paragraphs: [
+        "Let one person light, another read the verse and a third say the prayer. The prayers are ours, and the verses are from the Douay-Rheims Bible.",
+      ],
+    },
+    {
+      id: "week-one",
+      heading: "First week: one candle",
+      list: [
+        `Verse: \"Watch ye therefore, because you know not what hour your Lord will come\" ({{${CBO}matthew/24/|Matthew 24:42}}).`,
+        "Prayer: \"Jesus, we tend to put you off until later. Wake us up, and help us notice you today. Amen.\"",
+      ],
+    },
+    {
+      id: "week-two",
+      heading: "Second week: two candles",
+      list: [
+        `Verse: \"Be you therefore also patient and strengthen your hearts: for the coming of the Lord is at hand\" ({{${CBO}james/5/|James 5:8}}).`,
+        "Prayer: \"Lord, clear the road to us. Show us the grudge or the habit that stands in the way, and give us the courage to move it. Amen.\"",
+      ],
+    },
+    {
+      id: "week-three",
+      heading: "Third week: the rose candle",
+      list: [
+        `Verse: \"Rejoice in the Lord always: again, I say, rejoice\" ({{${CBO}philippians/4/|Philippians 4:4}}).`,
+        "Prayer: \"Father, you are close. Give joy to this house, and gentleness toward anyone among us who finds joy hard this year. Amen.\"",
+      ],
+      paragraphs: [
+        "The third Sunday is called {{https://www.newadvent.org/cathen/06394b.htm|Gaudete, \"rejoice\"}}, from the first word of the entrance chant at Mass. The priest {{https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html|may wear rose vestments}}, and the rose candle matches them. See [[/blog/gaudete-sunday/|Gaudete Sunday]].",
+      ],
+    },
+    {
+      id: "week-four",
+      heading: "Fourth week: all four",
+      list: [
+        `Verse: \"Behold a virgin shall conceive, and bear a son and his name shall be called Emmanuel\" ({{${CBO}isaiah/7/|Isaiah 7:14}}).`,
+        "Prayer: \"Mary, you waited for your child. Wait with us, and teach us to say yes to God as you did. Amen.\"",
+      ],
+      paragraphs: [
+        "From December 17 you can add the [[/blog/o-antiphons-advent-prayer-guide/|O Antiphon]] of the day, or pray the [[/blog/how-to-pray-the-christmas-novena/|Christmas Novena]] by the wreath.",
+      ],
+    },
+    {
+      id: "making",
+      heading: "What goes into the wreath",
+      paragraphs: [
+        `You need a ring of evergreen branches and four candles. By tradition {{${BLESSINGS}|three candles are violet and one is rose}}, and the same book allows four violet or white ones. In the store the rose candle is often sold as pink.`,
+        `The Vatican's {{${DIRECTORY}|Directory on Popular Piety}} (no. 98) calls the wreath a symbol of Advent in many Christian homes, especially in Germanic countries and North America. It sees in the candles lit Sunday after Sunday the stages of salvation history before Christ came. You will hear them named hope, peace, joy and love. That is a popular custom, and you can use it or not; our page on [[/blog/advent-candles-colors-meaning/|candle colors and meaning]] goes into it.`,
+        "Some families add a white candle in the middle and light it at Christmas. Put the wreath where no sleeve or curtain can reach it, blow the candles out before you leave the room, and use battery candles where flames are not allowed. Dry branches catch fire quickly, so replace them when they turn brittle.",
+      ],
+    },
+    {
+      id: "late",
+      heading: "If you start late or miss a week",
+      paragraphs: [
+        "Bless the wreath the day you set it up and light as many candles as the week calls for. A missed Sunday needs no repair. The wreath is a household custom and Sunday Mass comes first, so on a crowded evening light the candles, say one verse and eat.",
+      ],
+    },
+  ],
+  prayerHeading: "A closing prayer for any week (ours)",
+  prayer: "Lord Jesus, light of the world, we have waited another week for you.\nStay in this house when the candles are out.\nBe with those who have no one to light a candle with.\nCome, and find us ready.\nAmen.",
+  related: [
+    { href: "/blog/advent/", label: "Advent" },
+    { href: "/blog/advent-bible-verses-catholic-scripture-guide/", label: "Advent Bible verses by week" },
+    { href: "/blog/advent-candles-colors-meaning/", label: "Advent candle colors" },
+    { href: "/blog/o-antiphons-advent-prayer-guide/", label: "The O Antiphons" },
+    { href: "/blog/how-to-pray-the-christmas-novena/", label: "The Christmas Novena" },
+  ],
+  faqs: [
+    { question: "Can a lay person bless an Advent wreath?", answer: "Yes. At home a parent or another family member can do it, and the Book of Blessings also provides for a lay minister." },
+    { question: "Which candle do you light on the third Sunday of Advent?", answer: "The two violet candles already used and the rose one. In 2026 that was December 13." },
+    { question: "Why is one Advent candle pink?", answer: "It is really rose, the color a priest may wear on Gaudete Sunday, when the Church rejoices that Christmas is near." },
+    { question: "Do we need holy water?", answer: "The shorter rite in the Book of Blessings does not mention it. What blesses the wreath at home is the prayer, so you can do without." },
+  ],
+};
 
 export default guide;
+
+
+
+
+/* FACTS
+[
+ {
+  "claim": "Someone reads: \"The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen\" (Isaiah 9:2).",
+  "source": "https://catholicbibleonline.com/bible/isaiah/9/",
+  "evidence": "The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "Verse: \"Watch ye therefore, because you know not what hour your Lord will come\" (Matthew 24:42).",
+  "source": "https://catholicbibleonline.com/bible/matthew/24/",
+  "evidence": "Watch ye therefore, because you know not what hour your Lord will come",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "Verse: \"Be you therefore also patient and strengthen your hearts: for the coming of the Lord is at hand\" (James 5:8).",
+  "source": "https://catholicbibleonline.com/bible/james/5/",
+  "evidence": "Be you therefore also patient and strengthen your hearts: for the coming of the Lord is at hand",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "Verse: \"Rejoice in the Lord always: again, I say, rejoice\" (Philippians 4:4).",
+  "source": "https://catholicbibleonline.com/bible/philippians/4/",
+  "evidence": "Rejoice in the Lord always: again, I say, rejoice",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "Verse: \"Behold a virgin shall conceive, and bear a son and his name shall be called Emmanuel\" (Isaiah 7:14).",
+  "source": "https://catholicbibleonline.com/bible/isaiah/7/",
+  "evidence": "Behold a virgin shall conceive, and bear a son and his name shall be called Emmanuel",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The shorter rite in the Book of Blessings does not mention it.",
+  "source": "https://www.ewtn.com/catholicism/library/blessings-for-advent-4209",
+  "evidence": "ADVENT WREATH - SHORTER RITE 950 All make the sign of cross as the minister says",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "A parent can bless the family's Advent wreath.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "When the blessing of the Advent Wreath is celebrated in the home, it is appropriate that it be blessed by a parent or another member of the family",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Do it on the first Sunday of Advent or the evening before, then light one more candle each week.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "The blessing of an Advent Wreath takes place on the First Sunday of Advent or on the evening before the First Sunday of Advent.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "It says that at home the wreath is suitably blessed by a parent or another member of the family, using the shorter rite.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "it is appropriate that it be blessed by a parent or another member of the family; the shorter rite may appropriately be used for this purpose",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "A priest, deacon or lay minister may also bless it.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "The present order may be used by a priest or a deacon, and also by a layperson",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "On the other Sundays you simply light the candles and pray.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "When the Advent Wreath is used in the home, the opening prayer of the Sunday Mass is recited when the candles are lighted.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The third Sunday is called Gaudete, \"rejoice\", from the first word of the entrance chant at Mass.",
+  "source": "https://www.newadvent.org/cathen/06394b.htm",
+  "evidence": "The third Sunday of Advent, so called from the first word of the Introit at Mass (Gaudete, i.e. Rejoice).",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The priest may wear rose vestments, and the rose candle matches them.",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+  "evidence": "Rose may be used, where it is the practice, on Gaudete Sunday (Third Sunday of Advent)",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "By tradition three candles are violet and one is rose, and the same book allows four violet or white ones.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "According to tradition, three of the candles are violet and the fourth is rose. However, four violet or white candles may be used.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Vatican's Directory on Popular Piety (no. 98) calls the wreath a symbol of Advent in many Christian homes, especially in Germanic countries and North America.",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html",
+  "evidence": "98. Placing four candles on green fronds has become a symbol of Advent in many Christian home, especially in the Germanic countries and in North America.",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "It sees in the candles lit Sunday after Sunday the stages of salvation history before Christ came.",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html",
+  "evidence": "is a recollection of the various stages of salvation history prior to Christ's coming",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The wreath is a household custom and Sunday Mass comes first, so on a crowded evening light the candles, say one verse and eat.",
+  "source": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html",
+  "evidence": "On Sundays and other holy days of obligation, the faithful are obliged to participate in the Mass.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "At home a parent or another family member can do it, and the Book of Blessings also provides for a lay minister.",
+  "source": "https://www.catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=729",
+  "evidence": "it is appropriate that it be blessed by a parent or another member of the family",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "It is really rose, the color a priest may wear on Gaudete Sunday, when the Church rejoices that Christmas is near.",
+  "source": "https://www.newadvent.org/cathen/06394b.htm",
+  "evidence": "signifies the nearness of the Lord's coming",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "It is really rose, the color a priest may wear on Gaudete Sunday, when the Church rejoices that Christmas is near.",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+  "evidence": "Rose may be used, where it is the practice, on Gaudete Sunday (Third Sunday of Advent)",
+  "scope": "universal Church"
+ }
+]
+*/
