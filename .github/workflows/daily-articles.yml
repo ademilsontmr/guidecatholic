@@ -49,6 +49,8 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      # Before any script runs: the checkers import packages (scripts/facts.mjs needs typescript).
+      - run: npm ci --no-audit --no-fund
       - name: Take only the new article from the branch
         if: startsWith(github.ref_name, 'claude/article-')
         env:
@@ -77,7 +79,6 @@ jobs:
           slug=$(node scripts/improve-article.mjs slug "$slug") # a feast page has "/" in its address
           echo "SLUG=$slug" >> "$GITHUB_ENV"
           echo "SCRIPT=improve-article" >> "$GITHUB_ENV"
-      - run: npm ci --no-audit --no-fund
       - run: node "scripts/$SCRIPT.mjs" check "$SLUG"
       - name: Register it and check the types
         run: |
