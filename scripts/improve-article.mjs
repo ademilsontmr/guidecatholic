@@ -26,6 +26,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 const git = (...a) => execFileSync("git", a, { cwd: root, encoding: "utf8", maxBuffer: 1 << 28 });
 const LOG = "src/data/improvedArticles.json", LIST = "src/data/blogPosts.tsx", DOC = "docs/improve-articles.md";
+const PER_DAY = 2; // improved pages a day, besides one renewal
 const REST = 60; // days before the same page may change again, so that its result can be measured
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 const daysBetween = (a, b) => (Date.parse(a) - Date.parse(b)) / 864e5;
@@ -191,9 +192,11 @@ async function check(slug) {
 
 const [command, slug] = process.argv.slice(2);
 if (command === "next") {
-  if (done().some((a) => a.date === today())) console.log("DONE: an article was already improved today");
+  const day = done().filter((a) => a.date === today()), full = day.filter((a) => !a.year).length >= PER_DAY;
+  const left = skipped(), y = day.some((a) => a.year) ? null : renewals().find((x) => !isPaused(x.slug, today(), left));
+  if (!y && full) console.log(`DONE: ${PER_DAY} articles were already improved today`);
   else {
-    const left = skipped(), y = renewals().find((x) => !isPaused(x.slug, today(), left)), q = queue().find((x) => !isPaused(x.slug, today(), left) && !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
+    const q = queue().find((x) => !isPaused(x.slug, today(), left) && !recent(x.slug) && !done().some((a) => a.slug === x.slug && !a.year));
     if (y) console.log(`RENEW FOR ${y.year} (part 3b)\nslug: ${y.slug}\nbranch: claude/improve-${today()}-${y.slug.replace(/\//g, "-")}\nfile: ${y.file}\nlook at: ${y.note}`);
     else console.log(q ? `slug: ${q.slug}\nfile: ${pageFile(q.slug)}\nlist entry: ${card(read(LIST), q.slug).entry ? LIST : "none to change, the Action updates it"}\nsearches: ${q.searches}\nlook at: ${q.note}${isSaint(pageFile(q.slug)) && !published(pageFile(q.slug)) ? `\nold text: the entry "${saintDay(q.slug)}" of ${SAINTS}/months/, only as a list of things to verify. Write the file above (part 3c)` : ""}` : "EMPTY: the queue needs new pages from Search Console");
   }
