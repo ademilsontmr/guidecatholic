@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1763,
+    slug: "what-is-canon-law",
+    title: "What Is Canon Law? St. Raymond and the Church's Rules",
+    excerpt: "Canon law is the Church's own law. See what the Code contains, whom it binds, what can change, and why St. Raymond of Penyafort is its patron on January 7.",
+    date: "2026-12-31",
+    readTime: "8 min",
+    category: "Catholic Doctrine",
+    icon: BookOpen,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1762,
     slug: "why-does-the-date-of-easter-change",
     title: "Why Does the Date of Easter Change Every Year?",

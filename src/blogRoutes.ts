@@ -555,6 +555,7 @@ export const GUIDE_TEMPLATES: { page: PageLoader; slugs: string[] }[] = [
   {
     page: () => import("./pages/blog/LiturgicalFeastGuidePage"),
     slugs: [
+      "what-is-canon-law",
       "why-does-the-date-of-easter-change",
       "can-catholics-read-horoscopes",
       "st-basil-and-st-gregory-friendship",
