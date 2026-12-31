@@ -5,6 +5,7 @@
  *
  * - src/data/articleDates.ts   articles at /blog/<slug>/
  * - src/data/seriesDates.ts    popes, saints of the day, feast days
+ * - src/data/changeTimes.json  the moment of the last change of the articles changed in the last 30 days (Control Center)
  * - public/sitemap.xml         <lastmod> of the URLs already listed there (updated date, else published)
  *
  * Published: the first commit that had the page. A date written by hand (listing or guide data) wins when
@@ -49,8 +50,8 @@ const nowAt = (slug) => MOVED_SLUGS[slug] ?? slug;
 
 /** Every commit that touched src/, oldest first: { date, files: [{ file, from?, blob? }] } (no blob = deleted). */
 const commits = [];
-for (const line of git(["log", "--reverse", "--first-parent", "-m", "--raw", "--no-abbrev", "-M", "-l0", "--format=@%cs", "--", "src"]).toString().split("\n")) {
-  if (line.startsWith("@")) commits.push({ date: line.slice(1), files: [] });
+for (const line of git(["log", "--reverse", "--first-parent", "-m", "--raw", "--no-abbrev", "-M", "-l0", "--format=@%cs %cI", "--", "src"]).toString().split("\n")) {
+  if (line.startsWith("@")) commits.push({ date: line.slice(1, 11), t: line.slice(12), files: [] });
   else if (line.startsWith(":")) {
     const [info, ...names] = line.split("\t");
     const [, , , blob, status] = info.split(" ");
@@ -74,7 +75,7 @@ if (pending.length) {
 }
 
 const isPage = (f) => /^src\/pages\/.*\.tsx$/.test(f);
-const isData = (f) => /^src\/data\/.*\.(ts|tsx|json)$/.test(f) && !/BlogPosts|blogPosts|articleDates|seriesDates|Interlinks|popeWiki|massReadings/.test(f);
+const isData = (f) => /^src\/data\/.*\.(ts|tsx|json)$/.test(f) && !/BlogPosts|blogPosts|articleDates|seriesDates|changeTimes|Interlinks|popeWiki|massReadings/.test(f);
 const wanted = (f) => f === "src/App.tsx" || f === "src/blogRoutes.ts" || isPage(f) || isData(f);
 
 const blobs = new Map();
@@ -162,10 +163,12 @@ function wordsChanged(before, after) {
 
 /** key -> { first, changed, words }. Keys: "file:<page>", a guide slug, "pope:<slug>", "saint:<day>", "feast:<slug>". */
 const tracked = new Map();
+const moments = new Map(); // "<key> <date>" -> moment of the last change of that day
+let moment;
 function track(key, words, date) {
   const t = tracked.get(key);
-  if (!t) return void tracked.set(key, { first: date, words });
-  if (wordsChanged(t.words, words) >= MIN_WORDS) t.changed = date;
+  if (!t) return void (tracked.set(key, { first: date, words }), moments.set(`${key} ${date}`, moment));
+  if (wordsChanged(t.words, words) >= MIN_WORDS) (t.changed = date), moments.set(`${key} ${date}`, moment);
   t.words = words;
 }
 
@@ -177,7 +180,8 @@ let routes = new Map(); // both
 const entriesByFile = new Map(); // data file -> Map(key -> entry)
 const filesByKey = new Map();
 
-for (const { date, files } of commits) {
+for (const { date, t, files } of commits) {
+  moment = t ? new Date(t).toISOString() : new Date().toISOString();
   const touched = new Set();
   for (const f of files) {
     if (!wanted(f.file) && !(f.from && wanted(f.from))) continue;
@@ -262,12 +266,12 @@ const templates = new Set(); // components drawing several guides
   for (const [file, n] of uses) if (file && n > 1 && file.startsWith("src/pages/blog/")) templates.add(file);
 }
 
-const articles = {};
+const articles = {}, times = {};
 for (const [route, file] of routes) {
   const slug = route.match(/^\/blog\/(.+)\/$/)?.[1];
   if (!slug || !file) continue;
   let first = routeFirst.get(route);
-  let changed, textFrom, written;
+  let changed, textFrom, written, from = `file:${file}`;
   let declared = listed.get(slug);
   if (!templates.has(file)) {
     // The first articles went live in 2025 at other addresses: the page file is older than its present URL.
@@ -280,6 +284,7 @@ for (const [route, file] of routes) {
     const where = [...(filesByKey.get(key) ?? [])][0];
     const data = where && entriesByFile.get(where).get(key);
     declared = data?.declared ?? declared;
+    if (entry) from = key;
     // No entry: one component with its own text, drawn at two addresses.
     changed = entry ? entry.changed : tracked.get(`file:${file}`)?.changed;
     textFrom = entry?.first;
@@ -287,6 +292,7 @@ for (const [route, file] of routes) {
   }
   articles[slug] = decide(slug, { first, declared, changed: later(changed, renewed.get(slug)), textFrom });
   const { updated } = articles[slug];
+  if (updated && days(today, updated) <= 30 && moments.has(`${from} ${updated}`)) times[slug] = moments.get(`${from} ${updated}`);
   if (written && written !== updated) log(`updated    ${slug}: written ${written}, git ${updated ?? "never"}`);
 }
 
@@ -310,6 +316,8 @@ fs.writeFileSync(
     `/** Last real change to the text of an article; articles never updated since publishing are not listed. */\n` +
     `export const ARTICLE_UPDATED: Record<string, string> = ${pick(articles, "updated")};\n`
 );
+
+fs.writeFileSync(path.join(root, "src/data/changeTimes.json"), `${JSON.stringify(sorted(times), null, 1)}\n`);
 
 /** Series pages mostly share one publish date, so only the exceptions are listed. */
 const seriesCode = Object.entries(series).map(([family, o]) => {

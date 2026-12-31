@@ -24,12 +24,18 @@ const titleOf = (p) => {
 const object = (source, name) => JSON.parse(source.match(new RegExp(`${name}[^=]*= (\\{.*\\});`))[1]);
 
 const dates = read("src/data/articleDates.ts");
+/** The moment of each change, when it is known, and the pages of the robot that are not articles (saints of the day, feast days). */
+const times = JSON.parse(read("src/data/changeTimes.json"));
+const improved = JSON.parse(read("src/data/improvedArticles.json")).flatMap((a) => (a.pages ?? [a.slug]).map((slug) => ({ slug, date: a.date, t: a.t, isNew: false })));
+const momentOf = ({ slug, date, isNew }) => (isNew ? undefined : [improved.find((a) => a.slug === slug && a.date === date)?.t, times[slug]].filter(Boolean).sort().at(-1));
+
 const changes = [
   ...Object.entries(object(dates, "ARTICLE_DATES")).map(([slug, date]) => ({ slug, date, isNew: true })),
   ...Object.entries(object(dates, "ARTICLE_UPDATED")).map(([slug, date]) => ({ slug, date, isNew: false })),
+  ...improved,
 ]
-  .filter((x) => x.date >= since)
-  .map(({ slug, date, isNew }) => ({ date, new: isNew, path: `/blog/${slug}/`, title: titleOf(`/blog/${slug}/`) }))
+  .filter((x, i, all) => x.date >= since && all.findIndex((y) => y.slug === x.slug && y.date === x.date) === i)
+  .map(({ slug, date, isNew }) => ({ date, t: momentOf({ slug, date, isNew }), new: isNew, path: `/blog/${slug}/`, title: titleOf(`/blog/${slug}/`) }))
   .sort((a, b) => b.date.localeCompare(a.date));
 
 const paths = [...read("public/sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, ""));
