@@ -126,7 +126,7 @@ const guide: LiturgicalFeastGuide = {
         "Many Catholics now \"take something up\" for Lent instead of, or along with, giving something up. That matches the Ash Wednesday Gospel: fasting is one of three practices, not the only one.",
       ],
       list: [
-        "Prayer: read the daily Mass readings each morning, pray the [[/blog/stations-of-the-cross/|Stations of the Cross]] on Fridays, pray [[/blog/psalm-51/|Psalm 51]] each night, or try [[/blog/lectio-divina/|lectio divina]] with the Sunday Gospel.",
+        "Prayer: read the daily Mass readings each morning, pray the [[/blog/stations-of-the-cross/|Stations of the Cross]] on Fridays, pray [[/blog/psalm-51/|Psalm 51]] each night, or try [[/blog/lectio-divina-how-to-practice/|lectio divina]] with the Sunday Gospel.",
         "Sacraments: go to [[/blog/how-to-go-to-confession/|confession]] early in Lent, and to one weekday Mass each week.",
         "Almsgiving: set aside what your sacrifice saves, give to a food bank, or sponsor a family through your parish.",
         "Works of mercy: visit an elderly neighbor, write to someone in prison through a ministry, or call a relative you have neglected.",

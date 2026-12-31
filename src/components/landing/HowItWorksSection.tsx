@@ -77,7 +77,7 @@ export function HowItWorksSection() {
             size="lg"
             className="h-14 px-10 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group"
           >
-            <Link to="/quiz">
+            <Link to="/quiz/">
               Start Now
               <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Link>

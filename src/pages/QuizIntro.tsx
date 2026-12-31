@@ -75,7 +75,7 @@ export default function QuizIntro() {
 
               {/* CTA Above the Fold */}
               <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group mb-6">
-                <Link to="/quiz">
+                <Link to="/quiz/">
                   Start Your Assessment Now
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </Link>
@@ -193,7 +193,7 @@ export default function QuizIntro() {
             {/* CTA Section */}
             <div className="text-center mb-12">
               <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group">
-                <Link to="/quiz">
+                <Link to="/quiz/">
                   Start Your Assessment Now
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </Link>
@@ -270,7 +270,7 @@ export default function QuizIntro() {
                 Join thousands of Catholics who have already discovered their personalized path to holiness.
               </p>
               <Button asChild size="lg" className="text-lg px-8 py-6 h-auto group">
-                <Link to="/quiz">
+                <Link to="/quiz/">
                   Begin Your Assessment
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </Link>

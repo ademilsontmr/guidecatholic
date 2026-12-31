@@ -163,7 +163,7 @@ export default function BibleVersesForNewBeginnings() {
               <ul className="list-disc list-inside text-text space-y-2 mb-6">
                 <li><Link to="/blog/how-to-pray-the-rosary-step-by-step/" className="text-accent underline underline-offset-2">How to Pray the Rosary</Link></li>
                 <li><Link to="/blog/examination-of-conscience-guide/" className="text-accent underline underline-offset-2">Examination of Conscience</Link></li>
-                <li><Link to="/quiz" className="text-accent underline underline-offset-2">Catholic Life Quiz</Link></li>
+                <li><Link to="/quiz/" className="text-accent underline underline-offset-2">Catholic Life Quiz</Link></li>
               </ul>
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Fight with These Verses on New Beginnings</h2>
               <LinkedText className="text-text leading-relaxed mb-6" currentSlug="bible-verses-for-new-beginnings">
