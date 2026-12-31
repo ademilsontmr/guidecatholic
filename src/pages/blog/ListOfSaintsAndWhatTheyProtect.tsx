@@ -18,15 +18,15 @@ export default function ListOfSaintsAndWhatTheyProtect() {
   return (
     <>
       <Helmet>
-        <title>List of Saints and What They Protect | Guide Catholic</title>
-        <meta name="description" content="List of saints and what they protect — Catholic patron directory for health, home, family, travel, students, addiction, and impossible causes. How to pray well." />
+        <title>List of Saints and What They Protect: Catholic Patrons | Guide Catholic</title>
+        <meta name="description" content="List of saints and what they protect: St. Blaise for the throat, St. Anthony for lost things, St. Michael for police, with feast days and sources." />
         <meta name="keywords" content="list of saints and what they protect, patron saints list, catholic saints by cause, what is each saint the patron of, saints that protect you" />
         <link rel="canonical" href="https://guidecatholic.com/blog/list-of-saints-and-what-they-protect/" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       </Helmet>
       <ArticleSchema
-        title="List of Saints and What They Protect: Catholic Patrons by Need"
-        description="List of saints and what they protect — Catholic patron directory for health, home, family, travel, students, addiction, and impossible causes. How to pray well."
+        title="List of Saints and What They Protect: Catholic Patrons"
+        description="List of saints and what they protect: St. Blaise for the throat, St. Anthony for lost things, St. Michael for police, with feast days and sources."
         url="https://guidecatholic.com/blog/list-of-saints-and-what-they-protect/"
         datePublished="2026-09-22"
       />
@@ -64,13 +64,13 @@ export default function ListOfSaintsAndWhatTheyProtect() {
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4 flex-wrap">
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Saints &amp; Intercession</span>
                 <ArticleDates />
-                <span className="flex items-center gap-1"><Clock className="w-4 h-4" />24 min read</span>
+                <span className="flex items-center gap-1"><Clock className="w-4 h-4" />7 min read</span>
               </div>
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
-                List of Saints and What They Protect: Catholic Patrons by Need
+                List of Saints and What They Protect: Catholic Patrons
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                Americans search list of saints and what they protect when life gets specific: a diagnosis, a job hunt, a child in danger, a marriage on the edge. This page is a usable patron directory — grouped by need — with Catholic teaching on how intercession works and how to avoid superstition.
+                The list of saints and what they protect begins with these: St. Michael for police, St. Anthony for lost things, St. Jude for desperate situations, St. Blaise for the throat, St. Lucy for the eyes, St. Gerard for expectant mothers and St. Joseph for workers and families. Catholics ask these saints to pray to God for them.
               </p>
             </header>
 
@@ -81,7 +81,7 @@ export default function ListOfSaintsAndWhatTheyProtect() {
             <div className="prose prose-lg max-w-none">
               <div className="mb-8 p-6 bg-amber-50/80 border border-amber-200/60 rounded-xl">
                 <p className="text-lg text-text leading-relaxed font-medium">
-                  Catholics ask patron saints to <strong>pray for specific needs</strong> — never to replace Christ. Below is a clear list of popular saints and what they are traditionally invoked to protect or help with, plus how to choose one saint for one intention.
+                  A <strong>patron saint</strong> is a saint asked in a special way to pray for a person, a place, a kind of work or a need. Some were named by a pope; many were chosen by long custom.
                 </p>
               </div>
               <BlogArticleAd slot="1906776249" />
@@ -89,7 +89,7 @@ export default function ListOfSaintsAndWhatTheyProtect() {
               <div className="mb-10 rounded-xl border border-accent/30 bg-accent/5 p-6 md:p-8">
                 <h2 className="font-display text-xl font-bold text-text mb-3 flex items-center gap-2 mt-0">
                   <ExternalLink className="w-5 h-5 text-accent shrink-0" />
-                  Structured novenas on Catholic Bible Online
+                  Novenas on Catholic Bible Online
                 </h2>
                 <p className="text-text leading-relaxed mb-4">
                   For free full prayer texts and nine-day novenas, visit{" "}
@@ -109,326 +109,162 @@ export default function ListOfSaintsAndWhatTheyProtect() {
                 </a>
               </div>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How patronage works: dulia, latria, and Christ first</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                The Catechism of the Catholic Church teaches that latria is worship due to God alone, while dulia is honor given to saints and hyperdulia to the Blessed Virgin Mary (see CCC 971, 2095, 2132). A patron saint is a member of the communion of saints linked by history, martyrdom, charism, or long devotion to a place, profession, illness, or human need. We ask their intercession the way we ask a holy friend on earth to pray for us — always through Jesus, never instead of him. Patron lists are pastoral and cultural as well as official: the Church may declare a patron for a country or profession, while families pass down devotions from grandparents. When you pick a patron, you are joining a story, not buying protection like an amulet.
-              </LinkedText>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">List of saints and what they protect, by need</h2>
+              <div className="overflow-x-auto mb-8">
+                <table className="w-full text-sm text-text border border-border rounded-lg">
+                  <thead className="bg-background-muted/50">
+                    <tr>
+                      <th className="text-left p-3 font-semibold">Need</th>
+                      <th className="text-left p-3 font-semibold">Patron saint</th>
+                      <th className="text-left p-3 font-semibold">Feast day</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-t border-border"><td className="p-3">Fathers, families, carpenters</td><td className="p-3">St. Joseph</td><td className="p-3">March 19</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Police</td><td className="p-3">St. Michael</td><td className="p-3">September 29</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Lost things</td><td className="p-3">St. Anthony of Padua</td><td className="p-3">June 13</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Desperate situations</td><td className="p-3">St. Jude</td><td className="p-3">October 28</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Impossible causes, hard marriages</td><td className="p-3">St. Rita of Cascia</td><td className="p-3">May 22</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Throat</td><td className="p-3">St. Blaise</td><td className="p-3">February 3</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Eyes</td><td className="p-3">St. Lucy</td><td className="p-3">December 13</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Breast disease</td><td className="p-3">St. Agatha</td><td className="p-3">February 5</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">The sick and nurses</td><td className="p-3">St. Camillus de Lellis</td><td className="p-3">July 18</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Physicians and surgeons</td><td className="p-3">St. Luke</td><td className="p-3">October 18</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Mental illness</td><td className="p-3">St. Dymphna</td><td className="p-3">May 15</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Expectant mothers</td><td className="p-3">St. Gerard Majella</td><td className="p-3">October 16</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Mothers and wives</td><td className="p-3">St. Monica</td><td className="p-3">August 27</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Young people</td><td className="p-3">St. Aloysius Gonzaga</td><td className="p-3">June 21</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Schools and universities</td><td className="p-3">St. Thomas Aquinas</td><td className="p-3">January 28</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Writers</td><td className="p-3">St. Francis de Sales</td><td className="p-3">January 24</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Accountants and bankers</td><td className="p-3">St. Matthew</td><td className="p-3">September 21</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Farmers</td><td className="p-3">St. Isidore the Farmer</td><td className="p-3">May 15</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Musicians</td><td className="p-3">St. Cecilia</td><td className="p-3">November 22</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Athletes</td><td className="p-3">St. Sebastian</td><td className="p-3">January 20</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Immigrants</td><td className="p-3">St. Frances Xavier Cabrini</td><td className="p-3">November 13</td></tr>
+                    <tr className="border-t border-border"><td className="p-3">Ecology and animals</td><td className="p-3">St. Francis of Assisi</td><td className="p-3">October 4</td></tr>
+                  </tbody>
+                </table>
+              </div>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Health, healing, and mental peace</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Luke</strong> — physicians, surgeons, healthcare workers, artists (traditional iconography)</li>
-                <li><strong>St. Raphael the Archangel</strong> — healing journeys, companionship in illness, safe travel when sick</li>
-                <li><strong>St. Peregrine</strong> — cancer and chronic disease; popular in U.S. parish novenas</li>
-                <li><strong>St. Dymphna</strong> — anxiety, mental health, trauma; invoke with professional care</li>
-                <li><strong>St. Gianna Beretta Molla</strong> — mothers, unborn life, ethical medicine</li>
-                <li><strong>Our Lady of Lourdes</strong> — the sick, healing pilgrimages, trust in God&apos;s will amid suffering</li>
-                <li><strong>St. Agatha</strong> — breast disease (traditional); <strong>St. Blaise</strong> — throats (blessing on February 3)</li>
+              <p className="text-text leading-relaxed mb-6">
+                Where an entry below says a saint is listed for something, the link opens Franciscan Media’s page on that saint.
+              </p>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Which saints protect your health?</h2>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li><strong>St. Blaise, throat.</strong> The Archdiocese of New York calls him <a href="https://www.archny.org/posts/blessing-of-throats-on-st-blaise-day" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the patron of troubled throats</a>, and many parishes bless throats around February 3. See our <Link to="/blog/st-blaise-blessing-prayer-catholic-guide/" className="text-accent underline underline-offset-2">St. Blaise blessing guide</Link>.</li>
+                <li><strong>St. Lucy and St. Clare, eyes.</strong> The Catholic Encyclopedia names <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Clare and Lucy for the eyes</a>, Apollonia for toothache and Agatha for diseases of the breast. More on <Link to="/blog/patron-saint-of-eyes/" className="text-accent underline underline-offset-2">patrons of the eyes</Link> and <Link to="/blog/patron-saint-of-teeth/" className="text-accent underline underline-offset-2">patrons of the teeth</Link>.</li>
+                <li><strong>St. Camillus de Lellis, the sick.</strong> Pope Leo XIII declared him <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of the sick and of those who attend on them</a> on June 22, 1886. Franciscan Media also lists <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-john-of-god/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">St. John of God</a> as a patron of hospitals, nurses and the sick. See <Link to="/blog/patron-saint-of-nurses/" className="text-accent underline underline-offset-2">patrons of nurses</Link>.</li>
+                <li><strong>St. Luke, physicians and surgeons.</strong> Luke is listed as <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-luke/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of physicians and surgeons</a>. Saints Cosmas and Damian are also named for doctors, as our <Link to="/blog/patron-saint-of-doctors/" className="text-accent underline underline-offset-2">guide to the patrons of doctors</Link> explains.</li>
+                <li><strong>St. Dymphna, mental illness.</strong> The Catholic Encyclopedia says that from time immemorial she was <a href="https://www.newadvent.org/cathen/05221b.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">invoked as patroness against insanity</a>. The story of her life is legend, and her shrine at Gheel in Belgium has long drawn people seeking a cure.</li>
+                <li><strong>St. Peregrine, cancer.</strong> The shrine at Cross in the Woods calls him <a href="https://crossinthewoods.com/the-shrine-of-st-peregrine/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the patron of those who suffer from cancer and HIV/AIDS</a>. You can follow the <Link to="/blog/saint-peregrine-novena/" className="text-accent underline underline-offset-2">St. Peregrine novena</Link> or read about <Link to="/blog/patron-saint-of-cancer-patients/" className="text-accent underline underline-offset-2">patrons of cancer patients</Link>.</li>
+                <li><strong>St. Roch, plague.</strong> He is remembered for <a href="https://www.newadvent.org/cathen/13100c.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">caring for the plague-stricken</a> in Italy and for catching the plague himself. See also <Link to="/blog/patron-saint-of-pandemics/" className="text-accent underline underline-offset-2">saints invoked in pandemics</Link>.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Medical patronage never replaces doctors, therapy, or medication. Catholics pray and pursue science together. Offer Mass for the sick, anointing of the sick when appropriate, and practical support for caregivers — that is the full picture of what saints protect in health: hope under the Cross, not guaranteed cures.
-              </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                Praying to one of these saints goes together with seeing a doctor. If you are seriously ill, or thinking of harming yourself, call for medical help first and ask a friend to pray with you. In the United States you can call or text 988.
+              </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Work, money, home, and property</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Joseph</strong> — workers, fathers, craftsmen, buying and selling a home; see our St. Joseph novena for buying a house guide</li>
-                <li><strong>St. Homobonus</strong> — merchants and honest business</li>
-                <li><strong>St. Matthew</strong> — accountants, bankers, financial stewards</li>
-                <li><strong>St. Cajetan</strong> — unemployed and job seekers</li>
-                <li><strong>St. Anthony of Padua</strong> — lost items; also invoked for lost opportunities and direction</li>
-                <li><strong>St. Isidore the Farmer</strong> — agriculture, rural labor</li>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Patron saints of family, mothers and children</h2>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li><strong>The Holy Family and St. Joseph.</strong> In 1892 Leo XIII proposed the Holy Family as <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the model and help of all Christian families</a>. St. Joseph is listed as a patron of <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-joseph-husband-of-mary/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">families and fathers</a>; more in <Link to="/blog/patron-saint-of-fathers/" className="text-accent underline underline-offset-2">patrons of fathers</Link>.</li>
+                <li><strong>St. Gerard Majella, pregnancy.</strong> EWTN records that the faithful came to call him <a href="https://www.ewtn.com/learn/saints/gerard-majella" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the patron of pregnant women</a>. The <Link to="/blog/st-gerard-novena-pregnancy/" className="text-accent underline underline-offset-2">St. Gerard novena for pregnancy</Link> has the nine days.</li>
+                <li><strong>St. Monica, mothers and wives.</strong> Her prayers and patience are tied to the conversion of her son Augustine, and she is listed as <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-monica/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of mothers, wives and conversion</a>. See <Link to="/blog/patron-saint-of-mothers/" className="text-accent underline underline-offset-2">patrons of mothers</Link>.</li>
+                <li><strong>Saints Joachim and Anne.</strong> The parents of Mary are listed for <a href="https://www.franciscanmedia.org/saint-of-the-day/saints-joachim-and-anne/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">mothers and women in labor</a>. Their feast is July 26.</li>
+                <li><strong>St. Aloysius Gonzaga, youth.</strong> He is listed for <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-aloysius-gonzaga/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Catholic youth, teenagers and seminarians</a>. Our <Link to="/blog/patron-saint-of-youth/" className="text-accent underline underline-offset-2">guide to the patrons of youth</Link> adds others.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Financial patronage pairs with justice: fair wages, tithing, almsgiving, and refusing exploitative schemes. Burying a St. Joseph statue when selling a house is popular devotion — honor it as trust in Providence, not as a spell. Our patron saint guide explains more names; for employment specifically, the St. Joseph novena for work remains a classic American practice.
-              </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Family, marriage, and children</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Anne</strong> — mothers, grandmothers, infertility hopes</li>
-                <li><strong>St. Monica</strong> — parents of wandering or lapsed children</li>
-                <li><strong>St. Gerard Majella</strong> — pregnancy, safe childbirth</li>
-                <li><strong>Holy Family of Jesus, Mary, and Joseph</strong> — domestic peace and virtue in the home</li>
-                <li><strong>St. Rita of Cascia</strong> — difficult marriages, impossible family knots</li>
-                <li><strong>St. Joseph</strong> — foster fatherhood, protecting children</li>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Patron saints of work, study and daily life</h2>
+              <p className="text-text leading-relaxed mb-6">
+                St. Joseph comes first here. Pope Francis recalls in <a href="https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Patris Corde</a> that Blessed Pius IX declared him Patron of the Catholic Church, that Venerable Pius XII proposed him as Patron of Workers, and that he is invoked as the patron of a happy death. See <Link to="/blog/patron-saint-of-workers/" className="text-accent underline underline-offset-2">patrons of workers</Link> and the <Link to="/blog/st-joseph-novena/" className="text-accent underline underline-offset-2">St. Joseph novena</Link>.
+              </p>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li><strong>Students and schools:</strong> on August 4, 1880, Leo XIII named St. Thomas Aquinas <a href="https://www.newadvent.org/cathen/14663b.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of all Catholic universities, academies, colleges, and schools</a>. See <Link to="/blog/patron-saint-of-students/" className="text-accent underline underline-offset-2">patrons of students</Link> and <Link to="/blog/patron-saint-of-teachers/" className="text-accent underline underline-offset-2">of teachers</Link>.</li>
+                <li><strong>Writers:</strong> in 1923 Pius XI declared St. Francis de Sales <a href="https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the heavenly patron of all writers</a>.</li>
+                <li><strong>Scientists:</strong> Pius XII named St. Albert the Great <a href="https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100324.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of the natural sciences</a>, as Benedict XVI recounted in 2010.</li>
+                <li><strong>Politicians:</strong> St. John Paul II proclaimed St. Thomas More <a href="https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20001031_thomas-more.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of statesmen and politicians</a> in 2000.</li>
+                <li><strong>Parish priests:</strong> Benedict XVI called St. John Vianney <a href="https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090616_anno-sacerdotale.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">the patron saint of parish priests worldwide</a>.</li>
+                <li><strong>Money and accounts:</strong> St. Matthew, once a tax collector, is listed for <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-matthew/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">accountants, bankers and bookkeepers</a>.</li>
+                <li><strong>Farming and fishing:</strong> St. Isidore is the <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-isidore-the-farmer/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of farmers and rural communities</a>, and St. Andrew is a patron of <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-andrew/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">fishermen</a>.</li>
+                <li><strong>Barbers and social justice:</strong> both are listed under <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-martin-de-porres/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">St. Martin de Porres</a>.</li>
+                <li><strong>Music and sport:</strong> St. Cecilia is the <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-cecilia/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of musicians</a> and St. Sebastian is listed for <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-sebastian/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">athletes</a>. Read about <Link to="/blog/patron-saint-of-musicians/" className="text-accent underline underline-offset-2">musicians</Link> and <Link to="/blog/patron-saint-of-athletes/" className="text-accent underline underline-offset-2">athletes</Link>.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Family patrons intercede for conversion and charity, not for controlling another person&apos;s free will. St. Rita novena for impossible causes is the go-to when reconciliation seems humanly out of reach; pair it with counseling and safety when abuse is involved.
-              </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Impossible causes and spiritual combat</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Jude Thaddeus</strong> — hopeless and impossible cases; St. Jude novena guide and 9-day prayer page</li>
-                <li><strong>St. Rita of Cascia</strong> — desperate situations, especially forgiveness in family conflict</li>
-                <li><strong>St. Michael the Archangel</strong> — protection from evil, spiritual warfare, police and military (popular devotion)</li>
-                <li><strong>St. Benedict</strong> — protection of persons and places, deliverance, holy dying</li>
-                <li><strong>Our Lady Undoer of Knots</strong> — tangled problems in relationships and life decisions</li>
-                <li><strong>St. Expedite</strong> — note: popular in some regions but not on the universal Roman calendar; verify local pastoral guidance</li>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Saints for protection, police and travel</h2>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li><strong>St. Michael the Archangel:</strong> on September 29, 1949, Pius XII proclaimed him <a href="https://vaticanstate.va/en/news/776-police-celebrate-their-patron-saint-saint-michael-archangel-in-the-church-of-maria-madre-della-famiglia-at-the-vatican.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron and protector of the police</a>. More in <Link to="/blog/patron-saint-of-police-officers/" className="text-accent underline underline-offset-2">patrons of police officers</Link> and <Link to="/blog/patron-saint-of-protection/" className="text-accent underline underline-offset-2">saints for protection</Link>.</li>
+                <li><strong>Your guardian angel:</strong> the Catechism teaches that human life, from infancy to death, is surrounded by the <a href="https://www.vatican.va/archive/ENG0015/__P1A.HTM" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">watchful care and intercession of the angels</a> (no. 336).</li>
+                <li><strong>St. Christopher:</strong> he was chosen as patron by mariners and others and is <a href="https://www.newadvent.org/cathen/03728a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">invoked against lightning and storms</a>. A brotherhood under his patronage was founded in 1386 to guide travellers over the Arlberg pass. See <Link to="/blog/patron-saint-of-travelers/" className="text-accent underline underline-offset-2">patrons of travelers</Link>.</li>
+                <li><strong>St. Raphael:</strong> the angel who travels with <a href="https://catholicbibleonline.com/bible/tobit/5/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Tobias (Tobit 5)</a> is listed as <a href="https://www.franciscanmedia.org/saint-of-the-day/saints-michael-gabriel-and-raphael/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of travelers and of the blind</a>.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Impossible causes in Catholic piety mean situations where human effort hits a wall — not situations where God must obey our timeline. St. Michael feast and devotions remind Americans that protection is Christ&apos;s victory over Satan, not fear-driven ritual. Combine intercession with the sacraments and, when needed, deliverance ministry approved by your diocese.
-              </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Students, exams, travel, and daily dangers</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Thomas Aquinas</strong> — students, universities, theologians</li>
-                <li><strong>St. Joseph of Cupertino</strong> — exams, learning difficulties (patron of aviators in some lists)</li>
-                <li><strong>St. Christopher</strong> — travelers; medal devotion widespread though liturgical feast varies</li>
-                <li><strong>Guardian Angel</strong> — daily protection and guidance for each person</li>
-                <li><strong>St. Florian</strong> — firefighters; <strong>St. Barbara</strong> — artillery, miners (traditional)</li>
-                <li><strong>St. Sebastian</strong> — athletes; <strong>St. Nicholas</strong> — children, sailors (multiple traditions)</li>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Impossible causes, lost things and other requests</h2>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li><strong>St. Jude:</strong> listed as patron of <a href="https://www.franciscanmedia.org/saint-of-the-day/saints-simon-and-jude/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">desperate situations</a>. Start with the <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena</Link>.</li>
+                <li><strong>St. Rita of Cascia:</strong> listed for <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-rita-of-cascia/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">impossible causes, difficult marriages and infertility</a>. See the <Link to="/blog/st-rita-novena-impossible-causes/" className="text-accent underline underline-offset-2">St. Rita novena</Link> and <Link to="/blog/patron-saint-of-impossible-causes/" className="text-accent underline underline-offset-2">other patrons of impossible causes</Link>.</li>
+                <li><strong>St. Anthony of Padua:</strong> the Catholic Encyclopedia says he is <a href="https://www.newadvent.org/cathen/01556a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">especially invoked for the recovery of things lost</a>. The <Link to="/blog/st-anthony-novena-lost-things/" className="text-accent underline underline-offset-2">St. Anthony novena</Link> gives the prayers.</li>
+                <li><strong>St. Frances Xavier Cabrini:</strong> she worked among Italian immigrants in New York and is listed as a <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-frances-xavier-cabrini/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of immigrants</a>.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Before travel, bless your car in prayer, drive sober, and insure your vehicle — the guardian angel does not replace seatbelts. Students pray to Thomas Aquinas before finals and still study; that balance is classic Catholic wisdom.
-              </LinkedText>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Addiction, sobriety, and moral struggle</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Maximilian Kolbe</strong> — courage, overcoming fear, pro-life witness</li>
-                <li><strong>St. Augustine</strong> — conversion from sinful patterns; his mother St. Monica pairs for family prayer</li>
-                <li><strong>St. Jude</strong> — when addiction feels hopeless to the family</li>
-                <li><strong>St. Gemma Galgani</strong> — purity, temptation (traditional)</li>
-                <li><strong>Venerable Matt Talbot</strong> — sobriety (Irish laborer; popular in recovery circles)</li>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Which patron saints did the popes declare?</h2>
+              <p className="text-text leading-relaxed mb-6">
+                Some patronages rest on an act of a pope. Others grew from local devotion. These are examples of the first kind, besides the ones above:
+              </p>
+              <ul className="list-disc list-inside text-text space-y-2 mb-6">
+                <li>In 1885 Leo XIII made St. Vincent de Paul <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of all charitable societies</a>.</li>
+                <li>On December 14, 1927, Pius XI proclaimed St. Thérèse of Lisieux <a href="https://www.vatican.va/content/john-paul-ii/en/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">patron of the missions along with St. Francis Xavier</a>.</li>
+                <li>In 1958 Pius XII proclaimed <a href="https://www.vatican.va/content/pius-xii/en/apost_letters/documents/hf_p-xii_apl_21081958_st-claire.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">St. Clare heavenly patron of television</a>.</li>
+                <li>In 1979 John Paul II proclaimed <a href="https://www.vatican.va/content/john-paul-ii/en/messages/peace/documents/hf_jp-ii_mes_19891208_xxiii-world-day-for-peace.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">St. Francis of Assisi patron of those who promote ecology</a>.</li>
               </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Saints protect by interceding for grace to enter treatment, meetings, and honesty — not by removing withdrawal or consequence. The Church blesses AA-style humility when paired with Confession and Eucharist. Pray the St. Jude novena for a loved one while supporting inpatient or outpatient care.
-              </LinkedText>
+              <p className="text-text leading-relaxed mb-6">
+                For the United States, the patron is Our Lady <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">under the title of the Immaculate Conception</a>.
+              </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Confirmation names and choosing a life patron</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                At Confirmation, many Catholics take a patron saint name as a model of holiness, not a lucky charm. Choose someone whose virtues you need: courage (St. Joan of Arc), intellectual humility (St. Thomas Aquinas), hidden service (St. Thérèse). Read their life, pray daily for their intercession, and visit a parish or shrine if possible. Your baptismal saint and confirmation patron can anchor decades of prayer — one relationship with a friend in heaven rather than collecting dozens of medals without knowledge.
-              </LinkedText>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How does a saint protect you?</h2>
+              <p className="text-text leading-relaxed mb-6">
+                A saint in heaven helps by praying to God for you. The <a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Catechism, no. 956</a>, says that the saints do not cease to intercede with the Father for us, through the one mediator, Christ Jesus. Scripture shows the prayers of the saints offered before the Lamb in <a href="https://catholicbibleonline.com/bible/revelation/5/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Revelation 5:8</a>, and it says there is <a href="https://catholicbibleonline.com/bible/1-timothy/2/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">one mediator of God and men</a> (1 Timothy 2:5). The <a href="https://www.vatican.va/archive/ENG0015/__P9H.HTM" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Catechism, no. 2683</a>, adds that we can and should ask them to intercede for us and for the whole world.
+              </p>
+              <p className="text-text leading-relaxed mb-6">
+                A patronage is therefore no guarantee against harm. A medal or statue has no power of its own, and the Catechism warns that <a href="https://www.vatican.va/archive/ENG0015/__P7E.HTM" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">superstition</a> can creep in when someone gives a practice a kind of magical importance (no. 2111).
+              </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How to use this list without superstition</h2>
-              <ol className="list-decimal list-inside text-text space-y-3 mb-6">
-                <li>Pick <strong>one saint</strong> for <strong>one concrete intention</strong> for a set time (often nine days).</li>
-                <li>Pray simply: Sign of the Cross, request for intercession, Our Father, Hail Mary, Glory Be.</li>
-                <li>Go to <strong>Sunday Mass</strong> and <strong>Confession</strong> when needed — private devotions flow from public worship.</li>
-                <li>Do the moral and practical work: medicine, job applications, therapy, restitution.</li>
-                <li>Accept God&apos;s answer — which may differ from your first preference — with trust.</li>
-              </ol>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Sacramentals like medals and holy water remind us to pray; they do not contain magical power. The Church condemns superstition (CCC 2110–2111). If a devotion feels like bargaining with God, recentre on the Our Father: thy will be done.
-              </LinkedText>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Why lists of patron saints disagree</h2>
+              <p className="text-text leading-relaxed mb-6">
+                There is no single official list that covers every need. The <a href="https://www.newadvent.org/cathen/11562a.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Catholic Encyclopedia</a> explains that a patron may be assigned by a venerable tradition or chosen by election. Many were picked because of something in the saint’s life, a play on words or personal devotion, so the patron for one trade or illness could differ from place to place. When two lists name different saints for the same need, you may ask either one.
+              </p>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">How to choose a patron saint and pray</h2>
+              <p className="text-text leading-relaxed mb-6">
+                You may already have one. The <a href="https://www.vatican.va/archive/ENG0015/__P7K.HTM" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">Catechism, no. 2156</a>, says that the patron saint whose name you received at Baptism provides a model of charity and the assurance of prayer. You can also start from your work, an illness or a worry in the table above, then read that saint’s life. Our <Link to="/blog/patron-saints/" className="text-accent underline underline-offset-2">guide to patron saints</Link> and <Link to="/blog/catholic-saints-list/" className="text-accent underline underline-offset-2">list of Catholic saints</Link> give more names, and <Link to="/blog/us-saints-and-blesseds/" className="text-accent underline underline-offset-2">American saints and blesseds</Link> covers those from the United States.
+              </p>
+              <p className="text-text leading-relaxed mb-6">
+                A short prayer is enough. Ask the saint by name to pray to God for you in this need and to help you follow Christ. Add an Our Father, a Hail Mary and a Glory Be. To pray for nine days, choose one of the <a href="https://catholicbibleonline.com/novenas/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">novenas on Catholic Bible Online</a>.
+              </p>
 
               <QuizCTA
                 title="How is your prayer life?"
                 description="Take our Catholic life assessment for personalized next steps in prayer and the sacraments."
               />
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">More patrons Americans search by name</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Joan of Arc</strong> — soldiers, France, courage under trial</li>
-                <li><strong>St. Kateri Tekakwitha</strong> — Native American Catholics, ecology, purity of heart</li>
-                <li><strong>St. Martin de Porres</strong> — racial harmony, barbers, social workers</li>
-                <li><strong>St. Frances Xavier Cabrini</strong> — immigrants, hospital founders in the U.S.</li>
-                <li><strong>St. Padre Pio</strong> — confession, suffering united to Christ (follow Church-approved devotions)</li>
-                <li><strong>St. Teresa of Calcutta</strong> — the poor, lonely, and dying</li>
-                <li><strong>St. Michael the Archangel</strong> — see Michaelmas timing in autumn for parish feasts</li>
-              </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                U.S. Catholics often discover patron saints through ethnic parishes — St. Patrick, St. Josephine Bakhita, St. Andrew Kim — before they read a formal list. That cultural layer is good when it leads to Mass and charity, not only parade days. When you teach children the list of saints and what they protect, tell one story per saint: how they loved Jesus, not only what they supposedly guarantee. Veneration grows into discipleship when the saint becomes a model you imitate — visiting the sick like Camillus, forgiving like Rita, working honestly like Joseph.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Sample daily prayer to any patron (30 seconds)</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                In the name of the Father, and of the Son, and of the Holy Spirit. Amen. O blessed Saint [Name], you who served God faithfully on earth, pray for me in heaven that I may receive grace for [intention]. Help me to imitate your virtues and to accept God&apos;s holy will. Our Father… Hail Mary… Glory Be. Saint [Name], pray for us. This template keeps Christ central while honoring dulia. Expand to a novena by repeating nine days and adding Scripture — many start with the Psalms on Catholic Bible Online.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">When popular lists disagree</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                You may see different patrons for the same job online. St. Joseph competes with St. Thomas Aquinas for teachers in some lists; St. Expeditus appears in shops though his historical cult is disputed. When lists conflict, ask your parish priest or stick to saints on the General Roman Calendar with documented lives. The list of saints and what they protect is a map, not an infallible index — the Church infallibly defines doctrine and canonization, not every pious nickname.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Mary: Queen of all patrons</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Every patron saint leads you toward Mary, who leads you to Christ. Titles like Our Lady of Guadalupe, Help of Christians, and Undoer of Knots show her maternal care for nations and families. Hyperdulia honors her above all saints; she is not a competitor to St. Jude or St. Joseph but their Queen. Begin and end patron devotions with a Hail Mary so all protection language stays Trinitarian.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Quick reference table: need → saint</h2>
-              <div className="overflow-x-auto mb-8">
-                <table className="w-full text-sm text-text border border-border rounded-lg">
-                  <thead className="bg-background-muted/50">
-                    <tr>
-                      <th className="text-left p-3 font-semibold">Need</th>
-                      <th className="text-left p-3 font-semibold">Often invoked</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-t border-border"><td className="p-3">Hopeless case</td><td className="p-3">St. Jude</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Hard marriage</td><td className="p-3">St. Rita</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Buy/sell home</td><td className="p-3">St. Joseph</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Lost object</td><td className="p-3">St. Anthony</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Evil / fear</td><td className="p-3">St. Michael</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Mental health</td><td className="p-3">St. Dymphna (+ professional care)</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Job search</td><td className="p-3">St. Cajetan</td></tr>
-                    <tr className="border-t border-border"><td className="p-3">Travel</td><td className="p-3">St. Christopher / Guardian Angel</td></tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Law enforcement, military, and first responders</h2>
-              <ul className="list-disc list-inside text-text space-y-2 mb-4">
-                <li><strong>St. Michael</strong> — protection, courage, integrity under authority</li>
-                <li><strong>St. Florian</strong> — firefighters</li>
-                <li><strong>St. Barbara</strong> — artillery, sudden death (traditional)</li>
-                <li><strong>St. Joan of Arc</strong> — military members seeking righteous service</li>
-                <li><strong>St. Christopher</strong> — travel to dangerous postings</li>
-              </ul>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Police and military Catholics often wear St. Michael medals — bless them through a priest and pray before shift, but never confuse the medal with permission for unjust force. Patron saints protect eternal souls first; they do not sanctify every order. Chaplains can help you match list of saints and what they protect with just-war teaching and mental health resources after trauma.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Go deeper on Guide Catholic</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">More patron saint guides</h2>
               <p className="text-text leading-relaxed mb-6">
-                Explore our{" "}
-                <Link to="/blog/catholic-saints-list/" className="text-accent underline underline-offset-2">Catholic saints list</Link>,{" "}
-                <Link to="/blog/st-jude-novena-guide/" className="text-accent underline underline-offset-2">St. Jude novena guide</Link>,{" "}
-                <Link to="/blog/st-jude-novena-prayer-9-days-guide/" className="text-accent underline underline-offset-2">St. Jude 9-day prayer guide</Link>,{" "}
-                <Link to="/blog/st-joseph-novena-for-buying-a-house/" className="text-accent underline underline-offset-2">St. Joseph for buying a house</Link>,{" "}
-                <Link to="/blog/st-rita-novena-impossible-causes/" className="text-accent underline underline-offset-2">St. Rita novena</Link>, and articles on{" "}
-                <Link to="/blog/michaelmas-when-is-it/" className="text-accent underline underline-offset-2">Michaelmas</Link>.
+                Work and calling: <Link to="/blog/patron-saint-of-firefighters/" className="text-accent underline underline-offset-2">firefighters</Link>, <Link to="/blog/patron-saint-of-the-military/" className="text-accent underline underline-offset-2">the military</Link>, <Link to="/blog/patron-saint-of-sailors/" className="text-accent underline underline-offset-2">sailors</Link>, <Link to="/blog/patron-saint-of-missionaries/" className="text-accent underline underline-offset-2">missionaries</Link>.
               </p>
               <p className="text-text leading-relaxed mb-6">
-                Patron guides by need: 
-                <Link to="/blog/patron-saint-of-nurses/" className="text-accent underline underline-offset-2">nurses</Link>, 
-                <Link to="/blog/patron-saint-of-teachers/" className="text-accent underline underline-offset-2">teachers</Link>, 
-                <Link to="/blog/patron-saint-of-students/" className="text-accent underline underline-offset-2">students and exams</Link>, 
-                <Link to="/blog/patron-saint-of-firefighters/" className="text-accent underline underline-offset-2">firefighters and first responders</Link>, 
-                <Link to="/blog/patron-saint-of-pregnancy/" className="text-accent underline underline-offset-2">pregnancy and safe delivery</Link>, and 
-                <Link to="/blog/st-raphael-prayer-for-a-spouse/" className="text-accent underline underline-offset-2">St. Raphael for finding a spouse</Link>.
+                Health and hardship: <Link to="/blog/patron-saint-of-headaches/" className="text-accent underline underline-offset-2">headaches</Link>, <Link to="/blog/patron-saint-of-chronic-pain/" className="text-accent underline underline-offset-2">chronic pain</Link>, <Link to="/blog/patron-saint-of-the-deaf/" className="text-accent underline underline-offset-2">the deaf</Link>, <Link to="/blog/patron-saint-of-addiction/" className="text-accent underline underline-offset-2">addiction</Link>, <Link to="/blog/patron-saint-of-prisoners/" className="text-accent underline underline-offset-2">prisoners</Link>.
               </p>
               <p className="text-text leading-relaxed mb-6">
-                Health and healing patrons: 
-                <Link to="/blog/patron-saint-of-eyes/" className="text-accent underline underline-offset-2">eyes and eyesight</Link>, 
-                <Link to="/blog/patron-saint-of-teeth/" className="text-accent underline underline-offset-2">teeth and toothache</Link>, 
-                <Link to="/blog/patron-saint-of-headaches/" className="text-accent underline underline-offset-2">headaches and migraines</Link>, 
-                <Link to="/blog/patron-saint-of-chronic-pain/" className="text-accent underline underline-offset-2">chronic and back pain</Link>, 
-                <Link to="/blog/patron-saint-of-the-deaf/" className="text-accent underline underline-offset-2">the deaf and hearing loss</Link>, and 
-                <Link to="/blog/patron-saint-of-cancer-patients/" className="text-accent underline underline-offset-2">cancer patients</Link>.
+                Family and creation: <Link to="/blog/patron-saint-of-children/" className="text-accent underline underline-offset-2">children</Link>, <Link to="/blog/patron-saint-of-love/" className="text-accent underline underline-offset-2">love and couples</Link>, <Link to="/blog/patron-saint-of-pregnancy/" className="text-accent underline underline-offset-2">pregnancy</Link>, <Link to="/blog/patron-saint-of-immigrants/" className="text-accent underline underline-offset-2">immigrants</Link>, <Link to="/blog/patron-saint-of-animals/" className="text-accent underline underline-offset-2">animals</Link>, <Link to="/blog/patron-saint-of-the-environment/" className="text-accent underline underline-offset-2">the environment</Link>, <Link to="/blog/st-joseph-novena-for-buying-a-house/" className="text-accent underline underline-offset-2">St. Joseph and buying a house</Link>.
               </p>
-              <p className="text-text leading-relaxed mb-6">
-                More patron guides:{" "}
-                <Link to="/blog/patron-saint-of-workers/" className="text-accent underline underline-offset-2">workers</Link>,{" "}
-                <Link to="/blog/patron-saint-of-fathers/" className="text-accent underline underline-offset-2">fathers</Link>,{" "}
-                <Link to="/blog/patron-saint-of-mothers/" className="text-accent underline underline-offset-2">mothers</Link>,{" "}
-                <Link to="/blog/patron-saint-of-children/" className="text-accent underline underline-offset-2">children</Link>,{" "}
-                <Link to="/blog/patron-saint-of-youth/" className="text-accent underline underline-offset-2">youth</Link>,{" "}
-                <Link to="/blog/patron-saint-of-athletes/" className="text-accent underline underline-offset-2">athletes</Link>,{" "}
-                <Link to="/blog/patron-saint-of-doctors/" className="text-accent underline underline-offset-2">doctors</Link>,{" "}
-                <Link to="/blog/patron-saint-of-travelers/" className="text-accent underline underline-offset-2">travelers</Link>,{" "}
-                <Link to="/blog/patron-saint-of-sailors/" className="text-accent underline underline-offset-2">sailors</Link>,{" "}
-                <Link to="/blog/patron-saint-of-animals/" className="text-accent underline underline-offset-2">animals</Link>,{" "}
-                <Link to="/blog/patron-saint-of-the-environment/" className="text-accent underline underline-offset-2">the environment</Link>,{" "}
-                <Link to="/blog/patron-saint-of-musicians/" className="text-accent underline underline-offset-2">musicians</Link>,{" "}
-                <Link to="/blog/patron-saint-of-police-officers/" className="text-accent underline underline-offset-2">police officers</Link>,{" "}
-                <Link to="/blog/patron-saint-of-the-military/" className="text-accent underline underline-offset-2">the military</Link>,{" "}
-                <Link to="/blog/patron-saint-of-missionaries/" className="text-accent underline underline-offset-2">missionaries</Link>,{" "}
-                <Link to="/blog/patron-saint-of-immigrants/" className="text-accent underline underline-offset-2">immigrants</Link>,{" "}
-                <Link to="/blog/patron-saint-of-impossible-causes/" className="text-accent underline underline-offset-2">impossible causes</Link>,{" "}
-                <Link to="/blog/patron-saint-of-protection/" className="text-accent underline underline-offset-2">protection against evil</Link>,{" "}
-                <Link to="/blog/patron-saint-of-pandemics/" className="text-accent underline underline-offset-2">pandemics</Link>,{" "}
-                <Link to="/blog/patron-saint-of-love/" className="text-accent underline underline-offset-2">love and couples</Link>,{" "}
-                <Link to="/blog/patron-saint-of-addiction/" className="text-accent underline underline-offset-2">addiction</Link>, and{" "}
-                <Link to="/blog/patron-saint-of-prisoners/" className="text-accent underline underline-offset-2">prisoners</Link>.
-                {" "}See also the full list of{" "}
-                <Link to="/blog/us-saints-and-blesseds/" className="text-accent underline underline-offset-2">American saints and blesseds</Link>.
-              </p>
-
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Saints for pregnancy loss and infant death</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Parents grieving miscarriage or stillbirth invoke St. Gerard Majella, St. Zelie Martin, and the Holy Innocents. Patronage here means companionship in sorrow, not blame. Pair saints with parish bereavement ministries and naming prayers the Church allows. The list of saints and what they protect should never minimize medical trauma — saints pray while parents seek counseling and parish burial rites when offered.
-              </LinkedText>
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Internet age patrons and digital life</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Catholics invoke St. Isidore of Seville as patron of the internet in popular devotion — use him when asking for wise speech online, not viral clicks. St. Michael protects against spiritual dangers amplified by pornography and doom-scrolling. Teach teens one patron per struggle: Dymphna for anxiety, Thomas Aquinas for homework integrity without AI cheating, Joseph for honest summer jobs. Digital ethics is modern patronage territory.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Retirees browsing list of saints and what they protect often seek health and grandchildren — add St. Anne and St. Joachim to their prayer cards. Young adults in cities search roommates and crime — Christopher and Michael remain popular. Document your family's chosen patrons in a Bible flyleaf so heirs inherit names and stories, not only assets. Every patron points to Eucharist as source of holiness; finish any novena at Mass.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Building a personal patron book</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Buy a small notebook: one page per saint with feast day, need they intercede for, and one quote from their writings. Update yearly at Confirmation anniversaries. Share the book with godchildren — catechesis through story beats abstract lists. When friends ask for list of saints and what they protect, photocopy relevant pages instead of forwarding random Instagram reels with dubious claims.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Seminary candidates and RCIA sponsors should know this directory cold — converts meet patron saints before they meet canon law. End every study session with prayer to one named saint and Mary. The Eucharist remains source and summit; patrons are fingers pointing to the Host, not substitutes. Go to confession before adopting a new novena if sin blocks charity — clean hands honor intercessors.
-              </LinkedText>
-
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Official vs popular patronage FAQ depth</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">The Roman Martyrology and liturgical calendar are official; many patron assignments live in Breviary traditions and folk piety. St. Christopher remains widely honored though his historical details are thin — the Church allows prudent devotion while correcting exaggeration. When this list of saints and what they protect differs from your grandmother's holy card, ask which story builds faith in Christ.</LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">National patrons matter for civic holidays: St. Patrick in America, Our Lady of Guadalupe for Mexico and millions of U.S. Latinos. Immigrants bring patrons that enrich parishes — welcome their novenas while catechizing on dulia. Patron diversity mirrors Catholic unity: one faith, many charisms.</LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">Seminarians should study at least twenty patrons from this page before ordination — laity ask in confession and coffee hours. Knowing saints by name is pastoral care. Pair reading with one novena from Catholic Bible Online to move from list to relationship.</LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Patron saints vs guardian angels vs Mary</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Americans searching list of saints and what they protect often wonder whether a guardian angel makes patrons redundant. Catholic teaching assigns guardian angels to personal accompaniment; patron saints offer modeled virtue and intercession tied to life circumstances. Mary holds hyperdulia as Queen of all saints. Use the list as a directory, not a ranking of magical power. Dulia honors saints; latria worships God alone. A nurse might invoke St. Camillus, St. Luke, and her guardian angel in one prayer while directing all praise to the Trinity.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Fall 2026 feasts that match common patron searches</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Michaelmas September 29, 2026 highlights St. Michael for protection. St. Francis October 4 for animals and ecology. St. Jude novena October 20–28 for hopeless cases. Christ the King November 22 before Thanksgiving. All Souls November 2 for the dead — St. Gertrude and traditional prayers for holy souls appear on many lists. Mapping the calendar helps you teach patrons seasonally instead of only from memes.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Mistakes when using patron saint lists</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Errors include wearing five medals without prayer, choosing saints from video games or disputed history, insulting medical care because St. Peregrine healed cancer in stories, or treating St. Christopher as unapproved because his feast was removed from the universal calendar — popular devotion still exists with pastor guidance. Do not promise children that a patron guarantees exam scores or sports wins. Do not invoke saints for curses against enemies.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Lists on Pinterest often mix folk magic with Catholic names — verify with this guide, your catechism, and Catholic Bible Online novena texts.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Scripture for the communion of saints</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Hebrews 12:1 describes a cloud of witnesses surrounding the Church. Revelation 5:8 shows heavenly intercession with golden bowls of incense. Romans 8:38–39 insists nothing separates us from Christ&apos;s love — including death for those in him. 1 Timothy 2:5 anchors mediation in Christ while the Church on earth and in heaven prays together. Read these when explaining list of saints and what they protect to Protestant friends — intercession is biblical, not necrophilia.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Household checklist: choosing patrons without superstition</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Pick baptismal and confirmation saints first. Add one patron per ongoing struggle — Jude, Rita, Joseph, Dymphna with therapy. Bless medals at church, pray nightly one Our Father, attend Sunday Mass, and review the list quarterly as needs change. Teach children feast days on the calendar. Related searches include catholic patron saints list, saints for protection, and who is patron saint of — this directory answers with theology attached.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Healthcare workers and patron saints in 2026</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Nurses invoke St. Camillus and St. Catherine of Siena; physicians St. Luke and St. Gianna Molla; pharmacists St. James the Greater in some traditions. The list of saints and what they protect must always pair with hand-washing, rounds, and ethics boards — patrons encourage virtue, not reckless heroics. After pandemic years, hospital chapels still need renewed devotion; bless stethoscopes through a priest if your parish offers white coat blessings near October feasts.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Mental health professionals honor St. Dymphna while referring to licensed care — patronage does not diagnose. Social workers align with St. Louise de Marillac and St. Martin de Porres for racial justice and service to the poor.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Students, exams, and honest study</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                St. Thomas Aquinas, St. Joseph of Cupertino, and St. Catherine of Alexandria appear on exam prayer memes — teach students that patrons reward effort and integrity, not cheating. Prayer before study beats prayer instead of study. Campus ministers can distribute a one-page list of saints and what they protect tailored to dorms: Christopher for commuters, Michael for night walkers, Scholastica for discipline. Feast days become calendar reminders to attend Mass between midterms.
-              </LinkedText>
-
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">Addiction, recovery, and named patrons</h2>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                St. Maximilian Kolbe, St. Mark Ji Tianxiang, and St. Jude appear on lists for addiction — always with AA, Catholic in Recovery, and medical detox when needed. Patrons model sobriety as grace plus community, not medal magic. Families should pray novenas while attending Al-Anon; list of saints and what they protect is dangerous if it delays emergency care for overdose. Mark Ji Tianxiang&apos;s story teaches perseverance when relapse feels like apostasy — stay in sacramental life with a priest who understands.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                October 28 St. Jude feasts overlap with many recovery milestones — time intercession with anniversary dates intentionally, offering thanksgiving Mass when years sober accumulate.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                Godparents choosing patron saints for confirmands should read this list with the candidate — relationship beats random medal shopping. Confirmands can write a letter to their saint asking for one specific virtue in the coming year. The list of saints and what they protect grows when you add your parish&apos;s namesake and local ethnic patrons not yet listed online.
-              </LinkedText>
-              <LinkedText className="text-text leading-relaxed mb-6" currentSlug="list-of-saints-and-what-they-protect">
-                RCIA sponsors: print this list for session on communion of saints — converts often meet patronage before purgatory doctrine. Answer questions about saints protecting countries versus individuals with nuance: nations receive patrons; persons invoke them. End session with Hail Mary and one named saint relevant to a catechumen&apos;s job or fear.
-              </LinkedText>
             </div>
 
             <BlogFAQ
               linkAnswersSlug="list-of-saints-and-what-they-protect"
               faqs={[
-                { question: "What does it mean when a saint protects you?", answer: "Catholics mean the saint intercedes before God for your need. Protection is God's providence through prayer in the communion of saints, not a force field that blocks all harm." },
-                { question: "Is praying to saints the same as worship?", answer: "No. Latria (worship) belongs to God alone. Dulia is honor and request for intercession directed to saints, always ordered to Christ." },
-                { question: "Can one saint cover every need?", answer: "You may have a primary patron for life, but for urgent needs Catholics often invoke the saint most linked to that struggle — Jude for hopeless cases, Joseph for housing, etc." },
-                { question: "Are patron lists official?", answer: "Some patrons are declared by the Church for nations or groups; many entries reflect centuries of popular devotion. Both can be good when understood theologically." },
-                { question: "How long should I pray to a patron saint?", answer: "A novena (nine days) is common; some pray until a feast day or for months during ongoing trials. Perseverance matters more than superstitious timing." },
-                { question: "What saint protects the home?", answer: "St. Joseph is the classic patron for domestic life and real estate; St. Benedict for blessing and protection of dwellings; the Holy Family for peace among relatives." },
-                { question: "Who is the patron of impossible causes?", answer: "St. Jude Thaddeus is most widely known; St. Rita of Cascia is also invoked, especially for family impossibilities." },
-                { question: "Can I wear multiple saint medals at once?", answer: "Yes, as reminders to pray — not as competing talismans. Simplicity often helps focus one intention." },
-                { question: "Where can I find novena prayers?", answer: "Catholic Bible Online offers free novena texts at catholicbibleonline.com/novenas/." },
-                { question: "Do saints protect non-Catholics?", answer: "God's mercy extends to all. Saints are models and intercessors for the whole Church's prayer; non-Catholics may ask any saint to pray with them while God draws them toward full communion." },
+                { question: "Who is the patron saint of protection?", answer: "St. Michael the Archangel is a common choice. Pius XII proclaimed him patron and protector of the police in 1949. The Catechism also teaches that the angels surround human life with their care and intercession." },
+                { question: "Which saint protects the home and family?", answer: "Leo XIII proposed the Holy Family as the model and help of all Christian families. St. Joseph is also listed as a patron of families and fathers." },
+                { question: "Who is the patron saint of impossible causes?", answer: "St. Rita of Cascia is listed for impossible causes, and St. Jude for desperate situations. Catholics ask either one." },
+                { question: "Which saint should I pray to for anxiety or mental health?", answer: "St. Dymphna has long been invoked against insanity, and you can ask her to pray for you in anxiety or any mental illness. Keep seeing your doctor or counselor while you pray." },
+                { question: "Is praying to a patron saint the same as worshiping them?", answer: "No. The Catechism, quoting an early account of the martyrs, says that we worship Christ as God’s Son and love the martyrs as his disciples and imitators. A saint is asked to pray for you." },
               ]}
             />
             <RelatedArticles currentSlug="list-of-saints-and-what-they-protect" />
@@ -441,3 +277,314 @@ export default function ListOfSaintsAndWhatTheyProtect() {
     </>
   );
 }
+
+/* FACTS
+[
+ {
+  "claim": "Pope Leo XIII declared him patron of the sick and of those who attend on them on June 22, 1886.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "Leo XIII during the course of his pontificate announced the following patrons",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Pope Leo XIII declared him patron of the sick and of those who attend on them on June 22, 1886.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "St. Camillus of Lellis , patron of the sick and of those who attend on them (22 June, 1886)",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catholic Encyclopedia says that from time immemorial she was invoked as patroness against insanity.",
+  "source": "https://www.newadvent.org/cathen/05221b.htm",
+  "evidence": "From time immemorial, the saint was invoked as patroness against insanity",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The story of her life is legend, and her shrine at Gheel in Belgium has long drawn people seeking a cure.",
+  "source": "https://www.newadvent.org/cathen/05221b.htm",
+  "evidence": "This narrative is without any historical foundation",
+  "scope": "one place"
+ },
+ {
+  "claim": "The story of her life is legend, and her shrine at Gheel in Belgium has long drawn people seeking a cure.",
+  "source": "https://www.newadvent.org/cathen/05221b.htm",
+  "evidence": "numerous pilgrims visit her shrine",
+  "scope": "one place"
+ },
+ {
+  "claim": "In the United States you can call or text 988.",
+  "source": "https://988lifeline.org/",
+  "evidence": "reach out to the national mental health hotline: 988",
+  "scope": "United States"
+ },
+ {
+  "claim": "In 1892 Leo XIII proposed the Holy Family as the model and help of all Christian families.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "Leo XIII during the course of his pontificate announced the following patrons",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1892 Leo XIII proposed the Holy Family as the model and help of all Christian families.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "the Holy Family, the model and help of all Christian families (14 June, 1892)",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Pope Francis recalls in Patris Corde that Blessed Pius IX declared him Patron of the Catholic Church, that Venerable Pius XII proposed him as Patron of Workers, and that he is invoked as the patron of a happy death.",
+  "source": "https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html",
+  "evidence": "Blessed Pius IX declared him “Patron of the Catholic Church”",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Pope Francis recalls in Patris Corde that Blessed Pius IX declared him Patron of the Catholic Church, that Venerable Pius XII proposed him as Patron of Workers, and that he is invoked as the patron of a happy death.",
+  "source": "https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html",
+  "evidence": "Venerable Pius XII proposed him as “Patron of Workers”",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Pope Francis recalls in Patris Corde that Blessed Pius IX declared him Patron of the Catholic Church, that Venerable Pius XII proposed him as Patron of Workers, and that he is invoked as the patron of a happy death.",
+  "source": "https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html",
+  "evidence": "Saint Joseph is universally invoked as the “patron of a happy death”",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Students and schools: on August 4, 1880, Leo XIII named St. Thomas Aquinas patron of all Catholic universities, academies, colleges, and schools.",
+  "source": "https://www.newadvent.org/cathen/14663b.htm",
+  "evidence": "Leo XIII declared him \"the prince and master of all Scholastic doctors\". The same illustrious pontiff , by a Brief dated 4 August, 1880, designated him patron of all Catholic universities , academies, colleges , and schools",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Writers: in 1923 Pius XI declared St. Francis de Sales the heavenly patron of all writers.",
+  "source": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html",
+  "evidence": "to be the Heavenly Patron of all Writers",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Writers: in 1923 Pius XI declared St. Francis de Sales the heavenly patron of all writers.",
+  "source": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html",
+  "evidence": "in the year 1923, the first of Our Pontificate. PIUS XI",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Scientists: Pius XII named St. Albert the Great patron of the natural sciences, as Benedict XVI recounted in 2010.",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100324.html",
+  "evidence": "Pope Pius XII named him the patron of the natural sciences",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Scientists: Pius XII named St. Albert the Great patron of the natural sciences, as Benedict XVI recounted in 2010.",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100324.html",
+  "evidence": "BENEDICT XVI GENERAL AUDIENCE Saint Peter's Square Wednesday, 24 March 2010",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Politicians: St. John Paul II proclaimed St. Thomas More patron of statesmen and politicians in 2000.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20001031_thomas-more.html",
+  "evidence": "PROCLAIMING SAINT THOMAS MORE PATRON OF STATESMEN AND POLITICIANS POPE JOHN PAUL II",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Politicians: St. John Paul II proclaimed St. Thomas More patron of statesmen and politicians in 2000.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20001031_thomas-more.html",
+  "evidence": "on the thirty-first day of October in the year 2000",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Parish priests: Benedict XVI called St. John Vianney the patron saint of parish priests worldwide.",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090616_anno-sacerdotale.html",
+  "evidence": "John Mary Vianney, the patron saint of parish priests worldwide",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Parish priests: Benedict XVI called St. John Vianney the patron saint of parish priests worldwide.",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090616_anno-sacerdotale.html",
+  "evidence": "LETTER OF HIS HOLINESS POPE BENEDICT XVI",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "St. Michael the Archangel: on September 29, 1949, Pius XII proclaimed him patron and protector of the police.",
+  "source": "https://vaticanstate.va/en/news/776-police-celebrate-their-patron-saint-saint-michael-archangel-in-the-church-of-maria-madre-della-famiglia-at-the-vatican.html",
+  "evidence": "on 29 September 1949, Pius XII proclaimed Saint Michael Archangel, Protector of the People of God and victor of the fight between good and evil, the Patron Saint and protector of the Police",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "Your guardian angel: the Catechism teaches that human life, from infancy to death, is surrounded by the watchful care and intercession of the angels (no. 336).",
+  "source": "https://www.vatican.va/archive/ENG0015/__P1A.HTM",
+  "evidence": "336 From infancy to death human life is surrounded by their watchful care and intercession.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "A brotherhood under his patronage was founded in 1386 to guide travellers over the Arlberg pass.",
+  "source": "https://www.newadvent.org/cathen/03728a.htm",
+  "evidence": "In 1386 a brotherhood was founded under the patronage of St. Christopher in Tyrol and Vorarlberg, to guide travellers over the Arlberg",
+  "scope": "one place"
+ },
+ {
+  "claim": "St. Anthony of Padua: the Catholic Encyclopedia says he is especially invoked for the recovery of things lost.",
+  "source": "https://www.newadvent.org/cathen/01556a.htm",
+  "evidence": "He is especially invoked for the recovery of things lost",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "In 1885 Leo XIII made St. Vincent de Paul patron of all charitable societies.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "Leo XIII during the course of his pontificate announced the following patrons",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1885 Leo XIII made St. Vincent de Paul patron of all charitable societies.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "St. Vincent, patron of all charitable societies (1 May, 1885)",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "On December 14, 1927, Pius XI proclaimed St. Thérèse of Lisieux patron of the missions along with St. Francis Xavier.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html",
+  "evidence": "on 14 December 1927, in response to the petition of many missionary Bishops, he proclaimed her patron of the missions along with St Francis Xavier",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "On December 14, 1927, Pius XI proclaimed St. Thérèse of Lisieux patron of the missions along with St. Francis Xavier.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html",
+  "evidence": "Pius XI proclaimed her blessed on 29 April 1923",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1958 Pius XII proclaimed St. Clare heavenly patron of television.",
+  "source": "https://www.vatican.va/content/pius-xii/en/apost_letters/documents/hf_p-xii_apl_21081958_st-claire.html",
+  "evidence": "proclaiming Saint Claire as Heavenly Patron of Television (August 21, 1958)",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1958 Pius XII proclaimed St. Clare heavenly patron of television.",
+  "source": "https://www.vatican.va/content/pius-xii/en/apost_letters/documents/hf_p-xii_apl_21081958_st-claire.html",
+  "evidence": "Radio Vaticana L'Osservatore Romano Pius XII Apostolic Letters",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1979 John Paul II proclaimed St. Francis of Assisi patron of those who promote ecology.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/messages/peace/documents/hf_jp-ii_mes_19891208_xxiii-world-day-for-peace.html",
+  "evidence": "In 1979, I proclaimed Saint Francis of Assisi as the heavenly Patron of those who promote ecology",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "In 1979 John Paul II proclaimed St. Francis of Assisi patron of those who promote ecology.",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/messages/peace/documents/hf_jp-ii_mes_19891208_xxiii-world-day-for-peace.html",
+  "evidence": "HIS HOLINESS POPE JOHN PAUL II",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catechism, no. 956, says that the saints do not cease to intercede with the Father for us, through the one mediator, Christ Jesus.",
+  "source": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html",
+  "evidence": "956 The intercession of the saints.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catechism, no. 956, says that the saints do not cease to intercede with the Father for us, through the one mediator, Christ Jesus.",
+  "source": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html",
+  "evidence": "They do not cease to intercede with the Father for us",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catechism, no. 2683, adds that we can and should ask them to intercede for us and for the whole world.",
+  "source": "https://www.vatican.va/archive/ENG0015/__P9H.HTM",
+  "evidence": "2683 The witnesses who have preceded us into the kingdom",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catechism, no. 2683, adds that we can and should ask them to intercede for us and for the whole world.",
+  "source": "https://www.vatican.va/archive/ENG0015/__P9H.HTM",
+  "evidence": "We can and should ask them to intercede for us and for the whole world.",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "A medal or statue has no power of its own, and the Catechism warns that superstition can creep in when someone gives a practice a kind of magical importance (no. 2111).",
+  "source": "https://www.vatican.va/archive/ENG0015/__P7E.HTM",
+  "evidence": "2111 Superstition is the deviation of religious feeling and of the practices this feeling imposes",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "A medal or statue has no power of its own, and the Catechism warns that superstition can creep in when someone gives a practice a kind of magical importance (no. 2111).",
+  "source": "https://www.vatican.va/archive/ENG0015/__P7E.HTM",
+  "evidence": "when one attributes an importance in some way magical to certain practices otherwise lawful",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catholic Encyclopedia explains that a patron may be assigned by a venerable tradition or chosen by election.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "A patron is one who has been assigned by a venerable tradition, or chosen by election",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The Catechism, no. 2156, says that the patron saint whose name you received at Baptism provides a model of charity and the assurance of prayer.",
+  "source": "https://www.vatican.va/archive/ENG0015/__P7K.HTM",
+  "evidence": "2156 The sacrament of Baptism is conferred",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Catechism, no. 2156, says that the patron saint whose name you received at Baptism provides a model of charity and the assurance of prayer.",
+  "source": "https://www.vatican.va/archive/ENG0015/__P7K.HTM",
+  "evidence": "the patron saint provides a model of charity; we are assured of his intercession",
+  "scope": "universal Church"
+ },
+ {
+  "claim": "The Archdiocese of New York calls him the patron of troubled throats, and many parishes bless throats around February 3.",
+  "source": "https://www.archny.org/posts/blessing-of-throats-on-st-blaise-day",
+  "evidence": "He is the patron of troubled throats.",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The Catholic Encyclopedia names Clare and Lucy for the eyes, Apollonia for toothache and Agatha for diseases of the breast.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "Agatha (diseases of the breast), Apollonia (toothache), Blaise (sore throat), Clare and Lucy (the eyes)",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "The shrine at Cross in the Woods calls him the patron of those who suffer from cancer and HIV/AIDS.",
+  "source": "https://crossinthewoods.com/the-shrine-of-st-peregrine/",
+  "evidence": "Peregrine is the patron of those who suffer from cancer and HIV/AIDS",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "He is remembered for caring for the plague-stricken in Italy and for catching the plague himself.",
+  "source": "https://www.newadvent.org/cathen/13100c.htm",
+  "evidence": "At Piacenza , he himself was stricken with the plague",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "EWTN records that the faithful came to call him the patron of pregnant women.",
+  "source": "https://www.ewtn.com/learn/saints/gerard-majella",
+  "evidence": "St. Gerard is considered the \"Patron of Pregnant Women.\"",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "Their feast is July 26.",
+  "source": "https://www.franciscanmedia.org/saint-of-the-day/saints-joachim-and-anne/",
+  "evidence": "Saints of the Day for July 26",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "St. Christopher: he was chosen as patron by mariners and others and is invoked against lightning and storms.",
+  "source": "https://www.newadvent.org/cathen/03728a.htm",
+  "evidence": "He is invoked against lightning, storms, epilepsy, pestilence",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "For the United States, the patron is Our Lady under the title of the Immaculate Conception.",
+  "source": "https://www.newadvent.org/cathen/11562a.htm",
+  "evidence": "United States of North America ( Our Lady under the title of Immaculate Conception)",
+  "scope": "United States"
+ },
+ {
+  "claim": "St. Jude: listed as patron of desperate situations.",
+  "source": "https://www.franciscanmedia.org/saint-of-the-day/saints-simon-and-jude/",
+  "evidence": "Saint Jude is the Patron Saint of: Desperate Situations",
+  "scope": "not about a rule"
+ },
+ {
+  "claim": "St. Rita of Cascia: listed for impossible causes, difficult marriages and infertility.",
+  "source": "https://www.franciscanmedia.org/saint-of-the-day/saint-rita-of-cascia/",
+  "evidence": "Difficult Marriages Impossible Causes Infertility",
+  "scope": "not about a rule"
+ }
+]
+*/

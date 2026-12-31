@@ -8182,10 +8182,10 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1452,
     slug: "list-of-saints-and-what-they-protect",
-    title: "List of Saints and What They Protect: Catholic Patrons by Need",
-    excerpt: "List of saints and what they protect — patrons for health, home, travel, and impossible causes, plus fall 2026 feast timing, Scripture on the communion of saints, and how to pray with dulia not superstition.",
+    title: "List of Saints and What They Protect: Catholic Patrons",
+    excerpt: "List of saints and what they protect: St. Blaise for the throat, St. Anthony for lost things, St. Michael for police, with feast days and sources.",
     date: "2026-09-22",
-    readTime: "24 min",
+    readTime: "7 min",
     category: "Saints & Intercession",
     icon: Star,
     bgColor: "bg-sky-50",
