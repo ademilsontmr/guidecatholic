@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1764,
+    slug: "what-is-the-forty-hours-devotion",
+    title: "What Is the Forty Hours Devotion? History and How to Pray",
+    excerpt: "The Forty Hours Devotion is a long period of Eucharistic adoration in a parish. Its history from Milan to St. John Neumann, what happens and how to pray it.",
+    date: "2026-12-31",
+    readTime: "8 min",
+    category: "Prayers & Devotions",
+    icon: Heart,
+    bgColor: "bg-rose-50",
+    iconColor: "text-rose-600"
+  },
+  {
     id: 1763,
     slug: "what-is-canon-law",
     title: "What Is Canon Law? St. Raymond and the Church's Rules",
