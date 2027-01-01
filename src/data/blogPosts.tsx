@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1765,
+    slug: "how-to-celebrate-your-baptism-anniversary",
+    title: "How to Celebrate Your Baptism Anniversary: A Catholic Guide",
+    excerpt: "Find the date of your Baptism, renew your promises and receive the indulgence the Church grants on that day. Simple ways for adults and families to keep it.",
+    date: "2027-01-01",
+    readTime: "8 min",
+    category: "Catholic Living",
+    icon: Home,
+    bgColor: "bg-green-50",
+    iconColor: "text-green-600"
+  },
+  {
     id: 1764,
     slug: "what-is-the-forty-hours-devotion",
     title: "What Is the Forty Hours Devotion? History and How to Pray",
