@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1766,
+    slug: "what-is-ordinary-time",
+    title: "What Is Ordinary Time in the Catholic Church? 2027 Dates",
+    excerpt: "Ordinary Time is the numbered weeks outside Advent, Christmas, Lent and Easter. See the 2027 dates, why week six is skipped, and why the priest wears green.",
+    date: "2027-01-01",
+    readTime: "8 min",
+    category: "Liturgy & Worship",
+    icon: Church,
+    bgColor: "bg-blue-50",
+    iconColor: "text-blue-600"
+  },
+  {
     id: 1765,
     slug: "how-to-celebrate-your-baptism-anniversary",
     title: "How to Celebrate Your Baptism Anniversary: A Catholic Guide",
