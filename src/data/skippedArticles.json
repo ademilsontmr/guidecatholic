@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "kind": "improve",
+  "subject": "catholic-feast-days/queenship-of-mary",
+  "reason": "O modelo das páginas catholic-feast-days não mostra links externos escritos no arquivo de dados, então a página não alcança os 3 links externos (um do vatican.va ou usccb.org) exigidos. Falta ajustar o código de src/pages/blog/CatholicFeastDateArticlePage.tsx.",
+  "date": "2027-01-01",
+  "t": "2027-01-01T22:06:51.554Z"
+ }
+]
