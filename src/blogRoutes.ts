@@ -555,6 +555,7 @@ export const GUIDE_TEMPLATES: { page: PageLoader; slugs: string[] }[] = [
   {
     page: () => import("./pages/blog/LiturgicalFeastGuidePage"),
     slugs: [
+      "why-do-catholics-use-incense-at-mass",
       "why-priest-sprinkles-holy-water-at-mass",
       "what-is-ordinary-time",
       "how-to-celebrate-your-baptism-anniversary",

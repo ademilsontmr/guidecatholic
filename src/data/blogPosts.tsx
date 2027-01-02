@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1768,
+    slug: "why-do-catholics-use-incense-at-mass",
+    title: "Why Do Catholics Use Incense at Mass?",
+    excerpt: "Catholics use incense at Mass as a sign of reverence and of prayer rising to God. Its roots in Scripture, when it is used and what to do when it reaches you.",
+    date: "2027-01-02",
+    readTime: "8 min",
+    category: "Mass & Sacraments",
+    icon: Church,
+    bgColor: "bg-indigo-50",
+    iconColor: "text-indigo-600"
+  },
+  {
     id: 1767,
     slug: "why-priest-sprinkles-holy-water-at-mass",
     title: "Why Does the Priest Sprinkle Holy Water at Mass?",
