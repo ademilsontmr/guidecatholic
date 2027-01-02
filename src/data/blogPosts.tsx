@@ -32,6 +32,18 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 1767,
+    slug: "why-priest-sprinkles-holy-water-at-mass",
+    title: "Why Does the Priest Sprinkle Holy Water at Mass?",
+    excerpt: "The sprinkling rite recalls your Baptism and takes the place of the Penitential Act. When it happens at Sunday Mass, what is sung and what you can do.",
+    date: "2027-01-02",
+    readTime: "8 min",
+    category: "Mass & Sacraments",
+    icon: Church,
+    bgColor: "bg-indigo-50",
+    iconColor: "text-indigo-600"
+  },
+  {
     id: 1766,
     slug: "what-is-ordinary-time",
     title: "What Is Ordinary Time in the Catholic Church? 2027 Dates",
